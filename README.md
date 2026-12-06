@@ -1,4 +1,19 @@
-# What Can Unlabeled Logits Certify About Output Rounding?
+# Optimal Encoding and Partial Readback of Logit Caches
+
+**When does reading two blocks of a rounded logit cache determine whether its realized forward KL exceeds 0.01 nat?** The answer depends on what the reader knows about the writer. With a shared threshold the sharp individual-query count is determined by the number of consecutive verdict runs. With arbitrary adjacent outputs even an adaptive reader can need more than half the blocks on exactly the same packet.
+
+[English manuscript](paper/main.pdf) · [中文一页摘要](paper/decision-zh.pdf) · [Evidence and failed predictions](docs/CACHE_RESULTS.md) · [Release and verification](docs/RELEASE.md) · [Reusable research skill](skills/ml-theory-paper/SKILL.md)
+
+Across three checkpoints the known-phase procedure resolved 98.2–99.2% of realizations within two reads. On a separately locked Federalist test, the downstream reader classified all 1,152 realized packets using only a reference index of at most seven bytes and at most two physical blocks, with no clean logits or scales supplied at read time. A matched-codebook optimum exists, but on AG News the best adjacent U4 packet lowered mean KL over nearest rounding by only 2.2–3.4%. On the full-codebook control, matched-byte sparse FP16 was more accurate at all three checkpoints. These tests concern the fidelity of teacher distributions and the information needed to audit a packet.
+
+~~~sh
+python -m pip install -r requirements.txt
+python reproduce.py
+~~~
+
+This recomputes the cache results and the preceding studies on CPU from the released row records. The full private handoff adds reference logits, packed realizations, earlier checkpoints and the original inputs available for redistribution. See each panel's readme for the model and packet regeneration commands.
+
+## Earlier paper and retained experiments
 
 **Finite-Precision Risk and the Limits of Predicting Token Loss.** Given a clean logit vector and a numerical error model, how much can changing its origin reduce worst-case distortion? Given two actual output heads and no targets, which loss comparisons carry over to the next tokens? The first question admits computable bounds. The answer to the second depends on how much the target law can differ from the reference law.
 

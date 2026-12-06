@@ -6,6 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
+import advice_score
 import encoder_score
 import encoder_whole_score
 import joint_panel
@@ -129,6 +130,9 @@ def run(out, same):
         ref=archived/(name+"/summary.json" if "/" not in name else "encoder/whole-summary.json")
         same(result,read_json(ref),name)
         (generated/(name.replace("/","-")+".json")).write_text(json.dumps(result,indent=2)+"\n","utf8")
+    advice=advice_score.evaluate(archived/"advice")
+    same(advice,read_json(archived/"advice/summary.json"),"reference-only reader")
+    (generated/"advice.json").write_text(json.dumps(advice,indent=2)+"\n","utf8")
     target = archived/"joint"
     values = {m:joint_panel.summarize(target,m) for m in MODELS}
     same(values,read_json(target/"summary.json"),"joint panel")

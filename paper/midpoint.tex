@@ -1,0 +1,34 @@
+\section{When does the midpoint sweep suffice?}\label{app:midpoint}
+Let a flexible entry have endpoint width $w_i=h_i-l_i>0$, midpoint $m_i=(h_i+l_i)/2$, and put $d_i=\log(\sinh(w_i/2)/(w_i/2))$. Then $\log k_i=m_i+d_i$. A midpoint sweep tests all prefixes in increasing $m_i$, scoring each with its actual KL. If all widths coincide, it attains the exact minimum. With no flexible entries there is only one possible loss.
+\begin{prop}\label{prop:midpoint}
+Write $R=\max_i d_i-\min_i d_i$ on the flexible entries. The excess of the best midpoint prefix over the optimal adjacent assignment is bounded by
+\[
+ (e^{R/2}-1)\ \sup_{v\in\mathbb R}
+       \sum_{|m_i-v|\le R/2}p_i w_i .
+\]
+This bound requires only the midpoint ordering and a sliding window of width $R$. It is uniform over the true minimizing prefix. Also $0\le d_i\le w_i^2/24$.
+\end{prop}
+\begin{proof}
+At a jointly optimal shift $b$ choose high exactly when $b+m_i+d_i<0$. Let $\bar d$ be the midpoint of the extreme values of $d_i$. Compare this assignment with switching high exactly when $m_i<v=-b-\bar d$, a prefix of the midpoint sweep. On an entry where these tests differ, $|m_i-v|\le R/2$, and $|b+m_i+d_i|\le R/2$. The excess in the separable objective at this same $b$ is $p_i w_i|e^{b+m_i+d_i}-1|$. Summing over the disagreement set gives the bound. Optimizing the shift and selecting the best midpoint prefix can only decrease its value. Finally $\sinh x/x=\sum_{n\ge0}x^{2n}/(2n+1)!\le e^{x^2/6}$ since $(2n+1)!\ge 6^n n!$. The nonnegative series gives the lower bound.
+\end{proof}
+The result applies to the actual allowed endpoint errors relative to the clean row, including deterministic centering roundoff. It explains why a strong practical comparator can nearly tie the exact encoder even when some optimal codes differ.
+
+\paragraph{A certificate for any proposed ordering.}
+A sharper bound accounts for how much the proposed order actually violates increasing slopes. Write $c_i=p_iw_i$, $k_i=(e^{h_i}-e^{l_i})/w_i$ and proceed in the proposed order. Pool adjacent blocks whenever their weighted mean slopes decrease. Each merged slope is weighted by $c_i$. This is the usual lower convex hull of a prefix path: the path has horizontal steps $c_i$ and vertical steps $c_i k_i$, and replacing a downward turn by a chord removes a vertex above the chord. Continuing with a stack leaves increasing slopes and preserves the original endpoints. Consequently the lowest value of any linear functional $y/t-x$ along the original prefixes, for $t>0$, is attained by taking all remaining pools with mean slope below $t$. This is the standard planar convex-hull step; we use it to bound the regret of a proposed KL ordering.
+
+For each resulting pool $G$ put $C_G=\sum_{i\in G}c_i$, $k_G=\sum_{i\in G}c_i k_i/C_G$ and
+\[
+ E_G=\frac{\sum_{i\in G}c_i|k_i-k_G|}{2k_G},\qquad
+ I_G=[\min_{i\in G} k_i,\ \max_{i\in G}k_i].
+\]
+The KL regret of the best prefix is at most
+\[
+ \sup_{t>0}\sum_{G:t\in I_G} E_G \ \le\ \sum_G E_G .
+\]
+To prove this, take $t=e^{-b}$ at a joint exact optimum. The excess separable cost of assigning an entire pool together instead of choosing all improvements individually is
+\[
+ t^{-1}\left\{\sum_{i\in G}c_i(t-k_i)_+ - C_G(t-k_G)_+\right\}.
+\]
+It vanishes off $I_G$. Below $k_G$ it increases as a sum of $(1-k_i/t)_+$; above $k_G$ it decreases as a sum of $(k_i/t-1)_+$. Its maximum at $k_G$ is $E_G$. Summing and optimizing over the tested prefixes proves the claim. The sum bound takes linear time after the proposed ordering; the overlapping-interval improvement requires sorting interval endpoints. Singleton pools have zero contribution.
+
+On the 96 public WikiText rows per checkpoint the mean bound from the overlapping intervals was .000132, .000116 and .000154 nat. The observed midpoint regrets were .00000742, .00000511 and .00000374 nat. In the same order the simpler width-only bounds averaged .0383, .0214 and .0615 nat and were too loose to support a practical claim. These are retrospective double-precision tests over admissible adjacent endpoints, conditional on the three selected checkpoints.

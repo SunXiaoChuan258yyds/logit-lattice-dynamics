@@ -5,7 +5,7 @@
 For every even $N\ge2$ there is a groupwise four-bit affine cache with
 $N$ blocks of 64 logits for which a shared-phase reader always decides the
 $0.01$-nat forward-KL budget with one block. A reader required to be
-correct for every pattern of adjacent choices needs more than $N/2$
+correct when each physical group may choose its own legal shared threshold needs more than $N/2$
 blocks on a packet that the shared-phase writer produces with probability
 $1/2$. This holds even for adaptive queries.
 \end{prop}
@@ -33,7 +33,7 @@ Hence any one block suffices; both verdicts occur with positive probability.
 
 On the all-low packet, consider any transcript using at most $N/2$
 distinct blocks. Raise B in exactly $N/2$ unread blocks while keeping
-every other code low. This is a legal adjacent completion with the same
+every other code low. This is a legal assignment of one phase per group: take the middle state in the changed groups and the all-low state elsewhere. It has the same
 transcript. Its loss is
 \[
  \log\!\big(P_1+P_2+P_3e^{-1/8}

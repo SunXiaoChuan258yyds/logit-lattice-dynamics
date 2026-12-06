@@ -1,0 +1,137 @@
+\section{A separate legal phase in each block}
+\label{app:block-support}
+Suppose the rounding choices within each block $g$ belong to a finite
+set $E_g$. The allowed row completions form $\prod_g E_g$. This contract
+requires no probabilities on these states. A common phase for the entire
+row imposes an additional constraint across blocks. Reading a whole
+block fixes its state; partial observations restrict $E_g$ to the
+states consistent with the observed coordinates.
+
+Let $p_i>0$ with $\sum_i p_i=1$. Project each $v\in E_g$ to
+\[
+ X_g(v)=\sum_{i\in g}p_i v_i,\qquad Y_g(v)=\sum_{i\in g}p_i e^{v_i}.
+\]
+Write $P_g$ for this finite point set. A complete row has loss
+$f(x,y)=\log y-x$ at its sum of projected points.
+
+\begin{thm}[KL over finite block supports]\label{th:block-support}
+The lower hulls of the $P_g$ give an attained exact minimum over
+$\prod_g E_g$. Their upper hulls give the exact maximum $U$ over the
+convexified moment set $\sum_g\operatorname{conv}P_g$ and a feasible
+product value $W$. After the $N=\sum_g|E_g|$ projections are given,
+the two calculations take $O(N\log(1+N))$ operations and $O(N)$ space.
+If the upper scan stops inside one block edge with horizontal length
+$d>0$, then
+\[
+ W\ \le\ \max_{v\in\prod_g E_g}D_p(v)\ \le\ U,\qquad
+ U-W\ \le\ L(d)
+ :=\log\frac{e^d-1}{d}-1+\frac{d}{e^d-1}
+ \ \le\ \frac{d^2}{8}.
+\]
+At a scanned vertex the upper bound is attained. In general equality
+with $U$ holds exactly when an upper maximizing point is a sum of
+original block states.
+\end{thm}
+\begin{proof}
+Let $P=\sum_g\operatorname{conv}P_g=\operatorname{conv}(\sum_gP_g)$.
+At fixed $x$ the loss increases with $y$, so its minimum over $P$ lies
+on the lower boundary. Concavity of $f$ gives a minimum at a vertex,
+which is a sum of original block points. To trace this boundary from
+left to right, take each block's lower convex chain and merge its edges
+in increasing slope order. For the upper boundary merge the upper
+chains in decreasing order. Indeed, an extremal point of $y-kx$ in a
+Minkowski sum is the sum of blockwise extremal points of this linear
+functional. As $k$ varies, the selected block vertices change at the
+corresponding edge slopes. This is the standard planar Minkowski-sum
+construction.\footnote{CGAL, \emph{2D Minkowski Sums}, section on
+convex polygons, \url{https://doc.cgal.org/4.6.3/Minkowski_sum_2/index.html}.}
+For a fixed abscissa retain the lowest or highest block ordinate for
+the respective scan. Parallel edges can be traversed one block at a
+time in any order that respects each chain. Every resulting prefix is
+a feasible product state.
+
+On an upper edge of slope $k$, the derivative with respect to $x$ is
+$k/y-1$. An interior maximum therefore has $y_*=k>0$. The endpoint
+losses relative to the maximum are $\phi(r)$ and $\phi(r+d)$, where
+$\phi(a)=a-1-\log a$ and $r=y_{\rm left}/k\le1\le r+d$.
+The calculation of Theorem~\ref{th:finite-center} gives the stated
+bound. Inspecting other legal states of the split block while holding
+the other blocks fixed can further improve $W$. For an interior
+maximizer the equality test has a direct form. Each selected block state
+must lie on the exposed face maximizing $Y_g-kX_g$, and their ordinates
+must sum to $k$. These conditions recover the maximizing point. Hull
+construction, edge sorting and two running sums give the complexity.
+\end{proof}
+
+The gap $L(d)$ is sharp. A single block may shift every error from zero
+to $d$. Both feasible losses vanish, and maximizing over their chord
+gives $L(d)$. A legal point strictly below an upper chord can also
+maximize the discrete loss. Take clean logits $(0.49,0.51)$ and the unit
+grid anchored at zero. The low and high phases both give a uniform
+output. In the middle phase the second coordinate alone rounds up; its
+loss exceeds that of each endpoint by
+$\log((1+\exp(1))/2)-p_2>0.115$, with $p_2=(1+e^{-0.02})^{-1}$.
+Thus an exact discrete maximization may require a state below the upper
+boundary.
+
+\paragraph{Shared thresholds within a block.}
+Suppose block $g$ has common step $\Delta_g>0$. For active coordinates
+write the true low and high errors as
+\[
+ \ell_i=\eta_i-\Delta_g r_i,\qquad h_i=\ell_i+\Delta_g,\qquad
+ 0<r_i<1 .
+\]
+Here $\eta_i$ is the difference between the centered input used by the
+writer and the reference used by the loss. A phase $u_g\in[0,1)$ raises
+coordinate $i$ when $u_g\ge1-r_i$. Equal fractions switch together in
+decreasing order of $r_i$. Exact grid hits contribute a fixed point.
+The deterministic cases $r_i=0,1$ fix the low and high choices
+respectively. When a tied group $I$ switches, the slope of its
+increment in the moment plane is
+\[
+ k_I=\frac{e^{\Delta_g}-1}{\Delta_g}
+       \frac{\sum_{i\in I}p_i\exp(\eta_i-\Delta_g r_i)}
+            {\sum_{i\in I}p_i}.
+\]
+If $\eta_i$ is constant within the block, these slopes strictly increase
+across distinct active fractions. Every phase state then belongs to the
+lower chain, and the upper hull is the chord between the first and last
+states. The same conclusion holds whenever the displayed slopes are
+nondecreasing, allowing collinear states. Centering in binary32 can
+reverse two slopes. For instance, set $u=2^{-24}$, use the unit grid,
+and subtract $c=-27u/4$ from the binary32 scores $1/2-6u$ and $10.5$.
+The exact centered fractions are $1/2+3u/4$ and $1/2+27u/4$.
+Binary32 rounding gives fractions $1/2+u$ and $1/2$, reversing their
+order. The first coordinate now switches first and has the larger true
+divided-exponential slope. Computing the hull from the true projected
+moments covers this case.
+
+For blockwise constant $\eta_i$, the exact discrete minimum over one
+phase per block equals the minimum over all individual endpoint choices.
+Indeed, the coordinate rule in Theorem~\ref{th:cell-readback} switches
+all divided-exponential slopes below a common cutoff. In each block this
+switches a prefix in decreasing order of $r_i$, including whole ties.
+This argument still applies when whole observed blocks have been fixed.
+For a partially read block, the observations restrict its phase to an
+interval. First fix all choices forced on that interval, including
+unread coordinates tied to a read threshold. Any prefix of the remaining
+threshold groups can then be realized by a phase in the interval. Thus
+the equality of minima also holds after propagating those forced choices.
+More generally, with arbitrary $\eta_i$, let $m_{\rm block}$ and
+$m_{\rm cell}$ be the corresponding minima. Then
+\[
+ 0\le m_{\rm block}-m_{\rm cell}
+ \le \max_g\big(\max_{i\in g}\eta_i-\min_{i\in g}\eta_i\big).
+\]
+Replace $\eta_i$ by the midpoint of its block's range, and write $a_i$
+for its residual. For every legal ideal error $e$, its actual loss
+changes by $\log\sum_i q_i(e)e^{a_i}-\sum_i p_i a_i$, where
+$q_i(e)=p_i e^{e_i}/\sum_jp_j e^{e_j}$. This change always lies in
+the same interval of length $\max_i a_i-\min_i a_i$, bounded by the
+right side above. The ideal minima agree, proving the estimate.
+Strict inequality between the actual minima is possible. For instance,
+take two equally weighted coordinates, unit spacing, fractions
+$(0.7,0.3)$ and corrections $(0.7,-0.7)$. The actual low errors are
+$(0,-1)$. Only a free choice of low for the first coordinate and high
+for the second gives zero loss. A shared block phase always raises the
+first coordinate before the second.
