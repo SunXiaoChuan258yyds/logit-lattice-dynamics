@@ -1,0 +1,42 @@
+{
+  "accelerate": "1.6.0",
+  "backbone_device": "cuda",
+  "backbone_dtype": "float32",
+  "bf16_reduced_reduction": false,
+  "capability": [
+    8,
+    9
+  ],
+  "corpus_sha256": "8f1b2514ca22a5ade8fbb9cfa5727df95fa587f4c87b786e15c759fa66d95610",
+  "cuda": "12.6",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "document_ids_sha256": "1112651031f52a62b61bc90537e7f4be22b795bc8d05c5ae36d81acd2b64afcf",
+  "elapsed_seconds": 28.269860200001858,
+  "file_sha256": {
+    "config.json": "302d6702a29de1039066e41404877fb8c53b7ddc82e88f9aba277f230086cfe0",
+    "model.safetensors": "7e6dff44849e036a73296368e663bd9420009977f03a8d4d747b234264f37107",
+    "special_tokens_map.json": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad",
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "tokenizer_config.json": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f"
+  },
+  "fp16_reduced_reduction": false,
+  "head_device": "cuda",
+  "head_shape": [
+    50304,
+    2048
+  ],
+  "lock": "72be1613c2d6bdb1863918c9fbd7f4a526ce560e",
+  "model": "EleutherAI/pythia-1b",
+  "numpy": "2.5.5",
+  "observations_sha256": "adf6b60a7c9b9cf95465d72377effaf1394afee4075fb3b1ece335ca522989e8",
+  "parameters": 1011781632,
+  "revision": "f73d7dcc545c8bd326d8559c8ef84ffe92fea6b2",
+  "short_documents": 0,
+  "tf32": false,
+  "tied": false,
+  "token_sequence_sha256": "e17bb7e31c9da303bb3d49db847c37c227fc2cfa1efb831cecce907347ab99bc",
+  "tokenizer": "GPTNeoXTokenizerFast",
+  "torch": "2.14.0+cu126",
+  "torch_allocated_peak_bytes": 4171074048,
+  "transformers": "4.48.3"
+}

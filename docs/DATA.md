@@ -8,6 +8,16 @@ All outcomes are in natural-log units per predicted token. The unit is a normali
 | Reuters-21578, NLTK distribution | Original training/test directories in the hash-pinned archive. Train 256 documents, calibrate on 128 additional training documents, test on 160 official test documents. Select IDs by hash among eligible lengths. [Original archive](https://raw.githubusercontent.com/nltk/nltk_data/gh-pages/packages/corpora/reuters.zip) | Identities of sampled documents, per-document loss summaries, forecasts. No articles or words from documents are packaged. |
 | Pythia-14m | EleutherAI final checkpoint, fixed revision `cf967c0a9a04383db6f7b1108d86b2962634b4ac`. See the [official model](https://huggingface.co/EleutherAI/pythia-14m/tree/cf967c0a9a04383db6f7b1108d86b2962634b4ac) and [registered procedure](CHECKPOINT_PREREG.md) for the 20 Newsgroups and inaugural-address documents. | Only per-document aggregates, hashes and frozen predictions. Acquire model and third-party corpora from their sources under the originators’ terms. |
 
+## Finite-precision and native-head revision
+
+The [input inventory](RESEARCH_INPUTS.json) records all fixed upstream paths and SHA-256 values. This Git repository carries numerical observations. The separate noncommercial research handoff includes the redistributable original inputs and directions for the others. [Handoff and offline setup](HANDOFF.md)
+
+| Records | What can be regenerated |
+|---|---|
+| [Finite-origin panel](../results/finite-center/rows.csv.gz) | Recompute the aggregate box certificates on CPU from 384 rows of stored endpoints. For new row endpoints or directed-interval checks, either use the two full-vocabulary EWT arrays in the numerical-cache attachment or extract them from the pinned checkpoints. [Handoff](HANDOFF.md) |
+| [Target-law sensitivity](../results/decision-radius/rows.csv) | Run `python experiments/decision_radius.py` to reconstruct both contamination thresholds and the conditional-KL primal/dual bracket. Add `--row-cache DIRECTORY --folder OUTPUT --write` to recompute witnesses from the full logits. |
+| [OPT-125m](../results/transfer/README.md) and [Pythia-1B](../results/transfer-1b/README.md) | Each folder documents exact model revisions, GPU setup and three-stage commands. The separate CPU check scores nine forecasts, reuses 4,000 document-bootstrap draws and reconstructs the reported paired comparisons from held-out token data. |
+
 ## Conference revision
 
 The English Web Treebank sample uses the official Universal Dependencies English EWT release r2.15. The scalar probe experiment uses test-partition documents; the separate longitudinal study selects disjoint calibration and evaluation documents from the train partition. Both use original next subword tokens. Newsgroup panels keep document identities paired across output operations and models. None of these document samples are independent model training seeds. [English EWT release](https://github.com/UniversalDependencies/UD_English-EWT/tree/r2.15) · [20 Newsgroups](http://qwone.com/~jason/20Newsgroups/) · [Pythia-70m](https://huggingface.co/EleutherAI/pythia-70m) · [DistilGPT2 fixed revision](https://huggingface.co/distilbert/distilgpt2/tree/2290a62682d06624634c1f46a6ad5be0f47f38aa)

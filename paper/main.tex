@@ -6,18 +6,18 @@
 \makeatletter
 \renewcommand{\Notice@String}{Anonymous research manuscript.}
 \makeatother
-\hypersetup{pdftitle={What Does Output Rounding Cost a Language Model?},pdfsubject={Research manuscript},pdfauthor={}}
+\hypersetup{pdftitle={What Can Unlabeled Logits Certify About Output Rounding?},pdfsubject={Research manuscript},pdfauthor={}}
 \newtheorem{thm}{Theorem}
 \newtheorem{prop}[thm]{Proposition}
 \newcommand{\E}{\mathbb E}
 \newcommand{\one}{\mathbf 1}
 \newcommand{\sm}{\operatorname{softmax}}
 \newcommand{\Hh}{\mathcal H}
-\icmltitlerunning{What Does Output Rounding Cost a Language Model?}
+\icmltitlerunning{What Can Unlabeled Logits Certify About Output Rounding?}
 \begin{document}
 \twocolumn[
-\icmltitle{What Does Output Rounding Cost a Language Model?\\
-The Logit Origin, Error Dependence, and Training Dynamics}
+\icmltitle{What Can Unlabeled Logits Certify About Output Rounding?\\
+Finite-Precision Risk and the Limits of Predicting Token Loss}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
@@ -27,18 +27,20 @@ The Logit Origin, Error Dependence, and Training Dynamics}
 ]
 \printAffiliationsAndNotice{}
 \input{conference-body}
-\clearpage
 \section*{Impact Statement}
 Output precision can materially alter a reported language-model evaluation. The released measurements and checks can help verify evaluation pipelines and avoid training decisions based on arithmetic drift. The text corpora contain historical and online language; the project releases numerical evidence and retrieval instructions. The experiments do not assess social performance, factual accuracy or individual users.
 \section*{AI Disclosure Statement}
 OpenAI Codex agents contributed to research ideation, mathematical derivations, literature search, experiment design, implementation, execution, numerical analysis, and manuscript drafting. Independent agent passes, deterministic calculations and held-out measurements were used to check the results. Model outputs were not used as training labels or as a scoring judge. No claim of human validation is made.
 \bibliographystyle{icml2027}
-\bibliography{../refs,../refs-conference,../refs-native}
+\bibliography{../refs,../refs-conference,../refs-native,../refs-decision}
 \clearpage
 \appendix
 \onecolumn
 \input{center-proof}
+\input{finite-center}
+\input{decision-proof}
 \input{probe-proof}
+\input{training-overview}
 \input{row-proofs}
 \section{From separate rows to shared features and finite batches}
 \input{shared-proof}
@@ -49,5 +51,8 @@ OpenAI Codex agents contributed to research ideation, mathematical derivations, 
 \input{gemm-results}
 \input{trajectory-results}
 \input{origin-results}
+\subsection{Prospective budget decisions at two checkpoints}
+\input{transfer-table}
+\input{transfer-1b-table}
 \input{results-text}
 \end{document}

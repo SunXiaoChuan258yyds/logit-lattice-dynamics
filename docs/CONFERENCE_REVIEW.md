@@ -2,6 +2,12 @@
 
 Checked on 6 December 2026. ICML 2027 has published its author instructions and style package. Its **Theory** contribution type fits an analytical result about learning with a randomized output head. The reviewers may request controlled experiments when they help distinguish a prediction or interpret an assumption. ICLR 2027 closed its regular paper deadline on 25 September 2026. [ICML contribution types](https://icml.cc/Conferences/2027/ContributionTypes) · [ICLR author guidelines](https://iclr.cc/Conferences/2027/AuthorGuidelines)
 
+## Closest results for the finite certificate
+
+The classical reverse arithmetic–geometric mean inequality of Specht gives the exact bound obtainable from one common range. On raw 70m logits it already comes close to the new bound. The probability-weighted improvement becomes large after centering. Banks, Glinnan and Komarova study identification of inequality measures from grouped and interval-censored outcomes, including mean log deviation. Sections 2–4 treat endpoint optimization over distributions. The present finite-box theorem fixes each vocabulary probability, links the intervals through a common origin, and gives an attainable endpoint with a sharp split-coordinate error. This search did not find an equivalent result in those papers. [Specht](https://doi.org/10.1007/BF01180475) · [Banks et al., v3, 5 August 2026](https://arxiv.org/abs/2512.07709v3) · [Detailed numerical comparison](SECOND_REFEREE.md)
+
+Wei et al. derive convex and concave bounds on individual softmax probabilities. Gu et al. analyze confidence and logit distortion under quantization. The budget-sensitivity calculation uses classical contamination neighborhoods and exponential tilting. Its empirical question concerns what these exact robustness radii can establish for a real head before observing target tokens. [Wei et al., AISTATS 2023](https://proceedings.mlr.press/v206/wei23c.html) · [Gu et al., AISTATS 2026](https://proceedings.mlr.press/v306/gu26j.html) · [Huber](https://doi.org/10.1214/aoms/1177703732) · [Nielsen](https://doi.org/10.3390/e24101400)
+
 ## Format and review
 
 | Item | ICML 2027 rule and consequence for this project |

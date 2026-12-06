@@ -1,0 +1,38 @@
+{
+  "bf16_reduced_reduction": false,
+  "capability": [
+    8,
+    9
+  ],
+  "corpus_sha256": "8f1b2514ca22a5ade8fbb9cfa5727df95fa587f4c87b786e15c759fa66d95610",
+  "cuda": "12.6",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "document_ids_sha256": "1112651031f52a62b61bc90537e7f4be22b795bc8d05c5ae36d81acd2b64afcf",
+  "elapsed_seconds": 17.394746600009967,
+  "file_sha256": {
+    "config.json": "54162c9cd0377110df1859dfabebb106fc0988c8aadb88207ce1ee0d34985df6",
+    "merges.txt": "1ce1664773c50f3e0cc8842619a93edc4624525b728b188a9e0be33b7726adc5",
+    "pytorch_model.bin": "2d74da6615135c58cf3cf9ad4cb11e7c613ff9e55fe658a47ab83b6c8d1174a9",
+    "special_tokens_map.json": "0f3cd5f307a2735cfee31ddf33be88655e8be165ee2cdc26ced966f04258adf0",
+    "tokenizer_config.json": "d1e4185b43a0a06421ab7218d5c1a775350bd13024507b34fbed25dcf6c14c6b",
+    "vocab.json": "06b4d46c8e752d410213d9548eb27a54db70fda0319b6271fb8d59dead5e1cab"
+  },
+  "fp16_reduced_reduction": false,
+  "head_shape": [
+    50272,
+    768
+  ],
+  "lock": "60236c1d1a3d0930e613a5ddd032412b9d5a0d20",
+  "model": "facebook/opt-125m",
+  "model_class": "OPTForCausalLM",
+  "numpy": "2.5.5",
+  "observations_sha256": "a221944edbc7e1e68091cb64db0f47f873c5e13a7e57cf62878486baac402a1c",
+  "revision": "27dcfa74d334bc871f3234de431e71c6eeba5dd6",
+  "short_documents": 0,
+  "tf32": false,
+  "token_sequence_sha256": "8ded6ee4399e27f0a793c9cd1c6abc2604a179150c098bd6f588b68cb0ac29f7",
+  "tokenizer": "GPT2TokenizerFast",
+  "torch": "2.14.0+cu126",
+  "torch_allocated_peak_bytes": 1083753472,
+  "transformers": "4.48.3"
+}

@@ -1,37 +1,68 @@
 \documentclass[UTF8,11pt,a4paper,fontset=fandol]{ctexart}
-\usepackage[margin=22mm]{geometry}
+\usepackage[left=22mm,right=22mm,top=19mm,bottom=19mm]{geometry}
 \usepackage{amsmath,booktabs,hyperref,xcolor}
-\hypersetup{colorlinks=true,urlcolor=teal!65!black,pdftitle={输出舍入会增加多少验证损失？},pdfauthor={}}
-\setlength\parindent{0pt}\setlength\parskip{5pt}
+\definecolor{ink}{HTML}{173E4A}
+\hypersetup{colorlinks=true,urlcolor=ink,pdftitle={没有标签，能判断输出舍入的代价吗？},pdfauthor={}}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4.5pt}
 \pagestyle{empty}
+\newcommand{\topic}[1]{\par\smallskip{\large\bfseries\color{ink}#1}\par\nobreak}
 \begin{document}
-{\Large\bfseries 输出舍入会增加多少验证损失？}
+{\LARGE\bfseries 没有标签，能判断输出舍入的代价吗？}
 
-{\small 研究判断\quad 固定检查点、原生 BF16 输出投影与可辨识的随机舍入}
+{\small 英文稿研究摘要与投稿判断\hfill 2026 年 12 月 6 日}
 
-\textbf{结论。} 建议以数值误差的可证明边界和可观测性作为论文主张。真实矩阵乘复现了先行工作报告过的 Pythia-70m 损失，但更精细的输出平移未通过六项强基线检验。现有证据支持部署简单中心化，无法支持为这两个检查点增加学习平移步骤。
+\topic{有限精度下，可以界定预测分布的最坏失真}
+设一行原始 logits 为 $z$，$p=\operatorname{softmax}(z)$。将该行减去 $a$ 后存储，
+设第 $i$ 个坐标的舍入误差满足 $|e_i|\le t_i=u|z_i-a|+\tau$，其中 $u$ 为单位舍入误差，
+$\tau$ 为次正规数所需的修正。记 $R(a)$ 为允许误差内最大的前向 KL 散度。
+给定 $a$，将 $t_i$ 排序后扫描一次，得到上界 $U(a)$ 和一个满足区间约束的误差顶点。
+若扫描在第 $j$ 个坐标只取了部分权重，保留两个相邻顶点中较好者，其散度与
+$U(a)$ 的差至多为 $(p_jt_j)^2/2$。三个等概率词元即可证明系数 $1/2$ 最佳。
 
-\begin{center}\small
-\begin{tabular}{p{.35\linewidth}p{.55\linewidth}}\toprule
-同一输入上的比较 & 留出结果及可作出的判断\\\midrule
-输出投影换为原生 BF16，128 篇文档，各取 16 个目标 &
-Pythia-14m 的变化为 $-0.00026$ [$-0.00111,0.00054$]，70m 为 $+1.60864$ [$1.52283,1.69273$] nat/token。\\
-对 70m 的输出权重做中心化 &
-平均挽回 1.60726 nat/token。相对 FP32 的残差区间为 [$-0.00009,0.00285$]，越过预设的 $\pm0.002$ 等价界。\\
-在 Pythia-70m、DistilGPT2 上学习八维仿射平移 &
-原点预测误差均大幅下降。与普通均值、调优倍数、均值加常数比较，达到实用改善门槛的计数为 $0/6$。\\
-用平均损失识别人工随机舍入的分组 &
-140 对全部判对。比已知组大小的预报多降低 0.00393 和 0.00844 nat/token 的平均绝对误差，仅 70m 超过 0.005 门槛。\\\bottomrule
+在 Pythia-14m 和 70m 的 384 行、每行 50,304 个词元上，$\min_a R(a)$ 的数值上下界
+相对宽度均小于 $0.233\%$。取加权均值 $a=\sum_i p_i z_i$ 后，逐行改用最优平移所能
+进一步降低的最坏散度均小于 $2.02\times10^{-7}$ nat。70m 原始输出行的平均最坏散度
+介于 $4.66702$ 与 $5.26602$ nat，选择最优平移后介于 $5.8050\times10^{-5}$ 与
+$5.8075\times10^{-5}$ nat。这里各行的误差可在给定区间内任取。
+
+\topic{真实目标词的损失还取决于标签分布}
+对实际词元 $y$，交叉熵增量等于前向 KL 加上 $\sum_i p_i e_i-e_y$。例如对加权中心化的
+70m 输出，平均前向 KL 仅为 $0.0000096$ nat。若允许把一部分目标概率集中转移到
+受舍入影响最大的词元和上下文，平均替换约 $0.10\%$ 就能使增量达到 $0.002$ nat。
+这一比例衡量对未知标签分布的敏感性。
+
+两次原生输出投影实验各用 64 篇文档校准，在查看留出损失前封存预测。两模型共用
+另 128 篇文档，每篇取 16 个目标词。比较四种常规操作与五种人为平移操作，
+预算为每个目标词 $0.002$~nat。
+
+\begin{center}
+\begin{tabular}{lcc}
+\toprule
+留出结果 & OPT-125m & Pythia-1B\\
+\midrule
+九种操作的平均损失落在预测的预算一侧 & 9/9 & 9/9\\
+配对文档 95\% 区间完全落在该侧 & 8/9 & 9/9\\
+用校准集 KL 判对的常规操作两两次序 & 2/6 & 5/6\\
+判错且差值的配对 95\% 区间排除零 & 0/4 & 0/1\\
+\bottomrule
 \end{tabular}
 \end{center}
 
-\textbf{误差界。} 设 $p=\mathrm{softmax}(z)$。写入低精度前可将全行减去任意常数 $a$，使各坐标误差满足 $|e_i|\le u|z_i-a|$。所有 $a$ 都容许 $e=u(z-a\mathbf1)$，它给出与 $a$ 无关的下界。取 $a=\sum p_i z_i$ 时有限上界的二阶项与之相等，最小的最坏前向 KL 为 $\tfrac12u^2\mathrm{Var}_p(z)+O_z(u^3)$。真实硬标签损失另有 $p^\top e-e_y$ 一项，因而误差界与部署胜负可以不同。
+用数值间距、词表误差方差或校准集标签预测，两模型也都判对了九项预算。
+在四种常规操作上，OPT 的方差预测比 KL 更准，1B 的间距预测比 KL 更准。
+较早的原生实验在 Pythia-70m 复现了约 $1.61$ nat 的 BF16 输出损失；
+学习仿射平移相对简单中心化方案的六项比较均未达到预设改善门槛。
 
-\textbf{观测权限。} 对若干坐标改变舍入阈值，对各子集的期望损失取交错和，可恢复它们同时向上舍入的概率。两种相反奇偶性的构造证明，若干预阶数不足，即使重复任意多次也可能不可辨。若能逐次读取实际损失，在特定分块模型中出现一个中间值便可识别独立舍入，测量代价会改变。
+对人为设置的随机舍入，用受控输入的平均损失判断哪些通道共享阈值，140 对通道
+全部判对。随后预报留出损失，相比只知道各组大小，14m、70m 的平均绝对误差
+分别降低 $0.00393$、$0.00844$ nat，仅 70m 超过预设的 $0.005$ nat 门槛。
 
-\textbf{沿训练轨迹。} 同一 Pythia-70m 的八个检查点中，原始输出存为 BF16 的损失在第 96,000 步增加 0.0324，在 143,000 步增加 1.6997 nat/token。末步是所查点中第一个超过 0.10 的点；两点间的首次越界时刻未知。加权中心与最大值中心对全部 4,096 行都给出小于等于 0.002 的前向 KL 证书。
+\topic{投稿判断}
+建议按 ICML 2027 的 Theory 类型投稿，以有限精度的最坏散度界与最优常数为主结果。
+作者侧独立 AI 审校复推了核心证明，并从逐行记录复算两次实验，给出弱接收建议
+（4/6）。这一判断限于本稿的理论和固定检查点证据，正式录用由会议同行评审决定。
 
-\textbf{训练曲线。} 共享特征的 63 参数读出实验中，完整响应矩阵在四组设置上将留出恢复轨迹的误差降低 86.8\%--93.6\%。这支持受控扰动后的局部响应预测。一次原生投影检查、沿一条公开轨迹测量已存权重，都不能定位真实预训练尖峰的起因。
-
-{\small 复算：在项目根目录执行 \texttt{python reproduce.py}。配对区间以整篇文档为抽样单位；共享读出另对相位种子配对。正文、原始记录、审稿意见和最接近的先例见\href{https://github.com/SunXiaoChuan258yyds/logit-lattice-dynamics/tree/codex/logit-lattice-conference}{研究分支}。}
+{\small 证明及实验详见\href{main.pdf}{英文论文}。在仓库根目录运行
+\texttt{python reproduce.py} 可复算已存观测。}
 \end{document}

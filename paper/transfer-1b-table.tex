@@ -1,0 +1,15 @@
+\begin{table*}[t]\centering\small
+\caption{Pythia-1B. The forecast uses 64 calibration documents. The guarded interval assumes 2\% contamination and includes calibration-document uncertainty. The last column gives the observed hard-target excess and its paired 95\% document-bootstrap interval on 128 other documents, in nats/target. The dividing line separates ordinary heads from imposed offsets.}\label{tab:pythia-1b-transfer}
+\begin{tabular}{lrrlr}\toprule
+Output operation & Calibration KL & Guarded interval & Budget call & Held-out excess [95\% interval] \\\midrule
+BF16 natural & 0.000161 & [-0.000694, +0.001021] & under & +0.000322 [-0.000427, +0.001079] \\
+BF16 centered & 0.000210 & [-0.000777, +0.001209] & under & +0.000282 [-0.000651, +0.001210] \\
+FP16 natural & 0.000003 & [-0.000109, +0.000106] & under & -0.000085 [-0.000174, +0.000003] \\
+FP16 centered & 0.000003 & [-0.000123, +0.000129] & under & +0.000030 [-0.000074, +0.000136] \\
+\midrule
+BF16 $+128$ & 0.029619 & [+0.018261, +0.040839] & over & +0.032861 [+0.022557, +0.043134] \\
+BF16 $+512$ & 0.436785 & [+0.381137, +0.492522] & over & +0.451801 [+0.407671, +0.495745] \\
+BF16 $-512$ & 0.114898 & [+0.070219, +0.159292] & over & +0.102664 [+0.082274, +0.121497] \\
+BF16 $+1024$ & 1.469639 & [+1.353327, +1.583769] & over & +1.425690 [+1.338488, +1.512589] \\
+FP16 $+512$ & 0.007382 & [+0.002219, +0.012794] & over & +0.007685 [+0.002708, +0.012819] \\
+\bottomrule\end{tabular}\end{table*}

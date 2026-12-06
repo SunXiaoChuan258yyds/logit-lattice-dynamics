@@ -1,0 +1,15 @@
+\begin{table*}[t]\centering\small
+\caption{OPT-125m. The forecast uses 64 calibration documents. The guarded interval assumes 2\% contamination and includes calibration-document uncertainty. The last column gives the observed hard-target excess and its paired 95\% document-bootstrap interval on 128 other documents, in nats/target. The dividing line separates ordinary heads from imposed offsets.}\label{tab:opt-transfer}
+\begin{tabular}{lrrlr}\toprule
+Output operation & Calibration KL & Guarded interval & Budget call & Held-out excess [95\% interval] \\\midrule
+BF16 natural & 0.000079 & [-0.000801, +0.000957] & under & +0.000124 [-0.000480, +0.000740] \\
+BF16 centered & 0.000137 & [-0.000633, +0.000914] & under & -0.000210 [-0.000854, +0.000427] \\
+FP16 natural & 0.000001 & [-0.000096, +0.000097] & under & +0.000012 [-0.000048, +0.000073] \\
+FP16 centered & 0.000002 & [-0.000094, +0.000097] & under & +0.000132 [+0.000043, +0.000221] \\
+\midrule
+BF16 $+128$ & 0.030625 & [+0.019792, +0.041608] & over & +0.040032 [+0.030643, +0.049241] \\
+BF16 $+512$ & 0.454514 & [+0.402244, +0.507408] & over & +0.465069 [+0.424903, +0.505705] \\
+BF16 $-512$ & 0.140826 & [+0.095704, +0.185966] & over & +0.138356 [+0.116358, +0.161428] \\
+BF16 $+1024$ & 1.558348 & [+1.425452, +1.684189] & over & +1.473071 [+1.377984, +1.568842] \\
+FP16 $+512$ & 0.007690 & [+0.002397, +0.012848] & over & +0.006863 [+0.001515, +0.012840] \\
+\bottomrule\end{tabular}\end{table*}

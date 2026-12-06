@@ -1,0 +1,187 @@
+\subsection{Global risk bounds at finite precision}\label{app:finite-center}
+Write $K$ for the number of logits, $p=\sm(z)$, $u,\tau\ge0$,
+$t_i(a)=u|z_i-a|+\tau$, and
+$R(a)=\max_{|e_i|\le t_i(a)}D_p(e)$. The maximum occurs at a vertex
+because $D_p$ is convex. Enumerating $2^K$ vertices is unnecessary for
+obtaining two-sided bounds.
+
+\begin{thm}[Finite-precision bounds and a global optimization guarantee]\label{th:finite-center}
+The function $R(a)$ is convex, attains a minimum on $[\min z_i,\max z_i]$,
+and satisfies $|R(a)-R(a')|\le 2u|a-a'|$. Put $h(v)=e^v-1-v$ and
+\[
+ H(a,b)=\sum_i p_i\max\{h(b-t_i(a)),h(b+t_i(a))\},\qquad
+ U(a)=\min_b H(a,b).
+\]
+The function $H$ is jointly convex. At fixed $a$, one sort and one scan give
+$U(a)$ and a box vertex $e$ with $D_p(e)\le R(a)\le U(a)$. The two bounds
+coincide if the scan ends at a vertex. Otherwise it splits one coordinate $j$ and
+\[
+               0\le U(a)-D_p(e)\le \tfrac12 p_j^2t_j(a)^2 .
+\]
+The coefficient $1/2$ is sharp even for three logits.
+For arbitrary $\varepsilon>0$, there is also a deterministic algorithm that
+returns an origin and a bracket of width $\varepsilon$ on the global optimum,
+with the upper endpoint bounding the risk at the returned origin.
+\end{thm}
+\begin{proof}
+The identity $\log\sum_i p_i e^{e_i}
+=\max_{q\in\Delta_K}\{\sum_i q_i e_i-\mathrm{KL}(q\Vert p)\}$ follows by
+subtracting the KL to $p_i e^{e_i}/\sum_j p_j e^{e_j}$. Maximizing over the box gives
+\begin{equation}\label{eq:finite-dual}
+ R(a)=\max_{q\in\Delta_K}\left\{\sum_i |q_i-p_i|t_i(a)-\mathrm{KL}(q\Vert p)\right\}.
+\end{equation}
+This proves convexity and the slope bound, since $\sum_i|q_i-p_i|\le2$.
+Projecting $a$ onto the logit interval decreases every radius. On that compact
+interval the minimum is attained. For convex $h$, the maximum of $h$ over
+$[b-t,b+t]$ is convex in $(b,t)$ and increasing in $t\ge0$. Composing with
+$t_i(a)$ proves joint convexity of $H$.
+
+Fix $a$ and write $t_i=t_i(a)$. A vertex is encoded by $x_i\in\{0,1\}$,
+with $e_i=(2x_i-1)t_i$. For $0\le x_i\le1$ put
+\[
+ Z(x)=\sum_i p_i(e^{-t_i}+2x_i\sinh t_i),\qquad
+ F(x)=\log Z(x)+\sum_i p_i t_i-2\sum_i p_i t_i x_i .
+\]
+At binary $x$, $F(x)=D_p(e)$. For any $b$, the inequality
+$\log Z\le e^bZ-1-b$ gives $F(x)\le H(a,b)$, by maximizing the resulting
+affine function of $x$ over the cube.
+At fixed $\sum_i p_i t_i x_i$, the largest $Z(x)$ is obtained by filling
+coordinates in decreasing order of $\sinh(t_i)/t_i$, hence decreasing $t_i$.
+Indeed, transferring a fixed cost from a smaller ratio to a larger one can
+only increase $Z(x)$. Zero radii can be omitted. The maximizing vector
+thus has a prefix of ones, at most one fractional entry, and a suffix of zeros.
+Along the segment that fills entry $j$, the derivative of $F$ has the sign of
+$\sinh(t_j)/t_j-Z(x)$. The ratio decreases from segment to segment and $Z$
+increases. A scan finds a maximum $x^*$ at the first change of sign.
+At $b=-\log Z(x^*)$ the tangent bound on $\log Z$ is exact. Its affine
+objective has positive coefficients only on coordinates already filled,
+negative coefficients only on empty ones, and zero coefficient at a split.
+Thus $F(x^*)=H(a,b)=U(a)$.
+
+Round a split entry $j$ down or up, giving $x^-$ and $x^+$.
+Since $e^b\sinh t_j=t_j$, the affine objective has the same value at both.
+For $r=Z(x^-)/Z(x^*)$ and $s=2p_jt_j$, the two rounding losses are
+$\phi(r)$ and $\phi(r+s)$, where $\phi(y)=y-1-\log y$ and $r\le1\le r+s$.
+The first loss decreases with $r$ and the second increases. Their minimum is
+largest where they agree, at $r=s/(e^s-1)$. The resulting bound is
+\[
+ L(s)=\log\frac{e^s-1}{s}-1+\frac{s}{e^s-1}
+     =\max_{0\le v\le1}\{\log(1-v+ve^s)-vs\}.
+\]
+The last equality follows by maximizing over $v$. For each $v$, the
+expression in braces and its first derivative vanish at $s=0$, and its
+second derivative is $q(1-q)\le1/4$ with $q=ve^s/(1-v+ve^s)$.
+Thus the better vertex loses at most $L(s)\le s^2/8$. The scan uses
+$O(K\log K)$ operations including the sort and $O(K)$ memory.
+
+For sharpness take three equal logits and $u=0$, $\tau=t>0$. In the
+relaxation the total weight $v$ at $+t$ ranges over $[0,1]$.
+Taking $v=1/2$ gives $\log\cosh t\le U=L(2t)\le t^2/2$, hence
+$U=t^2/2+O(t^4)$. At a vertex
+$v\in\{0,1/3,2/3,1\}$ and
+$D_p(e)=2v(1-v)t^2+O(t^3)$. Hence $R=4t^2/9+O(t^3)$ and
+$U-R=t^2/18+O(t^3)$ as $t\to0$, with $p_jt_j=t/3$.
+
+For the arbitrary-tolerance guarantee let $T=u(\max z_i-\min z_i)+\tau$.
+At one origin choose a value tolerance $\eta>0$, set
+$c_i=2p_i t_i$, $\delta=\eta/K$, and $k_i=\lfloor c_i/\delta\rfloor$.
+For each integer total $\sum_i k_i x_i$, binary dynamic programming keeps
+the largest attainable $\sum_i2p_i\sinh(t_i)x_i$. Replacing each cost $c_i$
+in $F$ by $\delta k_i$ increases every binary objective by at most $\eta$.
+The largest rounded value $B$ therefore gives $B-\eta\le R(a)\le B$.
+There are at most $1+2KT/\eta$ integer states. A uniform grid on the logit
+interval with $\max\{1,\lceil 2u(\max z_i-\min z_i)/\varepsilon\rceil\}$
+subintervals places an origin within half a grid step of the minimizer.
+Choose the grid point with smallest $B$ using $\eta=\varepsilon/2$.
+The slope bound loses at most $\varepsilon/2$ between grid points.
+Thus $[\min B-\varepsilon,\min B]$ suffices. Each grid point costs
+$O(K(1+KT/\varepsilon))$ operations and $O(1+KT/\varepsilon)$ memory.
+These operation counts use real arithmetic.
+\end{proof}
+
+\paragraph{Global lower bounds without a grid.}
+Both $D_p(uz)$ and $D_p(-uz)$ bound $\min_aR(a)$ from below by the
+shift invariance of $D_p$. A third lower bound follows from
+(\ref{eq:finite-dual}) at the distribution $q_i\propto p_i e^{e_i}$
+of any computed vertex. The minimum over $a$ of the resulting expression
+is attained at a weighted median of $z_i$ with weights $|q_i-p_i|$.
+Taking the maximum of the three lower bounds and the smallest $H(a,b)$
+found in a one-dimensional convex search brackets the global optimum.
+The bracket is valid after any number of search iterations.
+
+\paragraph{The finite optimum can exceed both temperature witnesses.}
+Take $u=1/2$, $\tau=0$, $z=(0,2,2,2,3,3)\log2$, and
+$p=(1,4,4,4,8,8)/29$. For $s=(-1,1,1,1,-1,1)$,
+$g(a)=D_p((us_i(z_i-a))_i)$ is a lower bound for $R(a)$ at every $a$.
+Writing $P_\pm=\sum_{s_i=\pm1}p_i$ and
+$A_\pm=\sum_{s_i=\pm1}p_i\exp(\pm uz_i)$, the derivative of $g$ vanishes
+when the tilted distribution gives mass $P_+$ to the positive group, i.e.\
+$e^{2ua}=(A_+/P_+)/(A_-/P_-)$. Convexity then gives a global minimum at
+\[
+ a_*=\log\frac{9(24+16\sqrt 2)}{20(1+2\sqrt 2)}=1.70122697\ldots .
+\]
+To check attainment, let $n=(1,3,2)$, $v=(0,2,3)\log2$, and
+$w=(1,4,8)/29$. For $0\le k_l\le n_l$ integral, put $d_l=u(v_l-a_*)$.
+All vertex values are
+\[
+ \log\sum_{l=1}^3w_l\big[k_le^{d_l}+(n_l-k_l)e^{-d_l}\big]
+       -\sum_{l=1}^3w_l(2k_l-n_l)d_l .
+\]
+Among the 24 triples the largest value occurs at $(0,3,1)$, the signs defining $g$.
+It lies between $.0316699275391$ and $.0316699275392$. Every other
+triple gives less than $.031362$. Thus this is the global minimum of $R$.
+At $\mu=72\log(2)/29$ the same signs give more than $.03171152$.
+Both temperature witnesses give less than $.03136165$. The accompanying
+test checks the strict comparisons with outward-rounded decimal intervals.
+
+\paragraph{Retrospective full-vocabulary evaluation.}
+We reused all 192 previously hashed EWT test rows per model from the
+lane-probe panel, at BF16 $u=2^{-8}$ and $\tau=2^{-134}$.
+Each row has 50,304 logits. For each origin we bounded the risk by a
+feasible vertex from the scan and its scalar tangent upper bound, adding
+the temperature witnesses to the lower endpoint. For the global lower
+endpoint we also used the weighted-median bound above. The search kept
+the best upper bound from 32 golden-section iterations and $\mu$.
+The panel evaluates the mathematical bounds in binary64. We count a
+separation when the computed endpoints differ by more than $10^{-12}$ nat.
+This guard band is a reporting threshold. The table gives means of the rowwise bounds
+on box risk, in nats per row.
+\begin{center}
+\begin{tabular}{llrrr}
+\toprule
+Model & Origin & Lower & Upper & Earlier Taylor upper bound \\
+\midrule
+14m & Raw                & .00101471 & .00105600 & .00110787\\
+    & Weighted mean      & .0000587906 & .0000588144 & .0000596561\\
+    & Global optimum     & .0000587889 & .0000588139 & \\
+70m & Raw                & 4.66702 & 5.26602 & 581.08472\\
+    & Weighted mean      & .0000580520 & .0000580751 & .0000589393\\
+    & Global optimum     & .0000580506 & .0000580745 & \\
+\bottomrule
+\end{tabular}
+\end{center}
+The printed endpoints round the binary64 means outwards. A range-only
+comparison uses $d$, the sum of the two largest radii. Since
+$\max_i e_i-\min_i e_i\le d$, shifting into $[0,d]$ and taking the
+secant bound for $\exp$ gives $D_p(e)\le
+\max_{0\le x\le1}\{\log(1+x(e^d-1))-dx\}$.
+For $d>0$ this equals $L(d)$, the logarithm of Specht's ratio at
+$e^d$ \citep{specht1960}, with $L(0)=0$. At 70m its mean was $5.27412$ at the raw origin, close to our
+$5.26602$, and $3.72886$ at the weighted mean, where the probability-aware
+upper bound was $.0000580751$. At 14m the corresponding range bounds
+were $.00218518$ and $.00574669$.
+
+At a retrospective .002-nat box-risk budget, the new raw-origin upper bound cleared the threshold on 187 of the 192 rows at 14m, versus 184 with the Taylor bound and 99 with the range-only bound. Both the new and Taylor bounds cleared the budget on every weighted-center row at both checkpoints. Across all rows, the largest relative
+width $(\mathrm{upper}-\mathrm{lower})/\mathrm{upper}$ of the global bracket was
+below $.233\%$ at 14m and $.183\%$ at 70m. The selected center's upper bound fell
+below the raw lower bound on all 384 rows and below the maximum-center lower
+bound on 383. It also fell below the weighted-mean lower bound on 42 rows at
+14m and 22 at 70m. The largest separation demonstrated in this last comparison
+was less than $6\cdot10^{-10}$ nat. We independently verified the smallest
+counted separation by evaluating the two endpoints, including the reference
+softmax mean, with outward-rounded 40-digit interval arithmetic. For that
+70m row the gap lies between $1.12791063$ and $1.12791064$ in units of
+$10^{-12}$ nat. The other panel counts use ordinary floating-point evaluations.
+This comparison concerns adversarial
+errors allowed by the box. The earlier trajectory and native-kernel
+measurements concern realized errors.

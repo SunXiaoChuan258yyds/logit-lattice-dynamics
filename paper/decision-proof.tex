@@ -1,0 +1,30 @@
+\section{Which labeled decisions can an unlabeled head audit identify?}
+\label{app:decision}
+Fix a finite set of contexts $x$ with positive weights $\nu_x$ summing to one and finite vocabularies. A deterministic or randomized head $H$ returns strictly positive probabilities $q^H_x$; the randomness is independent of the target conditional on $x$. Assume all expected log scores are finite. A single draw is deployed. Define
+\[
+ d_{xi}=\mathbb E\log q^B_{xi}-\mathbb E\log q^A_{xi},
+ \qquad G(r)=\sum_x\nu_x\sum_i r_{xi}d_{xi}.
+\]
+Then $G(r)$ is the expected CE of $A$ minus that of $B$ at target law $r$. Write $p_x$ for a strictly positive reference law. When $B=p$ and $A$ is deterministic, $G(p)$ is average forward KL. In the stochastic experiment $G$ concerns the expected log probability of one draw; using the logarithm of an averaged probability changes $d$.
+
+\begin{prop}[Observation limit and an exact contamination threshold]\label{th:score-order}
+With unrestricted conditional targets, the exact range of $G(r)$ is the interval with endpoints $\sum_x\nu_x\min_i d_{xi}$ and $\sum_x\nu_x\max_i d_{xi}$. In particular, the difference is identifiable without any label assumptions if and only if each $d_x$ is constant over tokens. For logit heads this is equivalent to equality of all expected pairwise logit differences. If the raw logits are integrable, their expectations differ only by a common per-context offset.
+
+Fix a decision budget $g$ with $G(p)\ne g$. Put $w_{xi}=\operatorname{sign}(G(p)-g)(d_{xi}-g)$, $m_x=\sum_i p_{xi}w_{xi}$, $m=\sum_x\nu_xm_x>0$, and $b_x=m_x-\min_i w_{xi}$. Suppose the target at $x$ is $(1-\epsilon_x)p_x+\epsilon_x v_x$, with arbitrary $v_x$ and replacement fractions in $[0,1]$, including $0\le\epsilon\le1$. If each $\epsilon_x\le\epsilon$, the smallest oriented margin is $m-\epsilon\sum_x\nu_x b_x$. If only $\sum_x\nu_x\epsilon_x\le\epsilon$ is known, the smallest margin is
+\[
+ m-\max_{\substack{0\le e_x\le1\\\sum_x\nu_xe_x\le\epsilon}}\sum_x\nu_x e_x b_x .
+\]
+The maximum fills contexts in decreasing order of $b_x$ until the replacement budget is exhausted. These formulas give necessary and sufficient conditions for a strictly positive margin; equality admits a tie.
+\end{prop}
+\begin{proof}
+The target law enters linearly. Concentrating at a minimizing or maximizing token attains the respective endpoint independently in each context, and mixtures fill the interval. For every draw $\log q_i-\log q_j=z_i-z_j$, so taking the expectation of this pairwise difference needs no integrability of a common logit offset. For contamination choose $v_x$ supported on minimizing tokens, which reduces the margin by exactly $\epsilon_x b_x$. Transferring a unit of weighted contamination from a smaller $b_x$ to a larger one cannot decrease the objective. These extremizers share the same output observations. Thus if the interval straddles the threshold, observing the two complete output distributions still cannot decide the hard-target ordering.
+\end{proof}
+In particular, two randomizers with equal marginal mean logits in every coordinate have a loss difference \emph{independent of the true target probabilities}. Their unknown joint error law still affects the expected log normalizer. Scalar probes in Appendix~\ref{app:probe} identify this other missing quantity. Deterministic native casts usually change relative logits; knowing their numerical errors need not decide labeled risk. The replacement model is the classical contamination neighborhood \citep{huber1964robust}; the two versions of its budget impose different operational assumptions.
+
+\paragraph{A conditional KL comparison.}
+A different way to quantify robustness is the least label-law divergence that allows the oriented budget to be reached,
+\[
+ I_g=\inf_{r:\,\sum_x\nu_x r_x^\top w_x\le0}\sum_x\nu_x\mathrm{KL}(r_x\Vert p_x)
+ =\sup_{\lambda\ge0}-\sum_x\nu_x\log\sum_i p_{xi}\exp(-\lambda w_{xi}).
+\]
+Indeed, let $p_{x,\lambda i}=p_{xi}\exp(-\lambda w_{xi})/Z_x(\lambda)$. Expanding $\mathrm{KL}(r_x\Vert p_{x,\lambda})$ gives the dual lower bound for feasible $r$. The derivative of the dual objective is the mean of $w$ under the tilted rows; its second derivative is the negative average conditional variance. It starts at $m>0$. If the weighted average row minimum is negative there is a finite root, giving equality at the feasible tilt. If the weighted average row minimum is positive the feasible set is empty and the dual diverges. When the average minimum is zero, the limit of the tilted rows restricts $p_x$ to the minimizing indices; the limiting cost is $-\sum_x\nu_x\log p_x(\arg\min_i w_{xi})$. If $G(p)=g$ the minimum divergence to a tie is zero. For one context, a clean predictor against a deterministic alternative and zero budget, the formula reduces to classical Chernoff information \citep{nielsen2022chernoff}; this variational identity is standard. The critical radius is a sensitivity statistic for the chosen finite panel. One observed next token per context does not establish an upper bound on the true conditional divergence.
