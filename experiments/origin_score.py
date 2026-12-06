@@ -20,10 +20,14 @@ def compute(data):
         low,high=np.percentile(d[resamples].mean(axis=1),[2.5,97.5])
         return dict(mean=float(d.mean()),low=float(low),high=float(high))
     result={}
+    first_docs = None
     for name in MODELS:
         with gzip.open(data/(name+".csv.gz"),"rt",encoding="utf8",newline="") as f:
             rows=list(csv.DictReader(f))
         docs=sorted({r["doc"] for r in rows})
+        if first_docs is not None and first_docs != docs:
+            raise ValueError("Checkpoints were scored on different test documents")
+        first_docs = docs
         if len(docs)!=128 or len(rows)!=len(METHODS)*128*16:
             raise ValueError("Document/position panel is incomplete")
         tables,values={},{}

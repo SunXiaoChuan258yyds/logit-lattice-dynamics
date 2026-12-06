@@ -40,6 +40,7 @@ def panel(cache, tokenizers, stage):
     if (len(old),len(gemm)) != (32,128):
         raise ValueError("Previous panels changed")
     available, excluded = [], set()
+    matched_old, matched_gemm = set(), set()
     archive = load_archive("newsgroups", cache)
     with tarfile.open(fileobj=io.BytesIO(archive), mode="r|gz") as tar:
         for member in tar:
@@ -47,14 +48,23 @@ def panel(cache, tokenizers, stage):
             if not member.isfile() or not re.fullmatch(r"20news-bydate-(train|test)/[^/]+/\d+", path):
                 continue
             train = path.startswith("20news-bydate-train/")
-            if not train and document_key(path) not in old and digest(("lattice-native-gemm-v1|"+path).encode()) not in gemm:
-                continue
+            if not train:
+                old_id = document_key(path)
+                gemm_id = digest(("lattice-native-gemm-v1|"+path).encode())
+                if old_id not in old and gemm_id not in gemm:
+                    continue
+                if old_id in old:
+                    matched_old.add(old_id)
+                if gemm_id in gemm:
+                    matched_gemm.add(gemm_id)
             with tar.extractfile(member) as f:
                 body = f.read().replace(b"\r\n",b"\n").replace(b"\r",b"\n").partition(b"\n\n")[2]
             if train:
                 available.append((digest(("lattice-origin-head-v1|"+path).encode()), body))
             else:
                 excluded.add(digest(body))
+    if matched_old != old or matched_gemm != gemm:
+        raise ValueError("At least one earlier scored document was missing from the pinned archive")
     selected = []
     for key, body in sorted(available):
         body_sha = digest(body)
@@ -225,6 +235,8 @@ def run(args):
                 save_json(outputs/(name+".json"),result)
             else:
                 fit=json.loads((FORECASTS/(name+".json")).read_text(encoding="utf8"))
+                if fit["file_sha256"] != manifest["file_sha256"]:
+                    raise ValueError("Checkpoint configuration or tokenizer changed since calibration")
                 if set(fit["cal_docs"]) & {d for d,_ in docs}:
                     raise ValueError("Calibration document in test set")
                 rows=evaluate(fit,w,h,refs,mu,z,targets,docs)
