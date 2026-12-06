@@ -1,0 +1,20 @@
+\subsection{A shared response matrix predicts recovery on unseen documents}
+We froze Pythia-14m and projected the final hidden states onto the eight leading principal components fitted on training contexts. A 63-parameter linear head predicts seven groups of the next subword from those components and an intercept. Both Brown and the Cornell movie reviews supply 96 training and 48 validation documents, with four positions per document. Every training context affects all seven readout coordinates. At each width we solved the regularized population STE equation, then imposed opposite readout perturbations in the direction of the two corpora's training-gradient difference. After the perturbation every branch resumed training on the same unweighted documents.
+
+Before evaluating the held-out documents or running the perturbed trajectories, we archived the predicted weight differences at six times. Validation compared $x^T(W_t^+-W_t^-)/2$ against this forecast at the new contexts. The primary RMSE pools updates 4, 8 and 16, eight paired phase seeds and all coordinates within each corpus. Stochastic updates used 64 stratified hard-rounded forward passes per row with matched phase draws between the two branches. The factorized predictor keeps both marginal matrices of the full response. The common contraction selects its best scalar after seeing the test changes. The independent-row predictor and the smooth softmax predictor also select their best rate or temperature on the test responses within each horizon and realization.
+
+\begin{table}[ht]
+\centering\small\setlength{\tabcolsep}{4pt}
+\caption{Held-out signed-logit RMSE in units of $10^{-3}$ logits. The final column gives the relative reduction from the factorized predictor, with a 95\% bootstrap interval over whole documents and paired phase seeds.}
+\begin{tabular}{llrrrrrr}\toprule
+Corpus & $h$ & Full & Factorized & Common & Independent & Softmax & Reduction (\%)\\\midrule
+Brown & 2 & 0.089 & 0.977 & 2.713 & 3.351 & 0.402 & 90.9 [89.4, 92.0]\\
+Movie reviews & 2 & 0.092 & 1.442 & 2.903 & 3.183 & 0.438 & 93.6 [92.8, 94.3]\\
+Brown & 8 & 0.582 & 4.408 & 11.912 & 14.557 & 4.881 & 86.8 [85.1, 88.3]\\
+Movie reviews & 8 & 0.554 & 6.062 & 12.657 & 13.994 & 4.973 & 90.9 [89.5, 91.9]\\\bottomrule
+\end{tabular}
+\end{table}
+
+All four cells passed both preregistered gates: at least 20\% less RMSE than each of the factorized and common-contraction alternatives, with both crossed-bootstrap lower bounds above zero. The common-contraction reductions range from 95.1\% to 96.8\%, and their lower bounds range from 94.6\% to 96.5\% after rounding across the four comparisons. The full response also improved upon the test-tuned softmax comparator by 77.8--88.9\%. Holding the pulse fixed or linearly extrapolating its first update gave larger errors in every cell. The measured pulse was still visible at update 16: its coordinate RMS ranged from 0.00322 to 0.00987 logits. On the secondary readout at that update, the true-label half-contrast in log loss was positive for Brown (0.00050 and 0.00054 nats) and negative for movie reviews ($-0.00072$ and $-0.00071$); per-document absolute prediction errors ranged from 0.000030 to 0.000102 nats.
+
+The initial pulse put 26.3\% and 31.6\% of training contexts outside their starting affine cells on average over the two branches at $h=2,8$. At update 16 the respective deterministic branch errors were 0.000272 and 0.00144 in Frobenius norm, below the corresponding average certified bounds of 0.000646 and 0.00468. Reintegrating the complete nonlinear mean field, which revisits the training contexts, further lowered predictive RMSE in every cell. The frozen matrix therefore captures substantial transfer at lower deployment cost while leaving a measurable boundary-crossing error. The experiment establishes this recovery law for the specified intervention on a shared, regularized readout with a frozen encoder. Natural incidence of these perturbations and training of the feature map remain open.

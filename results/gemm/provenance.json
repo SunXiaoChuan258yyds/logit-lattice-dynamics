@@ -1,0 +1,96 @@
+{
+  "archive_sha256": "8f1b2514ca22a5ade8fbb9cfa5727df95fa587f4c87b786e15c759fa66d95610",
+  "capability": [
+    8,
+    9
+  ],
+  "cuda": "12.6",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "float32_precision": "highest",
+  "model_results": {
+    "14m": {
+      "actual_hidden_dtype": "torch.float32",
+      "configured_dtype": "float32",
+      "file_sha256": {
+        "config.json": "f97f966a66c444890ed461fff2a51eefb15d74303df05b948124719f199b0b17",
+        "model.safetensors": "116a02532db461f91386a5b20f942ff2c8d4de7341e21b55caafc3d7b25f49a1",
+        "tokenizer.json": "870f4e2baa6b683221fa52004d5d6f40ab8c9d31961617304b78c910c2c3caf2"
+      },
+      "fraction_of_head_exactly_BF16": 0.12508106959685114,
+      "head_bias": false,
+      "head_class": "Linear",
+      "head_shape": [
+        50304,
+        128
+      ],
+      "loaded_head_weight": "torch.float32",
+      "native_dtypes": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "observations_sha256": "d26ab5ae02614da455a9b3d176c441d7c9ca9068ef73dc5902adb87ce32f5206",
+      "ordinary_fp32_output_dtype": "torch.float32",
+      "ordinary_vs_isolated_max_abs_ce": 0.0,
+      "peak_gpu_allocated_bytes": 486405120,
+      "revision": "cf967c0a9a04383db6f7b1108d86b2962634b4ac",
+      "seconds": 37.63372079998953,
+      "settings": [
+        "natural",
+        "centered",
+        "padded_zero",
+        "padded_512",
+        "centered_512"
+      ],
+      "stored_head_dtypes": {
+        "embed_out.weight": "F16"
+      }
+    },
+    "70m": {
+      "actual_hidden_dtype": "torch.float32",
+      "configured_dtype": "float32",
+      "file_sha256": {
+        "config.json": "002050231a9b1ec3ac77aa6b9b3bbdc4d923f4068a7dd33b8da72a9bd6ad9a43",
+        "model.safetensors": "ebfa4e2f18696ebd83716a0d39fe2c025f2ff8483f72a83ca59c475692fc9d15",
+        "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624"
+      },
+      "fraction_of_head_exactly_BF16": 0.12502500422431617,
+      "head_bias": false,
+      "head_class": "Linear",
+      "head_shape": [
+        50304,
+        512
+      ],
+      "loaded_head_weight": "torch.float32",
+      "native_dtypes": [
+        "torch.bfloat16",
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "observations_sha256": "eecdc7078a4ae80ac915b27511ba2133d3410533f5fe4e0f1f96736f28c3ba0c",
+      "ordinary_fp32_output_dtype": "torch.float32",
+      "ordinary_vs_isolated_max_abs_ce": 0.0007086360151529192,
+      "peak_gpu_allocated_bytes": 1765362176,
+      "revision": "a39f36b100fe8a5377810d56c3f4789b9c53ac42",
+      "seconds": 27.45199319999665,
+      "settings": [
+        "natural",
+        "centered",
+        "padded_zero",
+        "padded_512",
+        "centered_512"
+      ],
+      "stored_head_dtypes": {
+        "embed_out.weight": "F16"
+      }
+    }
+  },
+  "numpy": "2.5.5",
+  "protocol_lock": "50e01690593312c861941f98a574d4a2342d589e",
+  "reduced_bf16": false,
+  "same_token_ids_for_all_docs": true,
+  "selection_sha256": "903e8c3c15f2f1076a1d62848989de3b8eef0a7f3c606c057c67e8b09a452150",
+  "tf32": false,
+  "torch": "2.14.0+cu126",
+  "transformers": "4.48.3"
+}

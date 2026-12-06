@@ -1,0 +1,280 @@
+\section{Minibatch response at ties and within one ordering}
+\label{app:noise}
+
+Two sources of variation enter a stochastic straight-through update. A sampled
+target changes the direction of the update. A sampled phase changes its
+predicted probabilities. At tied logits the latter are exactly uniform on
+every draw, so the first step isolates the effect of sampling targets.
+Throughout this section all evaluations use a fresh phase independent of the
+training data.
+
+\begin{thm}[Binary minibatches at a tie]\label{th:noise-binary}
+Start two free logits at zero. A training label is $+1$ with probability $p$
+and $-1$ otherwise. On validation the probability of $+1$ is $v$.
+Let $\delta=2p-1$, $\nu=2v-1$, and let $m_B$ be the mean of $B$
+independent training labels. For one update with $0<\eta\le h$, put
+\[
+ A(h)=\frac{\log\cosh(h/2)}{h},\qquad b(h)=\frac{\eta}{h}\tanh(h/2).
+\]
+The expected changes from $\log 2$ in draw and mean-probability loss are
+\begin{align}
+ \Delta R_B&=\eta\{A(h)\E|m_B|-\delta\nu/2\},\label{eq:noise-binary-draw}\\
+ \Delta M_B&=-\E\left[v\log(1+b(h)m_B)+(1-v)\log(1-b(h)m_B)\right].
+ \label{eq:noise-binary-mean}
+\end{align}
+For $0<p<1$, the draw losses at sizes $2n$ and $2n+1$ coincide for every
+$n\ge1$, and the draw loss strictly decreases from $2n-1$ to $2n$.
+At $p=v=1/2$, for $B=2n$ or $2n+1$,
+\[
+ \Delta R_B=\eta A(h)\binom{2n}{n}4^{-n}
+ \sim\eta A(h)\sqrt{\frac{2}{\pi B}},\qquad
+ \Delta M_B=\frac{b(h)^2}{2B}+O_h(B^{-2}).
+\]
+For $0<|\delta|<1$ and $v=p$, the formal crossover for the finite-batch
+direction is the unique root of
+$2A(h)=\delta^2/\E|m_B|$. It lies strictly below the population crossover
+$2A(h)=|\delta|$. The finite-step sign law applies at widths $h\ge\eta$.
+\end{thm}
+
+\begin{proof}
+The first update gives signed logit gap $\eta m_B$. A gap $d$ with
+$|d|\le h$ rounds to zero with probability $1-|d|/h$, and to
+$h\,\operatorname{sgn}(d)$ otherwise. At signed gap $a$, validation loss
+is $\log(2\cosh(a/2))-\nu a/2$, and the difference of the two predicted
+probabilities is $\tanh(a/2)$. Integrating each quantity and then averaging
+over the training batch gives \eqref{eq:noise-binary-draw} and
+\eqref{eq:noise-binary-mean}. In the latter, averaging the probabilities is
+conditional on the fitted logits.
+
+Delete one uniformly chosen observation from a batch of $B+1$. Conditional
+on that batch, the mean of the remaining sample mean is the original sample
+mean. If $B+1$ is odd, all resulting sums have the same weak sign, giving
+equality for the absolute value. If $B+1$ is even, its tie event has
+positive probability and the remaining sum then has both signs. Conditional
+Jensen is strict on this event. For $p=1/2$, summing the upper half of
+the binomial law at size $2n$ telescopes, using
+$(k-n)\binom{2n}{k}=n[\binom{2n-1}{k-1}-\binom{2n-1}{k}]$.
+This gives the central binomial coefficient above. Stirling's formula gives
+its asymptotic form. At $v=1/2$ we have
+$\Delta M_B=-\E\log(1-b(h)^2m_B^2)/2$. Since $b(h)<1$,
+the remainder after its quadratic term is bounded by a constant times
+$\E m_B^4=(3B-2)/B^3$, whereas $\E m_B^2=1/B$.
+Finally $2A(h)$ is strictly increasing from zero to one by strict convexity
+of $\log\cosh$ on the positive half-line. Both signs of $m_B$ have positive
+probability, so $\E|m_B|>|\delta|$.
+\end{proof}
+
+The parity identity requires equal-weight binary updates. Its balanced rate
+also depends on the distance to a tie. For a fixed $\delta\ne0$, a sign
+reversal of $m_B$ has probability at most $\exp(-B\delta^2/2)$ by
+Hoeffding's inequality. Consequently
+$0\le\E|m_B|-|\delta|\le2\exp(-B\delta^2/2)$. In the transition
+$\sqrt B\,\delta\to u\in\mathbb R$, the bounded-increment central limit
+theorem and the bounded second moments of $\sqrt B\,m_B$ give
+$\sqrt B\,\E|m_B|\to \E|Z+u|$, $Z\sim N(0,1)$.
+This specifies where a fitted $B^{-1/2}$ law ceases to approximate the
+finite-batch change.
+
+\paragraph{More than two classes.}
+For nonincreasing order statistics $x_{(1)},\ldots,x_{(K)}$, write
+$T_j(x)=\sum_{i=1}^j x_{(i)}$. The coefficients
+\[
+ a_i=\frac{1}{h}\log\frac{K+i(e^h-1)}{K+(i-1)(e^h-1)}
+ \quad(1\le i\le K)
+\]
+are positive, strictly decreasing and sum to one. Let $\hat\pi_B$ be the
+empirical training distribution from $B$ independent labels, let the
+population law be $\pi$, and evaluate on any fixed target law $\rho$.
+Subtracting the constant shift, the two one-step logit vectors are
+$\eta\hat\pi_B$ and $\eta\pi$. As in Theorem~\ref{th:onset}, if $\eta\le h$,
+integrating the successive top-$j$ threshold states gives
+$R_h(z;\rho)-\log K=\sum_i a_i z_{(i)}-\rho^\top z$. Hence
+\begin{equation}\label{eq:noise-top}
+ \E R_h(\eta\hat\pi_B;\rho)-R_h(\eta\pi;\rho)
+ =\eta\sum_{j<K}(a_j-a_{j+1})\{\E T_j(\hat\pi_B)-T_j(\pi)\}\ge0 .
+\end{equation}
+Each $T_j$ is the maximum over sums of $j$ coordinates and is convex.
+The deletion argument also shows that the left-hand side decreases weakly
+with $B$. If $\pi$ has distinct entries separated by at least $\gamma>0$,
+the difference is at most
+$\eta\binom K2\exp(-B\gamma^2/2)$. Indeed the sorted linear form and the
+linear form in population order agree unless some empirical pair reverses.
+Their difference lies in $[0,1]$, since the coefficients form a probability
+vector, and Hoeffding's inequality bounds each reversal.
+At the uniform ternary law the expected sorted frequencies at $B=2,3$ are
+$(2/3,1/3,0)$ and $(17,8,2)/27$, respectively. The two draw losses
+differ by $\eta(a_1+a_2-2a_3)/27>0$. Increasing vocabulary size alone can
+remove the binary plateau.
+
+\paragraph{An exact two-example calculation for a shared output matrix.}
+Consider a zero-initialized linear head and feature vectors with Gram matrix
+$G$ whose entries are in $[0,1]$. Write $J_{ai}$ for the probability of
+training context $a$ and target $i$, $t_a=\sum_iJ_{ai}$,
+$V_{xi}$ for the validation joint law, and $v_x=\sum_iV_{xi}$.
+Conditional on two training contexts $a,b$, the unsorted nonzero scores
+at query $x$, up to a common shift, are $\eta G_{xa}/2$ and
+$\eta G_{xb}/2$ if their targets differ. They add if the targets coincide.
+Set $l_{xab}=\min(G_{xa},G_{xb})$ and $u_{xab}=\max(G_{xa},G_{xb})$.
+For independent training examples and $\eta\le h$ this gives
+\begin{align}
+ \frac{\Delta R_2}{\eta}
+ =&\ \frac12\sum_{x,a,b}v_x\big\{
+ (a_1u_{xab}+a_2l_{xab})t_at_b
+ +(a_1-a_2)l_{xab}(JJ^\top)_{ab}\big\}
+ -\sum_{x,i} V_{xi}(GJ)_{xi}.
+ \label{eq:noise-collision}
+\end{align}
+Indeed, merging the two scores increases the sorted linear form by
+$\eta(a_1-a_2)l_{xab}/2$. The joint probability of contexts $a,b$ and a
+common target equals $(JJ^\top)_{ab}$. The remaining linear target term
+depends only on the expected score. Equation~\eqref{eq:noise-collision}
+therefore scores every possible two-example update from joint frequency
+tables without enumerating pairs of vocabulary items.
+
+\begin{prop}[Covariance while ranks persist]\label{pr:noise-cov}
+Fix an ordering and set $d_i=z_i-z_{i+1}$ for $1\le i<K$. The closed
+region under consideration has $d_i\ge0$ and $\sum_i d_i\le h$.
+Let $D_{ik}=\one_{\{k=i\}}-\one_{\{k=i+1\}}$, $\delta=D\pi$, and define
+\[
+ c_i=\left(i+\frac K{e^h-1}\right)^{-1},\quad
+ \lambda_i=c_i/h,\quad s_i=\lambda_i d_i,\quad r_i=1-\eta\lambda_i,
+ \qquad H=D\operatorname{diag}(\pi)D^\top-\delta\delta^\top .
+\]
+For a single repeated context average $B_y$ independent labels and $B_u$
+independent prediction phases, with independent label and phase streams.
+Ordinary per-example phases have $B_y=B_u=B$. Reusing one phase throughout
+the batch has $B_y=B$ and $B_u=1$. Conditional on the current state,
+\begin{align}
+ \E[d_i^+\mid d]&=r_i d_i+\eta\delta_i,\nonumber\\
+ \operatorname{Cov}(d_i^+,d_j^+\mid d)
+ &=\eta^2\left\{\frac{H_{ij}}{B_y}
+  +\frac{\one_{\{i=j\}}c_i s_i-s_i s_j}{B_u}\right\}.
+ \label{eq:noise-conditional}
+\end{align}
+Suppose that the state at time $t$ lies in the stated region almost surely.
+Write $\Sigma_{ij,t}=\operatorname{Cov}(d_{i,t},d_{j,t})$ and
+$\bar s_{i,t}=\lambda_i\E d_{i,t}$. Then
+\begin{align}
+ \Sigma_{ij,t+1}
+ &=g_{ij}\Sigma_{ij,t}
+  +\eta^2\left\{\frac{H_{ij}}{B_y}
+   +\frac{\one_{\{i=j\}}c_i\bar s_{i,t}-\bar s_{i,t}\bar s_{j,t}}{B_u}\right\},
+ \label{eq:noise-rec}\\
+ g_{ij}&=r_ir_j-\eta^2\lambda_i\lambda_j/B_u .\nonumber
+\end{align}
+In particular, start deterministically from an ordered one-cell equilibrium
+and suppose the region contains all prestates through step $t$. Then
+$\Sigma_{ij,t}=\eta^2 F_{ij}\sum_{l=0}^{t-1}g_{ij}^{\,l}$, where $F_{ij}$
+is the expression in braces in \eqref{eq:noise-rec} with $\bar s=\delta$.
+\end{prop}
+
+\begin{proof}
+On each phase draw there is either a split after a unique rank $i$, of
+probability $d_i/h$, or no split. The adjacent prediction difference equals
+$c_i$ at split $i$ and equals zero otherwise. Its conditional mean is $s_i$.
+Mutual exclusivity gives diagonal uncentered second moments $c_i s_i$.
+A sampled label has difference vector $D e_Y$ with covariance $H$.
+The update adds the label difference and subtracts the phase difference,
+scaled by $\eta$. Independence gives \eqref{eq:noise-conditional}.
+Applying the law of total covariance yields \eqref{eq:noise-rec}, since
+$\E s_i s_j=\bar s_i\bar s_j+\lambda_i\lambda_j\Sigma_{ij,t}$.
+The final expression follows by iterating the affine recursion at constant
+mean. The expression applies to a finite horizon satisfying its support
+hypothesis.
+\end{proof}
+
+At equilibrium, for $i<j$, $H_{ij}=-\delta_i\delta_j
+-\one_{\{j=i+1\}}\pi_{i+1}$. Thus adjacent ranks share a target-noise
+term, and even nonadjacent gaps can have negative covariance. Keeping one
+phase per entire batch leaves a nonzero variance as $B_y$ grows whenever
+the split probability lies strictly between zero and one. These predictions
+distinguish the two ways of generating phase noise, which have the same
+conditional mean. For fixed positive, strictly ordered $\pi$ and fixed
+$B_y,B_u,\eta$, as $h\to\infty$ the covariance response satisfies
+$1-g_{ij}=(\eta/h)(i^{-1}+j^{-1})+O(h^{-2})$. The finite-time factor
+$\sum_{l<t}g_{ij}^l$ consequently has a different clock from that of a single
+mean gap. For diagonal indices the leading large-width scale of the formal
+covariance plateau is $\eta h\,i F_{ii}/2$. Actual continuation out of
+the region can change this value.
+
+\paragraph{First exit.}
+Let $d_0$ be deterministic and strict, and $\tau$ the first time an
+inequality $d_i\ge0$ or $\sum_i d_i\le h$ fails. Let $\mu_{i,t}$ follow
+the deterministic recursion in Proposition~\ref{pr:noise-cov} from $d_0$.
+Suppose $0\le r_i<1$ and that for $1\le t\le T$ each
+$\mu_{i,t}\ge m>0$ and $h-\sum_i\mu_{i,t}\ge(K-1)m$. Then
+\[
+ \Pr(\tau\le T)
+ \le \sum_{t=1}^T\sum_{i=1}^{K-1}
+ 2\exp\!\left\{-\frac{2m^2}
+ {\eta^2(4/B_y+c_i^2/B_u)\sum_{l=0}^{t-1}r_i^{2l}}\right\}.
+\]
+Indeed, multiply the centered one-step innovation by $\one_{\{s<\tau\}}$
+at prestate time $s$. Until and including the exit, the gap error at time
+$t$ is its geometrically weighted sum with factors $\eta r_i^{t-1-s}$.
+Conditional Hoeffding bounds apply to the stopped innovations. The
+single-label contrast ranges over an interval of length two and the
+single-phase contrast over one of length $c_i$. Applying the exponential
+moment bound separately to the independent draws gives the denominator
+displayed above. At the exit some coordinate error exceeds $m$ in
+absolute value. A union bound over times and coordinates proves the claim.
+The bounds do not justify conditioning \eqref{eq:noise-rec} on survival.
+For example, starting a binary row at a tie with $B_y=1$, the first gap
+equals $\pm\eta$ with mean $\eta(2p-1)$, while its conditional mean on
+remaining in the original ordering is $\eta$ whenever $p>0$.
+
+\begin{thm}[Rank covariance on the relaxation time scale]\label{th:noise-limit}
+Fix $K$, $\pi_1>\cdots>\pi_K>0$, $\eta>0$, and integers $B_y,B_u\ge1$.
+Initialize at the adapted population equilibrium for each width $h$.
+For the actual stochastic process with resampling at each step, put
+$\kappa_{ij}=1/i+1/j$ and
+\[
+ F^\infty_{ij}=\frac{H_{ij}}{B_y}
+ +\frac{\one_{\{i=j\}}\delta_i/i-\delta_i\delta_j}{B_u}.
+\]
+Let $t=t(h)$ be a nonnegative integer bounded by a fixed polynomial in $h$.
+If $t\eta/h\to u\in[0,\infty]$, then
+\[
+ \lim_{h\to\infty}\frac{\operatorname{Cov}(d_{i,t},d_{j,t})}{\eta h}
+ =F^\infty_{ij}\frac{1-e^{-\kappa_{ij}u}}{\kappa_{ij}},
+\]
+with $e^{-\kappa_{ij}\infty}=0$. The gaps always use their initial class
+indices, including on paths that change ordering.
+\end{thm}
+
+\begin{proof}
+For all sufficiently large $h$ the equilibrium gaps are
+$d_i^*=h\delta_i/c_i$. Their limits after division by $h$ are
+$i\delta_i>0$. The unused fraction of the width tends to
+$1-\sum_{i<K}i\delta_i=K\pi_K>0$. The first-exit bound therefore applies
+with $m=\epsilon h$ for some fixed $\epsilon>0$ and with
+$\mu_{i,s}=d_i^*$. Since $(1-r_i^2)^{-1}=O(h)$, the probability of
+any exit by time $t$ is bounded by a polynomial in $h$ times
+$e^{-c h}$ for some $c>0$.
+
+Write $X_i=d_i-d_i^*$. Globally $|X_{i,s}|\le2\eta s$, since the label
+and probability contrasts both have absolute value at most one.
+Within the region the conditional first moment is $r_i X_i$ and the
+conditional second product is
+\[
+ g_{ij}X_iX_j+\eta^2\{F_{ij}+L_{ij}(X)\},
+\qquad
+ L_{ij}(X)=
+ \frac{\one_{\{i=j\}}c_i\lambda_iX_i
+       -\delta_i\lambda_jX_j-\delta_j\lambda_iX_i}{B_u}.
+\]
+Here $F_{ij}$ is as in Proposition~\ref{pr:noise-cov}. Off the region
+both the true conditional moments and these polynomial expressions are
+bounded by a polynomial in $h$, uniformly through time $t$.
+Using the displayed formulas unconditionally thus adds errors bounded by
+a polynomial times $e^{-ch}$ per step. For large $h$, $0<r_i,g_{ij}<1$.
+Iteration from $X=0$ first bounds each mean by a polynomial times
+$e^{-ch}$. The same holds for $\E L_{ij}(X)$ by linearity. Iterating the
+second-product recursion and subtracting the product of the means gives
+\[
+ \operatorname{Cov}(d_{i,t},d_{j,t})
+ =\eta^2 F_{ij}\frac{1-g_{ij}^{\,t}}{1-g_{ij}}+o(1).
+\]
+Finally $F_{ij}\to F^\infty_{ij}$ and
+$1-g_{ij}=\eta\kappa_{ij}/h+O(h^{-2})$.
+\end{proof}

@@ -1,0 +1,35 @@
+\paragraph{Can minibatch size reverse the sign on new documents?}
+We fitted a zero-initialized linear next-token head using normalized frozen
+Pythia-14m embeddings of the previous token plus a bias. The four context
+types selected by frequency were newline, period, comma, and the leading-space
+token for \emph{the}. All 50,304 output classes competed at every
+prediction. Three disjoint sets of 768 Usenet posts provided calibration,
+stochastic updates, and validation, with 25,736, 26,714, and 25,868 eligible
+positions. From calibration alone the finite-batch calculation selected
+$h=11$ and forecast draw-loss changes of $+0.00167$ and $-0.00131$ nat/token
+for a two-example and a population update. The corresponding holdout changes
+were $+0.00179$ (conditional Monte Carlo 95\% interval
+$[0.00173,0.00184]$) and $-0.00128$. At $B=4,16,64$ they were
+$+0.00079,-0.00052,-0.00102$. Both endpoint changes were negative
+at $h=8$ and positive at $h=16$. Across the 15 finite $(B,h)$ conditions,
+the calibration predictions had mean absolute error $0.000047$ nat,
+compared with $0.00345$ for the calibration population update and
+$0.00410$ for zero change. Equation~\eqref{eq:noise-collision}
+independently gives $+0.001757$ for the exact two-example expectation on
+these documents. A subsequent 2,000-resample document sensitivity analysis
+gave intervals $[0.00164,0.00187]$ and $[-0.00137,-0.00118]$ for the
+two endpoints.
+
+In a binary readout on occurrences of \emph{would} and \emph{will},
+$B=2,3$ gave draw changes $+0.006045,+0.006042$ at $h=1$, while
+mean-probability changes were $+0.000572,+0.000390$.
+Across two selected pairs, three pair--width settings, and six even/odd
+comparisons per setting, the largest absolute discrepancy was $2.69$
+Monte Carlo standard errors. The labels were imperfectly balanced. Descriptive
+log--log slopes of the raw changes for \emph{would/will} at batch sizes
+$2,4,8,16,32,64$ were $-0.46$ and $-0.69$, respectively.
+For \emph{but/so} at the locked width $0.732$, the two-example and
+population changes again had opposite point signs ($+0.00047,-0.00173$).
+The registered document intervals were $[-0.00128,0.00195]$ and
+$[-0.00318,-0.00049]$. The required two-interval decision failed for
+this pair.

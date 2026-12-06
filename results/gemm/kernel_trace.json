@@ -1,0 +1,62 @@
+{
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "doc": "0015357d91984cca3b44488a09d1281b67d92b34aa4df5348778695a77800f15",
+  "models": {
+    "14m": {
+      "cuda_kernels": [
+        "_ZN7cutlass7Kernel2I68cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x1_tn_align8EEvNT_6ParamsE"
+      ],
+      "operand_shapes": [
+        [
+          16,
+          128
+        ],
+        [
+          128,
+          50304
+        ]
+      ],
+      "operands": [
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "output": "torch.bfloat16",
+      "recorded_original_config_dtype": "float16",
+      "recorded_original_config_precision": null,
+      "torch_ops": [
+        "aten::as_strided",
+        "aten::mm",
+        "aten::numpy_T",
+        "aten::permute"
+      ]
+    },
+    "70m": {
+      "cuda_kernels": [
+        "_ZN7cutlass7Kernel2I68cutlass_80_wmma_tensorop_bf16_s161616gemm_bf16_16x16_128x1_tn_align8EEvNT_6ParamsE"
+      ],
+      "operand_shapes": [
+        [
+          16,
+          512
+        ],
+        [
+          512,
+          50304
+        ]
+      ],
+      "operands": [
+        "torch.bfloat16",
+        "torch.bfloat16"
+      ],
+      "output": "torch.bfloat16",
+      "recorded_original_config_dtype": "float16",
+      "recorded_original_config_precision": null,
+      "torch_ops": [
+        "aten::as_strided",
+        "aten::mm",
+        "aten::numpy_T",
+        "aten::permute"
+      ]
+    }
+  }
+}

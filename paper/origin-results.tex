@@ -1,0 +1,26 @@
+\subsection{A learned output origin did not improve on simple deployable heads}
+We fitted a common output shift using 64 new calibration documents and evaluated it on 128 separate 20 Newsgroups documents, with 16 positions per document. Each model supplied its own normalized hidden features and full-vocabulary logits. On calibration inputs we computed $t(x)=\sum_i p_i(x)z_i(x)$ from clean logits. With $m$ the vocabulary mean output weight vector, we regressed $t(x)-m^\top x$ on the first eight principal components of the centered hidden features and an intercept. The resulting $v^\top x+b$ folds into every output weight row and a common intercept before quantization. The deployed head therefore uses one native BF16 multiplication per input and requires no clean logits. For the tied DistilGPT2 embedding, a separate output buffer preserves the original decoder input.
+
+\begin{table}[ht]
+\centering
+\caption{Held-out comparison of native BF16 heads. Origin RMS is the approximation error for $t(x)$ in logits. The gain is the baseline's log loss minus the learned head's log loss in nats per target, with 95\% whole-document intervals.}
+\label{tab:deployable-origin}
+\small
+\begin{tabular}{llrrl}
+\toprule
+Checkpoint & Baseline & Origin RMS & Forward KL & Gain over baseline\\
+\midrule
+Pythia-70m & Vocabulary mean & 18.32 & 0.000613 & $-0.00036\ [-0.00195,0.00119]$\\
+ & Tuned multiple of mean & 3.42 & 0.000243 & $0.00014\ [-0.00102,0.00126]$\\
+ & Mean plus fitted intercept & 3.36 & 0.000262 & $-0.00037\ [-0.00157,0.00079]$\\
+ & Learned affine shift & 3.10 & 0.000279 & \\
+\midrule
+DistilGPT2 & Vocabulary mean & 14.51 & 0.000157 & $0.00074\ [-0.00046,0.00191]$\\
+ & Tuned multiple of mean & 9.13 & 0.000062 & $0.00046\ [-0.00051,0.00141]$\\
+ & Mean plus fitted intercept & 4.45 & 0.000025 & $0.00021\ [-0.00076,0.00112]$\\
+ & Learned affine shift & 2.80 & 0.000155 & \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+We selected the scalar multiplier, following Kadav et al., by calibration KL ($1.0171$ for Pythia-70m and $0.9$ for DistilGPT2). We archived all fitted coefficients and forecast that the learned shift would miss the practical-gain criterion on both checkpoints. The measured reduction in origin RMS transferred to the held-out documents. None of the six paired comparisons in Table~\ref{tab:deployable-origin} met the required 0.002-nat mean gain and positive lower confidence limit. The learned shift did reduce loss relative to the untouched head, by 1.63893 [$1.54803,1.72975$] and 0.00429 [$0.00016,0.00836$] respectively. The oracle that computed $t(x)$ anew from the full clean vocabulary before a terminal cast attained forward KL of $9.9\times10^{-6}$ and $8.8\times10^{-6}$, respectively. Its additional clean projection is outside the single-multiplication comparison.

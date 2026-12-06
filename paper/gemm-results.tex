@@ -1,0 +1,23 @@
+\subsection{An actual BF16 output multiplication reproduces the checkpoint contrast}
+On 128 previously unused 20 Newsgroups documents we scored 16 next tokens per document with the final FP32 hidden states of two Pythia checkpoints. Both released heads store bias-free FP16 weights; 12.5\% of their entries are exactly representable in BF16. We compared the ordinary FP32 projection with a BF16 cast of its output, an FP32 product of BF16-rounded operands, and native BF16 multiplication. A CUDA profiler confirmed a CUTLASS BF16 tensor-core multiplication on the RTX 4060 for each checkpoint. An earlier English Web Treebank panel had already suggested the direction of the terminal-cast contrast.
+
+\begin{table}[ht]
+\centering
+\caption{Change in next-token loss relative to FP32, in nats. Brackets give paired 95\% whole-document bootstrap intervals. Each weight transformation uses its own equivalent FP32 head as the reference.}
+\label{tab:native-bf16-gemm}
+\small
+\begin{tabular}{lrr}
+\toprule
+Output arithmetic & Pythia-14m & Pythia-70m\\
+\midrule
+Native BF16 product & $-0.00026\ [-0.00111,0.00054]$ & $1.6086\ [1.5228,1.6927]$\\
+Final cast alone & $-0.00014\ [-0.00083,0.00056]$ & $1.6005\ [1.5129,1.6875]$\\
+Native, centered weights & $0.00040\ [-0.00059,0.00137]$ & $0.00138\ [-0.00009,0.00285]$\\
+Subtract row max before final cast & $0.00015\ [-0.00015,0.00046]$ & $0.00015\ [-0.00014,0.00044]$\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At 70m the vocabulary mean logit averaged 1,055 across contexts. The typical BF16 spacing there was 8 logits, compared with 0.0039 at 14m. Of the 1.6086-nat native excess, quantizing the operands contributed 0.00390, casting their FP32 product to BF16 contributed 1.60508, and substituting the actual BF16 multiplication changed the loss by $-0.00033$. The native-minus-terminal difference was 0.00815 with interval $[-0.02707,0.04180]$, too imprecise for equivalence at $\pm0.002$. Ordinary weight centering reduced native loss by 1.60726 [$1.52125,1.69108$]. Its residual missed the registered equivalence criterion; the joint attribution gate therefore failed. Subtracting the output mean before the terminal cast also missed equivalence at 70m (0.00139 [$0.00034,0.00248$]).
+
+As a pressure control, adding a common $+512$ inside the matrix multiplication raised 14m native excess to 0.50436 [$0.45593,0.55238$]; weight centering reduced this to 0.00036. Padding alone changed neither model's natural loss. All FP32 reparameterizations and the ordinary-versus-isolated FP32 check agreed within 0.00071 nat per observed token. These snapshot comparisons establish checkpoint- and representation-dependent sensitivity of the output operation. They contain no measurement of a temporal spike.
