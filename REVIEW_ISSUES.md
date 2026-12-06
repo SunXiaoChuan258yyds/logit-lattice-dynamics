@@ -1,6 +1,6 @@
 # 本轮缓存论文的审阅记录
 
-两份本地评审对冻结稿给出 4/6。关于预算位、完整码本、同字节稀疏编码、读权限和近邻工作的逐条证据与修订见 [当前研究结论](docs/CACHE_RESULTS.md)、[独立审稿](docs/INDEPENDENT_CACHE_REVIEW.md) 与 [含贡献披露的审稿](docs/STRONG_REFEREE.md)。
+两份本地评审对首稿给出 4/6。加入无需读入干净行的下游核验器、分块相位对照及新语料后，[新版独立审稿](docs/FINAL_CACHE_REVIEW.md) 仍建议 4/6。关于部署适用范围暂缺第三方证据。关于预算位、完整码本、同字节稀疏编码、读权限和近邻工作的逐条证据与修订见 [当前研究结论](docs/CACHE_RESULTS.md)、[独立审稿](docs/INDEPENDENT_CACHE_REVIEW.md) 与 [含贡献披露的审稿](docs/STRONG_REFEREE.md)。
 
 ## 先前版本保留记录
 

@@ -180,13 +180,14 @@ def advice_receipts(read):
 def guide(sha):
     return f"""# 论文与实验离线包
 
-直接打开 `paper.pdf` 阅读英文论文，中文概要见 `中文摘要.pdf`。当前提交为 `{sha}`。论文源码、全部原始记录、预注册协议及审稿回复在 `project/`。参考文献见 `papers.zip`、`references/`、项目内的书目文件与索引。
+直接打开 `paper.pdf` 阅读英文论文，中文概要见 `中文摘要.pdf`。将中文概要与同目录的 `main.pdf` 一起解出，可从摘要直接跳转英文论文。`main.pdf` 和 `paper.pdf` 内容相同。当前提交为 `{sha}`。论文源码、全部原始记录、预注册协议及审稿回复在 `project/`。参考文献见 `papers.zip`、`references/`、项目内的书目文件与索引。
 
 | 阅读内容 | 文档 |
 |---|---|
 | 主要结果、各项实验的适用条件与预测得失 | [缓存实验结果](project/docs/CACHE_RESULTS.md) |
 | 独立核查的证据、方法与裁定 | [独立审查记录](project/docs/INDEPENDENT_CACHE_REVIEW.md) |
 | 审稿意见与处理情况 | [审稿报告](project/docs/STRONG_REFEREE.md) |
+| 新增实验的独立复核与最终结论 | [最终增量审稿](project/docs/FINAL_CACHE_REVIEW.md) |
 
 ## 核验下载
 
@@ -260,7 +261,7 @@ def finish(args):
                 if hashlib.sha1(f"blob {len(data)}\0".encode()+data).hexdigest() != oid:
                     raise ValueError("Git blob mismatch: "+name)
                 add_data(z, hashes, "project/"+name, data)
-            for dest, orig in (("paper.pdf","paper/main.pdf"), ("中文摘要.pdf","paper/decision-zh.pdf"),
+            for dest, orig in (("paper.pdf","paper/main.pdf"), ("main.pdf","paper/main.pdf"), ("中文摘要.pdf","paper/decision-zh.pdf"),
                                ("verify_all.py","tools/complete_cache_release.py")):
                 add_data(z, hashes, dest, src.read(orig))
             for path in reference_files:
@@ -316,7 +317,8 @@ def verify(path):
         meta = json.loads(z.read("RELEASE.json"))
         if len([k for k in hashes if k.startswith("project/")]) != meta["tracked_files"]:
             raise ValueError("Project coverage differs")
-        for a, b in (("paper.pdf", "project/paper/main.pdf"), ("中文摘要.pdf", "project/paper/decision-zh.pdf"),
+        for a, b in (("paper.pdf", "project/paper/main.pdf"), ("main.pdf", "project/paper/main.pdf"),
+                     ("中文摘要.pdf", "project/paper/decision-zh.pdf"),
                      ("verify_all.py", "project/tools/complete_cache_release.py")):
             if hashes[a] != hashes[b]:
                 raise ValueError("Release copy differs from project: "+a)

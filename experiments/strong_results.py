@@ -6,6 +6,7 @@ from pathlib import Path
 
 import numpy as np
 
+import advice_baselines
 import advice_score
 import encoder_score
 import encoder_whole_score
@@ -81,6 +82,34 @@ def read_table(folder):
     return table
 
 
+def check_block_phase(folder):
+    issued=read_json(folder/"block-phase.json")["models"]
+    out={}
+    for model in MODELS:
+        item=issued[model]
+        rows=item["packets"]
+        flags={}
+        for r in rows:
+            disallowed=r["block_excluded_by_two"]
+            if disallowed and r["covered_pairs"]!=item["distinct_pairs"]:
+                raise ValueError("A two-block lower certificate left an unsupported pair")
+            flags.setdefault(r["article"],[]).append(disallowed and r["phase_decides_by_two"])
+        rates=np.array([np.mean(row) for _,row in sorted(flags.items())])
+        if len(rows)!=384 or len(rates)!=48 or any(len(row)!=8 for row in flags.values()):
+            raise ValueError("Invalid two-block witness panel")
+        both=sum(sum(d) for d in flags.values())
+        excluded=sum(r["block_excluded_by_two"] for r in rows)
+        if (excluded!=item["block_excluded"] or both!=item["both"] or
+                excluded+item["has_a_certifying_pair"]!=len(rows)):
+            raise ValueError("Unclassified packets")
+        sel=np.random.default_rng(15113).integers(0,len(rates),(4000,len(rates)))
+        ci=np.quantile(rates[sel].mean(axis=1),[.025,.975])
+        if not np.allclose(ci,item["both_document_percentile_95"],rtol=0,atol=1e-13):
+            raise ValueError("Two-block bootstrap mismatch")
+        out[model]=dict(excluded=excluded,both=both,decisive_pair=item["has_a_certifying_pair"],ci=ci.tolist())
+    return out
+
+
 def plot(table, folder):
     import matplotlib
     matplotlib.use("Agg")
@@ -133,6 +162,15 @@ def run(out, same):
     advice=advice_score.evaluate(archived/"advice")
     same(advice,read_json(archived/"advice/summary.json"),"reference-only reader")
     (generated/"advice.json").write_text(json.dumps(advice,indent=2)+"\n","utf8")
+    simple=read_json(archived/"advice"/"simple-summary.json")
+    for model in MODELS:
+        with (archived/"advice"/f"simple-{model}.csv").open(encoding="utf8",newline="") as f:
+            raw=list(csv.DictReader(f))
+        for row in raw:
+            for field in ("position","rep","ambiguous","verdict","full_label","exact_label","exact_cost",
+                          "index_bytes","read_bytes","reads","bytes"):
+                row[field]=int(row[field])
+        same(advice_baselines.aggregate(raw),simple["models"][model],f"same-budget baselines/{model}")
     target = archived/"joint"
     values = {m:joint_panel.summarize(target,m) for m in MODELS}
     same(values,read_json(target/"summary.json"),"joint panel")
@@ -142,7 +180,21 @@ def run(out, same):
     expected = read_json(folder/"summary.json")
     phase = phase_score.score(folder,expected["verification"])
     same(phase,expected,"phase")
+    two_blocks=check_block_phase(folder)
+    (generated/"block-phase.json").write_text(json.dumps(two_blocks,indent=2)+"\n","utf8")
+    with (archived/"encoder/midpoint-wiki.csv").open(encoding="utf8") as f:
+        mid=list(csv.DictReader(f))
+    for model in MODELS:
+        rows=[r for r in mid if r["model"]==model]
+        if len(rows)!=96 or any(float(r["gap_nat"])>float(r["overlap_nat"])+1e-10 for r in rows):
+            raise ValueError("Incomplete or violated midpoint bound")
     table = read_table(folder)
+    latex=(ROOT/"paper/strong-tables.tex").read_text("utf8")
+    for row in table:
+        cells=(f'{row["model"]} & {100*row["phase"]:.1f}\\% & {100*row["cell"]:.1f}\\% & '
+               f'{100*row["excluded_and_phase"]:.1f}\\% [{100*row["lo"]:.1f},{100*row["hi"]:.1f}]')
+        if cells not in latex:
+            raise ValueError(f"PDF input differs from primary records: {cells}")
     figure_dir = out/"figures"
     figure_dir.mkdir(parents=True,exist_ok=True)
     with (figure_dir/"cache-readback.csv").open("w",encoding="utf8",newline="") as f:

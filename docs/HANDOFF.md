@@ -1,5 +1,7 @@
 # 论文与复现实验移交指南
 
+当前交付包在根目录直接提供 `project/`、`history.bundle`、模型权重与输入、新旧数值缓存、文献及《先读我.md》。完整包内分项校验见 `SHA256SUMS`；最新实验见 [CACHE_RESULTS.md](CACHE_RESULTS.md)，最新复算与分发说明见 [RELEASE.md](RELEASE.md)。下文同时保留上一次嵌套 ZIP 发行的使用说明。
+
 打开 `paper/main.pdf` 阅读英文论文，`paper/decision-zh.pdf` 是中文摘要。英文与中文的编辑入口分别为 `paper/main.tex` 和 `paper/decision-zh.tex`。正文、证明、表格、插图、文献库、作者模板和原始数值均随主包提供。公共仓库首页列出主要发现与实验入口。
 
 | 想查什么 | 从哪里开始 |

@@ -1,29 +1,22 @@
-# Release receipt
+# 当前研究版本与移交
 
-The [review archive](../review-package.zip) contains 267 files from [source commit 878c324f1f92b44be56b5962011af67979d5250e](https://github.com/SunXiaoChuan258yyds/logit-lattice-dynamics/tree/878c324f1f92b44be56b5962011af67979d5250e). Every member was checked against the corresponding Git blob. The distribution commit adds this receipt and updates the ZIP. All other paths are identical to the source commit.
+英文论文为 **Optimal Encoding and Partial Readback of Logit Caches**。阅读入口为 44 页[英文论文](../paper/main.pdf)和一页[中文摘要](../paper/decision-zh.pdf)。[研究结果](CACHE_RESULTS.md)列出理论、原始数据和失败预测。 [最终作者侧独立评审](FINAL_CACHE_REVIEW.md)给出 4/6，可信度 4/5；审阅后在论文中加入了同索引非自适应读取与两种同预算选点基线的比较。独立审稿不是正式会议录用，本文尚无会议决定。
 
-The English manuscript is 26 pages. Its discussion ends on page six, before the impact and AI statements. The Chinese brief is one page. Both PDFs include the revised theoretical and empirical conclusions. The local reviewer recommends a Theory submission. [Full review](SECOND_REFEREE.md) · [Research results](CONFERENCE_RESULTS.md) · [Input and license guide](HANDOFF.md)
-
-From an extracted copy with Python, NumPy and Matplotlib, run `python reproduce.py`. A clean extraction reconstructed the core JSON, the three figures and their underlying CSVs, numerical LaTeX cells and the checkpoint trajectory. It independently rescored the OPT-125m and Pythia-1B forecasts from paired held-out records. The proof checks include exact enumeration of small cases and a sharpness test. This run uses archived observations. The full package includes saved clean logits and the resources for model-based reruns.
-
-~~~sh
-git archive --format=zip --output=review-copy.zip 878c324f1f92b44be56b5962011af67979d5250e -- . ':(exclude)review-package.zip' ':(exclude)docs/RELEASE.md'
-~~~
-
-The hashes below apply to the canonical files inside the ZIP and to the ZIP itself. The larger handoff also carries repository history, input files, numerical caches, and licensed research papers. Each attachment has its own integrity record.
-
-| Artifact | SHA-256 |
+| 用途 | 入口 |
 |---|---|
-| `review-package.zip` | `5ff5900b5abd7ff777d8194d15b726ed6613e1884d9cb8a717927ea65a512089` |
-| `paper/main.pdf` | `9a9abd71260dc040a7c6420930cb01848ae92efe01962523d22c1438faba2eb8` |
-| `paper/decision-zh.pdf` | `49c7c8a1675bdf6762fffdf853510a33b1f6e32feac0952f382ed314f5a648a9` |
-| `tables/revision.json` | `f055b55c50d733b48c3e51c730b238f9b0f5c3433d07475d4fa7a6bcbd8831f7` |
-| `figures/decision.png` | `744911d53eedfb12377901851d7754f7da0f113264fb5d2e9e090ccf8bbfc7b7` |
-| `figures/decision-data.csv` | `175813dfaee7ca5f4e4e6905db010a1a26bc0a4170bf8f1c3c49ac450fa2077d` |
-| `figures/conference.png` | `c630bb1249f8e4c6f201e979ee7f0fb10755ce45258343024f9b79e182cd60b4` |
-| `figures/conference-data.csv` | `a6e0b796d34706785113c607e6a6ba45a17bcac10838bdd5f77688d25ff7bc1e` |
-| `figures/main.png` | `97fcdcceb281c2e643240af3220bc93ec2c2076a6cc6331a44b3e6652a12abee` |
-| `figures/main-data.csv` | `5a806cd3f0a5a308b3dd1b35e09d0f7a02014ba8c4e0581712700592c1d8cb1b` |
-| `paper/numbers.tex` | `3177155eba60d5d90984105c6280c804468ad85f7727c372410dbe66b7857710` |
-| `paper/trajectory-results.tex` | `eb275609ada8b138c0266372f67838aba683b63aec036eb0ad8cf0e3e9fbe85c` |
-| `results/trajectory/summary.json` | `80946ec61581fd57ed3c527b1332f91c9f66a2678047fb5a3a4bb70937f7ad2b` |
+| 查看数学证明 | `paper/main.tex` 引用的 `cell-proof.tex`、`block-support.tex`、`read-separation.tex`、`reference-index.tex`、`midpoint.tex` 等 |
+| 复算主结果 | 项目根目录运行 `python reproduce.py`。环境为 Python 3.10 或更高版本、NumPy 和 Matplotlib；本文验收使用 Python 3.12。小实例 LP 附加测试使用 SciPy。 |
+| 运行单包读取器 | `experiments/advice_reader.py` 只依赖标准库。预注册实验用独立 Python 进程、物理块文件和已经编译的参考索引。[接口与操作](../results/advice/README.md) |
+| 重演模型端推理 | 各实验 results 子目录 README、推理记录，及[数据与环境移交](HANDOFF.md)。Federalist 新抽取的 288 行与历史完整 768 行/模型的 SHA 逐一匹配。 |
+| 对照文献许可、原文和版本 | [本轮核对](CACHE_REFERENCES.md) · [此前索引](参考文献索引.md) |
+| 复用技能 | [ml-theory-paper](../skills/ml-theory-paper/SKILL.md)。可将整个技能目录复制到个人 Codex 技能目录。 |
+
+## 两个交付包
+
+仓库根的 `review-package.zip` 是从源提交导出的便携项目快照。它提供论文、图表、协议、代码、逐行研究结果、评语及技能；为避免递归，快照不包含存放它本身的 ZIP，也不含随后生成的交付收据。本机的大型完整包另含同一项目最终发行提交的 Git 历史、检查点、研究输入、数值缓存、十五个新增物理/参考数据文件、论文附件、单项和整包校验信息。大包根目录的《先读我.md》列出所选取的目录和可以离线运行的完整性检查。
+
+网络来源和文件哈希使第三方可以自行获取原件。AG News 新闻全文、OPT-125m 原始权重、CUDA wheel 及部分旧语料列作外部输入；没有它们也能从已发布逐行观测复算论文主结论。原论文附件由其各自许可支配。大型输入及带本地绝对路径的交付材料仅保存在本机。
+
+## 论文版本
+
+先前研究原文与完整实验记录保留在 Git 历史与附录里。先前的 `1d15877b7b1de412b18112d9a45e3d8e736ddff8` 交付包编号和文件哈希仅用于识别当时版本。本轮统计所用的六个预测锁、部署边界与原始证据由各协议和研究报告给出。

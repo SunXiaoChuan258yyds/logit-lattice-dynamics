@@ -30,3 +30,5 @@ python experiments/advice_score.py --folder rebuilt/advice --write
 ~~~
 
 The complete ZIP supplies these clean rows and physical payloads. The replay writes packets to the specified cache directory. Use a working copy when reproducing. Timings are measurements of each run and can vary; deterministic verdicts and output packet hashes are the regression targets.
+
+The [same-budget retrospective baselines](simple-baselines.md) compare the chosen boundary coordinates with top-probability and phase-tertile probes. Nonadaptive reading of all boundaries kept all correct at a small increase in average bytes.
