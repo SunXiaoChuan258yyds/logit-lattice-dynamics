@@ -2,7 +2,9 @@
 
 **A randomized language-model head can improve the probabilities a user would obtain by averaging predictions while making a single evaluation more expensive.** We give an exact rank-dependent training law for a shared random output grid, a separate threshold for the first change in held-out token loss, and tests of where these predictions break. In a full small Transformer, independent rounding phases also produced opposite slopes. At ordinary output precision, a native BF16 cast on Pythia-14m fell below the registered materiality threshold.
 
-[Read the paper (PDF)](paper/main.pdf) · [LaTeX source](paper/main.tex) · [一页中文说明 (PDF)](paper/decision-zh.pdf) · [四篇原文及阅读位置](docs/READING.md) · [Offline review packet](review-package.zip)
+[Read the paper (PDF)](paper/main.pdf) · [LaTeX source](paper/main.tex) · [一页中文说明 (PDF)](paper/decision-zh.pdf) · [四篇原文及阅读位置](docs/READING.md) · [Offline review guide](REVIEW_ISSUES.md)
+
+The [downloadable ZIP](https://raw.githubusercontent.com/SunXiaoChuan258yyds/logit-lattice-dynamics/refs/heads/codex/logit-lattice-dynamics/review-package.zip) contains the paper, forecasts, raw measurements, and reproduction code. If you have already extracted it, open the review guide above and run `python reproduce.py` from this directory.
 
 ![Losses under fine and coarse rounding, rank-dependent response, and the held-out Reuters threshold](figures/main.png)
 
