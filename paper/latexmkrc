@@ -1,0 +1,5 @@
+use Config;
+my $search_sep = $Config{path_sep};
+for my $name ('TEXINPUTS', 'BSTINPUTS') {
+    $ENV{$name} = './venue//' . $search_sep . ($ENV{$name} // '');
+}

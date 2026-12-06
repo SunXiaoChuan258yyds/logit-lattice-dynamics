@@ -1,33 +1,37 @@
 \documentclass[UTF8,11pt,a4paper,fontset=fandol]{ctexart}
-\usepackage[margin=23mm]{geometry}
+\usepackage[margin=22mm]{geometry}
 \usepackage{amsmath,booktabs,hyperref,xcolor}
-\hypersetup{colorlinks=true,urlcolor=teal!65!black}
-\setlength\parindent{0pt}\setlength\parskip{6pt}
+\hypersetup{colorlinks=true,urlcolor=teal!65!black,pdftitle={输出舍入会增加多少验证损失？},pdfauthor={}}
+\setlength\parindent{0pt}\setlength\parskip{5pt}
 \pagestyle{empty}
 \begin{document}
-{\Large\bfseries 为什么语言模型预测得更准，记录的 loss 却上升？}
+{\Large\bfseries 输出舍入会增加多少验证损失？}
 
-{\small 研究决策摘要 \quad 单次随机舍入、平均预测与训练曲线}
+{\small 研究判断\quad 固定检查点、原生 BF16 输出投影与可辨识的随机舍入}
 
-\textbf{判断。} 推荐将本文作为受控输出量化的训练动力学论文讨论投稿。模型输出带有随机性时，一次部署所付的交叉熵，与多次预测先平均概率再取对数的交叉熵，回答两个不同问题。前者在训练中上升时，后者仍可能明确下降。
-
-\textbf{机制和阈值。} 让同一行 logits 共享一个均匀的随机舍入相位，网格间距为 $h$，反传对舍入采用恒等导数。对于可自由训练的一行概率，若 $h\ge\log(\pi_{\max}/\pi_{\min})$，预测概率次序中第 $j$ 与第 $j+1$ 类的间隙约需 $h(j+K/(e^h-1))/\eta$ 次更新才能响应，$K$ 为类别数，$\eta$ 为步长。平均概率最终可以完全校准，单次预测的损失却随粗网格间距线性增加。起点各类得分相同时，一步损失何时反号有另一条可检验的公式。
+\textbf{结论。} 建议以数值误差的可证明边界和可观测性作为论文主张。真实矩阵乘复现了先行工作报告过的 Pythia-70m 损失，但更精细的输出平移未通过六项强基线检验。现有证据支持部署简单中心化，无法支持为这两个检查点增加学习平移步骤。
 
 \begin{center}\small
-\begin{tabular}{lrr}\toprule
-全参数 Transformer，第 32 步减第 0 步 & 单次评分 & 平均概率后评分\\\midrule
-Brown，粗网格 $h=12$ & $+0.7054$ & $-0.4905$\\
-影评，粗网格 $h=12$ & $+0.7419$ & $-0.4773$\\
-Brown，细网格 $h=0.125$ & $-0.8022$ & $-0.8021$\\\bottomrule
+\begin{tabular}{p{.35\linewidth}p{.55\linewidth}}\toprule
+同一输入上的比较 & 留出结果及可作出的判断\\\midrule
+输出投影换为原生 BF16，128 篇文档，各取 16 个目标 &
+Pythia-14m 的变化为 $-0.00026$ [$-0.00111,0.00054$]，70m 为 $+1.60864$ [$1.52283,1.69273$] nat/token。\\
+对 70m 的输出权重做中心化 &
+平均挽回 1.60726 nat/token。相对 FP32 的残差区间为 [$-0.00009,0.00285$]，越过预设的 $\pm0.002$ 等价界。\\
+在 Pythia-70m、DistilGPT2 上学习八维仿射平移 &
+原点预测误差均大幅下降。与普通均值、调优倍数、均值加常数比较，达到实用改善门槛的计数为 $0/6$。\\
+用平均损失识别人工随机舍入的分组 &
+140 对全部判对。比已知组大小的预报多降低 0.00393 和 0.00844 nat/token 的平均绝对误差，仅 70m 超过 0.005 门槛。\\\bottomrule
 \end{tabular}
 \end{center}
 
-单位为 nat/字符。两个域共享训练轨迹，六个初始化。预先封存的逐秩公式在两种字符模型上，比允许事后选最佳速度的单时钟对照分别少 82.2\%、81.9\% 的误差。在独立 Reuters 词级模型上，校准预测一步损失在 $h=9.283$ 附近反号；实际在 $6.962$ 和 $11.603$ 处分别变化 $-0.1034$、$+0.0704$ nat/词，配对区间均排除零。
+\textbf{误差界。} 设 $p=\mathrm{softmax}(z)$。写入低精度前可将全行减去任意常数 $a$，使各坐标误差满足 $|e_i|\le u|z_i-a|$。所有 $a$ 都容许 $e=u(z-a\mathbf1)$，它给出与 $a$ 无关的下界。取 $a=\sum p_i z_i$ 时有限上界的二阶项与之相等，最小的最坏前向 KL 为 $\tfrac12u^2\mathrm{Var}_p(z)+O_z(u^3)$。真实硬标签损失另有 $p^\top e-e_y$ 一项，因而误差界与部署胜负可以不同。
 
-\textbf{最强反方意见。} 粗网格是控制变量。独立相位也产生反号，故仅凭反号无法认定误差来自共享相位。真实 Pythia-14m 检查点的原生 BF16 末端转换，在两组文档中的平均差与区间均落在预设的 $[-0.002,0.002]$ nat/子词范围内。宽度 32 的近似预测失败。这项证据只覆盖输出转换，对自然训练尖峰的归因仍需失稳过程中的权重、乘加与反传证据。
+\textbf{观测权限。} 对若干坐标改变舍入阈值，对各子集的期望损失取交错和，可恢复它们同时向上舍入的概率。两种相反奇偶性的构造证明，若干预阶数不足，即使重复任意多次也可能不可辨。若能逐次读取实际损失，在特定分块模型中出现一个中间值便可识别独立舍入，测量代价会改变。
 
-\textbf{给训练团队的判断。} 比较随机输出配置时，在同一验证位置并列记录单次评分、平均概率后评分和关闭量化的评分。按实际部署方式选择主指标。
+\textbf{沿训练轨迹。} 同一 Pythia-70m 的八个检查点中，原始输出存为 BF16 的损失在第 96,000 步增加 0.0324，在 143,000 步增加 1.6997 nat/token。末步是所查点中第一个超过 0.10 的点；两点间的首次越界时刻未知。加权中心与最大值中心对全部 4,096 行都给出小于等于 0.002 的前向 KL 证书。
 
-\textbf{复算及阅读。} 在项目根目录执行 \texttt{python reproduce.py}。英文论文、原始文档级结果、可编译源文件、四篇首读原文和离线复核包均在
-\href{https://github.com/SunXiaoChuan258yyds/logit-lattice-dynamics}{公开研究仓库}。
+\textbf{训练曲线。} 共享特征的 63 参数读出实验中，完整响应矩阵在四组设置上将留出恢复轨迹的误差降低 86.8\%--93.6\%。这支持受控扰动后的局部响应预测。一次原生投影检查、沿一条公开轨迹测量已存权重，都不能定位真实预训练尖峰的起因。
+
+{\small 复算：在项目根目录执行 \texttt{python reproduce.py}。配对区间以整篇文档为抽样单位；共享读出另对相位种子配对。正文、原始记录、审稿意见和最接近的先例见\href{https://github.com/SunXiaoChuan258yyds/logit-lattice-dynamics/tree/codex/logit-lattice-conference}{研究分支}。}
 \end{document}

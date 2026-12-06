@@ -1,0 +1,94 @@
+\section{Population update and its inverse}
+Let $K\ge 2$, let $\pi$ be a positive target distribution for one context, and let the logits $z\in\mathbb R^K$ be freely trainable. For grid spacing $h>0$ put
+\[
+ Q_U(z)_i=h\lfloor z_i/h+U\rfloor,\quad U\sim{\rm Uniform}[0,1),\qquad
+ s(z)=\sm(z),\qquad q(z)=\E_U s(Q_U(z)).
+\]
+The same $U$ is used for all classes and is independent of the target. Adding a constant to all logits translates $U$ modulo one and leaves the distribution of probabilities unchanged. Each coordinate is unbiased. Write $\ell(z;\pi)=\log\sum_i e^{z_i}-\pi^\top z$ and define
+\[
+ R_h(z)=\E_U\ell(Q_U(z);\pi),\quad
+ M_h(z)=-\sum_i\pi_i\log q_i(z),\quad L(z)=\ell(z;\pi).
+\]
+These are the single-draw, mean-probability and unrounded losses, respectively. Ordinary population straight-through descent gives
+\begin{equation}
+ z^+=T(z)=z+\eta(\pi-q(z)).
+ \label{eq:update}
+\end{equation}
+It integrates the phase at the \emph{current} state. Replacing the mean of a stochastic trajectory by the trajectory of its mean would in general be incorrect. In a parameter-sharing network, the residual in \eqref{eq:update} is multiplied by the transpose of the logit Jacobian and then summed over contexts.
+
+\begin{thm}[Equilibrium for every spacing]\label{th:inv}
+The map $q$ is a bijection from logits modulo a common shift onto the interior of the probability simplex. For $0<\eta<h$, \eqref{eq:update} converges to the equilibrium with the prescribed sum of logits.
+\end{thm}
+\begin{proof}
+Put $b=e^h$, $m_i=\lfloor\log(\pi_i)/h\rfloor$, $a_i=b^{m_i}$ and $r_i=\pi_i/a_i$. Reorder the coordinates by descending $r_i$. Write $A=\sum_i a_i$, $Z_j=A+(b-1)\sum_{i\le j}a_i$ and set
+\[
+ w_j=Z_j(r_j-r_{j+1})/(b-1)\ (j<K),\qquad
+ w_K=A(br_K-r_1)/(b-1).
+\]
+All weights are nonnegative since $1\le r_i<b$. With probability $w_j$, round up the first $j$ entries from $(hm_i)_i$, and with probability $w_K$ round none up. To verify that these are probabilities, let $v^j_i=a_i b^{\one_{\{i\le j\}}}/Z_j$ for $j<K$ and $v^K_i=a_i/A$. Summing yields
+\[
+ \sum_j w_j v^j_i/a_i=w_K/A+\sum_{j<K}w_j/Z_j+
+                  (b-1)\sum_{i\le j<K}w_j/Z_j=r_i .
+\]
+Therefore $\sum_jw_j=1$. Taking $z_i=hm_i+h\sum_{i\le j<K}w_j$ realizes exactly these threshold events and gives $q(z)=\pi$.
+
+Translate any other solution $z'$ so $z\le z'$ with equality at some $i$. If any $z_j<z'_j$, then with positive probability the rounded coordinate at $j$ increases, since it is ordered and unbiased; none decreases. The numerator for $i$ is unchanged and its denominator sometimes strictly larger, contradicting $q_i(z)=q_i(z')$. No finite logits map to a boundary point. To see convergence, an increase $d\le h$ in one coordinate changes its rounded value on a set of phases of measure $d/h$. Each $q_i$ is thus $1/h$-Lipschitz in each coordinate, increasing in its own and decreasing in the others. Hence $T$ preserves coordinatewise order and is strictly increasing in its own coordinate when $\eta<h$. Sandwich the current state between the smallest and largest translates of the equilibrium touching it. At a touching coordinate the strict denominator argument gives a strict inward step unless the states coincide modulo translations. At all other coordinates strictness follows by increasing the own coordinate. Consequently the range of $z-z^*$ strictly decreases. Its orbit, with fixed coordinate sum, is bounded. Continuity and compactness exclude a positive limiting range.
+\end{proof}
+
+\section{Two thresholds with different meanings}
+Write $\pi_1\ge\cdots\ge\pi_K$, $\delta_j=\pi_j-\pi_{j+1}$ for $j<K$, and $P_j=\sum_{i\le j}\pi_i$. Let $d_j=z_j-z_{j+1}$ in this ordering.
+
+\begin{thm}[The width of the equilibrium and the relaxation clocks]\label{th:gaps}
+The equilibrium has total span at most $h$ exactly when $h\ge \log(\pi_1/\pi_K)$. In this region set $A_j=j+K/(e^h-1)$. From tied logits with $0<\eta\le hA_1$,
+\[
+ d_j(n)=hA_j\delta_j\left[1-\left(1-\frac{\eta}{hA_j}\right)^n\right].
+ \label{eq:gap}
+\]
+\end{thm}
+\begin{proof}
+Order of logits implies order of their mean probabilities, strictly for unequal logits. Translate a row of span at most $h$ so that its minimum is zero. A random phase raises exactly its first $j$ coordinates with probability $d_j/h$, leaving all tied on the remaining phases. Only the split after $j$ distinguishes entries $j,j+1$. Its conditional probability difference is $1/A_j$. Thus $q_j-q_{j+1}=d_j/(hA_j)$, and the stationary gaps must be $hA_j\delta_j$. Their sum divided by $h$ is $1-K\pi_K+K(\pi_1-\pi_K)/(e^h-1)$, at most one precisely under the stated condition. The gaps determine a solution when that condition holds. Subtracting adjacent equations in \eqref{eq:update} gives the displayed geometric response. The step-size condition keeps each gap between zero and its stationary value, validating the ordering and the use of a single spacing at every step.
+\end{proof}
+
+The condition concerns the final span. A different, measurable threshold governs the sign of the \emph{first loss change}. This second result allows arbitrary features and a target that varies with the input. Let $v$ denote the displacement of a row from a tied initial output, $v_{(1)}\ge\cdots\ge v_{(K)}$ its ordered components, $D_j=v_{(j)}-v_{(j+1)}$, and $a=v_y-v_{(K)}$ its advantage at the true target. Expectations in the next result are over inputs and completion tokens. Bounded displacements suffice.
+
+\begin{thm}[Sign of a first update]\label{th:onset}
+For $h$ at least the largest row span, the change in single-draw loss equals
+\begin{equation}
+ \Phi(h)=\sum_{j<K}\E D_j\,
+       \frac{\log(1+(j/K)(e^h-1))}{h}-\E a .
+ \label{eq:onset}
+\end{equation}
+The function on the right is strictly increasing if some positive gap has positive probability. Its limits as $h$ goes from zero to infinity are $\E[\overline v-v_y]$ and $\E[v_{(1)}-v_y]$. If the former is negative and the latter positive, $\Phi$ has exactly one positive zero. The finite update has this crossover on the certified interval only if the zero lies there.
+\end{thm}
+\begin{proof}
+Translate each row by its minimum. When $j$ logits round up, the log-partition relative to the tied value $\log K$ is $\log(1+(j/K)(e^h-1))$. The corresponding phase mass is $D_j/h$; unbiasedness gives the target subtraction $\E a$. For $0<j/K<1$, the logarithm is strictly convex in $h$, vanishes at zero and has initial derivative $j/K$. Its quotient by $h$ increases to one. Summing over gaps yields the two limits. For displacement $\epsilon v$, division by $\epsilon$ gives the same formula for the directional derivative at tied logits at \emph{every} $h>0$ by taking $\epsilon$ sufficiently small.
+\end{proof}
+For the ensemble, put $I_j=\one_{\{y\ {\rm among\ the\ first}\ j\}}$ in the ordering of $v$. Its right derivative along $\epsilon v$ at zero is
+\[
+ -K\sum_{j<K}\frac{\E[D_j(I_j-j/K)]}{hA_j}.
+\]
+Indeed, a split after $j$ changes the probability of $y$ relative to $1/K$ by $(I_j-j/K)/A_j$ and initially has mass $\epsilon D_j/h$. Thus the ensemble improves for every spacing if the top-$j$ target alignment is nonnegative for every active gap and positive for at least one. A direct update in the direction $\pi-\one/K$ meets this condition for nonuniform $\pi$. A shared network need not do so. This is a sign-of-update result beyond the nonnegative Jensen gap at a fixed state.
+
+Outside one cell the finite-update loss need not be monotone in $h$. With $K=2$, $v=(1,0)$ and first-class probability $.622$, the exact changes at $h=1/3,.4,.5,2/3,1,10$ alternate in sign, starting negative. At $1/n$ the logit difference is exactly representable; at the other spacings the two neighboring quantized differences have the prescribed common-phase probabilities. This multiple-crossing example precludes a spacing-independent guarantee for large displacements.
+
+\section{Why adapting the logits changes the scaling}
+For fixed logits, order preservation gives $\E\max_i Q_U(z_i)=\max_i z_i$. Convexity and $\log\sum e^{x_i}\le \max x_i+\log K$ give
+\begin{equation}
+ 0\le R_h(z)-L(z)\le\log(K\max_i s_i(z)).
+ \label{eq:bound}
+\end{equation}
+If $h$ exceeds the span, the upper limit is approached with correction
+$h^{-1}\sum_{j<K}d_j\log((j+(K-j)e^{-h})/K)$ in descending \emph{logit} order. This follows by the same split calculation as \eqref{eq:onset}. Most phases then tie all outputs; exceptional splits of probability proportional to $1/h$ can have cost proportional to $h$. Minimization of fixed-row expected loss by a shared threshold among all adjacent unbiased couplings follows from the classical comonotone convex-order bound applied to $-\log\sum_i e^{Q_i}$ \cite{kaas2002comonotonic}. Neither this ordering nor Jensen's inequality predicts the loss after adaptation.
+
+\begin{prop}[Cost at the learned equilibrium]\label{th:cost}
+Fix $K,\pi>0$. Put $\pi_{K+1}=0$, $\alpha_j=j(\pi_j-\pi_{j+1})$, and $C=\sum_{j<K}\alpha_j(1-P_j)$. If $m$ target classes tie for largest probability, then as $h\to\infty$
+\[
+ M_h(z^*)=\Hh(\pi),\qquad R_h(z^*)=hC+\sum_{j\le K}\alpha_j\log j+o(1),
+ \qquad L(z^*)=hC+\log m+o(1).
+\]
+For any nonuniform positive target $C>0$.
+\end{prop}
+\begin{proof}
+At equilibrium the mean probabilities equal $\pi$. The split weights $d_j^*/h=A_j\delta_j$ tend to $\alpha_j$ exponentially fast for $j<K$, with remaining mass tending to $\alpha_K$. The $\alpha_j$ give the classical initial-segment uniform mixture of a decreasing distribution \cite{jankowski2009monotone}. A split after $j$ costs $h(1-P_j)+\log(j+(K-j)e^{-h})$. Averaging gives the second formula. For the clean logits, $\max z^*-\pi^\top z^*=\sum_{j<K}d_j^*(1-P_j)=hC+o(1)$; the normalization after subtracting the maximum tends to $\log m$. A positive gap occurs with positive remaining target mass for every positive nonuniform $\pi$.
+\end{proof}
+Thus a frozen row and a trained row have different limits. At training horizons with $n\eta/h\to s$, Theorem~\ref{th:gaps} gives the leading draw loss divided by $h$ as $\sum_{j<K}\alpha_j(1-P_j)(1-e^{-s/j})$. The mean-probability loss remains bounded: the mean probability gaps in Theorem~\ref{th:gaps} lie between zero and $\delta_j$, so $q_K=(1-\sum_{j<K}j(q_j-q_{j+1}))/K\ge\pi_K$ and $M_h\le-\log\pi_K$. The rank spectrum also shows why one temperature or one response time cannot generally encode the transient. The expected straight-through direction need not descend the draw loss. Indeed, the true minimal draw loss equals the smallest loss at any deterministic grid vector (each realization is such a vector, and a grid vector has no softmax randomness). For $h\min\pi_i>\log K$, every nonconstant grid vector costs at least $h\min\pi_i$, while tied logits cost $\log K$.

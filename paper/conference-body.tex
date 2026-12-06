@@ -1,0 +1,84 @@
+\begin{abstract}
+Softmax is invariant to a common change of logit origin. A finite-precision output projection need not be. For a stored row with componentwise relative errors bounded by unit roundoff $u$, we show that centering at the softmax-weighted mean attains the minimax leading forward KL, $u^2\mathrm{Var}_p(z)/2$. For random grids we characterize which dependencies between lanes can be recovered from scalar loss probes and construct indistinguishable alternatives for every lower interaction order. We test the two results separately. We independently reproduce a known native BF16 failure on Pythia-70m. Ordinary output-weight centering recovers 1.607 nats/token, but fitting the theoretical origin with eight hidden-state components clears none of six registered comparisons to simpler centered heads across Pythia-70m and DistilGPT2. On one public training trajectory the finite certificate guarantees KL below .002 on all 4,096 weighted-centered rows. In controlled stochastic heads, pair probes recover all 140 preregistered lane relations, but the improvement in held-out loss forecasts clears the practical threshold at only one of two checkpoints. A further experiment on shared trainable readouts shows where an accurate row model ceases to predict training. Together the results specify which precision-related loss claims one can test on a fixed checkpoint, and which require observing the update itself.
+\end{abstract}
+
+\section{Introduction}
+A next-token validation loss is often reported together with the checkpoint but without the arithmetic used to compute the final projection. This omission matters when the logits contain a large common component. Softmax removes that component in exact arithmetic. Rounding the logits before evaluating softmax can destroy differences between them. Subtracting the maximum \emph{after} storing a low-precision logit vector cannot recover the missing differences.
+
+The phenomenon already has empirical precedents. \citet{salishev2026compilation} report about 2.1 nats of Pythia-70m degradation and attribute about 1.7 to the final projection (Appendix S8, Table S7); \citet{kalyan2026kerneltrace} also examine native precision effects. The Fisher-variance expansion and quantizing a reparameterized output head are existing tools \citep{kadav2026outputhead}. These observations leave a quantitative question: given a checkpoint, which features of the readout predict the size of the loss change? We study three increasingly demanding observation regimes. Access to clean logits permits a deterministic certificate. Scalar queries to a randomized readout identify some properties of its error law. A change in training loss over subsequent updates requires information about how examples share parameters.
+
+We isolate the last projection, fix the input and the held-out target, and compare equivalent full-precision representations before lowering precision. The native experiments use actual output multiplications and official public checkpoints \citep{biderman2023pythia}. The controlled stochastic experiments impose known phase laws to test identifiability and update dynamics. A native BF16 round-to-nearest operation has no random phase variable; evidence from one experiment cannot establish the mechanism in the other.
+
+\section{The loss paid for a change of origin}
+Let $z\in\mathbb R^K$, $p=\sm(z)$, $y$ be the observed next token, and $e$ be the error in a stored logit row. A common shift leaves the clean predictor unchanged. Write $D_p(e)=\log\sum_i p_i\exp(e_i)-p^Te$. Direct subtraction gives
+\begin{equation}\label{eq:loss-decomp}
+ \ell_y(z+e)-\ell_y(z)=D_p(e)+p^Te-e_y .
+\end{equation}
+The first term is $\mathrm{KL}(p\Vert\sm(z+e))$. It measures distortion even on unlabeled text. The second term can have either sign. Its expectation vanishes if the true target distribution equals $p$. A small KL and a confident estimate of signed held-out loss therefore require different evidence.
+
+For a finite round-to-nearest output cast with no overflow, an error box is available before the targets are observed. Ignoring subnormals for the moment, centering at $a$ gives $|e_i|\le u|z_i-a|$. Conventional stable softmax analysis concerns the numerical evaluation of the function itself \citep{blanchard2021accurately}. Here the object being optimized is the origin \emph{before the output is stored}.
+
+\begin{thm}[Optimal leading worst-case forward KL]\label{th:maincenter}
+Set $\mu=\sum_i p_i z_i$ and $V=\sum_i p_i(z_i-\mu)^2$. For every fixed finite logit row,
+\[
+ \inf_{a\in\mathbb R}\ \sup_{|e_i|\le u|z_i-a|}D_p(e)
+ =\tfrac12u^2 V+O_z(u^3).
+\]
+The origin $\mu$ attains this leading coefficient. For any $u$, if $|e_i|\le t_i$, then $D_p(e)\le \frac12\sum_i p_i t_i^2\exp(t_i)$.
+\end{thm}
+\emph{Proof.} Every candidate box contains $e=u(z-a\mathbf 1)$. Its KL is independent of $a$ and its second-order term is $u^2V/2$. In the other direction, apply $\log x\le x-1$ to $D_p$ and the exponential Taylor remainder coordinate by coordinate. At $a=\mu$ the resulting upper bound has the same leading term. This also deals with origins diverging as $u\to0$. Appendix~\ref{app:center} gives the exact leading coefficient for any fixed origin, a strict counterexample for the row maximum, and the subnormal correction. \hfill$\square$
+
+This is a minimax statement about a set of admissible errors. It gives neither a pointwise optimal origin for hardware nor a lower bound on its realized loss. The clean weighted mean requires a high-precision projection, whereas subtracting one vector from all rows of $W$ can be folded into a deployed head at no extra projection. In particular, for hidden vector $x$ and affine origin $a=x^Tv+b$, the leading term of the certificate is
+\[
+ \tfrac12u^2\{V+(\mu-x^Tv-b)^2\}.
+\]
+Least squares on clean calibration rows minimizes the average of this upper coefficient over the chosen features. This gives a testable calibration rule. It does not optimize GEMM operand error or hard-target CE.
+
+\section{What a scalar loss probe identifies}
+Let the lattice spacing be $h$ and let each lane have a uniform marginal threshold $U_i$. Their joint distribution is unknown and independent of the input. Round a logit to a neighboring lattice point with the usual unbiased marginal probabilities. With a shared threshold all coordinates co-move; independent thresholds yield the same coordinate means but a different joint law. Scalar expected cross-entropy reveals the expected log normalizer because the expected target logit is known. An individual tied-row observation cannot reliably recover a permutation of the lanes.
+
+Set $z_i=h(1-t_i)$ on a subset $T$ and zero elsewhere. Write $B_i=\mathbf1\{U_i\ge t_i\}$, $b=(e^h-1)/K$. The observed centered log normalizer equals $F(T)=\E\log(1+b\sum_{i\in T}B_i)$. For nonempty $S$ with $|S|=d$, alternating over the $2^d$ subsets cancels every outcome for which one of the bits vanishes, giving
+\[
+ \sum_{T\subseteq S}(-1)^{d-|T|}F(T)
+ = C_d(b)\Pr(B_i=1\text{ for all }i\in S),
+\]
+where $C_d(b)$ is the $d$-th forward difference of $\log(1+bx)$ at zero. Its sign is $(-1)^{d-1}$. Thus the interventions recover threshold survival probabilities without observing the lane outputs. An error $\epsilon$ in each expected loss amplifies by at most $2^d/|C_d(b)|$. For small $b$ the denominator is asymptotic to $(d-1)!b^d$. Even a theoretically identifiable dependence can be expensive to detect.
+
+The required interaction order is sharp. Take uniform bits on even versus odd total parity on $d$ coordinates, add independent uniform jitter within each half-interval, and extend the remaining coordinates independently. The resulting two phase laws have identical marginal distributions on every proper subset. Even adaptive probes that move fewer than $d$ coordinates off the lattice have the same response law with fresh phases. At $t_i=1/2$ the full probe differs by $2^{1-d}|C_d(b)|$. Appendix~\ref{app:probe} proves the claim and gives a finite-sample threshold for testing a pair of lanes within the independent-block model. Correlated rounding is well established in distributed estimation \citep{suresh2022correlated}; the observation here is a cross-entropy response rather than the compressed coordinates.
+
+\paragraph{Prospective test.}
+We implemented five phase layouts with matching uniform marginals and treated the assignment of eight lanes to phase blocks as hidden. The pairwise decoder used average scalar loss from repeated controlled rows; it did not see individual draws or the lane outputs. After fitting, the decoded assignment forecast the expected loss on original 50,304-way Pythia rows. The numerical forecasts were committed before the held-out intervention. For each model the test used four positions in each of 48 English Web Treebank documents. The comparator knows the true multiset of block sizes and averages over lane permutations. Its population prediction is the same for layouts with the same sizes. Finite simulation still contributes forecast noise.
+
+\begin{table}[t]
+\caption{Held-out loss forecast MAE in nats/target. The last column is the paired gain in MAE over the size-informed predictor with a 95\% document interval.}\label{tab:probe}
+\centering\small\begin{tabular}{lrrl}\toprule
+Model & Decoded & Sizes & Gain [95\% interval]\\\midrule
+14m & .01546 & .01939 & .00393 [.00293,.00508]\\
+70m & .01561 & .02406 & .00844 [.00623,.01077]\\\bottomrule
+\end{tabular}
+\end{table}
+All 140 pair classifications were correct. Decoding reduced forecast error at both checkpoints (Table~\ref{tab:probe}). The registered minimum gain of .005 nat was met only at 70m. Pair reconstruction proves sufficiency in this imposed block family. Pooling finite-simulation predictions from two layouts with exactly the same block sizes changes the gains to .00383 and .00833 (retrospective sensitivity). The same model clears the threshold. The parity example rules out extrapolating pairwise recovery to unrestricted phase laws. The oracle matters even within the block model: with access to individual losses, a pinned-target half-threshold pair produces an intermediate outcome with probability $1/2$ under independence and zero under sharing. Twelve draws per pair then bound the chance of any mistake on 140 pairs by $140/2^{12}$. Our inverse-conditioning bound applies to estimated means; it is not a general lower bound on sample size.
+
+\section{Testing native arithmetic at checkpoints}
+We fixed the hidden states, targets and reference head, then changed the output operation alone. The confirmatory GEMM panel used 128 previously unused 20 Newsgroups documents, 16 positions each. A profiler recorded a BF16 tensor-core kernel with BF16 inputs and output. The two checkpoints accumulated errors of quite different sizes. Pythia-14m changed by $-.00026$ nat/token with a paired document interval of $[-.00111,.00054]$. Pythia-70m changed by $+1.6086$ $[1.5228,1.6927]$. At 70m the mean logit was about 1,055: BF16 spacing there is eight logits. Quantizing the operands but returning an FP32 product contributed .00390 nat, casting that product contributed 1.60508, and replacing these operations with the actual kernel changed the result by $-.00033$. Centering the weights recovered 1.60726 nats. Its residual interval $[-.00009,.00285]$ exceeded the registered $\pm.002$ equivalence band (Table~\ref{tab:native-bf16-gemm}). The isolated cast also failed equivalence to GEMM at that margin.
+\input{native-headline}
+
+\section{When the readout participates in learning}
+Two loss definitions become distinct when training or deployment uses random grids. Expected single-draw CE averages $-\log p_y$ over draws. CE of the mean probability evaluates $-\log\E p_y$. Jensen orders their levels, but puts no ordering on their slopes across updates \citep{gneiting2007proper}. With identity straight-through differentiation, the expected per-row update uses the mean rounded probabilities. At width 12, six small end-to-end Transformer training runs on paired language domains show increasing single-draw loss and decreasing mean-probability loss up to update 32. On Brown the paired changes are $+.705$ and $-.491$ nats/character. Independent phases also produce a sign split; the observation alone does not identify a shared threshold.
+
+For one independently trainable logit row on a common-phase grid, the mean rounded probability field is affine in each cell. Once the grid spans the equilibrium, consecutive target-probability ranks relax at different rates: the time constant at rank $j$ is asymptotic at small step size to $h(j+K/(e^h-1))/\eta$ in the single-cell regime. In a shared head the update at one context also changes the logits of other contexts. Standard linearized training \citep{jacot2018ntk,lee2019linearized} suggests propagating the parameter perturbation with the full empirical response. The appendix derives the response for this piecewise-affine probability map, gives a global stability bound and exhibits contracting complex modes; positive real speeds per individual row need not survive feature sharing.
+
+\paragraph{Predicting recovery.}
+We froze Pythia-14m features, trained a 63-parameter readout, perturbed it in a training-domain contrast direction, and predicted recovery on new documents at updates 4, 8 and 16. Across two widths and two corpora the full training-context response reduced prediction RMSE by 86.8--93.6\% relative to a factorized comparator retaining both marginal matrices. A best common contraction fitted to the test trajectories did worse. Reintegrating the full nonlinear mean field did better than the local matrix in all four cells. These results concern recovery from a controlled perturbation of a frozen encoder head.
+
+\paragraph{Changing only the batch.}
+For two tied classes let $\delta_t=2p_t-1$, $\delta_v=2p_v-1$, with training and validation positive-class rates $p_t,p_v$. For a batch of size $B$, $N\sim\mathrm{Binomial}(B,p_t)$, the one-step common-grid CE change in the first cell is
+\[
+ \eta\{A(h)\E|2N/B-1|-\delta_t\delta_v/2\},
+\]
+Here $A(h)=\log\cosh(h/2)/h$. Batch noise need not average out at a tied row. Batches of sizes $2n$ and $2n+1$ have identical expected absolute imbalance at every class proportion. At balance their single-draw penalty decays as $B^{-1/2}$, while the mean-probability penalty decays as $B^{-1}$. The appendix extends the fluctuation calculation to multiple classes. On a reinitialized 50,304-way head using public Pythia embeddings and disjoint newsgroup documents, at $h=11$ the exact batch-two change was $+.00176$ nat/token and the full-batch change $-.00128$. A smaller binary word-pair test failed its document-level sign criterion. Finite-step noise in smooth training objectives is well studied \citep{liu2021finite}; the absolute-imbalance term here comes from crossing the rounding cell at a tie.
+
+\section{Discussion}
+A precision audit can start with paired clean and native outputs, then isolate operands, final storage and the actual matrix multiplication. Record the target loss as well as the forward KL. The hard-target term in Eq.~\eqref{eq:loss-decomp} can be larger than the mean distortion on a small validation set. Algebraically equivalent FP32 heads can occupy very different BF16 bins. When randomized evaluation is deliberately deployed, a small set of scalar pair probes can validate a proposed block model before forecasting natural-row loss. More general dependencies require higher-order probes or stronger assumptions.
+
+The clean-logit certificate is worst-case and label-free. The native experiments isolate one projection; they do not measure BF16 pretraining or identify a cause of organic training spikes. The stochastic-grid interventions deliberately increase resolution effects, use a specific straight-through rule and in several tests train only a readout. A full Transformer need not preserve these local modes as its features change. The practical contribution is therefore a sequence of measurements with explicit failure criteria, alongside an observation limit on what those measurements can identify.

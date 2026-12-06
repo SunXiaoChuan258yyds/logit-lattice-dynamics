@@ -1,140 +1,53 @@
-\documentclass[10pt,a4paper]{article}
-\usepackage[margin=24mm]{geometry}
-\usepackage[T1]{fontenc}
-\usepackage{lmodern,microtype,amsmath,amssymb,amsthm,graphicx,booktabs,xcolor,hyperref}
-\hypersetup{colorlinks=true,linkcolor=teal!65!black,citecolor=teal!65!black,urlcolor=teal!65!black}
-\setlength{\emergencystretch}{2em}
+\documentclass{article}
+\usepackage{microtype,graphicx,subcaption,booktabs}
+\usepackage{xurl,hyperref}
+\usepackage{icml2027}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\makeatletter
+\renewcommand{\Notice@String}{Anonymous research manuscript.}
+\makeatother
+\hypersetup{pdftitle={What Does Output Rounding Cost a Language Model?},pdfsubject={Research manuscript},pdfauthor={}}
 \newtheorem{thm}{Theorem}
 \newtheorem{prop}[thm]{Proposition}
 \newcommand{\E}{\mathbb E}
 \newcommand{\one}{\mathbf 1}
 \newcommand{\sm}{\operatorname{softmax}}
 \newcommand{\Hh}{\mathcal H}
-\title{When a language model learns to predict better\\and its rounded token loss rises}
-\author{}
-\date{}
+\icmltitlerunning{What Does Output Rounding Cost a Language Model?}
 \begin{document}
-\maketitle
-\begin{abstract}
-A language model with a randomized output head has two token losses: the loss paid by a single evaluation and the loss of its mean predictive distribution. We study what makes these curves move in opposite directions during straight-through training. For a uniform logit lattice with one random offset per prediction, we derive a population solution for every spacing. When the spacing exceeds the log odds between the most and least likely classes, adjacent logit gaps relax on different clocks indexed by probability rank. The mean prediction calibrates to the target; nevertheless the expected single-evaluation loss grows linearly with grid spacing at equilibrium. For a first update from flat logits, a separate scalar equation predicts where the sign of the loss change reverses. On two text corpora the registered rank law reduced gap-prediction error by about 82\% relative to a retrospective common-clock oracle. A separate Reuters test bracketed a predicted first-update sign crossover. In a small Transformer the coarse grid raised Brown single-draw loss by 0.705 nat/character over 32 steps while mean-probability loss fell by 0.491. Independent phases also separated the signs; native BF16 final-logit casts on a frozen Pythia checkpoint had subthreshold effects. These results establish a controlled training mechanism and limit its interpretation in ordinary mixed precision.
-\end{abstract}
-
-\section{Which training curve does a stochastic head report?}
-In low-precision language model training, the output head can change the next-token distribution. Chen et al.\ measured a growing discrepancy between native head multiplication and its FP32 counterpart before certain delayed instabilities \cite{chen2026lossspikes}. Gu et al.\ gave conditions under which a shared offset erases logit margins in finite precision \cite{gu2026miscalibration}. These observations motivate two quantitative questions. If the same text and optimizer are used, at what precision can a useful update \emph{raise} the expected reported token loss? Why should a model allowed to adapt to the quantizer behave differently from a checkpoint rounded after training?
-
-We analyze an intervention with a specified error law. At each token, a uniform random shift chooses a common grid for the row of output logits. The forward pass rounds the logits and the backward pass uses the identity derivative for rounding. The common offset preserves the within-row order on every draw. Spacing, coupling and evaluation order are controllable, so mechanisms that agree at high precision can disagree measurably here. A native BF16 matrix multiplication generally has neither a common grid nor a uniform phase. We measure isolated native casts separately. In the spirit of functional scaling studies \cite{li2025fsl,liu2026elr}, the objective is to explain a curve and locate where an extrapolation from it fails.
-
-For predictions $p_U$ on the same target $y$, Jensen's inequality gives $\E[-\log p_{U,y}]\ge-\log \E p_{U,y}$. It gives no sign for the change in \emph{either} quantity after an update. For example, a model whose logits remain tied incurs exactly $\log K$ in both metrics throughout training. Our test asks about the signs and sizes of the changes from a common initialization, and compares a rank-sensitive response with a single relaxation clock and a local curvature approximation.
-
-\section{Population update and its inverse}
-Let $K\ge 2$, let $\pi$ be a positive target distribution for one context, and let the logits $z\in\mathbb R^K$ be freely trainable. For grid spacing $h>0$ put
-\[
- Q_U(z)_i=h\lfloor z_i/h+U\rfloor,\quad U\sim{\rm Uniform}[0,1),\qquad
- s(z)=\sm(z),\qquad q(z)=\E_U s(Q_U(z)).
-\]
-The same $U$ is used for all classes and is independent of the target. Adding a constant to all logits translates $U$ modulo one and leaves the distribution of probabilities unchanged. Each coordinate is unbiased. Write $\ell(z;\pi)=\log\sum_i e^{z_i}-\pi^\top z$ and define
-\[
- R_h(z)=\E_U\ell(Q_U(z);\pi),\quad
- M_h(z)=-\sum_i\pi_i\log q_i(z),\quad L(z)=\ell(z;\pi).
-\]
-These are the single-draw, mean-probability and unrounded losses, respectively. Ordinary population straight-through descent gives
-\begin{equation}
- z^+=T(z)=z+\eta(\pi-q(z)).
- \label{eq:update}
-\end{equation}
-It integrates the phase at the \emph{current} state. Replacing the mean of a stochastic trajectory by the trajectory of its mean would in general be incorrect. In a parameter-sharing network, the residual in \eqref{eq:update} is multiplied by the transpose of the logit Jacobian and then summed over contexts.
-
-\begin{thm}[Equilibrium for every spacing]\label{th:inv}
-The map $q$ is a bijection from logits modulo a common shift onto the interior of the probability simplex. For $0<\eta<h$, \eqref{eq:update} converges to the equilibrium with the prescribed sum of logits.
-\end{thm}
-\begin{proof}
-Put $b=e^h$, $m_i=\lfloor\log(\pi_i)/h\rfloor$, $a_i=b^{m_i}$ and $r_i=\pi_i/a_i$. Reorder the coordinates by descending $r_i$. Write $A=\sum_i a_i$, $Z_j=A+(b-1)\sum_{i\le j}a_i$ and set
-\[
- w_j=Z_j(r_j-r_{j+1})/(b-1)\ (j<K),\qquad
- w_K=A(br_K-r_1)/(b-1).
-\]
-All weights are nonnegative since $1\le r_i<b$. With probability $w_j$, round up the first $j$ entries from $(hm_i)_i$, and with probability $w_K$ round none up. To verify that these are probabilities, let $v^j_i=a_i b^{\one_{\{i\le j\}}}/Z_j$ for $j<K$ and $v^K_i=a_i/A$. Summing yields
-\[
- \sum_j w_j v^j_i/a_i=w_K/A+\sum_{j<K}w_j/Z_j+
-                  (b-1)\sum_{i\le j<K}w_j/Z_j=r_i .
-\]
-Therefore $\sum_jw_j=1$. Taking $z_i=hm_i+h\sum_{i\le j<K}w_j$ realizes exactly these threshold events and gives $q(z)=\pi$.
-
-Translate any other solution $z'$ so $z\le z'$ with equality at some $i$. If any $z_j<z'_j$, then with positive probability the rounded coordinate at $j$ increases, since it is ordered and unbiased; none decreases. The numerator for $i$ is unchanged and its denominator sometimes strictly larger, contradicting $q_i(z)=q_i(z')$. No finite logits map to a boundary point. To see convergence, an increase $d\le h$ in one coordinate changes its rounded value on a set of phases of measure $d/h$. Each $q_i$ is thus $1/h$-Lipschitz in each coordinate, increasing in its own and decreasing in the others. Hence $T$ preserves coordinatewise order and is strictly increasing in its own coordinate when $\eta<h$. Sandwich the current state between the smallest and largest translates of the equilibrium touching it. At a touching coordinate the strict denominator argument gives a strict inward step unless the states coincide modulo translations. At all other coordinates strictness follows by increasing the own coordinate. Consequently the range of $z-z^*$ strictly decreases. Its orbit, with fixed coordinate sum, is bounded. Continuity and compactness exclude a positive limiting range.
-\end{proof}
-
-\section{Two thresholds with different meanings}
-Write $\pi_1\ge\cdots\ge\pi_K$, $\delta_j=\pi_j-\pi_{j+1}$ for $j<K$, and $P_j=\sum_{i\le j}\pi_i$. Let $d_j=z_j-z_{j+1}$ in this ordering.
-
-\begin{thm}[The width of the equilibrium and the relaxation clocks]\label{th:gaps}
-The equilibrium has total span at most $h$ exactly when $h\ge \log(\pi_1/\pi_K)$. In this region set $A_j=j+K/(e^h-1)$. From tied logits with $0<\eta\le hA_1$,
-\[
- d_j(n)=hA_j\delta_j\left[1-\left(1-\frac{\eta}{hA_j}\right)^n\right].
- \label{eq:gap}
-\]
-\end{thm}
-\begin{proof}
-Order of logits implies order of their mean probabilities, strictly for unequal logits. Translate a row of span at most $h$ so that its minimum is zero. A random phase raises exactly its first $j$ coordinates with probability $d_j/h$, leaving all tied on the remaining phases. Only the split after $j$ distinguishes entries $j,j+1$. Its conditional probability difference is $1/A_j$. Thus $q_j-q_{j+1}=d_j/(hA_j)$, and the stationary gaps must be $hA_j\delta_j$. Their sum divided by $h$ is $1-K\pi_K+K(\pi_1-\pi_K)/(e^h-1)$, at most one precisely under the stated condition. The gaps determine a solution when that condition holds. Subtracting adjacent equations in \eqref{eq:update} gives the displayed geometric response. The step-size condition keeps each gap between zero and its stationary value, validating the ordering and the use of a single spacing at every step.
-\end{proof}
-
-The condition concerns the final span. A different, measurable threshold governs the sign of the \emph{first loss change}. This second result allows arbitrary features and a target that varies with the input. Let $v$ denote the displacement of a row from a tied initial output, $v_{(1)}\ge\cdots\ge v_{(K)}$ its ordered components, $D_j=v_{(j)}-v_{(j+1)}$, and $a=v_y-v_{(K)}$ its advantage at the true target. Expectations in the next result are over inputs and completion tokens. Bounded displacements suffice.
-
-\begin{thm}[Sign of a first update]\label{th:onset}
-For $h$ at least the largest row span, the change in single-draw loss equals
-\begin{equation}
- \Phi(h)=\sum_{j<K}\E D_j\,
-       \frac{\log(1+(j/K)(e^h-1))}{h}-\E a .
- \label{eq:onset}
-\end{equation}
-The function on the right is strictly increasing if some positive gap has positive probability. Its limits as $h$ goes from zero to infinity are $\E[\overline v-v_y]$ and $\E[v_{(1)}-v_y]$. If the former is negative and the latter positive, $\Phi$ has exactly one positive zero. The finite update has this crossover on the certified interval only if the zero lies there.
-\end{thm}
-\begin{proof}
-Translate each row by its minimum. When $j$ logits round up, the log-partition relative to the tied value $\log K$ is $\log(1+(j/K)(e^h-1))$. The corresponding phase mass is $D_j/h$; unbiasedness gives the target subtraction $\E a$. For $0<j/K<1$, the logarithm is strictly convex in $h$, vanishes at zero and has initial derivative $j/K$. Its quotient by $h$ increases to one. Summing over gaps yields the two limits. For displacement $\epsilon v$, division by $\epsilon$ gives the same formula for the directional derivative at tied logits at \emph{every} $h>0$ by taking $\epsilon$ sufficiently small.
-\end{proof}
-For the ensemble, put $I_j=\one_{\{y\ {\rm among\ the\ first}\ j\}}$ in the ordering of $v$. Its right derivative along $\epsilon v$ at zero is
-\[
- -K\sum_{j<K}\frac{\E[D_j(I_j-j/K)]}{hA_j}.
-\]
-Indeed, a split after $j$ changes the probability of $y$ relative to $1/K$ by $(I_j-j/K)/A_j$ and initially has mass $\epsilon D_j/h$. Thus the ensemble improves for every spacing if the top-$j$ target alignment is nonnegative for every active gap and positive for at least one. A direct update in the direction $\pi-\one/K$ meets this condition for nonuniform $\pi$. A shared network need not do so. This is a sign-of-update result beyond the nonnegative Jensen gap at a fixed state.
-
-Outside one cell the finite-update loss need not be monotone in $h$. With $K=2$, $v=(1,0)$ and first-class probability $.622$, the exact changes at $h=1/3,.4,.5,2/3,1,10$ alternate in sign, starting negative. At $1/n$ the logit difference is exactly representable; at the other spacings the two neighboring quantized differences have the prescribed common-phase probabilities. This multiple-crossing example precludes a spacing-independent guarantee for large displacements.
-
-\section{Why adapting the logits changes the scaling}
-For fixed logits, order preservation gives $\E\max_i Q_U(z_i)=\max_i z_i$. Convexity and $\log\sum e^{x_i}\le \max x_i+\log K$ give
-\begin{equation}
- 0\le R_h(z)-L(z)\le\log(K\max_i s_i(z)).
- \label{eq:bound}
-\end{equation}
-If $h$ exceeds the span, the upper limit is approached with correction
-$h^{-1}\sum_{j<K}d_j\log((j+(K-j)e^{-h})/K)$ in descending \emph{logit} order. This follows by the same split calculation as \eqref{eq:onset}. Most phases then tie all outputs; exceptional splits of probability proportional to $1/h$ can have cost proportional to $h$. Minimization of fixed-row expected loss by a shared threshold among all adjacent unbiased couplings follows from the classical comonotone convex-order bound applied to $-\log\sum_i e^{Q_i}$ \cite{kaas2002comonotonic}. Neither this ordering nor Jensen's inequality predicts the loss after adaptation.
-
-\begin{prop}[Cost at the learned equilibrium]\label{th:cost}
-Fix $K,\pi>0$. Put $\pi_{K+1}=0$, $\alpha_j=j(\pi_j-\pi_{j+1})$, and $C=\sum_{j<K}\alpha_j(1-P_j)$. If $m$ target classes tie for largest probability, then as $h\to\infty$
-\[
- M_h(z^*)=\Hh(\pi),\qquad R_h(z^*)=hC+\sum_{j\le K}\alpha_j\log j+o(1),
- \qquad L(z^*)=hC+\log m+o(1).
-\]
-For any nonuniform positive target $C>0$.
-\end{prop}
-\begin{proof}
-At equilibrium the mean probabilities equal $\pi$. The split weights $d_j^*/h=A_j\delta_j$ tend to $\alpha_j$ exponentially fast for $j<K$, with remaining mass tending to $\alpha_K$. The $\alpha_j$ give the classical initial-segment uniform mixture of a decreasing distribution \cite{jankowski2009monotone}. A split after $j$ costs $h(1-P_j)+\log(j+(K-j)e^{-h})$. Averaging gives the second formula. For the clean logits, $\max z^*-\pi^\top z^*=\sum_{j<K}d_j^*(1-P_j)=hC+o(1)$; the normalization after subtracting the maximum tends to $\log m$. A positive gap occurs with positive remaining target mass for every positive nonuniform $\pi$.
-\end{proof}
-Thus a frozen row and a trained row have different limits. At training horizons with $n\eta/h\to s$, Theorem~\ref{th:gaps} gives the leading draw loss divided by $h$ as $\sum_{j<K}\alpha_j(1-P_j)(1-e^{-s/j})$. The mean-probability loss remains bounded: the mean probability gaps in Theorem~\ref{th:gaps} lie between zero and $\delta_j$, so $q_K=(1-\sum_{j<K}j(q_j-q_{j+1}))/K\ge\pi_K$ and $M_h\le-\log\pi_K$. The rank spectrum also shows why one temperature or one response time cannot generally encode the transient. The expected straight-through direction need not descend the draw loss. Indeed, the true minimal draw loss equals the smallest loss at any deterministic grid vector (each realization is such a vector, and a grid vector has no softmax randomness). For $h\min\pi_i>\log K$, every nonconstant grid vector costs at least $h\min\pi_i$, while tied logits cost $\log K$.
-
-\section{Prospective tests on text}
+\twocolumn[
+\icmltitle{What Does Output Rounding Cost a Language Model?\\
+The Logit Origin, Error Dependence, and Training Dynamics}
+\begin{icmlauthorlist}
+\icmlauthor{Anonymous Authors}{anon}
+\end{icmlauthorlist}
+\icmlaffiliation{anon}{Anonymous Institution}
+\icmlkeywords{language models, numerical precision, learning dynamics, stochastic rounding}
+\vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+\input{conference-body}
+\clearpage
+\section*{Impact Statement}
+Output precision can materially alter a reported language-model evaluation. The released measurements and checks can help verify evaluation pipelines and avoid training decisions based on arithmetic drift. The text corpora contain historical and online language; the project releases numerical evidence and retrieval instructions. The experiments do not assess social performance, factual accuracy or individual users.
+\section*{AI Disclosure Statement}
+OpenAI Codex agents contributed to research ideation, mathematical derivations, literature search, experiment design, implementation, execution, numerical analysis, and manuscript drafting. Independent agent passes, deterministic calculations and held-out measurements were used to check the results. Model outputs were not used as training labels or as a scoring judge. No claim of human validation is made.
+\bibliographystyle{icml2027}
+\bibliography{../refs,../refs-conference,../refs-native}
+\clearpage
+\appendix
+\onecolumn
+\input{center-proof}
+\input{probe-proof}
+\input{row-proofs}
+\section{From separate rows to shared features and finite batches}
+\input{shared-proof}
+\input{noise-proof}
+\section{Experimental settings, outcomes and uncertainty}
+\input{shared-results}
+\input{noise-results}
+\input{gemm-results}
+\input{trajectory-results}
+\input{origin-results}
 \input{results-text}
-\section{Relation to earlier work}
-Information from a complete output distribution differs from the score of a randomized realization, as in probabilistic scoring and uncertainty estimation \cite{gneiting2007proper,kendall2017uncertainties}. Straight-through estimators can have different stationary points from the forward objective \cite{yin2019ste}. Threshold interpolation on a cube and its piecewise affine geometry are standard \cite{vondrak2013symmetry,gupta2016lattices}. Shared thresholds have also been used to round Transformer \emph{gradients} \cite{wang2026s3r}. Fixed marginal optimality and the limiting top-$j$ mixture are credited above. Our claim is the explicit prediction map for a rounded categorical output, its sharp single-spacing equilibrium condition and rank-resolved training law, together with the different first-update sign threshold in \eqref{eq:onset}.
-
-Published numerical-precision studies directly establish margin collapse, loss bounds, or local perturbation expansions \cite{gu2026miscalibration,chatelain2026rounding}. Chen et al.'s native-vs-FP32 comparison includes head matrix multiplication \cite{chen2026lossspikes}. A model with a finite lattice, common random phase and identity backward derivative answers a narrower causal question. Existing scaling-law work instead controls learning-rate schedules or global learning-rate/norm trajectories \cite{li2025fsl,liu2026elr}. Our clocks index ranks at one context and require a distinct intervention. Details of the theorem-by-theorem priority search and remaining uncertainty appear in the repository.
-
-\section{Limitations and reproducibility}
-The decisive structural assumption is a common grid phase per output row. Coordinate-independent rounding generally changes the probability map. It can still separate the two losses; a sign split alone does not identify the coupling. No finite equilibrium fits zero-probability classes exactly. The tabular training target uses smoothing, whereas the validation targets are ordinary observed tokens. In a parameter-sharing network, residuals at different contexts can cancel in parameter space; exact per-row calibration or the tabular rate is not assured. Fixed $K$ asymptotics need not be accurate at moderate spacings for a 50k-class vocabulary. No causal attribution of a native training divergence follows from this study.
-
-An adverse assessment is that our geometry uses classical interpolation, and the strongest ordered-gap predictions use isolated conditional parameters. The rank-resolved out-of-sample comparison, first-step word-model threshold and independent full-network test separately address these concerns. The principal remaining limit is empirical relevance to usual mixed-precision training. The output intervention is useful for deciding which deployment loss a randomized training log measures and for testing an output-arithmetic hypothesis. It does not estimate the frequency of this mechanism in production.
-
-All numeric locks, model configurations, raw document-level scores, corpus hashes, scripts and failure conditions are in the \href{https://github.com/SunXiaoChuan258yyds/logit-lattice-dynamics}{public project}. Run \texttt{python reproduce.py} from the repository root to rebuild the results and the main figure on CPU. Training and public checkpoint extraction have separate entry points. The independent proof audit, precision controls and boundary counterexamples are included with the release.
-
-\bibliographystyle{plain}
-\bibliography{../refs}
 \end{document}

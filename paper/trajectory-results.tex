@@ -1,0 +1,20 @@
+\paragraph{Terminal BF16 across a public pretraining run.}
+Salishev et al. reported large common logit offsets and BF16 degradation on WikiText-2 at the final Pythia-70m checkpoint \citep[Table~S7]{salishev2026compilation}. Our earlier EWT test-partition pilot also showed a large terminal casting effect at that state. We followed the public training run through eight saved states on new EWT train-partition documents. Each state used the same 32 calibration and 64 held-out documents, eight original next tokens per document. We cast the terminal FP32 logits to BF16. In the three centered variants we subtracted the center in FP64 and rounded the residual directly to BF16. Softmax and scoring used FP64.
+\begin{table*}[t]\centering\small
+\caption{Pythia-70m terminal BF16. Raw cast minus clean hard-target loss in nats/token, with paired document bootstrap intervals. KL is from the clean distribution to the cast distribution. The final column counts the 512 held-out rows where the weighted-center bound alone certifies KL at most 0.002.}\label{tab:trajectory}
+\begin{tabular}{rrrrr}\toprule
+Step & Raw hard loss [95\%] & Raw KL & Centered KL & Certified \\\midrule
+0 & -0.0000 [-0.0001, +0.0001] & 0.00000 & 0.000001 & 512/512 \\
+512 & +0.0006 [-0.0005, +0.0017] & 0.00007 & 0.000012 & 512/512 \\
+4,000 & -0.0007 [-0.0019, +0.0005] & 0.00011 & 0.000009 & 512/512 \\
+16,000 & -0.0017 [-0.0028, -0.0006] & 0.00011 & 0.000009 & 512/512 \\
+32,000 & -0.0001 [-0.0015, +0.0014] & 0.00013 & 0.000009 & 512/512 \\
+64,000 & -0.0024 [-0.0048, -0.0001] & 0.00050 & 0.000009 & 512/512 \\
+96,000 & +0.0324 [+0.0073, +0.0576] & 0.03654 & 0.000009 & 512/512 \\
+143,000 & +1.6997 [+1.5073, +1.8823] & 1.67222 & 0.000009 & 512/512 \\
+\bottomrule\end{tabular}\end{table*}
+Among the saved checkpoints, step 143,000 first exceeded +0.10 with a lower confidence endpoint above the threshold and all earlier upper endpoints below it.
+The ordered checkpoints belong to one trajectory. Intervals describe held-out document variability conditional on that trajectory.
+Across the 4,096 held-out positions and states the raw, softmax-weighted, maximum and arithmetic-mean centers certified KL at most 0.002 on 2,530, 4,096, 4,096, 3,167 rows, respectively. At step 143,000 their measured KL values were 1.672219, 0.000009, 0.000022, 0.000434 nat/token.
+Using calibration rows alone, mean absolute errors for predicting held-out raw hard-target changes at the eight states were 0.2172, 0.0127, 0.0176, 0.0601, 0.0702 nat/token for zero, clean-to-cast KL, the labeled calibration mean, the known-error Fisher approximation and the binade-spacing approximation, respectively.
+The certificate held in all 16,384 row-center comparisons.

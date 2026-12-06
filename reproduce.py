@@ -253,6 +253,8 @@ def run(output):
     tex.write_bytes(paper_numbers.render(out / "tables", endpoint_path).encode("utf-8"))
     if tex.read_text(encoding="utf-8") != (ROOT / "paper/numbers.tex").read_text(encoding="utf-8"):
         raise ValueError("Recomputed TeX table cells differ from paper/numbers.tex")
+    import conference_results
+    conference_results.run(out, same)
     print("Verified the table-LM and Reuters scores and all 42 transformer trajectories.")
     print(f"Figure and its numerical data: {figures}")
 

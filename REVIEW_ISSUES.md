@@ -1,5 +1,12 @@
 # What a coauthor should challenge before submitting
 
+本次复核的核心问题是，精确的误差盒定理是否带来可用的真实模型改进。六项强基线比较均没有通过实用门槛，稿件保留该结果。模型、人工相位和训练期干预有不同的预测权限与外推范围。独立审稿的具体异议、逐项证据和后验敏感性核查见 [FINAL_REFEREE.md](docs/FINAL_REFEREE.md)，数学与复算范围见 [CPU_REPRODUCTION_AUDIT.md](docs/CPU_REPRODUCTION_AUDIT.md)。
+
+**复核人的单一判断**：当前数学贡献与阴性结果是否足以支撑一篇以舍入风险诊断为主的论文？强基线未通过会排除部署改进主张，但不改变两个可核验定理。论文已纳入真实先例、逐次损失探针的观测优势，以及学习平移的失败。提交投稿和确认作者身份仍由实际作者决定。
+
+## 上一版实验的核查记录
+
+
 **Decision to discuss.** Is a paper on *controlled randomized output quantization and its limits* of sufficient interest at the intended venue? The evidence supports a rank-sensitive population theory and a measurable failure of forward-only intuition during training. A claim to explain general BF16 loss spikes would need new evidence. The [one-page decision brief](paper/decision-zh.pdf), [paper](paper/main.pdf), [independent proof audit](docs/REFEREE.md), and [prior-art comparison](docs/PRIOR_ART.md) support this decision.
 
 | Concern | Direct check and disposition |

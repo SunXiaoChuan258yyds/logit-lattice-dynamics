@@ -1,36 +1,39 @@
-# When a language model learns to predict better and its rounded token loss rises
+# What does output rounding cost a language model?
 
-**A randomized language-model head can improve the probabilities a user would obtain by averaging predictions while making a single evaluation more expensive.** We give an exact rank-dependent training law for a shared random output grid, a separate threshold for the first change in held-out token loss, and tests of where these predictions break. In a full small Transformer, independent rounding phases also produced opposite slopes. At ordinary output precision, a native BF16 cast on Pythia-14m fell below the registered materiality threshold.
+**A change of logit origin leaves softmax unchanged in exact arithmetic, but can move native BF16 token loss by more than a nat.** Under componentwise relative error we prove the sharp leading worst-case forward KL after optimal centering. In randomized heads, we recover joint threshold probabilities from scalar loss contrasts and show why lower-order probes cannot identify unrestricted higher-order dependence.
 
-[Read the paper (PDF)](paper/main.pdf) · [LaTeX source](paper/main.tex) · [一页中文说明 (PDF)](paper/decision-zh.pdf) · [四篇原文及阅读位置](docs/READING.md) · [Offline review guide](REVIEW_ISSUES.md)
+[English paper (PDF)](paper/main.pdf) · [One-page Chinese brief (PDF)](paper/decision-zh.pdf) · [研究结论与预测记录](docs/CONFERENCE_RESULTS.md) · [Reproducible source](paper/main.tex) · [Research skill](skills/ml-theory-paper/SKILL.md)
 
-The [downloadable ZIP](https://raw.githubusercontent.com/SunXiaoChuan258yyds/logit-lattice-dynamics/refs/heads/codex/logit-lattice-dynamics/review-package.zip) contains the paper, forecasts, raw measurements, and reproduction code. If you have already extracted it, open the review guide above and run `python reproduce.py` from this directory.
-
-![Losses under fine and coarse rounding, rank-dependent response, and the held-out Reuters threshold](figures/main.png)
-
-With one uniform random threshold per token's row of logits and identity straight-through differentiation, the expected update uses the **mean** predicted probabilities. Once a grid spacing covers the equilibrium span, the relaxation time of adjacent probability rank $j$ is approximately $h(j+K/(e^h-1))/\eta$. The spacing at which that single-cell solution applies is $h\ge\log(\pi_{\max}/\pi_{\min})$. The separate sign threshold predicts whether a helpful first update increases token cross-entropy after rounding. These results require explicit assumptions on the backward pass, quantizer and target support. [Theorems, proofs and counterexamples](docs/THEORY.md) · [Independent mathematical audit](docs/REFEREE.md)
-
-| Evidence | Result | Scope |
+| Held-out comparison | Outcome | Decision |
 |---|---|---|
-| All 729 learned bigram logits, four prediction horizons | Compared with a single-speed oracle optimized on the observed trajectories, gap forecast MAE fell by 82.2% on Brown and 81.9% on reviews. | Each training row has its own parameters, 8 phase streams per corpus. |
-| Reuters word LM: one update after a tied output | Calibration predicted a sign crossover at spacing 9.283. Held-out draw loss changed by −0.1034 at 6.962 and +0.0704 at 11.603 nat/word. | 160 official test documents, 6 initializations. The single-cell assumption failed for some rows at width 1. |
-| Two-layer causal Transformer, all parameters trained | On Brown, steps 0→32 at width 12 changed single-draw loss by +0.7054 [0.6298, 0.7814], mean-probability loss by −0.4905 [−0.5097, −0.4712] nat/character. On reviews the changes were +0.7419 and −0.4773. | The domains share training trajectories. The sign split also occurs with independent phases. Fine rounding and float training improved both losses. |
-| Frozen public Pythia-14m | Terminal BF16 cast on unshifted logits gave −0.00039 and −0.00049 nat/target in inaugural addresses and 20 Newsgroups; both document intervals fit within ±0.002. The width-32 fallback forecast failed. | Fixed checkpoint, 64 documents, 1,024 original targets. Output casting here excludes head GEMM and backward arithmetic. |
+| Native BF16 final projection versus FP32 | Pythia-70m +1.60864 [1.52283, 1.69273] nats/target on 128 held-out documents. Pythia-14m −0.00026 [−0.00111, 0.00054]. | Independent replication of a known checkpoint failure. Ordinary centering recovers 1.60726 nats at 70m. Its residual interval extends beyond ±0.002. |
+| Eight saved Pythia-70m checkpoints | Terminal BF16 excess +0.0324 [0.0073, 0.0576] at 96k steps and +1.6997 [1.5073, 1.8823] at 143k. | The final checkpoint is the first sampled state past +0.10. A finite centered KL bound clears 0.002 on all 4,096 rows for both the weighted and maximum origins. |
+| Learned affine origin versus three simple centered heads | The fitted origin reduces held-out RMS on both Pythia-70m and DistilGPT2. None of six comparisons clears the registered 0.002-nat criterion. | Retain the simple head in this comparison. A theoretically optimal origin for the error box need not optimize native hard-target loss. |
+| Average-loss probes of five controlled rounding layouts | 140/140 pair decisions correct. Forecast gains over a size-informed comparator are 0.00393 [0.00293, 0.00508] and 0.00844 [0.00623, 0.01077] nat/target. | Only 70m clears the 0.005-nat practical gate. Unrestricted higher-order interactions require additional probes. |
+| Training with shared features | The full response reduces held-out perturbation forecast RMSE by 86.8–93.6% against a factorized response. | Tested on frozen features with 63 trainable readout parameters. Reintegration of the nonlinear mean field is still more accurate. |
 
-The main comparison concerns expected log loss of individual randomized predictions versus log loss after averaging probabilities. The former measures the cost if the deployed system draws once. The latter describes a prediction ensemble. A training team can distinguish a deteriorating single-draw readout from a deterioration of mean token probabilities by logging both on matched rows and remeasuring clean logits. The experiment does not support assigning ordinary BF16 training spikes to the modeled phase law.
+The manuscript also follows terminal BF16 sensitivity at eight checkpoints from one public Pythia-70m pretraining run and separates fixed-row arithmetic from a change of the training dynamics. Paired document intervals condition on the specified checkpoints. [Longitudinal forecasts](forecasts/trajectory) · [Native GEMM measurements](results/gemm/README.md) · [Cross-family origin intervention](results/origin/README.md) · [Nearest published comparisons](docs/CONFERENCE_REVIEW.md)
+
+![Fixed-checkpoint loss and held-out forecast accuracy](figures/conference.png)
 
 ## Reproduce
 
-From the root of a checkout, with Python 3.10 or newer:
+From the root of an extracted review archive or a Git checkout, use Python 3.10 or newer with NumPy and Matplotlib.
 
 ~~~sh
 python -m pip install -r requirements.txt
 python reproduce.py
 ~~~
 
-The second command reconstructs the numerical tables and figure from released raw evidence on CPU. It does not require model weights, network access, or GPU training. The training run, full public-checkpoint replay, data access and PDF build instructions are separate. [Data, versions and heavy commands](docs/DATA.md) · [Main figure data](figures/main-data.csv) · [Full Transformer comparison](experiments/TRANSFORMER_RESULTS.md)
+The second command reconstructs the checkpoint trajectory table and both figures, verifies the main forecast experiments, and checks the new native comparisons against archived token measurements on CPU. No network, model downloads or GPU are needed for this stage. Per-token model extraction and new training runs have separate dependencies. [Exact heavy commands](docs/DATA.md) · [New figure source](figures/conference-data.csv) · [Review and limitations](REVIEW_ISSUES.md)
 
-## What was frozen before each experiment?
+The reusable skill lives at `skills/ml-theory-paper/`. Copy that directory into your Codex skills folder and invoke `$ml-theory-paper` when you want to select a research question, review a proof or prepare a reproducible paper. The installed skill lets the user choose which stage to run.
+
+The [offline ZIP](https://raw.githubusercontent.com/SunXiaoChuan258yyds/logit-lattice-dynamics/refs/heads/codex/logit-lattice-conference/review-package.zip) includes the papers, code, forecasts, scores and reusable skill. The source commit and SHA-256 receipt are recorded in the repository. [Release receipt](https://github.com/SunXiaoChuan258yyds/logit-lattice-dynamics/blob/codex/logit-lattice-conference/docs/RELEASE.md)
+
+## Earlier training experiments and their public locks
+
+The conference revision's five additional protocols and numerical locks are listed in the [evidence register](docs/CONFERENCE_RESULTS.md).
 
 | Evidence | Protocol or numerical lock |
 |---|---|
