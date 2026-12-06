@@ -1,0 +1,4808 @@
+{
+  "bootstrap": {
+    "unit": "article",
+    "seed": 20261301,
+    "replicates": 4000,
+    "interval": "pointwise percentile 95%"
+  },
+  "allowed_groups_uncertainty": "fixed checkpoints; articles paired across methods and writers",
+  "numerical_guard": 1e-10,
+  "verification": {
+    "distilgpt2": {
+      "model": "distilgpt2",
+      "verified": {
+        "phase": 1152,
+        "cell": 2304
+      },
+      "verified_seed_payloads": 768,
+      "primary_rows_sha256": "371f6f7b36deb84a585013f304b0688885e6172e66a13afb4ff19b2e4147447f",
+      "packed_payload_sha256": "90bebe8eee835425e291f648377a5eb46dac74889afbf55d8f096686c1a7b17e",
+      "clean_cache_sha256": "050780a8001e06f349b33351915a93a2391283d163d5002e73520d3b9d2485b5",
+      "max_numeric_change": {
+        "lower": 2.6905561112400278e-14,
+        "upper": 1.8984813721090177e-14,
+        "witness": 1.4765966227514582e-14,
+        "realized_kl": 1.1102230246251565e-16,
+        "mean_shared": 5.204170427930421e-16
+      },
+      "both_outcomes_witnessed_after_two": {
+        "shared": {
+          "0.01": 144,
+          "0.002": 23,
+          "0.03": 329
+        },
+        "independent": {
+          "0.01": 132,
+          "0.002": 23,
+          "0.03": 318
+        }
+      },
+      "discrete_changes": []
+    },
+    "opt-125m": {
+      "model": "opt-125m",
+      "verified": {
+        "phase": 1152,
+        "cell": 2304
+      },
+      "verified_seed_payloads": 768,
+      "primary_rows_sha256": "36c94ae6f0b2142cce63e7542a847414935e0fc038ad619a090d60255bd0fa67",
+      "packed_payload_sha256": "9cc0c94056529cc4472e5c49abeb82f8d01b9e19127d2180076d68e4e67c8c4b",
+      "clean_cache_sha256": "1b396db00d3d5b98b19a1735103e0306a774f2dad054b0d7b6f3f499eef714a4",
+      "max_numeric_change": {
+        "lower": 4.051967095186626e-14,
+        "upper": 1.6209256159527285e-14,
+        "witness": 1.6209256159527285e-14,
+        "realized_kl": 8.326672684688674e-17,
+        "mean_shared": 4.9439619065339e-16
+      },
+      "both_outcomes_witnessed_after_two": {
+        "shared": {
+          "0.01": 195,
+          "0.002": 38,
+          "0.03": 298
+        },
+        "independent": {
+          "0.01": 191,
+          "0.002": 35,
+          "0.03": 287
+        }
+      },
+      "discrete_changes": []
+    },
+    "pythia-1b": {
+      "model": "pythia-1b",
+      "verified": {
+        "phase": 1152,
+        "cell": 2304
+      },
+      "verified_seed_payloads": 768,
+      "primary_rows_sha256": "e58ca35697fb8d3c12961ff9a9dae325bd03f06c0e8da75454538540f6fa760a",
+      "packed_payload_sha256": "77654cde17ad4c5e04062624e8fb1770a5a88c0f70cd2432735033f65ad07a15",
+      "clean_cache_sha256": "4c896f1a0fecfadc951c66b864b5f8e96643085c5f808130f69838e520294d02",
+      "max_numeric_change": {
+        "lower": 3.669373832559941e-14,
+        "upper": 5.340172748447003e-14,
+        "witness": 2.3869795029440866e-14,
+        "realized_kl": 6.938893903907228e-17,
+        "mean_shared": 6.418476861114186e-16
+      },
+      "both_outcomes_witnessed_after_two": {
+        "shared": {
+          "0.01": 235,
+          "0.002": 96,
+          "0.03": 302
+        },
+        "independent": {
+          "0.01": 236,
+          "0.002": 92,
+          "0.03": 301
+        }
+      },
+      "discrete_changes": []
+    }
+  },
+  "results": {
+    "distilgpt2": {
+      "0.01": {
+        "methods": {
+          "shared_phase": {
+            "counts": {
+              "accept": 130,
+              "blocks_read": 187,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9649536,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 5984,
+              "reject": 254,
+              "resolved": 384,
+              "true_accept": 130,
+              "within_state_binary_bound": 384,
+              "within_two": 381,
+              "wrong": 0
+            },
+            "max_reads": 3,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.3385416666666667,
+                "low": 0.2525390625,
+                "high": 0.4296875
+              },
+              "calls_accept": {
+                "mean": 0.3385416666666667,
+                "low": 0.2525390625,
+                "high": 0.4296875
+              },
+              "calls_reject": {
+                "mean": 0.6614583333333334,
+                "low": 0.5703125,
+                "high": 0.7474609375000003
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 0.4869791666666667,
+                "low": 0.3828125,
+                "high": 0.5911458333333334
+              },
+              "block_fraction": {
+                "mean": 0.0006195663698049194,
+                "low": 0.00048703880407124684,
+                "high": 0.0007520939355385921
+              },
+              "mean_payload_bytes": {
+                "mean": 15.583333333333334,
+                "low": 12.25,
+                "high": 18.916666666666668
+              },
+              "payload_fraction": {
+                "mean": 0.00062013344475838,
+                "low": 0.00048748457956942175,
+                "high": 0.0007527823099473383
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6303.583333333333,
+                "low": 6300.25,
+                "high": 6306.916666666667
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.20064243350203181,
+                "low": 0.20053633383200178,
+                "high": 0.20074853317206184
+              },
+              "mean_full_payload": {
+                "mean": 25129.0,
+                "low": 25129.0,
+                "high": 25129.0
+              },
+              "resolved": {
+                "mean": 1.0,
+                "low": 1.0,
+                "high": 1.0
+              },
+              "resolved_two": {
+                "mean": 0.9921875,
+                "low": 0.9817708333333334,
+                "high": 1.0
+              },
+              "zero_read": {
+                "mean": 0.5416666666666666,
+                "low": 0.4375,
+                "high": 0.6458333333333334
+              },
+              "unresolved": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_audit_ms": {
+                "mean": 0.16534114532381258,
+                "low": 0.149414744976184,
+                "high": 0.18090484426617573
+              }
+            }
+          },
+          "shared_cell": {
+            "counts": {
+              "accept": 80,
+              "blocks_read": 18168,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9649536,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 580594,
+              "reject": 253,
+              "resolved": 333,
+              "terminal_both_outcomes_witnessed": 51,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 130,
+              "unresolved": 51,
+              "within_state_binary_bound": 276,
+              "within_two": 240,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.3385416666666667,
+                "low": 0.2525390625,
+                "high": 0.4296875
+              },
+              "calls_accept": {
+                "mean": 0.20833333333333334,
+                "low": 0.13020833333333334,
+                "high": 0.2890625
+              },
+              "calls_reject": {
+                "mean": 0.6588541666666666,
+                "low": 0.5677083333333334,
+                "high": 0.7473958333333334
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 47.3125,
+                "low": 35.255078125000004,
+                "high": 60.236197916666676
+              },
+              "block_fraction": {
+                "mean": 0.06019402035623409,
+                "low": 0.04485378896310433,
+                "high": 0.07663638411789654
+              },
+              "mean_payload_bytes": {
+                "mean": 1511.9635416666667,
+                "low": 1126.7530598958333,
+                "high": 1925.0921223958335
+              },
+              "payload_fraction": {
+                "mean": 0.06016807440274849,
+                "low": 0.04483875442301059,
+                "high": 0.07660838562600318
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 7799.963541666667,
+                "low": 7414.753059895833,
+                "high": 8213.092122395834
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.2482720674051204,
+                "low": 0.23601085590272253,
+                "high": 0.26142190923372166
+              },
+              "mean_full_payload": {
+                "mean": 25129.0,
+                "low": 25129.0,
+                "high": 25129.0
+              },
+              "resolved": {
+                "mean": 0.8671875,
+                "low": 0.8177083333333334,
+                "high": 0.9114583333333334
+              },
+              "resolved_two": {
+                "mean": 0.625,
+                "low": 0.53125,
+                "high": 0.7161458333333334
+              },
+              "zero_read": {
+                "mean": 0.5104166666666666,
+                "low": 0.4166666666666667,
+                "high": 0.6145833333333334
+              },
+              "unresolved": {
+                "mean": 0.1328125,
+                "low": 0.08854166666666667,
+                "high": 0.18229166666666666
+              },
+              "mean_audit_ms": {
+                "mean": 16.99693046869773,
+                "low": 14.28805887328887,
+                "high": 19.81097919962167
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.1328125,
+                "low": 0.08854166666666667,
+                "high": 0.18229166666666666
+              }
+            }
+          },
+          "independent_cell": {
+            "counts": {
+              "accept": 77,
+              "blocks_read": 15080,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9649536,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 481985,
+              "reject": 276,
+              "resolved": 353,
+              "terminal_both_outcomes_witnessed": 31,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 108,
+              "unresolved": 31,
+              "within_state_binary_bound": 294,
+              "within_two": 252,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.28125,
+                "low": 0.19270833333333334,
+                "high": 0.3723958333333333
+              },
+              "calls_accept": {
+                "mean": 0.20052083333333334,
+                "low": 0.11979166666666667,
+                "high": 0.2864583333333333
+              },
+              "calls_reject": {
+                "mean": 0.71875,
+                "low": 0.6276041666666666,
+                "high": 0.8072916666666666
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 39.270833333333336,
+                "low": 26.338476562500002,
+                "high": 53.185742187500004
+              },
+              "block_fraction": {
+                "mean": 0.04996289228159457,
+                "low": 0.033509512166030535,
+                "high": 0.06766633866094147
+              },
+              "mean_payload_bytes": {
+                "mean": 1255.1692708333333,
+                "low": 842.0541015625,
+                "high": 1699.6708333333333
+              },
+              "payload_fraction": {
+                "mean": 0.04994903381882818,
+                "low": 0.03350925629999204,
+                "high": 0.06763782217093134
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 7543.169270833333,
+                "low": 7130.0541015625,
+                "high": 7987.670833333334
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.24009833118481505,
+                "low": 0.22694891624160488,
+                "high": 0.2542467719175393
+              },
+              "mean_full_payload": {
+                "mean": 25129.0,
+                "low": 25129.0,
+                "high": 25129.0
+              },
+              "resolved": {
+                "mean": 0.9192708333333334,
+                "low": 0.8723958333333334,
+                "high": 0.9635416666666666
+              },
+              "resolved_two": {
+                "mean": 0.65625,
+                "low": 0.5651041666666666,
+                "high": 0.7473958333333334
+              },
+              "zero_read": {
+                "mean": 0.5104166666666666,
+                "low": 0.4166666666666667,
+                "high": 0.6145833333333334
+              },
+              "unresolved": {
+                "mean": 0.08072916666666667,
+                "low": 0.036458333333333336,
+                "high": 0.12760416666666666
+              },
+              "mean_audit_ms": {
+                "mean": 15.55111562250507,
+                "low": 12.798348981668065,
+                "high": 18.451999066591423
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.08072916666666667,
+                "low": 0.036458333333333336,
+                "high": 0.12760416666666666
+              }
+            }
+          },
+          "shared_mean_only": {
+            "counts": {
+              "accept": 92,
+              "blocks_read": 0,
+              "decisions": 384,
+              "false_accept": 7,
+              "false_reject": 45,
+              "full_payload_bytes": 9649536,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 0,
+              "reject": 292,
+              "resolved": 0,
+              "true_accept": 130,
+              "within_two": 0,
+              "wrong": 52
+            },
+            "max_reads": 0,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.3385416666666667,
+                "low": 0.2525390625,
+                "high": 0.4296875
+              },
+              "calls_accept": {
+                "mean": 0.23958333333333334,
+                "low": 0.15625,
+                "high": 0.3229166666666667
+              },
+              "calls_reject": {
+                "mean": 0.7604166666666666,
+                "low": 0.6770833333333334,
+                "high": 0.84375
+              },
+              "call_error_rate": {
+                "mean": 0.13541666666666666,
+                "low": 0.09368489583333335,
+                "high": 0.1796875
+              },
+              "false_accept_rate": {
+                "mean": 0.018229166666666668,
+                "low": 0.0026041666666666665,
+                "high": 0.036458333333333336
+              },
+              "false_reject_rate": {
+                "mean": 0.1171875,
+                "low": 0.07552083333333333,
+                "high": 0.16145833333333334
+              },
+              "mean_blocks": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "block_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_payload_bytes": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "payload_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.20014641754464144,
+                "low": 0.20014641754464144,
+                "high": 0.20014641754464144
+              },
+              "mean_full_payload": {
+                "mean": 25129.0,
+                "low": 25129.0,
+                "high": 25129.0
+              },
+              "accuracy": {
+                "mean": 0.8645833333333334,
+                "low": 0.8203125,
+                "high": 0.9063151041666669
+              }
+            }
+          }
+        },
+        "paired": {
+          "shared_phase_minus_shared_cell_resolved_two": {
+            "mean": 0.3671875,
+            "low": 0.2786458333333333,
+            "high": 0.4609375
+          },
+          "shared_phase_minus_shared_cell_resolved": {
+            "mean": 0.1328125,
+            "low": 0.08854166666666667,
+            "high": 0.18229166666666666
+          },
+          "shared_phase_minus_shared_cell_block_fraction": {
+            "mean": -0.05957445398642918,
+            "low": -0.07594078005725191,
+            "high": -0.044323761529898226
+          },
+          "shared_phase_minus_shared_cell_mean_blocks": {
+            "mean": -46.825520833333336,
+            "low": -59.689453125,
+            "high": -34.8384765625
+          },
+          "shared_phase_minus_shared_cell_mean_payload_bytes": {
+            "mean": -1496.3802083333333,
+            "low": -1907.6157552083332,
+            "high": -1113.5023437500001
+          },
+          "independent_cell_minus_shared_cell_resolved_two": {
+            "mean": 0.03125,
+            "low": -0.005208333333333333,
+            "high": 0.07291666666666667
+          },
+          "independent_cell_minus_shared_cell_resolved": {
+            "mean": 0.052083333333333336,
+            "low": 0.005208333333333333,
+            "high": 0.09895833333333333
+          },
+          "independent_cell_minus_shared_cell_actual_accept_rate": {
+            "mean": -0.057291666666666664,
+            "low": -0.10162760416666665,
+            "high": -0.015625
+          },
+          "independent_cell_minus_shared_cell_block_fraction": {
+            "mean": -0.010231128074639528,
+            "low": -0.020820577555131472,
+            "high": 0.0003678468246395246
+          },
+          "shared_mean_only_minus_shared_phase_call_error_rate": {
+            "mean": 0.13541666666666666,
+            "low": 0.09368489583333335,
+            "high": 0.1796875
+          }
+        }
+      },
+      "0.002": {
+        "methods": {
+          "shared_phase": {
+            "counts": {
+              "accept": 36,
+              "blocks_read": 42,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9649536,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 1344,
+              "reject": 348,
+              "resolved": 384,
+              "true_accept": 36,
+              "within_state_binary_bound": 384,
+              "within_two": 384,
+              "wrong": 0
+            },
+            "max_reads": 2,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.09375,
+                "low": 0.041666666666666664,
+                "high": 0.15104166666666666
+              },
+              "calls_accept": {
+                "mean": 0.09375,
+                "low": 0.041666666666666664,
+                "high": 0.15104166666666666
+              },
+              "calls_reject": {
+                "mean": 0.90625,
+                "low": 0.8489583333333334,
+                "high": 0.9583333333333334
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 0.109375,
+                "low": 0.044270833333333336,
+                "high": 0.18229166666666666
+              },
+              "block_fraction": {
+                "mean": 0.00013915394402035626,
+                "low": 5.6324215436810865e-05,
+                "high": 0.0002319232400339271
+              },
+              "mean_payload_bytes": {
+                "mean": 3.5,
+                "low": 1.4166666666666667,
+                "high": 5.833333333333333
+              },
+              "payload_fraction": {
+                "mean": 0.00013928130844840622,
+                "low": 5.637576770530728e-05,
+                "high": 0.00023213551408067705
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6291.5,
+                "low": 6289.416666666667,
+                "high": 6293.833333333333
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.20025782219817298,
+                "low": 0.20019150990440418,
+                "high": 0.200332091967194
+              },
+              "mean_full_payload": {
+                "mean": 25129.0,
+                "low": 25129.0,
+                "high": 25129.0
+              },
+              "resolved": {
+                "mean": 1.0,
+                "low": 1.0,
+                "high": 1.0
+              },
+              "resolved_two": {
+                "mean": 1.0,
+                "low": 1.0,
+                "high": 1.0
+              },
+              "zero_read": {
+                "mean": 0.8958333333333334,
+                "low": 0.8229166666666666,
+                "high": 0.9583333333333334
+              },
+              "unresolved": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_audit_ms": {
+                "mean": 0.11112317755153829,
+                "low": 0.10046114711409852,
+                "high": 0.12295684415827661
+              }
+            }
+          },
+          "shared_cell": {
+            "counts": {
+              "accept": 31,
+              "blocks_read": 1434,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9649536,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 45796,
+              "reject": 348,
+              "resolved": 379,
+              "terminal_both_outcomes_witnessed": 5,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 36,
+              "unresolved": 5,
+              "within_state_binary_bound": 375,
+              "within_two": 361,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.09375,
+                "low": 0.041666666666666664,
+                "high": 0.15104166666666666
+              },
+              "calls_accept": {
+                "mean": 0.08072916666666667,
+                "low": 0.03125,
+                "high": 0.1328125
+              },
+              "calls_reject": {
+                "mean": 0.90625,
+                "low": 0.8489583333333334,
+                "high": 0.9583333333333334
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 3.734375,
+                "low": 0.1875,
+                "high": 9.370182291666667
+              },
+              "block_fraction": {
+                "mean": 0.004751113231552163,
+                "low": 0.00023854961832061068,
+                "high": 0.011921351516115355
+              },
+              "mean_payload_bytes": {
+                "mean": 119.26041666666667,
+                "low": 6.0,
+                "high": 299.19218750000005
+              },
+              "payload_fraction": {
+                "mean": 0.0047459276798387,
+                "low": 0.00023876795734012493,
+                "high": 0.011906251243583112
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6407.260416666667,
+                "low": 6294.0,
+                "high": 6587.1921875
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.20394246480143444,
+                "low": 0.2003373969506955,
+                "high": 0.20966967525543495
+              },
+              "mean_full_payload": {
+                "mean": 25129.0,
+                "low": 25129.0,
+                "high": 25129.0
+              },
+              "resolved": {
+                "mean": 0.9869791666666666,
+                "low": 0.9661458333333334,
+                "high": 1.0
+              },
+              "resolved_two": {
+                "mean": 0.9401041666666666,
+                "low": 0.8828125,
+                "high": 0.9817708333333334
+              },
+              "zero_read": {
+                "mean": 0.8958333333333334,
+                "low": 0.8229166666666666,
+                "high": 0.9583333333333334
+              },
+              "unresolved": {
+                "mean": 0.013020833333333334,
+                "low": 0.0,
+                "high": 0.033854166666666664
+              },
+              "mean_audit_ms": {
+                "mean": 5.688238022078925,
+                "low": 4.648470119491321,
+                "high": 7.032879244877677
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.013020833333333334,
+                "low": 0.0,
+                "high": 0.033854166666666664
+              }
+            }
+          },
+          "independent_cell": {
+            "counts": {
+              "accept": 32,
+              "blocks_read": 1082,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9649536,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 34601,
+              "reject": 348,
+              "resolved": 380,
+              "terminal_both_outcomes_witnessed": 4,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 36,
+              "unresolved": 4,
+              "within_state_binary_bound": 377,
+              "within_two": 361,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.09375,
+                "low": 0.041666666666666664,
+                "high": 0.15625
+              },
+              "calls_accept": {
+                "mean": 0.08333333333333333,
+                "low": 0.03125,
+                "high": 0.13541666666666666
+              },
+              "calls_reject": {
+                "mean": 0.90625,
+                "low": 0.84375,
+                "high": 0.9583333333333334
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 2.8177083333333335,
+                "low": 0.17708333333333334,
+                "high": 8.1984375
+              },
+              "block_fraction": {
+                "mean": 0.003584870653095844,
+                "low": 0.0002252968617472434,
+                "high": 0.010430582061068705
+              },
+              "mean_payload_bytes": {
+                "mean": 90.10677083333333,
+                "low": 5.666666666666667,
+                "high": 262.35
+              },
+              "payload_fraction": {
+                "mean": 0.0035857682690649587,
+                "low": 0.00022550307082122912,
+                "high": 0.010440128934696967
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6378.106770833333,
+                "low": 6293.666666666667,
+                "high": 6550.349999999999
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.2030145071405078,
+                "low": 0.20032678698369247,
+                "high": 0.20849699207435468
+              },
+              "mean_full_payload": {
+                "mean": 25129.0,
+                "low": 25129.0,
+                "high": 25129.0
+              },
+              "resolved": {
+                "mean": 0.9895833333333334,
+                "low": 0.9583333333333334,
+                "high": 1.0
+              },
+              "resolved_two": {
+                "mean": 0.9401041666666666,
+                "low": 0.8828125,
+                "high": 0.9817708333333334
+              },
+              "zero_read": {
+                "mean": 0.8958333333333334,
+                "low": 0.8229166666666666,
+                "high": 0.9583333333333334
+              },
+              "unresolved": {
+                "mean": 0.010416666666666666,
+                "low": 0.0,
+                "high": 0.041666666666666664
+              },
+              "mean_audit_ms": {
+                "mean": 5.50328281254527,
+                "low": 4.598042018407493,
+                "high": 6.702944922172568
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.010416666666666666,
+                "low": 0.0,
+                "high": 0.041666666666666664
+              }
+            }
+          },
+          "shared_mean_only": {
+            "counts": {
+              "accept": 36,
+              "blocks_read": 0,
+              "decisions": 384,
+              "false_accept": 1,
+              "false_reject": 1,
+              "full_payload_bytes": 9649536,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 0,
+              "reject": 348,
+              "resolved": 0,
+              "true_accept": 36,
+              "within_two": 0,
+              "wrong": 2
+            },
+            "max_reads": 0,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.09375,
+                "low": 0.041666666666666664,
+                "high": 0.15104166666666666
+              },
+              "calls_accept": {
+                "mean": 0.09375,
+                "low": 0.041666666666666664,
+                "high": 0.15625
+              },
+              "calls_reject": {
+                "mean": 0.90625,
+                "low": 0.84375,
+                "high": 0.9583333333333334
+              },
+              "call_error_rate": {
+                "mean": 0.005208333333333333,
+                "low": 0.0,
+                "high": 0.013020833333333334
+              },
+              "false_accept_rate": {
+                "mean": 0.0026041666666666665,
+                "low": 0.0,
+                "high": 0.010416666666666666
+              },
+              "false_reject_rate": {
+                "mean": 0.0026041666666666665,
+                "low": 0.0,
+                "high": 0.0078125
+              },
+              "mean_blocks": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "block_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_payload_bytes": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "payload_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.20014641754464144,
+                "low": 0.20014641754464144,
+                "high": 0.20014641754464144
+              },
+              "mean_full_payload": {
+                "mean": 25129.0,
+                "low": 25129.0,
+                "high": 25129.0
+              },
+              "accuracy": {
+                "mean": 0.9947916666666666,
+                "low": 0.9869791666666666,
+                "high": 1.0
+              }
+            }
+          }
+        },
+        "paired": {
+          "shared_phase_minus_shared_cell_resolved_two": {
+            "mean": 0.059895833333333336,
+            "low": 0.018229166666666668,
+            "high": 0.1171875
+          },
+          "shared_phase_minus_shared_cell_resolved": {
+            "mean": 0.013020833333333334,
+            "low": 0.0,
+            "high": 0.033854166666666664
+          },
+          "shared_phase_minus_shared_cell_block_fraction": {
+            "mean": -0.004611959287531807,
+            "low": -0.011715519640585243,
+            "high": -0.0001357579251484306
+          },
+          "shared_phase_minus_shared_cell_mean_blocks": {
+            "mean": -3.625,
+            "low": -9.208398437500001,
+            "high": -0.10670572916666643
+          },
+          "shared_phase_minus_shared_cell_mean_payload_bytes": {
+            "mean": -115.76041666666667,
+            "low": -293.72239583333334,
+            "high": -3.4145833333333258
+          },
+          "independent_cell_minus_shared_cell_resolved_two": {
+            "mean": 0.0,
+            "low": 0.0,
+            "high": 0.0
+          },
+          "independent_cell_minus_shared_cell_resolved": {
+            "mean": 0.0026041666666666665,
+            "low": -0.0078125,
+            "high": 0.015625
+          },
+          "independent_cell_minus_shared_cell_actual_accept_rate": {
+            "mean": 0.0,
+            "low": -0.0078125,
+            "high": 0.0078125
+          },
+          "independent_cell_minus_shared_cell_block_fraction": {
+            "mean": -0.001166242578456319,
+            "low": -0.003419211195928753,
+            "high": 0.0
+          },
+          "shared_mean_only_minus_shared_phase_call_error_rate": {
+            "mean": 0.005208333333333333,
+            "low": 0.0,
+            "high": 0.013020833333333334
+          }
+        }
+      },
+      "0.03": {
+        "methods": {
+          "shared_phase": {
+            "counts": {
+              "accept": 323,
+              "blocks_read": 378,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9649536,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 12096,
+              "reject": 61,
+              "resolved": 384,
+              "true_accept": 323,
+              "within_state_binary_bound": 384,
+              "within_two": 380,
+              "wrong": 0
+            },
+            "max_reads": 3,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.8411458333333334,
+                "low": 0.7994791666666666,
+                "high": 0.8802083333333334
+              },
+              "calls_accept": {
+                "mean": 0.8411458333333334,
+                "low": 0.7994791666666666,
+                "high": 0.8802083333333334
+              },
+              "calls_reject": {
+                "mean": 0.15885416666666666,
+                "low": 0.11979166666666667,
+                "high": 0.20052083333333334
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 0.984375,
+                "low": 0.9244791666666666,
+                "high": 1.0416666666666667
+              },
+              "block_fraction": {
+                "mean": 0.0012523854961832062,
+                "low": 0.0011761821458863445,
+                "high": 0.001325275657336726
+              },
+              "mean_payload_bytes": {
+                "mean": 31.5,
+                "low": 29.583333333333332,
+                "high": 33.333333333333336
+              },
+              "payload_fraction": {
+                "mean": 0.001253531776035656,
+                "low": 0.0011772586785520048,
+                "high": 0.001326488651889583
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6319.5,
+                "low": 6317.583333333333,
+                "high": 6321.333333333333
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.20114905942642522,
+                "low": 0.2010880521161579,
+                "high": 0.20120741424494168
+              },
+              "mean_full_payload": {
+                "mean": 25129.0,
+                "low": 25129.0,
+                "high": 25129.0
+              },
+              "resolved": {
+                "mean": 1.0,
+                "low": 1.0,
+                "high": 1.0
+              },
+              "resolved_two": {
+                "mean": 0.9895833333333334,
+                "low": 0.9791666666666666,
+                "high": 0.9973958333333334
+              },
+              "zero_read": {
+                "mean": 0.0625,
+                "low": 0.020833333333333332,
+                "high": 0.11458333333333333
+              },
+              "unresolved": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_audit_ms": {
+                "mean": 0.24301588715995118,
+                "low": 0.22842878406663658,
+                "high": 0.25850397260001046
+              }
+            }
+          },
+          "shared_cell": {
+            "counts": {
+              "accept": 224,
+              "blocks_read": 46140,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9649536,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 1475560,
+              "reject": 55,
+              "resolved": 279,
+              "terminal_both_outcomes_witnessed": 105,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 323,
+              "unresolved": 105,
+              "within_state_binary_bound": 99,
+              "within_two": 55,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.8411458333333334,
+                "low": 0.7994791666666666,
+                "high": 0.8802083333333334
+              },
+              "calls_accept": {
+                "mean": 0.5833333333333334,
+                "low": 0.4921875,
+                "high": 0.6744791666666666
+              },
+              "calls_reject": {
+                "mean": 0.14322916666666666,
+                "low": 0.10416666666666667,
+                "high": 0.18489583333333334
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 120.15625,
+                "low": 102.65859375000001,
+                "high": 136.54010416666668
+              },
+              "block_fraction": {
+                "mean": 0.15287054707379136,
+                "low": 0.13060889790076338,
+                "high": 0.17371514525021206
+              },
+              "mean_payload_bytes": {
+                "mean": 3842.6041666666665,
+                "low": 3282.466731770833,
+                "high": 4366.3798828125
+              },
+              "payload_fraction": {
+                "mean": 0.15291512462360887,
+                "low": 0.13062464609697294,
+                "high": 0.1737586009316925
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 10130.604166666666,
+                "low": 9570.466731770834,
+                "high": 10654.3798828125
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.32245612778644256,
+                "low": 0.3046270086822686,
+                "high": 0.3391278569822867
+              },
+              "mean_full_payload": {
+                "mean": 25129.0,
+                "low": 25129.0,
+                "high": 25129.0
+              },
+              "resolved": {
+                "mean": 0.7265625,
+                "low": 0.6432291666666666,
+                "high": 0.8072916666666666
+              },
+              "resolved_two": {
+                "mean": 0.14322916666666666,
+                "low": 0.08066406250000002,
+                "high": 0.21614583333333334
+              },
+              "zero_read": {
+                "mean": 0.010416666666666666,
+                "low": 0.0,
+                "high": 0.03125
+              },
+              "unresolved": {
+                "mean": 0.2734375,
+                "low": 0.19270833333333334,
+                "high": 0.3567708333333333
+              },
+              "mean_audit_ms": {
+                "mean": 33.95314687456145,
+                "low": 30.99736303364201,
+                "high": 36.81394422593864
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.2734375,
+                "low": 0.19270833333333334,
+                "high": 0.3567708333333333
+              }
+            }
+          },
+          "independent_cell": {
+            "counts": {
+              "accept": 193,
+              "blocks_read": 46508,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9649536,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 1487175,
+              "reject": 65,
+              "resolved": 258,
+              "terminal_both_outcomes_witnessed": 126,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 306,
+              "unresolved": 126,
+              "within_state_binary_bound": 116,
+              "within_two": 66,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.796875,
+                "low": 0.734375,
+                "high": 0.859375
+              },
+              "calls_accept": {
+                "mean": 0.5026041666666666,
+                "low": 0.40358072916666665,
+                "high": 0.6041666666666666
+              },
+              "calls_reject": {
+                "mean": 0.16927083333333334,
+                "low": 0.11197916666666667,
+                "high": 0.22916666666666666
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 121.11458333333333,
+                "low": 102.73834635416667,
+                "high": 137.566015625
+              },
+              "block_fraction": {
+                "mean": 0.15408980067854114,
+                "low": 0.13071036431827823,
+                "high": 0.17502037611323154
+              },
+              "mean_payload_bytes": {
+                "mean": 3872.8515625,
+                "low": 3284.2860026041667,
+                "high": 4399.996354166667
+              },
+              "payload_fraction": {
+                "mean": 0.15411880944327272,
+                "low": 0.13069704336042687,
+                "high": 0.17509635696472867
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 10160.8515625,
+                "low": 9572.286002604167,
+                "high": 10687.996354166666
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.32341889940159785,
+                "low": 0.3046849158928022,
+                "high": 0.34019786593776197
+              },
+              "mean_full_payload": {
+                "mean": 25129.0,
+                "low": 25129.0,
+                "high": 25129.0
+              },
+              "resolved": {
+                "mean": 0.671875,
+                "low": 0.5833333333333334,
+                "high": 0.7578125
+              },
+              "resolved_two": {
+                "mean": 0.171875,
+                "low": 0.09895833333333333,
+                "high": 0.2526041666666667
+              },
+              "zero_read": {
+                "mean": 0.010416666666666666,
+                "low": 0.0,
+                "high": 0.03125
+              },
+              "unresolved": {
+                "mean": 0.328125,
+                "low": 0.2421875,
+                "high": 0.4166666666666667
+              },
+              "mean_audit_ms": {
+                "mean": 34.188668489756914,
+                "low": 30.907893581104418,
+                "high": 37.25261930269805
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.328125,
+                "low": 0.2421875,
+                "high": 0.4166666666666667
+              }
+            }
+          },
+          "shared_mean_only": {
+            "counts": {
+              "accept": 340,
+              "blocks_read": 0,
+              "decisions": 384,
+              "false_accept": 40,
+              "false_reject": 23,
+              "full_payload_bytes": 9649536,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 0,
+              "reject": 44,
+              "resolved": 0,
+              "true_accept": 323,
+              "within_two": 0,
+              "wrong": 63
+            },
+            "max_reads": 0,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.8411458333333334,
+                "low": 0.7994791666666666,
+                "high": 0.8802083333333334
+              },
+              "calls_accept": {
+                "mean": 0.8854166666666666,
+                "low": 0.8125,
+                "high": 0.9479166666666666
+              },
+              "calls_reject": {
+                "mean": 0.11458333333333333,
+                "low": 0.052083333333333336,
+                "high": 0.1875
+              },
+              "call_error_rate": {
+                "mean": 0.1640625,
+                "low": 0.11979166666666667,
+                "high": 0.21614583333333334
+              },
+              "false_accept_rate": {
+                "mean": 0.10416666666666667,
+                "low": 0.0703125,
+                "high": 0.14322916666666666
+              },
+              "false_reject_rate": {
+                "mean": 0.059895833333333336,
+                "low": 0.020833333333333332,
+                "high": 0.109375
+              },
+              "mean_blocks": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "block_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_payload_bytes": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "payload_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.20014641754464144,
+                "low": 0.20014641754464144,
+                "high": 0.20014641754464144
+              },
+              "mean_full_payload": {
+                "mean": 25129.0,
+                "low": 25129.0,
+                "high": 25129.0
+              },
+              "accuracy": {
+                "mean": 0.8359375,
+                "low": 0.7838541666666666,
+                "high": 0.8802083333333334
+              }
+            }
+          }
+        },
+        "paired": {
+          "shared_phase_minus_shared_cell_resolved_two": {
+            "mean": 0.8463541666666666,
+            "low": 0.7734375,
+            "high": 0.9114583333333334
+          },
+          "shared_phase_minus_shared_cell_resolved": {
+            "mean": 0.2734375,
+            "low": 0.19270833333333334,
+            "high": 0.3567708333333333
+          },
+          "shared_phase_minus_shared_cell_block_fraction": {
+            "mean": -0.15161816157760813,
+            "low": -0.17242648033290925,
+            "high": -0.12940894362277353
+          },
+          "shared_phase_minus_shared_cell_mean_blocks": {
+            "mean": -119.171875,
+            "low": -135.52721354166667,
+            "high": -101.71542968749999
+          },
+          "shared_phase_minus_shared_cell_mean_payload_bytes": {
+            "mean": -3811.1041666666665,
+            "low": -4333.9673828125,
+            "high": -3253.0314453124997
+          },
+          "independent_cell_minus_shared_cell_resolved_two": {
+            "mean": 0.028645833333333332,
+            "low": -0.0026041666666666665,
+            "high": 0.0625
+          },
+          "independent_cell_minus_shared_cell_resolved": {
+            "mean": -0.0546875,
+            "low": -0.11979166666666667,
+            "high": 0.0026041666666666665
+          },
+          "independent_cell_minus_shared_cell_actual_accept_rate": {
+            "mean": -0.044270833333333336,
+            "low": -0.1015625,
+            "high": 0.015625
+          },
+          "independent_cell_minus_shared_cell_block_fraction": {
+            "mean": 0.0012192536047497895,
+            "low": -0.009893762590118742,
+            "high": 0.011801993877226467
+          },
+          "shared_mean_only_minus_shared_phase_call_error_rate": {
+            "mean": 0.1640625,
+            "low": 0.11979166666666667,
+            "high": 0.21614583333333334
+          }
+        }
+      }
+    },
+    "opt-125m": {
+      "0.01": {
+        "methods": {
+          "shared_phase": {
+            "counts": {
+              "accept": 160,
+              "blocks_read": 275,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9652224,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 8800,
+              "reject": 224,
+              "resolved": 384,
+              "true_accept": 160,
+              "within_state_binary_bound": 384,
+              "within_two": 379,
+              "wrong": 0
+            },
+            "max_reads": 7,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.4166666666666667,
+                "low": 0.3359375,
+                "high": 0.4947916666666667
+              },
+              "calls_accept": {
+                "mean": 0.4166666666666667,
+                "low": 0.3359375,
+                "high": 0.4947916666666667
+              },
+              "calls_reject": {
+                "mean": 0.5833333333333334,
+                "low": 0.5052083333333334,
+                "high": 0.6640625
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 0.7161458333333334,
+                "low": 0.6041666666666666,
+                "high": 0.8255208333333334
+              },
+              "block_fraction": {
+                "mean": 0.0009111270144189993,
+                "low": 0.0007686598812553014,
+                "high": 0.0010502809584393554
+              },
+              "mean_payload_bytes": {
+                "mean": 22.916666666666668,
+                "low": 19.333333333333332,
+                "high": 26.416666666666668
+              },
+              "payload_fraction": {
+                "mean": 0.0009117069806917037,
+                "low": 0.0007691491618926372,
+                "high": 0.001050949501379164
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6310.916666666667,
+                "low": 6307.333333333333,
+                "high": 6314.416666666667
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.200831105736592,
+                "low": 0.20071707399864225,
+                "high": 0.2009424855736592
+              },
+              "mean_full_payload": {
+                "mean": 25136.0,
+                "low": 25136.0,
+                "high": 25136.0
+              },
+              "resolved": {
+                "mean": 1.0,
+                "low": 1.0,
+                "high": 1.0
+              },
+              "resolved_two": {
+                "mean": 0.9869791666666666,
+                "low": 0.9713541666666666,
+                "high": 0.9973958333333334
+              },
+              "zero_read": {
+                "mean": 0.3645833333333333,
+                "low": 0.2708333333333333,
+                "high": 0.4583333333333333
+              },
+              "unresolved": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_audit_ms": {
+                "mean": 0.2012419272432453,
+                "low": 0.18371235519983506,
+                "high": 0.21852608064894716
+              }
+            }
+          },
+          "shared_cell": {
+            "counts": {
+              "accept": 98,
+              "blocks_read": 23413,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9652224,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 749216,
+              "reject": 218,
+              "resolved": 316,
+              "terminal_both_outcomes_witnessed": 68,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 160,
+              "unresolved": 68,
+              "within_state_binary_bound": 240,
+              "within_two": 189,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.4166666666666667,
+                "low": 0.3359375,
+                "high": 0.4947916666666667
+              },
+              "calls_accept": {
+                "mean": 0.2552083333333333,
+                "low": 0.17708333333333334,
+                "high": 0.3359375
+              },
+              "calls_reject": {
+                "mean": 0.5677083333333334,
+                "low": 0.4895833333333333,
+                "high": 0.6484375
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 60.971354166666664,
+                "low": 46.600260416666664,
+                "high": 75.69010416666667
+              },
+              "block_fraction": {
+                "mean": 0.07757169741306191,
+                "low": 0.05928786312553012,
+                "high": 0.09629784245122985
+              },
+              "mean_payload_bytes": {
+                "mean": 1951.0833333333333,
+                "low": 1491.2083333333333,
+                "high": 2422.0833333333335
+              },
+              "payload_fraction": {
+                "mean": 0.07762107468703587,
+                "low": 0.059325602058137056,
+                "high": 0.09635913961383406
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 8239.083333333334,
+                "low": 7779.208333333333,
+                "high": 8710.083333333334
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.26219078835709436,
+                "low": 0.24755627333672775,
+                "high": 0.27717933214528173
+              },
+              "mean_full_payload": {
+                "mean": 25136.0,
+                "low": 25136.0,
+                "high": 25136.0
+              },
+              "resolved": {
+                "mean": 0.8229166666666666,
+                "low": 0.765625,
+                "high": 0.875
+              },
+              "resolved_two": {
+                "mean": 0.4921875,
+                "low": 0.4010416666666667,
+                "high": 0.5807291666666666
+              },
+              "zero_read": {
+                "mean": 0.3333333333333333,
+                "low": 0.25,
+                "high": 0.4270833333333333
+              },
+              "unresolved": {
+                "mean": 0.17708333333333334,
+                "low": 0.125,
+                "high": 0.234375
+              },
+              "mean_audit_ms": {
+                "mean": 21.188109114215575,
+                "low": 18.197111639866154,
+                "high": 24.34089168605548
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.17708333333333334,
+                "low": 0.125,
+                "high": 0.234375
+              }
+            }
+          },
+          "independent_cell": {
+            "counts": {
+              "accept": 89,
+              "blocks_read": 18120,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9652224,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 579840,
+              "reject": 255,
+              "resolved": 344,
+              "terminal_both_outcomes_witnessed": 40,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 123,
+              "unresolved": 40,
+              "within_state_binary_bound": 257,
+              "within_two": 193,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.3203125,
+                "low": 0.234375,
+                "high": 0.4088541666666667
+              },
+              "calls_accept": {
+                "mean": 0.23177083333333334,
+                "low": 0.15097656250000002,
+                "high": 0.3151041666666667
+              },
+              "calls_reject": {
+                "mean": 0.6640625,
+                "low": 0.578125,
+                "high": 0.7526041666666666
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 47.1875,
+                "low": 33.598567708333334,
+                "high": 61.64075520833333
+              },
+              "block_fraction": {
+                "mean": 0.06003498727735369,
+                "low": 0.0427462693490246,
+                "high": 0.07842335268235792
+              },
+              "mean_payload_bytes": {
+                "mean": 1510.0,
+                "low": 1075.1541666666667,
+                "high": 1972.5041666666666
+              },
+              "payload_fraction": {
+                "mean": 0.06007320178230426,
+                "low": 0.0427734789412264,
+                "high": 0.07847327206662423
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 7798.0,
+                "low": 7363.154166666667,
+                "high": 8260.504166666668
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.2481542769857434,
+                "low": 0.23431626039545148,
+                "high": 0.2628724594789545
+              },
+              "mean_full_payload": {
+                "mean": 25136.0,
+                "low": 25136.0,
+                "high": 25136.0
+              },
+              "resolved": {
+                "mean": 0.8958333333333334,
+                "low": 0.84375,
+                "high": 0.9453125
+              },
+              "resolved_two": {
+                "mean": 0.5026041666666666,
+                "low": 0.4114583333333333,
+                "high": 0.59375
+              },
+              "zero_read": {
+                "mean": 0.3333333333333333,
+                "low": 0.25,
+                "high": 0.4270833333333333
+              },
+              "unresolved": {
+                "mean": 0.10416666666666667,
+                "low": 0.0546875,
+                "high": 0.15625
+              },
+              "mean_audit_ms": {
+                "mean": 18.851510416576883,
+                "low": 16.125234824263163,
+                "high": 21.69414431943248
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.10416666666666667,
+                "low": 0.0546875,
+                "high": 0.15625
+              }
+            }
+          },
+          "shared_mean_only": {
+            "counts": {
+              "accept": 128,
+              "blocks_read": 0,
+              "decisions": 384,
+              "false_accept": 15,
+              "false_reject": 47,
+              "full_payload_bytes": 9652224,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 0,
+              "reject": 256,
+              "resolved": 0,
+              "true_accept": 160,
+              "within_two": 0,
+              "wrong": 62
+            },
+            "max_reads": 0,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.4166666666666667,
+                "low": 0.3359375,
+                "high": 0.4947916666666667
+              },
+              "calls_accept": {
+                "mean": 0.3333333333333333,
+                "low": 0.23958333333333334,
+                "high": 0.4270833333333333
+              },
+              "calls_reject": {
+                "mean": 0.6666666666666666,
+                "low": 0.5729166666666666,
+                "high": 0.7604166666666666
+              },
+              "call_error_rate": {
+                "mean": 0.16145833333333334,
+                "low": 0.11458333333333333,
+                "high": 0.21614583333333334
+              },
+              "false_accept_rate": {
+                "mean": 0.0390625,
+                "low": 0.015625,
+                "high": 0.06510416666666667
+              },
+              "false_reject_rate": {
+                "mean": 0.12239583333333333,
+                "low": 0.07552083333333333,
+                "high": 0.171875
+              },
+              "mean_blocks": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "block_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_payload_bytes": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "payload_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.20010183299389003,
+                "low": 0.20010183299389003,
+                "high": 0.20010183299389003
+              },
+              "mean_full_payload": {
+                "mean": 25136.0,
+                "low": 25136.0,
+                "high": 25136.0
+              },
+              "accuracy": {
+                "mean": 0.8385416666666666,
+                "low": 0.7838541666666666,
+                "high": 0.8854166666666666
+              }
+            }
+          }
+        },
+        "paired": {
+          "shared_phase_minus_shared_cell_resolved_two": {
+            "mean": 0.4947916666666667,
+            "low": 0.4036458333333333,
+            "high": 0.5859375
+          },
+          "shared_phase_minus_shared_cell_resolved": {
+            "mean": 0.17708333333333334,
+            "low": 0.125,
+            "high": 0.234375
+          },
+          "shared_phase_minus_shared_cell_block_fraction": {
+            "mean": -0.07666057039864292,
+            "low": -0.09530512815415605,
+            "high": -0.0584724044476251
+          },
+          "shared_phase_minus_shared_cell_mean_blocks": {
+            "mean": -60.255208333333336,
+            "low": -74.90983072916667,
+            "high": -45.95930989583333
+          },
+          "shared_phase_minus_shared_cell_mean_payload_bytes": {
+            "mean": -1928.1666666666667,
+            "low": -2397.1145833333335,
+            "high": -1470.6979166666665
+          },
+          "independent_cell_minus_shared_cell_resolved_two": {
+            "mean": 0.010416666666666666,
+            "low": -0.028645833333333332,
+            "high": 0.046875
+          },
+          "independent_cell_minus_shared_cell_resolved": {
+            "mean": 0.07291666666666667,
+            "low": 0.020833333333333332,
+            "high": 0.1250651041666669
+          },
+          "independent_cell_minus_shared_cell_actual_accept_rate": {
+            "mean": -0.09635416666666667,
+            "low": -0.15104166666666666,
+            "high": -0.044270833333333336
+          },
+          "independent_cell_minus_shared_cell_block_fraction": {
+            "mean": -0.01753671013570823,
+            "low": -0.027139160570398644,
+            "high": -0.008733318092663271
+          },
+          "shared_mean_only_minus_shared_phase_call_error_rate": {
+            "mean": 0.16145833333333334,
+            "low": 0.11458333333333333,
+            "high": 0.21614583333333334
+          }
+        }
+      },
+      "0.002": {
+        "methods": {
+          "shared_phase": {
+            "counts": {
+              "accept": 37,
+              "blocks_read": 49,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9652224,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 1568,
+              "reject": 347,
+              "resolved": 384,
+              "true_accept": 37,
+              "within_state_binary_bound": 384,
+              "within_two": 384,
+              "wrong": 0
+            },
+            "max_reads": 2,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.09635416666666667,
+                "low": 0.041666666666666664,
+                "high": 0.15885416666666666
+              },
+              "calls_accept": {
+                "mean": 0.09635416666666667,
+                "low": 0.041666666666666664,
+                "high": 0.15885416666666666
+              },
+              "calls_reject": {
+                "mean": 0.9036458333333334,
+                "low": 0.8411458333333334,
+                "high": 0.9583333333333334
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 0.12760416666666666,
+                "low": 0.0625,
+                "high": 0.20052083333333334
+              },
+              "block_fraction": {
+                "mean": 0.00016234626802374895,
+                "low": 7.951653944020357e-05,
+                "high": 0.0002551155640373198
+              },
+              "mean_payload_bytes": {
+                "mean": 4.083333333333333,
+                "low": 2.0,
+                "high": 6.416666666666667
+              },
+              "payload_fraction": {
+                "mean": 0.00016244960746870357,
+                "low": 7.956715467854869e-05,
+                "high": 0.00025527795459367704
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6292.083333333333,
+                "low": 6290.0,
+                "high": 6294.416666666667
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.20023177613713514,
+                "low": 0.20016547861507128,
+                "high": 0.2003060293618466
+              },
+              "mean_full_payload": {
+                "mean": 25136.0,
+                "low": 25136.0,
+                "high": 25136.0
+              },
+              "resolved": {
+                "mean": 1.0,
+                "low": 1.0,
+                "high": 1.0
+              },
+              "resolved_two": {
+                "mean": 1.0,
+                "low": 1.0,
+                "high": 1.0
+              },
+              "zero_read": {
+                "mean": 0.875,
+                "low": 0.8020833333333334,
+                "high": 0.9375
+              },
+              "unresolved": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_audit_ms": {
+                "mean": 0.12152656154285069,
+                "low": 0.1092724029490455,
+                "high": 0.1350889770719732
+              }
+            }
+          },
+          "shared_cell": {
+            "counts": {
+              "accept": 33,
+              "blocks_read": 1683,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9652224,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 53856,
+              "reject": 347,
+              "resolved": 380,
+              "terminal_both_outcomes_witnessed": 4,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 37,
+              "unresolved": 4,
+              "within_state_binary_bound": 372,
+              "within_two": 346,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.09635416666666667,
+                "low": 0.041666666666666664,
+                "high": 0.15885416666666666
+              },
+              "calls_accept": {
+                "mean": 0.0859375,
+                "low": 0.03125,
+                "high": 0.1484375
+              },
+              "calls_reject": {
+                "mean": 0.9036458333333334,
+                "low": 0.8411458333333334,
+                "high": 0.9583333333333334
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 4.3828125,
+                "low": 1.4374348958333334,
+                "high": 8.013085937500001
+              },
+              "block_fraction": {
+                "mean": 0.005576097328244275,
+                "low": 0.0018287975773960984,
+                "high": 0.01019476582379135
+              },
+              "mean_payload_bytes": {
+                "mean": 140.25,
+                "low": 45.99791666666667,
+                "high": 256.41875000000005
+              },
+              "payload_fraction": {
+                "mean": 0.005579646721833226,
+                "low": 0.0018299616751538293,
+                "high": 0.010201255171865053
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6428.25,
+                "low": 6333.997916666666,
+                "high": 6544.418750000001
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.20456498217922606,
+                "low": 0.201565615983537,
+                "high": 0.2082617983070265
+              },
+              "mean_full_payload": {
+                "mean": 25136.0,
+                "low": 25136.0,
+                "high": 25136.0
+              },
+              "resolved": {
+                "mean": 0.9895833333333334,
+                "low": 0.9765625,
+                "high": 1.0
+              },
+              "resolved_two": {
+                "mean": 0.9010416666666666,
+                "low": 0.8333333333333334,
+                "high": 0.9583333333333334
+              },
+              "zero_read": {
+                "mean": 0.8645833333333334,
+                "low": 0.7916666666666666,
+                "high": 0.9270833333333334
+              },
+              "unresolved": {
+                "mean": 0.010416666666666666,
+                "low": 0.0,
+                "high": 0.0234375
+              },
+              "mean_audit_ms": {
+                "mean": 6.374042969582661,
+                "low": 5.112491953335999,
+                "high": 7.8304550471254215
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.010416666666666666,
+                "low": 0.0,
+                "high": 0.0234375
+              }
+            }
+          },
+          "independent_cell": {
+            "counts": {
+              "accept": 34,
+              "blocks_read": 1335,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9652224,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 42720,
+              "reject": 349,
+              "resolved": 383,
+              "terminal_both_outcomes_witnessed": 1,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 35,
+              "unresolved": 1,
+              "within_state_binary_bound": 376,
+              "within_two": 349,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.09114583333333333,
+                "low": 0.036458333333333336,
+                "high": 0.15625
+              },
+              "calls_accept": {
+                "mean": 0.08854166666666667,
+                "low": 0.03125,
+                "high": 0.15104166666666666
+              },
+              "calls_reject": {
+                "mean": 0.9088541666666666,
+                "low": 0.84375,
+                "high": 0.9635416666666666
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 3.4765625,
+                "low": 0.5026041666666666,
+                "high": 7.484440104166667
+              },
+              "block_fraction": {
+                "mean": 0.0044231075063613234,
+                "low": 0.0006394455046649705,
+                "high": 0.009522188427692962
+              },
+              "mean_payload_bytes": {
+                "mean": 111.25,
+                "low": 16.083333333333332,
+                "high": 239.50208333333333
+              },
+              "payload_fraction": {
+                "mean": 0.004425922978994271,
+                "low": 0.0006398525355399957,
+                "high": 0.009528249655208994
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6399.25,
+                "low": 6304.083333333333,
+                "high": 6527.502083333334
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.20364212067209775,
+                "low": 0.20061364986422267,
+                "high": 0.20772346242786832
+              },
+              "mean_full_payload": {
+                "mean": 25136.0,
+                "low": 25136.0,
+                "high": 25136.0
+              },
+              "resolved": {
+                "mean": 0.9973958333333334,
+                "low": 0.9921875,
+                "high": 1.0
+              },
+              "resolved_two": {
+                "mean": 0.9088541666666666,
+                "low": 0.84375,
+                "high": 0.96875
+              },
+              "zero_read": {
+                "mean": 0.8645833333333334,
+                "low": 0.7916666666666666,
+                "high": 0.9270833333333334
+              },
+              "unresolved": {
+                "mean": 0.0026041666666666665,
+                "low": 0.0,
+                "high": 0.0078125
+              },
+              "mean_audit_ms": {
+                "mean": 6.2533335941831565,
+                "low": 5.0217560290169185,
+                "high": 7.704402624335671
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.0026041666666666665,
+                "low": 0.0,
+                "high": 0.0078125
+              }
+            }
+          },
+          "shared_mean_only": {
+            "counts": {
+              "accept": 36,
+              "blocks_read": 0,
+              "decisions": 384,
+              "false_accept": 3,
+              "false_reject": 4,
+              "full_payload_bytes": 9652224,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 0,
+              "reject": 348,
+              "resolved": 0,
+              "true_accept": 37,
+              "within_two": 0,
+              "wrong": 7
+            },
+            "max_reads": 0,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.09635416666666667,
+                "low": 0.041666666666666664,
+                "high": 0.15885416666666666
+              },
+              "calls_accept": {
+                "mean": 0.09375,
+                "low": 0.03125,
+                "high": 0.15625
+              },
+              "calls_reject": {
+                "mean": 0.90625,
+                "low": 0.84375,
+                "high": 0.96875
+              },
+              "call_error_rate": {
+                "mean": 0.018229166666666668,
+                "low": 0.005208333333333333,
+                "high": 0.036458333333333336
+              },
+              "false_accept_rate": {
+                "mean": 0.0078125,
+                "low": 0.0,
+                "high": 0.020833333333333332
+              },
+              "false_reject_rate": {
+                "mean": 0.010416666666666666,
+                "low": 0.0,
+                "high": 0.0234375
+              },
+              "mean_blocks": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "block_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_payload_bytes": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "payload_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.20010183299389003,
+                "low": 0.20010183299389003,
+                "high": 0.20010183299389003
+              },
+              "mean_full_payload": {
+                "mean": 25136.0,
+                "low": 25136.0,
+                "high": 25136.0
+              },
+              "accuracy": {
+                "mean": 0.9817708333333334,
+                "low": 0.9635416666666666,
+                "high": 0.9947916666666666
+              }
+            }
+          }
+        },
+        "paired": {
+          "shared_phase_minus_shared_cell_resolved_two": {
+            "mean": 0.09895833333333333,
+            "low": 0.041666666666666664,
+            "high": 0.16666666666666666
+          },
+          "shared_phase_minus_shared_cell_resolved": {
+            "mean": 0.010416666666666666,
+            "low": 0.0,
+            "high": 0.0234375
+          },
+          "shared_phase_minus_shared_cell_block_fraction": {
+            "mean": -0.005413751060220527,
+            "low": -0.009986034907760814,
+            "high": -0.0017260887139525021
+          },
+          "shared_phase_minus_shared_cell_mean_blocks": {
+            "mean": -4.255208333333333,
+            "low": -7.8490234375,
+            "high": -1.3567057291666664
+          },
+          "shared_phase_minus_shared_cell_mean_payload_bytes": {
+            "mean": -136.16666666666666,
+            "low": -251.16875,
+            "high": -43.414583333333326
+          },
+          "independent_cell_minus_shared_cell_resolved_two": {
+            "mean": 0.0078125,
+            "low": 0.0,
+            "high": 0.018229166666666668
+          },
+          "independent_cell_minus_shared_cell_resolved": {
+            "mean": 0.0078125,
+            "low": 0.0,
+            "high": 0.018229166666666668
+          },
+          "independent_cell_minus_shared_cell_actual_accept_rate": {
+            "mean": -0.005208333333333333,
+            "low": -0.018229166666666668,
+            "high": 0.010416666666666666
+          },
+          "independent_cell_minus_shared_cell_block_fraction": {
+            "mean": -0.0011529898218829513,
+            "low": -0.0037306509754028837,
+            "high": 0.0008282972858354539
+          },
+          "shared_mean_only_minus_shared_phase_call_error_rate": {
+            "mean": 0.018229166666666668,
+            "low": 0.005208333333333333,
+            "high": 0.036458333333333336
+          }
+        }
+      },
+      "0.03": {
+        "methods": {
+          "shared_phase": {
+            "counts": {
+              "accept": 336,
+              "blocks_read": 355,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9652224,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 11360,
+              "reject": 48,
+              "resolved": 384,
+              "true_accept": 336,
+              "within_state_binary_bound": 384,
+              "within_two": 383,
+              "wrong": 0
+            },
+            "max_reads": 3,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.875,
+                "low": 0.8177083333333334,
+                "high": 0.9270833333333334
+              },
+              "calls_accept": {
+                "mean": 0.875,
+                "low": 0.8177083333333334,
+                "high": 0.9270833333333334
+              },
+              "calls_reject": {
+                "mean": 0.125,
+                "low": 0.07291666666666667,
+                "high": 0.18229166666666666
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 0.9244791666666666,
+                "low": 0.8541666666666666,
+                "high": 0.9817708333333334
+              },
+              "block_fraction": {
+                "mean": 0.0011761821458863445,
+                "low": 0.0010867260390161155,
+                "high": 0.0012490723070398644
+              },
+              "mean_payload_bytes": {
+                "mean": 29.583333333333332,
+                "low": 27.333333333333332,
+                "high": 31.416666666666668
+              },
+              "payload_fraction": {
+                "mean": 0.0011769308296201992,
+                "low": 0.001087417780606832,
+                "high": 0.0012498673880755355
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6317.583333333333,
+                "low": 6315.333333333333,
+                "high": 6319.416666666667
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.2010432578071962,
+                "low": 0.20097165648336732,
+                "high": 0.20110159962661237
+              },
+              "mean_full_payload": {
+                "mean": 25136.0,
+                "low": 25136.0,
+                "high": 25136.0
+              },
+              "resolved": {
+                "mean": 1.0,
+                "low": 1.0,
+                "high": 1.0
+              },
+              "resolved_two": {
+                "mean": 0.9973958333333334,
+                "low": 0.9921875,
+                "high": 1.0
+              },
+              "zero_read": {
+                "mean": 0.09375,
+                "low": 0.041666666666666664,
+                "high": 0.15625
+              },
+              "unresolved": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_audit_ms": {
+                "mean": 0.24634322865798217,
+                "low": 0.22913775410794796,
+                "high": 0.26467847399089806
+              }
+            }
+          },
+          "shared_cell": {
+            "counts": {
+              "accept": 296,
+              "blocks_read": 34531,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9652224,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 1104992,
+              "reject": 48,
+              "resolved": 344,
+              "terminal_both_outcomes_witnessed": 40,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 336,
+              "unresolved": 40,
+              "within_state_binary_bound": 159,
+              "within_two": 86,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.875,
+                "low": 0.8177083333333334,
+                "high": 0.9270833333333334
+              },
+              "calls_accept": {
+                "mean": 0.7708333333333334,
+                "low": 0.7005208333333334,
+                "high": 0.8333333333333334
+              },
+              "calls_reject": {
+                "mean": 0.125,
+                "low": 0.07291666666666667,
+                "high": 0.18229166666666666
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 89.92447916666667,
+                "low": 73.00481770833333,
+                "high": 107.19108072916667
+              },
+              "block_fraction": {
+                "mean": 0.11440773430873623,
+                "low": 0.09288144746607296,
+                "high": 0.1363754207750212
+              },
+              "mean_payload_bytes": {
+                "mean": 2877.5833333333335,
+                "low": 2336.1541666666667,
+                "high": 3430.1145833333335
+              },
+              "payload_fraction": {
+                "mean": 0.11448055909187353,
+                "low": 0.09294056996605134,
+                "high": 0.13646222880861447
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 9165.583333333334,
+                "low": 8624.154166666665,
+                "high": 9718.114583333334
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.29167462236931435,
+                "low": 0.2744448245502376,
+                "high": 0.30925771968346916
+              },
+              "mean_full_payload": {
+                "mean": 25136.0,
+                "low": 25136.0,
+                "high": 25136.0
+              },
+              "resolved": {
+                "mean": 0.8958333333333334,
+                "low": 0.8463541666666666,
+                "high": 0.9375
+              },
+              "resolved_two": {
+                "mean": 0.22395833333333334,
+                "low": 0.14322916666666666,
+                "high": 0.3072916666666667
+              },
+              "zero_read": {
+                "mean": 0.03125,
+                "low": 0.0,
+                "high": 0.07291666666666667
+              },
+              "unresolved": {
+                "mean": 0.10416666666666667,
+                "low": 0.0625,
+                "high": 0.15364583333333334
+              },
+              "mean_audit_ms": {
+                "mean": 29.646638018524147,
+                "low": 26.655791995775264,
+                "high": 32.70620908707542
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.10416666666666667,
+                "low": 0.0625,
+                "high": 0.15364583333333334
+              }
+            }
+          },
+          "independent_cell": {
+            "counts": {
+              "accept": 284,
+              "blocks_read": 32320,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9652224,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 1034240,
+              "reject": 67,
+              "resolved": 351,
+              "terminal_both_outcomes_witnessed": 33,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 315,
+              "unresolved": 33,
+              "within_state_binary_bound": 166,
+              "within_two": 97,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.8203125,
+                "low": 0.75,
+                "high": 0.8828125
+              },
+              "calls_accept": {
+                "mean": 0.7395833333333334,
+                "low": 0.65625,
+                "high": 0.8125
+              },
+              "calls_reject": {
+                "mean": 0.17447916666666666,
+                "low": 0.11458333333333333,
+                "high": 0.24479166666666666
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 84.16666666666667,
+                "low": 68.28899739583333,
+                "high": 100.72135416666667
+              },
+              "block_fraction": {
+                "mean": 0.10708227311280745,
+                "low": 0.08688167607612383,
+                "high": 0.1281442164970314
+              },
+              "mean_payload_bytes": {
+                "mean": 2693.3333333333335,
+                "low": 2185.2479166666667,
+                "high": 3223.0833333333335
+              },
+              "payload_fraction": {
+                "mean": 0.10715043496711224,
+                "low": 0.08693697949819648,
+                "high": 0.12822578506259286
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 8981.333333333334,
+                "low": 8473.247916666667,
+                "high": 9511.083333333334
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.28581126951799046,
+                "low": 0.26964256353954513,
+                "high": 0.3026694034283775
+              },
+              "mean_full_payload": {
+                "mean": 25136.0,
+                "low": 25136.0,
+                "high": 25136.0
+              },
+              "resolved": {
+                "mean": 0.9140625,
+                "low": 0.8671875,
+                "high": 0.9557291666666666
+              },
+              "resolved_two": {
+                "mean": 0.2526041666666667,
+                "low": 0.16666666666666666,
+                "high": 0.34375
+              },
+              "zero_read": {
+                "mean": 0.03125,
+                "low": 0.0,
+                "high": 0.07291666666666667
+              },
+              "unresolved": {
+                "mean": 0.0859375,
+                "low": 0.044270833333333336,
+                "high": 0.1328125
+              },
+              "mean_audit_ms": {
+                "mean": 28.07076484426337,
+                "low": 25.19398673419649,
+                "high": 30.984901772429414
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.0859375,
+                "low": 0.044270833333333336,
+                "high": 0.1328125
+              }
+            }
+          },
+          "shared_mean_only": {
+            "counts": {
+              "accept": 332,
+              "blocks_read": 0,
+              "decisions": 384,
+              "false_accept": 16,
+              "false_reject": 20,
+              "full_payload_bytes": 9652224,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 0,
+              "reject": 52,
+              "resolved": 0,
+              "true_accept": 336,
+              "within_two": 0,
+              "wrong": 36
+            },
+            "max_reads": 0,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.875,
+                "low": 0.8177083333333334,
+                "high": 0.9270833333333334
+              },
+              "calls_accept": {
+                "mean": 0.8645833333333334,
+                "low": 0.7916666666666666,
+                "high": 0.9270833333333334
+              },
+              "calls_reject": {
+                "mean": 0.13541666666666666,
+                "low": 0.07291666666666667,
+                "high": 0.20833333333333334
+              },
+              "call_error_rate": {
+                "mean": 0.09375,
+                "low": 0.052083333333333336,
+                "high": 0.140625
+              },
+              "false_accept_rate": {
+                "mean": 0.041666666666666664,
+                "low": 0.015625,
+                "high": 0.07291666666666667
+              },
+              "false_reject_rate": {
+                "mean": 0.052083333333333336,
+                "low": 0.018229166666666668,
+                "high": 0.09635416666666667
+              },
+              "mean_blocks": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "block_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_payload_bytes": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "payload_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.20010183299389003,
+                "low": 0.20010183299389003,
+                "high": 0.20010183299389003
+              },
+              "mean_full_payload": {
+                "mean": 25136.0,
+                "low": 25136.0,
+                "high": 25136.0
+              },
+              "accuracy": {
+                "mean": 0.90625,
+                "low": 0.859375,
+                "high": 0.9479166666666666
+              }
+            }
+          }
+        },
+        "paired": {
+          "shared_phase_minus_shared_cell_resolved_two": {
+            "mean": 0.7734375,
+            "low": 0.6875,
+            "high": 0.8541666666666666
+          },
+          "shared_phase_minus_shared_cell_resolved": {
+            "mean": 0.10416666666666667,
+            "low": 0.0625,
+            "high": 0.15364583333333334
+          },
+          "shared_phase_minus_shared_cell_block_fraction": {
+            "mean": -0.11323155216284987,
+            "low": -0.13516204808100085,
+            "high": -0.09169913592027142
+          },
+          "shared_phase_minus_shared_cell_mean_blocks": {
+            "mean": -89.0,
+            "low": -106.23736979166667,
+            "high": -72.07552083333333
+          },
+          "shared_phase_minus_shared_cell_mean_payload_bytes": {
+            "mean": -2848.0,
+            "low": -3399.5958333333333,
+            "high": -2306.4166666666665
+          },
+          "independent_cell_minus_shared_cell_resolved_two": {
+            "mean": 0.028645833333333332,
+            "low": -0.007877604166666644,
+            "high": 0.0703125
+          },
+          "independent_cell_minus_shared_cell_resolved": {
+            "mean": 0.018229166666666668,
+            "low": -0.010416666666666666,
+            "high": 0.052083333333333336
+          },
+          "independent_cell_minus_shared_cell_actual_accept_rate": {
+            "mean": -0.0546875,
+            "low": -0.09635416666666667,
+            "high": -0.015625
+          },
+          "independent_cell_minus_shared_cell_block_fraction": {
+            "mean": -0.007325461195928752,
+            "low": -0.01727869553117048,
+            "high": 0.0009344849978795614
+          },
+          "shared_mean_only_minus_shared_phase_call_error_rate": {
+            "mean": 0.09375,
+            "low": 0.052083333333333336,
+            "high": 0.140625
+          }
+        }
+      }
+    },
+    "pythia-1b": {
+      "0.01": {
+        "methods": {
+          "shared_phase": {
+            "counts": {
+              "accept": 214,
+              "blocks_read": 301,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9658368,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 9632,
+              "reject": 170,
+              "resolved": 384,
+              "true_accept": 214,
+              "within_state_binary_bound": 384,
+              "within_two": 377,
+              "wrong": 0
+            },
+            "max_reads": 5,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.5572916666666666,
+                "low": 0.46875,
+                "high": 0.640625
+              },
+              "calls_accept": {
+                "mean": 0.5572916666666666,
+                "low": 0.46875,
+                "high": 0.640625
+              },
+              "calls_reject": {
+                "mean": 0.4427083333333333,
+                "low": 0.359375,
+                "high": 0.53125
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 0.7838541666666666,
+                "low": 0.6796223958333334,
+                "high": 0.8854166666666666
+              },
+              "block_fraction": {
+                "mean": 0.0009972699321458864,
+                "low": 0.0008646595366836303,
+                "high": 0.0011264843087362172
+              },
+              "mean_payload_bytes": {
+                "mean": 25.083333333333332,
+                "low": 21.74791666666667,
+                "high": 28.333333333333332
+              },
+              "payload_fraction": {
+                "mean": 0.0009972699321458864,
+                "low": 0.0008646595366836303,
+                "high": 0.0011264843087362172
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6313.083333333333,
+                "low": 6309.747916666666,
+                "high": 6316.333333333333
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.2007978159457167,
+                "low": 0.2006917276293469,
+                "high": 0.20090118744698895
+              },
+              "mean_full_payload": {
+                "mean": 25152.0,
+                "low": 25152.0,
+                "high": 25152.0
+              },
+              "resolved": {
+                "mean": 1.0,
+                "low": 1.0,
+                "high": 1.0
+              },
+              "resolved_two": {
+                "mean": 0.9817708333333334,
+                "low": 0.9661458333333334,
+                "high": 0.9947916666666666
+              },
+              "zero_read": {
+                "mean": 0.28125,
+                "low": 0.1875,
+                "high": 0.375
+              },
+              "unresolved": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_audit_ms": {
+                "mean": 0.21237786601583744,
+                "low": 0.19557944463789073,
+                "high": 0.22961878826966617
+              }
+            }
+          },
+          "shared_cell": {
+            "counts": {
+              "accept": 173,
+              "blocks_read": 23391,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9658368,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 748512,
+              "reject": 166,
+              "resolved": 339,
+              "terminal_both_outcomes_witnessed": 45,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 214,
+              "unresolved": 45,
+              "within_state_binary_bound": 236,
+              "within_two": 149,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.5572916666666666,
+                "low": 0.46875,
+                "high": 0.640625
+              },
+              "calls_accept": {
+                "mean": 0.4505208333333333,
+                "low": 0.3619791666666667,
+                "high": 0.5339192708333336
+              },
+              "calls_reject": {
+                "mean": 0.4322916666666667,
+                "low": 0.3489583333333333,
+                "high": 0.5208333333333334
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 60.9140625,
+                "low": 47.726171875,
+                "high": 74.80221354166666
+              },
+              "block_fraction": {
+                "mean": 0.0774988072519084,
+                "low": 0.060720320451653945,
+                "high": 0.09516821061280746
+              },
+              "mean_payload_bytes": {
+                "mean": 1949.25,
+                "low": 1527.2375,
+                "high": 2393.670833333333
+              },
+              "payload_fraction": {
+                "mean": 0.0774988072519084,
+                "low": 0.060720320451653945,
+                "high": 0.09516821061280746
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 8237.25,
+                "low": 7815.2375,
+                "high": 8681.670833333334
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.2619990458015267,
+                "low": 0.24857625636132316,
+                "high": 0.276134568490246
+              },
+              "mean_full_payload": {
+                "mean": 25152.0,
+                "low": 25152.0,
+                "high": 25152.0
+              },
+              "resolved": {
+                "mean": 0.8828125,
+                "low": 0.8411458333333334,
+                "high": 0.921875
+              },
+              "resolved_two": {
+                "mean": 0.3880208333333333,
+                "low": 0.29680989583333334,
+                "high": 0.4817708333333333
+              },
+              "zero_read": {
+                "mean": 0.2708333333333333,
+                "low": 0.18723958333333343,
+                "high": 0.3645833333333333
+              },
+              "unresolved": {
+                "mean": 0.1171875,
+                "low": 0.078125,
+                "high": 0.15885416666666666
+              },
+              "mean_audit_ms": {
+                "mean": 22.743852604586817,
+                "low": 19.759152116356898,
+                "high": 25.848264727350546
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.1171875,
+                "low": 0.078125,
+                "high": 0.15885416666666666
+              }
+            }
+          },
+          "independent_cell": {
+            "counts": {
+              "accept": 153,
+              "blocks_read": 20223,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9658368,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 647136,
+              "reject": 198,
+              "resolved": 351,
+              "terminal_both_outcomes_witnessed": 33,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 184,
+              "unresolved": 33,
+              "within_state_binary_bound": 255,
+              "within_two": 148,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.4791666666666667,
+                "low": 0.3853515625,
+                "high": 0.5651041666666666
+              },
+              "calls_accept": {
+                "mean": 0.3984375,
+                "low": 0.3125,
+                "high": 0.4791666666666667
+              },
+              "calls_reject": {
+                "mean": 0.515625,
+                "low": 0.4296875,
+                "high": 0.6094401041666669
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 52.6640625,
+                "low": 37.90234375,
+                "high": 68.64446614583335
+              },
+              "block_fraction": {
+                "mean": 0.06700262404580153,
+                "low": 0.04822181138676845,
+                "high": 0.08733392639419
+              },
+              "mean_payload_bytes": {
+                "mean": 1685.25,
+                "low": 1212.875,
+                "high": 2196.622916666667
+              },
+              "payload_fraction": {
+                "mean": 0.06700262404580153,
+                "low": 0.04822181138676845,
+                "high": 0.08733392639419
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 7973.25,
+                "low": 7500.875,
+                "high": 8484.622916666667
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.25360209923664123,
+                "low": 0.23857744910941478,
+                "high": 0.269867141115352
+              },
+              "mean_full_payload": {
+                "mean": 25152.0,
+                "low": 25152.0,
+                "high": 25152.0
+              },
+              "resolved": {
+                "mean": 0.9140625,
+                "low": 0.8645833333333334,
+                "high": 0.9557291666666666
+              },
+              "resolved_two": {
+                "mean": 0.3854166666666667,
+                "low": 0.2942708333333333,
+                "high": 0.4791666666666667
+              },
+              "zero_read": {
+                "mean": 0.2708333333333333,
+                "low": 0.18723958333333343,
+                "high": 0.3645833333333333
+              },
+              "unresolved": {
+                "mean": 0.0859375,
+                "low": 0.044270833333333336,
+                "high": 0.13541666666666666
+              },
+              "mean_audit_ms": {
+                "mean": 21.53573958275956,
+                "low": 18.3423696347442,
+                "high": 24.921052661174294
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.0859375,
+                "low": 0.044270833333333336,
+                "high": 0.13541666666666666
+              }
+            }
+          },
+          "shared_mean_only": {
+            "counts": {
+              "accept": 176,
+              "blocks_read": 0,
+              "decisions": 384,
+              "false_accept": 9,
+              "false_reject": 47,
+              "full_payload_bytes": 9658368,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 0,
+              "reject": 208,
+              "resolved": 0,
+              "true_accept": 214,
+              "within_two": 0,
+              "wrong": 56
+            },
+            "max_reads": 0,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.5572916666666666,
+                "low": 0.46875,
+                "high": 0.640625
+              },
+              "calls_accept": {
+                "mean": 0.4583333333333333,
+                "low": 0.3645833333333333,
+                "high": 0.5520833333333334
+              },
+              "calls_reject": {
+                "mean": 0.5416666666666666,
+                "low": 0.4479166666666667,
+                "high": 0.6354166666666666
+              },
+              "call_error_rate": {
+                "mean": 0.14583333333333334,
+                "low": 0.1015625,
+                "high": 0.19270833333333334
+              },
+              "false_accept_rate": {
+                "mean": 0.0234375,
+                "low": 0.0078125,
+                "high": 0.041666666666666664
+              },
+              "false_reject_rate": {
+                "mean": 0.12239583333333333,
+                "low": 0.078125,
+                "high": 0.16927083333333334
+              },
+              "mean_blocks": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "block_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_payload_bytes": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "payload_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.19999999999999998,
+                "low": 0.19999999999999998,
+                "high": 0.19999999999999998
+              },
+              "mean_full_payload": {
+                "mean": 25152.0,
+                "low": 25152.0,
+                "high": 25152.0
+              },
+              "accuracy": {
+                "mean": 0.8541666666666666,
+                "low": 0.8072916666666666,
+                "high": 0.8984375
+              }
+            }
+          }
+        },
+        "paired": {
+          "shared_phase_minus_shared_cell_resolved_two": {
+            "mean": 0.59375,
+            "low": 0.5025390625,
+            "high": 0.6875
+          },
+          "shared_phase_minus_shared_cell_resolved": {
+            "mean": 0.1171875,
+            "low": 0.078125,
+            "high": 0.15885416666666666
+          },
+          "shared_phase_minus_shared_cell_block_fraction": {
+            "mean": -0.07650153731976252,
+            "low": -0.09413134807039865,
+            "high": -0.05981234096692111
+          },
+          "shared_phase_minus_shared_cell_mean_blocks": {
+            "mean": -60.130208333333336,
+            "low": -73.98723958333333,
+            "high": -47.0125
+          },
+          "shared_phase_minus_shared_cell_mean_payload_bytes": {
+            "mean": -1924.1666666666667,
+            "low": -2367.5916666666667,
+            "high": -1504.4
+          },
+          "independent_cell_minus_shared_cell_resolved_two": {
+            "mean": -0.0026041666666666665,
+            "low": -0.033919270833333307,
+            "high": 0.03125
+          },
+          "independent_cell_minus_shared_cell_resolved": {
+            "mean": 0.03125,
+            "low": -0.010416666666666666,
+            "high": 0.07291666666666667
+          },
+          "independent_cell_minus_shared_cell_actual_accept_rate": {
+            "mean": -0.078125,
+            "low": -0.11458333333333333,
+            "high": -0.0390625
+          },
+          "independent_cell_minus_shared_cell_block_fraction": {
+            "mean": -0.010496183206106869,
+            "low": -0.021181383852841393,
+            "high": -0.0002383839588634439
+          },
+          "shared_mean_only_minus_shared_phase_call_error_rate": {
+            "mean": 0.14583333333333334,
+            "low": 0.1015625,
+            "high": 0.19270833333333334
+          }
+        }
+      },
+      "0.002": {
+        "methods": {
+          "shared_phase": {
+            "counts": {
+              "accept": 85,
+              "blocks_read": 115,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9658368,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 3680,
+              "reject": 299,
+              "resolved": 384,
+              "true_accept": 85,
+              "within_state_binary_bound": 384,
+              "within_two": 383,
+              "wrong": 0
+            },
+            "max_reads": 3,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.22135416666666666,
+                "low": 0.15097656250000002,
+                "high": 0.2916666666666667
+              },
+              "calls_accept": {
+                "mean": 0.22135416666666666,
+                "low": 0.15097656250000002,
+                "high": 0.2916666666666667
+              },
+              "calls_reject": {
+                "mean": 0.7786458333333334,
+                "low": 0.7083333333333334,
+                "high": 0.8490234375000003
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 0.2994791666666667,
+                "low": 0.20572916666666666,
+                "high": 0.3958333333333333
+              },
+              "block_fraction": {
+                "mean": 0.0003810167514843087,
+                "low": 0.0002617419423240034,
+                "high": 0.000503604749787956
+              },
+              "mean_payload_bytes": {
+                "mean": 9.583333333333334,
+                "low": 6.583333333333333,
+                "high": 12.666666666666666
+              },
+              "payload_fraction": {
+                "mean": 0.0003810167514843087,
+                "low": 0.0002617419423240034,
+                "high": 0.000503604749787956
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6297.583333333333,
+                "low": 6294.583333333333,
+                "high": 6300.666666666667
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.20030481340118741,
+                "low": 0.20020939355385922,
+                "high": 0.20040288379983032
+              },
+              "mean_full_payload": {
+                "mean": 25152.0,
+                "low": 25152.0,
+                "high": 25152.0
+              },
+              "resolved": {
+                "mean": 1.0,
+                "low": 1.0,
+                "high": 1.0
+              },
+              "resolved_two": {
+                "mean": 0.9973958333333334,
+                "low": 0.9921875,
+                "high": 1.0
+              },
+              "zero_read": {
+                "mean": 0.71875,
+                "low": 0.6354166666666666,
+                "high": 0.8020833333333334
+              },
+              "unresolved": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_audit_ms": {
+                "mean": 0.13705025958188344,
+                "low": 0.12109125635030675,
+                "high": 0.15279232911401172
+              }
+            }
+          },
+          "shared_cell": {
+            "counts": {
+              "accept": 74,
+              "blocks_read": 7085,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9658368,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 226720,
+              "reject": 297,
+              "resolved": 371,
+              "terminal_both_outcomes_witnessed": 13,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 85,
+              "unresolved": 13,
+              "within_state_binary_bound": 332,
+              "within_two": 288,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.22135416666666666,
+                "low": 0.15097656250000002,
+                "high": 0.2916666666666667
+              },
+              "calls_accept": {
+                "mean": 0.19270833333333334,
+                "low": 0.125,
+                "high": 0.2578125
+              },
+              "calls_reject": {
+                "mean": 0.7734375,
+                "low": 0.6979166666666666,
+                "high": 0.8489583333333334
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 18.450520833333332,
+                "low": 9.351302083333334,
+                "high": 29.500651041666668
+              },
+              "block_fraction": {
+                "mean": 0.02347394508057676,
+                "low": 0.011897330894826126,
+                "high": 0.03753263491306193
+              },
+              "mean_payload_bytes": {
+                "mean": 590.4166666666666,
+                "low": 299.2416666666667,
+                "high": 944.0208333333334
+              },
+              "payload_fraction": {
+                "mean": 0.02347394508057676,
+                "low": 0.011897330894826126,
+                "high": 0.03753263491306193
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6878.416666666667,
+                "low": 6587.241666666667,
+                "high": 7232.020833333333
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.2187791560644614,
+                "low": 0.20951786471586092,
+                "high": 0.2300261079304495
+              },
+              "mean_full_payload": {
+                "mean": 25152.0,
+                "low": 25152.0,
+                "high": 25152.0
+              },
+              "resolved": {
+                "mean": 0.9661458333333334,
+                "low": 0.9401041666666666,
+                "high": 0.9895833333333334
+              },
+              "resolved_two": {
+                "mean": 0.75,
+                "low": 0.6640625,
+                "high": 0.8307291666666666
+              },
+              "zero_read": {
+                "mean": 0.7083333333333334,
+                "low": 0.6145833333333334,
+                "high": 0.8020833333333334
+              },
+              "unresolved": {
+                "mean": 0.033854166666666664,
+                "low": 0.010416666666666666,
+                "high": 0.059895833333333336
+              },
+              "mean_audit_ms": {
+                "mean": 10.813974219672673,
+                "low": 8.448886843973469,
+                "high": 13.240069621485873
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.033854166666666664,
+                "low": 0.010416666666666666,
+                "high": 0.059895833333333336
+              }
+            }
+          },
+          "independent_cell": {
+            "counts": {
+              "accept": 72,
+              "blocks_read": 5734,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9658368,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 183488,
+              "reject": 306,
+              "resolved": 378,
+              "terminal_both_outcomes_witnessed": 6,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 77,
+              "unresolved": 6,
+              "within_state_binary_bound": 337,
+              "within_two": 292,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.20052083333333334,
+                "low": 0.12760416666666666,
+                "high": 0.2734375
+              },
+              "calls_accept": {
+                "mean": 0.1875,
+                "low": 0.11979166666666667,
+                "high": 0.25266927083333357
+              },
+              "calls_reject": {
+                "mean": 0.796875,
+                "low": 0.7239583333333334,
+                "high": 0.8672526041666669
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 14.932291666666666,
+                "low": 6.876888020833334,
+                "high": 24.980338541666672
+              },
+              "block_fraction": {
+                "mean": 0.01899782654792197,
+                "low": 0.008749221400551314,
+                "high": 0.0317816011980492
+              },
+              "mean_payload_bytes": {
+                "mean": 477.8333333333333,
+                "low": 220.0604166666667,
+                "high": 799.3708333333335
+              },
+              "payload_fraction": {
+                "mean": 0.01899782654792197,
+                "low": 0.008749221400551314,
+                "high": 0.0317816011980492
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6765.833333333333,
+                "low": 6508.060416666666,
+                "high": 7087.370833333333
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.21519826123833755,
+                "low": 0.20699937712044103,
+                "high": 0.22542528095843936
+              },
+              "mean_full_payload": {
+                "mean": 25152.0,
+                "low": 25152.0,
+                "high": 25152.0
+              },
+              "resolved": {
+                "mean": 0.984375,
+                "low": 0.96875,
+                "high": 0.9973958333333334
+              },
+              "resolved_two": {
+                "mean": 0.7604166666666666,
+                "low": 0.6744791666666666,
+                "high": 0.8385416666666666
+              },
+              "zero_read": {
+                "mean": 0.7083333333333334,
+                "low": 0.6145833333333334,
+                "high": 0.8020833333333334
+              },
+              "unresolved": {
+                "mean": 0.015625,
+                "low": 0.0026041666666666665,
+                "high": 0.03125
+              },
+              "mean_audit_ms": {
+                "mean": 10.546354686387835,
+                "low": 8.401615219709885,
+                "high": 12.867447548633965
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.015625,
+                "low": 0.0026041666666666665,
+                "high": 0.03125
+              }
+            }
+          },
+          "shared_mean_only": {
+            "counts": {
+              "accept": 76,
+              "blocks_read": 0,
+              "decisions": 384,
+              "false_accept": 4,
+              "false_reject": 13,
+              "full_payload_bytes": 9658368,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 0,
+              "reject": 308,
+              "resolved": 0,
+              "true_accept": 85,
+              "within_two": 0,
+              "wrong": 17
+            },
+            "max_reads": 0,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.22135416666666666,
+                "low": 0.15097656250000002,
+                "high": 0.2916666666666667
+              },
+              "calls_accept": {
+                "mean": 0.19791666666666666,
+                "low": 0.13541666666666666,
+                "high": 0.2708333333333333
+              },
+              "calls_reject": {
+                "mean": 0.8020833333333334,
+                "low": 0.7291666666666666,
+                "high": 0.8645833333333334
+              },
+              "call_error_rate": {
+                "mean": 0.044270833333333336,
+                "low": 0.015625,
+                "high": 0.08333333333333333
+              },
+              "false_accept_rate": {
+                "mean": 0.010416666666666666,
+                "low": 0.0,
+                "high": 0.0234375
+              },
+              "false_reject_rate": {
+                "mean": 0.033854166666666664,
+                "low": 0.010416666666666666,
+                "high": 0.0625
+              },
+              "mean_blocks": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "block_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_payload_bytes": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "payload_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.19999999999999998,
+                "low": 0.19999999999999998,
+                "high": 0.19999999999999998
+              },
+              "mean_full_payload": {
+                "mean": 25152.0,
+                "low": 25152.0,
+                "high": 25152.0
+              },
+              "accuracy": {
+                "mean": 0.9557291666666666,
+                "low": 0.9166666666666666,
+                "high": 0.984375
+              }
+            }
+          }
+        },
+        "paired": {
+          "shared_phase_minus_shared_cell_resolved_two": {
+            "mean": 0.24739583333333334,
+            "low": 0.16666666666666666,
+            "high": 0.33079427083333357
+          },
+          "shared_phase_minus_shared_cell_resolved": {
+            "mean": 0.033854166666666664,
+            "low": 0.010416666666666666,
+            "high": 0.059895833333333336
+          },
+          "shared_phase_minus_shared_cell_block_fraction": {
+            "mean": -0.02309292832909245,
+            "low": -0.03707980478689567,
+            "high": -0.01159848123409669
+          },
+          "shared_phase_minus_shared_cell_mean_blocks": {
+            "mean": -18.151041666666668,
+            "low": -29.1447265625,
+            "high": -9.116406249999997
+          },
+          "shared_phase_minus_shared_cell_mean_payload_bytes": {
+            "mean": -580.8333333333334,
+            "low": -932.63125,
+            "high": -291.7249999999999
+          },
+          "independent_cell_minus_shared_cell_resolved_two": {
+            "mean": 0.010416666666666666,
+            "low": 0.0,
+            "high": 0.0234375
+          },
+          "independent_cell_minus_shared_cell_resolved": {
+            "mean": 0.018229166666666668,
+            "low": 0.0,
+            "high": 0.0390625
+          },
+          "independent_cell_minus_shared_cell_actual_accept_rate": {
+            "mean": -0.020833333333333332,
+            "low": -0.044270833333333336,
+            "high": 0.0
+          },
+          "independent_cell_minus_shared_cell_block_fraction": {
+            "mean": -0.004476118532654793,
+            "low": -0.010181513067217983,
+            "high": 0.000888845817430029
+          },
+          "shared_mean_only_minus_shared_phase_call_error_rate": {
+            "mean": 0.044270833333333336,
+            "low": 0.015625,
+            "high": 0.08333333333333333
+          }
+        }
+      },
+      "0.03": {
+        "methods": {
+          "shared_phase": {
+            "counts": {
+              "accept": 334,
+              "blocks_read": 397,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9658368,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 12704,
+              "reject": 50,
+              "resolved": 384,
+              "true_accept": 334,
+              "within_state_binary_bound": 384,
+              "within_two": 377,
+              "wrong": 0
+            },
+            "max_reads": 5,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.8697916666666666,
+                "low": 0.8150390625,
+                "high": 0.921875
+              },
+              "calls_accept": {
+                "mean": 0.8697916666666666,
+                "low": 0.8150390625,
+                "high": 0.921875
+              },
+              "calls_reject": {
+                "mean": 0.13020833333333334,
+                "low": 0.078125,
+                "high": 0.18496093750000026
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 1.0338541666666667,
+                "low": 0.9817708333333334,
+                "high": 1.0859375
+              },
+              "block_fraction": {
+                "mean": 0.0013153360899067006,
+                "low": 0.0012490723070398644,
+                "high": 0.001381599872773537
+              },
+              "mean_payload_bytes": {
+                "mean": 33.083333333333336,
+                "low": 31.416666666666668,
+                "high": 34.75
+              },
+              "payload_fraction": {
+                "mean": 0.0013153360899067006,
+                "low": 0.0012490723070398644,
+                "high": 0.001381599872773537
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6321.083333333333,
+                "low": 6319.416666666667,
+                "high": 6322.75
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.2010522688719254,
+                "low": 0.20099925784563188,
+                "high": 0.20110527989821883
+              },
+              "mean_full_payload": {
+                "mean": 25152.0,
+                "low": 25152.0,
+                "high": 25152.0
+              },
+              "resolved": {
+                "mean": 1.0,
+                "low": 1.0,
+                "high": 1.0
+              },
+              "resolved_two": {
+                "mean": 0.9817708333333334,
+                "low": 0.9661458333333334,
+                "high": 0.9947916666666666
+              },
+              "zero_read": {
+                "mean": 0.03125,
+                "low": 0.0,
+                "high": 0.07291666666666667
+              },
+              "unresolved": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_audit_ms": {
+                "mean": 0.25003385371746845,
+                "low": 0.2387502616556958,
+                "high": 0.2625362418674134
+              }
+            }
+          },
+          "shared_cell": {
+            "counts": {
+              "accept": 288,
+              "blocks_read": 26646,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9658368,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 852672,
+              "reject": 50,
+              "resolved": 338,
+              "terminal_both_outcomes_witnessed": 46,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 334,
+              "unresolved": 46,
+              "within_state_binary_bound": 194,
+              "within_two": 82,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.8697916666666666,
+                "low": 0.8150390625,
+                "high": 0.921875
+              },
+              "calls_accept": {
+                "mean": 0.75,
+                "low": 0.6770182291666668,
+                "high": 0.8203125
+              },
+              "calls_reject": {
+                "mean": 0.13020833333333334,
+                "low": 0.078125,
+                "high": 0.18496093750000026
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 69.390625,
+                "low": 57.72389322916667,
+                "high": 81.27350260416667
+              },
+              "block_fraction": {
+                "mean": 0.08828323791348601,
+                "low": 0.0734400677215861,
+                "high": 0.1034014028042833
+              },
+              "mean_payload_bytes": {
+                "mean": 2220.5,
+                "low": 1847.1645833333334,
+                "high": 2600.7520833333333
+              },
+              "payload_fraction": {
+                "mean": 0.08828323791348601,
+                "low": 0.0734400677215861,
+                "high": 0.1034014028042833
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 8508.5,
+                "low": 8135.164583333333,
+                "high": 8888.752083333333
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.2706265903307888,
+                "low": 0.2587520541772689,
+                "high": 0.2827211222434266
+              },
+              "mean_full_payload": {
+                "mean": 25152.0,
+                "low": 25152.0,
+                "high": 25152.0
+              },
+              "resolved": {
+                "mean": 0.8802083333333334,
+                "low": 0.8307291666666666,
+                "high": 0.9244791666666666
+              },
+              "resolved_two": {
+                "mean": 0.21354166666666666,
+                "low": 0.14316406250000002,
+                "high": 0.2890625
+              },
+              "zero_read": {
+                "mean": 0.020833333333333332,
+                "low": 0.0,
+                "high": 0.052083333333333336
+              },
+              "unresolved": {
+                "mean": 0.11979166666666667,
+                "low": 0.07552083333333333,
+                "high": 0.16927083333333334
+              },
+              "mean_audit_ms": {
+                "mean": 27.07732916784759,
+                "low": 24.664397852514718,
+                "high": 29.678927844349804
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.11979166666666667,
+                "low": 0.07552083333333333,
+                "high": 0.16927083333333334
+              }
+            }
+          },
+          "independent_cell": {
+            "counts": {
+              "accept": 293,
+              "blocks_read": 25956,
+              "decisions": 384,
+              "false_accept": 0,
+              "false_reject": 0,
+              "full_payload_bytes": 9658368,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 830592,
+              "reject": 58,
+              "resolved": 351,
+              "terminal_both_outcomes_witnessed": 33,
+              "terminal_unresolved_without_two_witnesses": 0,
+              "true_accept": 320,
+              "unresolved": 33,
+              "within_state_binary_bound": 195,
+              "within_two": 83,
+              "wrong": 0
+            },
+            "max_reads": 196,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.8333333333333334,
+                "low": 0.7708333333333334,
+                "high": 0.8958333333333334
+              },
+              "calls_accept": {
+                "mean": 0.7630208333333334,
+                "low": 0.6875,
+                "high": 0.8359375
+              },
+              "calls_reject": {
+                "mean": 0.15104166666666666,
+                "low": 0.09114583333333333,
+                "high": 0.2109375
+              },
+              "call_error_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_accept_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "false_reject_rate": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_blocks": {
+                "mean": 67.59375,
+                "low": 55.61940104166666,
+                "high": 79.76614583333334
+              },
+              "block_fraction": {
+                "mean": 0.08599713740458015,
+                "low": 0.070762596745123,
+                "high": 0.10148364609838847
+              },
+              "mean_payload_bytes": {
+                "mean": 2163.0,
+                "low": 1779.8208333333332,
+                "high": 2552.516666666667
+              },
+              "payload_fraction": {
+                "mean": 0.08599713740458015,
+                "low": 0.070762596745123,
+                "high": 0.10148364609838847
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 8451.0,
+                "low": 8067.820833333333,
+                "high": 8840.516666666666
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.26879770992366414,
+                "low": 0.25661007739609837,
+                "high": 0.28118691687871084
+              },
+              "mean_full_payload": {
+                "mean": 25152.0,
+                "low": 25152.0,
+                "high": 25152.0
+              },
+              "resolved": {
+                "mean": 0.9140625,
+                "low": 0.8619791666666666,
+                "high": 0.9583333333333334
+              },
+              "resolved_two": {
+                "mean": 0.21614583333333334,
+                "low": 0.14322916666666666,
+                "high": 0.2942708333333333
+              },
+              "zero_read": {
+                "mean": 0.020833333333333332,
+                "low": 0.0,
+                "high": 0.052083333333333336
+              },
+              "unresolved": {
+                "mean": 0.0859375,
+                "low": 0.041666666666666664,
+                "high": 0.13802083333333334
+              },
+              "mean_audit_ms": {
+                "mean": 26.966099218952877,
+                "low": 24.610990065563477,
+                "high": 29.462174551823257
+              },
+              "terminal_both_outcomes_witnessed": {
+                "mean": 0.0859375,
+                "low": 0.041666666666666664,
+                "high": 0.13802083333333334
+              }
+            }
+          },
+          "shared_mean_only": {
+            "counts": {
+              "accept": 344,
+              "blocks_read": 0,
+              "decisions": 384,
+              "false_accept": 21,
+              "false_reject": 11,
+              "full_payload_bytes": 9658368,
+              "guard_realizations": 0,
+              "metadata_bytes_total": 2414592,
+              "payload_bytes_read": 0,
+              "reject": 40,
+              "resolved": 0,
+              "true_accept": 334,
+              "within_two": 0,
+              "wrong": 32
+            },
+            "max_reads": 0,
+            "estimates": {
+              "actual_accept_rate": {
+                "mean": 0.8697916666666666,
+                "low": 0.8150390625,
+                "high": 0.921875
+              },
+              "calls_accept": {
+                "mean": 0.8958333333333334,
+                "low": 0.8333333333333334,
+                "high": 0.9479166666666666
+              },
+              "calls_reject": {
+                "mean": 0.10416666666666667,
+                "low": 0.052083333333333336,
+                "high": 0.16666666666666666
+              },
+              "call_error_rate": {
+                "mean": 0.08333333333333333,
+                "low": 0.046875,
+                "high": 0.125
+              },
+              "false_accept_rate": {
+                "mean": 0.0546875,
+                "low": 0.026041666666666668,
+                "high": 0.0859375
+              },
+              "false_reject_rate": {
+                "mean": 0.028645833333333332,
+                "low": 0.0078125,
+                "high": 0.0546875
+              },
+              "mean_blocks": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "block_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_payload_bytes": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "payload_fraction": {
+                "mean": 0.0,
+                "low": 0.0,
+                "high": 0.0
+              },
+              "mean_metadata_bytes": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "mean_payload_plus_metadata": {
+                "mean": 6288.0,
+                "low": 6288.0,
+                "high": 6288.0
+              },
+              "metadata_charged_fraction": {
+                "mean": 0.19999999999999998,
+                "low": 0.19999999999999998,
+                "high": 0.19999999999999998
+              },
+              "mean_full_payload": {
+                "mean": 25152.0,
+                "low": 25152.0,
+                "high": 25152.0
+              },
+              "accuracy": {
+                "mean": 0.9166666666666666,
+                "low": 0.875,
+                "high": 0.953125
+              }
+            }
+          }
+        },
+        "paired": {
+          "shared_phase_minus_shared_cell_resolved_two": {
+            "mean": 0.7682291666666666,
+            "low": 0.6901041666666666,
+            "high": 0.8411458333333334
+          },
+          "shared_phase_minus_shared_cell_resolved": {
+            "mean": 0.11979166666666667,
+            "low": 0.07552083333333333,
+            "high": 0.16927083333333334
+          },
+          "shared_phase_minus_shared_cell_block_fraction": {
+            "mean": -0.08696790182357932,
+            "low": -0.10205044993108567,
+            "high": -0.07210468683736217
+          },
+          "shared_phase_minus_shared_cell_mean_blocks": {
+            "mean": -68.35677083333333,
+            "low": -80.21165364583334,
+            "high": -56.67428385416666
+          },
+          "shared_phase_minus_shared_cell_mean_payload_bytes": {
+            "mean": -2187.4166666666665,
+            "low": -2566.772916666667,
+            "high": -1813.5770833333331
+          },
+          "independent_cell_minus_shared_cell_resolved_two": {
+            "mean": 0.0026041666666666665,
+            "low": -0.026041666666666668,
+            "high": 0.036458333333333336
+          },
+          "independent_cell_minus_shared_cell_resolved": {
+            "mean": 0.033854166666666664,
+            "low": 0.005208333333333333,
+            "high": 0.0625
+          },
+          "independent_cell_minus_shared_cell_actual_accept_rate": {
+            "mean": -0.036458333333333336,
+            "low": -0.07552083333333333,
+            "high": 0.0
+          },
+          "independent_cell_minus_shared_cell_block_fraction": {
+            "mean": -0.002286100508905853,
+            "low": -0.009469591550042409,
+            "high": 0.004164678753180659
+          },
+          "shared_mean_only_minus_shared_phase_call_error_rate": {
+            "mean": 0.08333333333333333,
+            "low": 0.046875,
+            "high": 0.125
+          }
+        }
+      }
+    }
+  },
+  "primary_predictions": {
+    "models": [
+      "distilgpt2",
+      "opt-125m",
+      "pythia-1b"
+    ],
+    "within_two_at_least_99pct": [
+      true,
+      false,
+      false
+    ],
+    "within_two_at_least_99pct_all": false,
+    "all_by_binary_bound": [
+      true,
+      true,
+      true
+    ],
+    "advantage_at_least_20pp": [
+      true,
+      true,
+      true
+    ],
+    "advantage_in_at_least_two": true
+  }
+}

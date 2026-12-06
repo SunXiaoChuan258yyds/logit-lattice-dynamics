@@ -1,0 +1,53 @@
+{
+  "article_ids_sha256": "1280c0e996e1b01c6ca238580eca3a961599197f1102514c6a4f24ff149cd3fd",
+  "articles": 60,
+  "backbone_device": "cuda",
+  "clean_scores_sha256": "c3b61c8c1ccd4675c927ebc2301596c2a11060e30b3fdddfcd1c486fb6051260",
+  "corpus_sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+  "cuda": "12.6",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "dtype": "float32",
+  "eligible": 59,
+  "exclusions": [
+    "0d6b7fe2deb6647c197813a8355711977db5f74544667f48b12c838fb99f18a4"
+  ],
+  "inference_and_io_seconds": 19.023658899997827,
+  "joint_scores_sha256": "097dfe5b5416e00c40719e0db32f1e0995046f583d1764e98b92076b6fb2d6f3",
+  "model": "EleutherAI/pythia-1b",
+  "model_files_sha256": {
+    "config.json": "302d6702a29de1039066e41404877fb8c53b7ddc82e88f9aba277f230086cfe0",
+    "model.safetensors": "7e6dff44849e036a73296368e663bd9420009977f03a8d4d747b234264f37107",
+    "special_tokens_map.json": "6f50ab5a5a509a1c309d6171f339b196a900dc9c99ad0408ff23bb615fdae7ad",
+    "tokenizer.json": "c24618a1b3e6a38167beff1c72cffd126c3a66254347304b50547d12c5f25624",
+    "tokenizer_config.json": "70e38394e494931c6f773ba41e19460dd4436526b852207367f04341b4066d3f"
+  },
+  "name": "pythia-1b",
+  "numpy": "2.5.5",
+  "parameters": 1011781632,
+  "peak_gpu_allocated": 4189629440,
+  "positions": [
+    32,
+    64,
+    96,
+    128,
+    160,
+    192,
+    224,
+    256,
+    288,
+    320,
+    352,
+    384,
+    416,
+    448,
+    480,
+    512
+  ],
+  "protocol_lock": "2e08d112e616648a2660e175c9340d4e6e370168",
+  "revision": "f73d7dcc545c8bd326d8559c8ef84ffe92fea6b2",
+  "tf32": false,
+  "token_sequences_sha256": "9c61f233504079e92f745a80e93929e7fb9bc159a0538b355273599f51553ed7",
+  "torch": "2.14.0+cu126",
+  "transformers": "4.48.3",
+  "vocabulary": 50304
+}

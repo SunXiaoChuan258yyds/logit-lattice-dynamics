@@ -257,6 +257,8 @@ def run(output):
     conference_results.run(out, same)
     import revision_results
     revision_results.run(out, same)
+    import strong_results
+    strong_results.run(out, same)
     print("Verified the table-LM and Reuters scores and all 42 transformer trajectories.")
     print(f"Figure and its numerical data: {figures}")
 

@@ -1,0 +1,55 @@
+\section{Expected token loss when rounding marginals are known}\label{app:marginal}
+Let $z_i$ be a clean logit and $p=\sm(z)$. Its two representatives have errors $\ell_i\le0\le h_i$. The marginal probability $r_i$ of the upper representative is chosen so that $(1-r_i)\ell_i+r_i h_i=0$. Coordinates whose two values agree are fixed. Put
+\[
+ b=\sum_i p_i e^{\ell_i}>0,\qquad a_i=p_i(e^{h_i}-e^{\ell_i}),\qquad
+ X=b+\sum_i a_i B_i,\qquad M=b+\sum_i a_i r_i ,
+\]
+where $B_i\in\{0,1\}$ and $\Pr(B_i=1)=r_i$. For any fixed target token the expected excess log loss is $\mathbb E\log X$: the error in its target logit has mean zero. This holds for any target law independent of the rounding conditional on the input. We focus on the uncertainty resulting from knowledge of all individual marginals but no dependence information.
+
+\begin{thm}[Attainable envelopes for unbiased rounding]\label{th:stochastic-envelope}
+The attainable expected excesses form a closed interval. Its lower endpoint is the value for $B_i=\mathbf1\{U\ge 1-r_i\}$, where $U$ is uniform on $[0,1]$. Its upper endpoint $V$ is at most $\log M$. Ignoring fixed coordinates, sort $a_1\ge\cdots\ge a_K>0$. One uniform random variate gives a coupling with
+\[
+ 0\le \log M-\mathbb E\log X\ \le\ a_1^2/(8b^2).
+\]
+There is also a computable upper bound $J_1\le\log M$ and a second coupling with
+\[
+ 0\le J_1-V\le J_1-\mathbb E\log X\ \le\ a_2^2/(8b^2),
+\]
+where $a_2=0$ if there is just one nonconstant increment. The bounds and both couplings' exact expectations require $O(K\log K)$ real-arithmetic operations and $O(K)$ memory.
+\end{thm}
+\begin{proof}
+The feasible joint laws form a finite polytope and the expectation is linear on it. The shared uniform gives the largest sum in convex order, hence the smallest mean of the concave logarithm \citep{kaas2002comonotonic}. Equivalently the set function $\log(b+\sum_{i\in S}a_i)$ is submodular, and replacing two nonnested sets of positive mass by their union and intersection preserves marginals and decreases the objective. Jensen gives the upper bound and equality requires $X=M$ almost surely; existence of such a coupling is joint mixability \citep{wang2016mixability}.
+
+For the first construction use ordered systematic sampling \citep{madow1949systematic}. Set $S_i=\sum_{j\le i}r_j$, $S_0=0$, and $B_i=\lfloor U+S_i\rfloor-\lfloor U+S_{i-1}\rfloor$. This is a bit with the prescribed mean. With $a_{K+1}=0$,
+\[
+ X=b+\sum_i(a_i-a_{i+1})\lfloor U+S_i\rfloor.
+\]
+All jumps are nonnegative, and the total change as $U$ ranges over one period is at most $\sum_i(a_i-a_{i+1})=a_1$. A Taylor expansion about the mean with $|(\log x)''|\le b^{-2}$ bounds the Jensen gap by $\operatorname{Var}(X)/(2b^2)\le a_1^2/(8b^2)$. Sorting the fractional breakpoints gives the integral explicitly. Sorting the $r_i$ gives the lower endpoint by the same integration.
+
+For the second construction condition on the bit with largest increment. Let $s=1-r_1$, with $s\in(0,1)$ after removing fixed bits. Write $v_i=\Pr(B_i=1,B_1=0)$, $i>1$. The feasible intervals are
+\[
+ \max(0,r_i-r_1)\le v_i\le\min(r_i,s).
+\]
+Every vector in their product is feasible by choosing the respective conditional means in the two groups. Let $t=\sum_{i>1}a_i v_i$, and let $T$ be the interval between the two weighted sums of these lower and upper limits. Conditional Jensen gives
+\[
+ V\le J_1=\max_{t\in T}\bigg\{s\log(b+t/s)
+       +r_1\log\!\left(b+a_1+\frac{\sum_{i>1}a_i r_i-t}{r_1}\right)\bigg\}.
+\]
+The maximizer is $s(M-b)$ projected onto $T$: the two conditional means would be equal at the unconstrained maximum. The optimizing $v$ can be obtained by interpolating between the two endpoint vectors. Apply the preceding systematic coupling to the remaining coordinates in each group, with their conditional means $v_i/s$ and $(r_i-v_i)/r_1$. The conditional range of $X$ is at most $a_2$ in each group. Conditional Taylor bounds give the stated result, and conditioning preserves the original marginals. Jensen also gives $J_1\le\log M$. One may condition on every possible pivot and retain the smallest upper bound. Put $Q=\sum_i a_i r_i$ and $s_j=1-r_j$. The lower endpoint of $T$ is at most $s_jQ$ since $\max(0,r_i-r_j)\le s_jr_i$. The upper endpoint is $\sum_i a_i\min(r_i,s_j)-a_j\min(r_j,s_j)$. After sorting the $r_i$, the latter sums require only a prefix of $a_i r_i$ and a suffix of $a_i$, located by binary search. Thus all one-bit upper bounds cost $O(K\log K)$ altogether. Applying the construction both for the largest increment and for the pivot with smallest upper bound retains the $a_2^2/(8b^2)$ guarantee. These constructions concern the known cell probabilities on each input; the same latent copula need not apply across different inputs.
+\end{proof}
+
+\paragraph{How far can Jensen be from the truth?}
+If all $r_i=1/2$, write $\delta=\tfrac12\min_{\sigma_i\in\{-1,1\}}|\sum_i\sigma_i a_i|$. The exact upper endpoint is
+\[
+ V=\tfrac12\log(M^2-\delta^2).
+\]
+For $\delta>0$, the possible normalizers lie outside $(M-\delta,M+\delta)$. On that support the secant line through the two indicated log values dominates the logarithm. Its expectation is its value at $M$. Equal masses on a minimizing sign pattern and its complement attain the bound. For $\delta=0$ the same coupling attains Jensen. With positive integer increments, deciding equality to Jensen includes \textsc{Partition}. The constant-sum case is the two-row partition construction in the mixability literature \citep{haus2015mixability}. This reduction concerns the stated positive-increment problem; the increments generated by a fixed hardware grid can obey additional restrictions.
+
+\paragraph{Independent baseline.}
+For independent bits one can compute the mean log by a one-dimensional integral rather than a simulation at every vocabulary row. Writing $Y=(X-b)/b\ge0$, integration of $(1-e^{-sY})e^{-s}/s$ yields $\log(1+Y)$. The Laplace transform of $Y$ factors. Hence
+\[
+ \mathbb E\log X=\log b+
+ \int_0^\infty \frac{e^{-s}}{s}
+ \left[1-\prod_i\{1+r_i(\exp(-s a_i/b)-1)\}\right]\,ds .
+\]
+The factor multiplying $e^{-s}$ is $\mathbb E\int_0^Y e^{-sv}\,dv$, whose derivatives of even and odd order have alternating signs. Gaussian and left-endpoint Gauss--Radau quadrature therefore bound the real integral below and above respectively: the Hermite interpolation remainders have the signs of the $2n$th and $(2n-1)$st derivatives after multiplying by squared factors and, for Radau, by $s\ge0$. The left node has weight $1/n$ and the remaining nodes are the zeros of $L_{n-1}^{(1)}$. We report both this mathematical bracket evaluated in binary64 and the original convergence diagnostic. The code also checks small instances against the exact finite coupling linear program.

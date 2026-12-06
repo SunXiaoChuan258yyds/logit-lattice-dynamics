@@ -1,0 +1,181 @@
+\section{Readback when only two rounding endpoints are possible}
+\label{app:cell-readback}
+Suppose each unread error is known to belong to
+$C_i=\{\ell_i,h_i\}$, with $\ell_i\le h_i$. These can be the errors of
+rounding a reference logit to its lower or upper grid neighbor. A read
+coordinate has $C_i=\{d_i\}$, and an exactly represented coordinate has
+$C_i=\{0\}$. We seek a guarantee over the allowed rounding choices for one
+realization. Its sharp interval enclosure has attainable endpoints; the
+intermediate values need not all be attainable.
+
+\begin{thm}[Opposite scans for the two endpoints]\label{th:cell-readback}
+For strictly positive $p$, put $w_i=h_i-\ell_i$ and, for $w_i>0$, define
+\[
+ k_i=\frac{\exp(h_i)-\exp(\ell_i)}{w_i}.
+\]
+Start with the lowest allowed value in every coordinate. Among the
+prefixes that switch entries to their higher values in \emph{increasing}
+order of $k_i$, one attains the exact minimum of $D_p$. Ties may be ordered
+arbitrarily. In \emph{decreasing} order, one scan yields a fractional
+upper bound $U$ on the maximum and a feasible value $L_{\rm max}$.
+At a fractional entry $i$,
+\[
+ 0\le U-L_{\rm max}\le p_i^2w_i^2/8.
+\]
+At a binary solution of the scan the maximum is exact. Both calculations
+use one sort and $O(K)$ further operations and storage. Later reads fix
+coordinates without changing the order of the remaining entries.
+\end{thm}
+\begin{proof}
+Write $H(v)=e^v-1-v$. For each completion $e$,
+$D_p(e)=\min_b\sum_i p_i H(b+e_i)$, attained at
+$b=-\log\sum_i p_i e^{e_i}$. Minimizing over $e$ as well gives
+\[
+ \min_e D_p(e)=\min_b \sum_i p_i\min_{c\in C_i} H(b+c).
+\]
+The cost difference between choosing high and low is
+$p_iw_i(e^b k_i-1)$. At a minimizing $b$, choose the high value whenever
+$k_i<e^{-b}$ and the low value otherwise, including in ties. This choice
+attains the joint minimum and is an increasing-order prefix. Prefix sums
+of exponential and linear increments give all its candidate values.
+
+For the maximum put $g_i=p_i(\exp(h_i)-\exp(\ell_i))$,
+$c_i=p_iw_i$, $A=\sum_i p_i\exp(\ell_i)$, and $m=\sum_i p_i\ell_i$,
+using the observed values at fixed coordinates. The objective at binary
+choices $x_i$ is $F(x)=\log Z(x)-m-\sum_i c_i x_i$, with
+$Z(x)=A+\sum_i g_i x_i$. Relax $x_i$ to $[0,1]$.
+For fixed $\sum_i c_i x_i$, filling in decreasing order of
+$g_i/c_i=k_i$ maximizes $Z$. The derivative along entry $i$ has the sign
+of $k_i-Z(x)$, so the scan stops at a vertex or at an interior point
+with $Z_*=k_i$. In the latter case the two rounded values of $Z/Z_*$
+straddle $1$ and differ by $g_i/k_i=c_i$. The tangent calculation in
+Theorem~\ref{th:finite-center} bounds the smaller rounding loss by $c_i^2/8$.
+Since $D_p(e)$ is convex in $e$, its maximum over the larger continuous
+product $\prod_i[\ell_i,h_i]$ also occurs at these allowed endpoints.
+\end{proof}
+
+In the plane of linear and exponential increments, convexifying the binary
+choices gives the sum of the line segments $[0,(c_i,g_i)]$, a planar
+zonotope. Sorting their slopes is the standard planar boundary algorithm
+\citep[Theorem~4.2]{jordan2022zonotope}. Here the two boundary directions
+have different consequences for log loss: the lower scan has an exact
+binary optimum, while the upper scan can split an atom.
+
+\paragraph{Positive loss before reading the head.}
+The exact minimum vanishes if and only if $\bigcap_i C_i$ is nonempty.
+Indeed, equality in $\log\sum_i p_i e^{e_i}\ge\sum_i p_i e_i$ requires
+a common error in all coordinates. Thus a positive lower endpoint
+certifies excess loss for every permissible realization, even when no
+coordinate has been read. If a budget is strictly below this endpoint,
+one can certify its violation before a further read. For any fixed read
+set $S$, the largest possible interval width occurs when all queried
+coordinates return their original low values or when all return their high
+values. The proof of Proposition~\ref{th:partial-finite} applies directly
+to the finite sets of remaining completions. Both extreme transcripts are
+permissible under the stated product model.
+
+For a common grid spacing $\Delta$, write the two nondegenerate errors
+as $-\Delta r_i$ and $\Delta(1-r_i)$, with fractional part $r_i\in(0,1)$.
+Then $k_i=e^{-\Delta r_i}(e^\Delta-1)/\Delta$. An optimal deterministic
+completion rounds all unread fractional parts above a common threshold
+upward and the rest downward. Thus one shared threshold can attain the
+best realized KL among all endpoint assignments. Before any reads, zero
+loss is attainable exactly when all grid fractional parts coincide,
+including the case in which all logits are exactly represented.
+
+For example, take $z=(0,\log2)$, origin $a=-\log(2)/2$, and uniform spacing
+$\Delta=2\log(2)$. The exact softmax probabilities are $(1/3,2/3)$ and
+the two fractional parts are $1/4$ and $3/4$. For any allowed completion,
+$e_2-e_1$ belongs to $\{-3\log2,-\log2,\log2\}$. Evaluating
+$\log((1+2e^{e_2-e_1})/3)-2(e_2-e_1)/3$ at these three values gives
+the minimum $\log(5/3)-2\log(2)/3>0$, attained by rounding the second
+logit upward and the first downward. The continuous interval model also
+admits the zero-error vector.
+
+\paragraph{Exact query complexity for a shared threshold.}
+Suppose the deployed rule uses one unknown threshold across the row and
+the threshold comparisons are known. Removing deterministic coordinates
+and grouping equal thresholds leaves $n+1$ ordered states for $n$ distinct
+interior thresholds. Compute each state's loss and its budget verdict. One
+may also assign a third verdict to a prespecified guard band; the required
+output is then the state's exact three-way classification. Let $J$ be the
+number of maximal consecutive runs of identical verdicts in this sequence.
+The optimal worst-case number of individual binary readbacks is
+$\lceil\log_2 J\rceil$.
+
+Indeed, every sequence of threshold comparisons retains an interval of
+states. Each terminal interval must be contained in a single run, so a
+binary decision tree has at least $J$ leaves. A comparison at a boundary
+between the two middle groups of runs reduces the larger remaining number
+of runs to at most $\lceil J/2\rceil$. Repeating attains the lower bound.
+If a read reveals a block containing at most $b\ge1$ distinct thresholds,
+it has at most $b+1$ ordered outcomes, giving the lower bound
+$\lceil\log_{b+1}J\rceil$ for block reads. Reading a block containing the
+desired middle boundary gives the upper bound $\lceil\log_2 J\rceil$.
+These are worst-case query counts; the number used on a particular stored
+row depends on its realized threshold.
+
+In a retrospective comparison on the same hashed shared-phase payloads as
+the readback panel, all 3,456 decisions across three budgets and checkpoints
+agreed with the original state-median policy. The number of verdict runs
+never exceeded three. Choosing a middle run boundary reduced the maximum
+block count from seven to two and total reads from 2,099 to 2,006. It
+used fewer blocks in 75 decisions, the same number in 3,363, and more in
+18. At the $0.01$-nat budget the counts were 763 and 708 block reads over
+1,152 decisions. A block can reveal several thresholds, so a smaller
+worst-case bound allows a larger count on individual payloads.
+
+\begin{thm}[Exact minimum over a product of finite codebooks]\label{th:cell-codebook}
+Give coordinate $i$ any finite nonempty set of distinct permitted errors
+$a_{i,0}<\cdots<a_{i,L_i-1}$. Fixed observations are singletons. Let
+$M=\sum_i(L_i-1)$ and sort all adjacent transitions by increasing
+\[
+ k_{i,j}=\frac{\exp(a_{i,j+1})-\exp(a_{i,j})}{a_{i,j+1}-a_{i,j}},
+ \qquad 0\le j<L_i-1 .
+\]
+Starting at $(a_{i,0})_i$, take the sorted transitions one at a time.
+The smallest loss among the $M+1$ resulting states is the exact minimum
+forward KL over the entire product. The operation count is
+$O(K+M\log(1+M))$ and the storage is $O(K+M)$. For the maximum it
+suffices to retain each coordinate's two extreme values.
+\end{thm}
+\begin{proof}
+At fixed $b$, the adjacent cost difference for $H(b+a_{i,j})$ has the
+sign of $e^b k_{i,j}-1$. Within a coordinate these slopes strictly increase
+because the exponential derivative strictly increases. The minimizing
+entry is reached by taking exactly its transitions with $k_{i,j}<e^{-b}$,
+choosing the lower entry in ties. The global increasing order therefore
+respects every coordinate's required order. At a jointly minimizing $b$
+one of the scanned states gives the exact minimum, by the variational
+identity of Theorem~\ref{th:cell-readback}. Each transition updates two
+running sums in constant time. Geometrically the lower boundary is the sum
+of the lower polygonal chains of $(p_i a_{i,j},p_i e^{a_{i,j}})$, with
+their edges merged in order of slope. This is the planar boundary
+calculation above applied to several transitions per coordinate. Convexity
+of $D_p(e)$ in each individual error proves the assertion for the maximum.
+\end{proof}
+
+Before any reads, the two minimum values coincide if all codebooks lie on
+grids with the same spacing $\Delta$ and all adjacent representatives are
+permitted. Grid anchors may differ. To see this, enlarge each codebook
+to $\{\Delta(n-r_i):n\in\mathbb Z\}$ in error coordinates, with
+$0\le r_i<1$. At fixed $b$, increasing $n$ by one reduces $H$ exactly when
+$n<r_i+C_b$, where $C_b=(-b-\log((e^\Delta-1)/\Delta))/\Delta$.
+A minimizing integer is $n_i=\lceil r_i+C_b\rceil$.
+Subtracting the common integer $\lceil C_b\rceil$ leaves $0$ or $1$
+for every coordinate and leaves $0$ for exact grid hits. The resulting
+adjacent completion has the same KL by shift invariance. Applying this
+construction at the minimizing $b$ of any candidate shows that an adjacent
+completion does at least as well. This argument uses freedom to shift
+all coordinates; fixed observed values can remove that freedom.
+
+The declared codebook matters. Take $z=(1/4,5/4)$ and grids of spacings
+$1$ and $3/2$, each anchored at zero. The two adjacent grid representatives
+for each coordinate are $(0,1)$ and $(0,3/2)$. Their error sets are
+$\{-1/4,3/4\}$ and $\{-5/4,1/4\}$, so their minimum KL is strictly
+positive. Allowing the additional first-coordinate representative $-1$
+makes $(-1,0)$ feasible; both errors then equal $-5/4$, and the minimum
+is zero. A codebook-wide guarantee uses every permitted codeword, including
+nonadjacent ones; an adjacent-rounding guarantee applies to a writer
+known to choose between the two neighbors. Clipping, saturation, and
+exact grid hits enter through the actual finite sets.

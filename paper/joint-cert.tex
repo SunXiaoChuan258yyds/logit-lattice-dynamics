@@ -1,0 +1,159 @@
+\section{Simultaneous error in the logits and the target law}
+\label{app:joint-cert}
+Let $p=\sm(z)$, $q_i(e)=p_i\exp(e_i)/\sum_kp_k\exp(e_k)$, and
+$D_p(e)=\log\sum_i p_i\exp(e_i)-p^\top e$. For $|e_i|\le t_i$
+and $r=(1-\epsilon)p+\epsilon s$, $s\in\Delta_K$, write
+$W_\epsilon(t)$ for the largest excess cross-entropy of $q(e)$ over $p$.
+Here both the error and the replacement law can vary, and the same error
+vector enters the log normalizer and the target score. The replacement model
+is the contamination neighborhood of \citet{huber1964robust}.
+For a fixed predictor, adversarial label smoothing likewise assigns replacement
+mass to a worst class \citep{goibert2019smoothing}. Here the excess score
+selects that class by its change in log probability.
+Concentrating $s$ on a smallest coordinate of $e$ gives
+\begin{equation}\label{eq:joint-risk}
+ W_\epsilon(t)=\max_{|e_i|\le t_i}
+ \{D_p(e)+\epsilon(p^\top e-\min_i e_i)\}.
+\end{equation}
+This is convex and increasing in $\epsilon\in[0,1]$. For one token it vanishes.
+
+\begin{thm}[One sort for the joint risk]\label{th:joint-cert}
+For any $K\ge2$ and $t_i\ge0$, $O(K\log K)$ arithmetic operations and
+$O(K)$ memory give an interval $[L,U]$ containing $W_\epsilon(t)$ and a
+vertex attaining $L$ with its replacement token. The upper endpoint is the
+exact maximum of the continuous relaxations in \eqref{eq:joint-face}.
+If a maximizing relaxation splits coordinate $i$, then
+\[
+ U-L\le \tfrac12(1-\epsilon)^2p_i^2t_i^2 .
+\]
+If it has a binary maximizer used by the scan, the bracket is exact.
+In particular, if $(1-\epsilon)\sum_i p_i e^{t_i}\le1$, the exact risk
+is attained with one coordinate $j$ at $-t_j$ and all others at $+t_i$.
+All $K$ such vertices can be evaluated in $O(K)$ operations.
+\end{thm}
+\begin{proof}
+Fix a maximizing pair $(e,j)$ with $e_j=\min_i e_i$ and $s$ concentrated
+on $j$. With $j$ held fixed the derivative with respect to $e_j$ is
+$q_j(e)-(1-\epsilon)p_j-\epsilon\le0$, because $q_j(e)\le p_j$.
+Decreasing $e_j$ to $-t_j$ preserves this sign. The remaining objective
+is convex in $e$ and hence has a vertex maximizer on this face. Conversely,
+every face with its designated replacement token gives a feasible pair.
+
+Put $\alpha=1-\epsilon$, $A=\sum_i p_i e^{-t_i}$,
+$M=\sum_i p_it_i$, $g_i=2p_i\sinh(t_i)$ and $c_i=2p_it_i$. For each
+$j$, encode an upper endpoint by $x_i=1$ and a lower endpoint by $x_i=0$.
+At vertices the face objective equals
+\begin{equation}\label{eq:joint-face}
+ F_j(x)=\log Z(x)+\alpha(M-\textstyle\sum_i c_i x_i)+\epsilon t_j,
+ \qquad Z(x)=A+\textstyle\sum_i g_ix_i,\qquad x_j=0 .
+\end{equation}
+Relax the other coordinates to $[0,1]$. For a fixed $\sum_i c_ix_i$,
+transfer mass to the largest $g_i/c_i=\sinh(t_i)/t_i$ first. The ratio
+increases with $t_i>0$; zero radii contribute to neither sum. An optimum
+therefore fills a prefix of the decreasing-radius order with $j$ omitted,
+and may fill a fraction of the next entry. Along entry $i$ the derivative
+has the sign of $g_i/c_i-\alpha Z(x)$. The ratios decrease along the list
+and $Z(x)$ increases. The first entry where $\alpha Z$ at the right
+endpoint reaches the current ratio determines the maximizer. If it already
+exceeds the ratio at the left endpoint, the entry stays empty. If there is
+no such entry, fill the whole list.
+
+Sort once. Any prefix sum on the list omitting $j$ can be obtained in
+constant time from the full prefix sums and the $j$th summand. Binary search
+thus costs $O(\log K)$ per possible replacement token. Take $U$ to be the
+largest face optimum and round its possible fractional entry $i$ to both
+endpoints. At the split, $Z_*=g_i/(\alpha c_i)$. As in
+Theorem~\ref{th:finite-center}, the losses from rounding are
+$y-1-\log y$ at the two endpoint ratios $y=Z/Z_*$, which straddle $1$
+and differ by $g_i/Z_*=\alpha c_i$. The smaller loss is at most
+$(\alpha c_i)^2/8$. Compare the rounded face scores using the same prefix
+sums, then recover the best such vertex and its actual minimum-error token
+in one scan. This can only increase $L$. The constant $1/2$
+holds uniformly over $\epsilon$ and is sharp at $\epsilon=0$: for three
+equally weighted, equal-radius coordinates, pinning one still permits
+the optimizing upper-endpoint mass near $1/2$ in the relaxation, and the
+three-token example in Theorem~\ref{th:finite-center} applies.
+
+Finally $Z(x)\le\sum_i p_i e^{t_i}$ and $g_i/c_i\ge1$. Under the stated
+condition all free coordinates can be filled. Precomputing $\sum_i p_i
+e^{t_i}$ and $M$ allows evaluation of these $K$ vertices in linear time.
+For $\epsilon=1$, the individual token calculation is the standard
+softmax box bound of \citet[Eq.~(5a)]{wei2023convex}.
+\end{proof}
+
+\paragraph{Certificates across choices of origin.}
+Let $t_i(a)=u|z_i-a|+\tau$ and $r^{(j)}=(1-\epsilon)p+\epsilon\delta_j$,
+where $\delta_j$ is the point mass at $j$. The log-sum-exp variational
+identity used in \eqref{eq:finite-dual} gives
+\[
+ W_\epsilon(t(a))=\max_{j,\,q\in\Delta_K}
+ \left\{\sum_i |q_i-r_i^{(j)}|\,t_i(a)-\mathrm{KL}(q\Vert p)\right\}.
+\]
+Consequently $W_\epsilon(t(a))$ is convex in $a$, has slopes bounded in
+magnitude by $2u$, and attains a minimum on $[\min z_i,\max z_i]$.
+For any computed pair $(e,j)$, fixing $q=q(e)$ and $j$ gives a global
+lower bound after minimizing the displayed expression at a weighted median
+of the $z_i$ with weights $|q_i-r_i^{(j)}|$. Another global lower bound
+is \eqref{eq:joint-risk} evaluated at either $e=uz$ or $e=-uz$, since the
+corresponding feasible errors $\pm u(z-a)$ differ only by a common shift.
+
+\begin{prop}[Contamination at two precision scales]\label{th:joint-scales}
+Let $K\ge2$, write $t_i=u d_i$ with fixed $d_i\ge0$, and let $D$ be the sum of the
+two largest $d_i$. Define
+\[
+ B=\sum_i p_i d_i+\max_j(1-2p_j)d_j .
+\]
+For every $u\ge0$ and $\epsilon\in[0,1]$,
+\begin{equation}\label{eq:joint-first}
+ \epsilon uB\le W_\epsilon(ud)\le \epsilon uB+u^2D^2/8 .
+\end{equation}
+For $\epsilon=\kappa u\le1$ with $\kappa\ge0$,
+$|W_{\kappa u}(ud)-u^2 C_\kappa|\le u^3D^3/(36\sqrt3)$, where
+\begin{equation}\label{eq:joint-critical}
+ C_\kappa=\tfrac12\Big(\sum_i p_i d_i^2+\kappa^2\Big)
+ +\max_j\left\{\kappa d_j-\tfrac12
+   \min_{\substack{\sigma\in\{-1,1\}^K\\\sigma_j=-1}}
+     \Big(\sum_i p_i\sigma_i d_i-\kappa\Big)^2\right\}.
+\end{equation}
+These approximations are uniform over origins in the logit interval for
+$d_i(a)=|z_i-a|+\lambda$ and fixed $\lambda\ge0$.
+\end{prop}
+\begin{proof}
+For $|y_i|\le d_i$, the largest $p^\top y-y_j$ is
+$\sum_{i\ne j}p_i d_i+(1-p_j)d_j$, achieved by lowering $j$ and
+raising all other entries. Its maximum over $j$ is $B$.
+For $f(v)=\log\sum_i p_i e^{vy_i}$, the second derivative is the variance
+of $y$ under the exponential tilt. Its range is at most $D$, so the
+variance is at most $D^2/4$, and $0\le D_p(uy)\le u^2D^2/8$.
+This proves \eqref{eq:joint-first}. The third derivative is the third
+central moment under the same tilt. For fixed mean on a finite support,
+the maximum and minimum third central moments are attained by laws on at
+most two points: the probability vector is constrained by its total mass
+and mean, and the objective is linear. For two points at distance
+$d'\le D$ the moment is $(d')^3v(1-v)(1-2v)$, whose magnitude is at most
+$D^3/(6\sqrt3)$. Taylor expansion therefore gives
+$|D_p(uy)-u^2\operatorname{Var}_p(y)/2|\le u^3D^3/(36\sqrt3)$.
+Theorem~\ref{th:joint-cert} permits taking $y_i=\sigma_i d_i$ with
+$\sigma_j=-1$. For $\epsilon=\kappa u$ the coefficient to maximize is
+$\operatorname{Var}_p(y)/2+\kappa(p^\top y+d_j)$.
+Completing the square in $p^\top y$ gives \eqref{eq:joint-critical}.
+The bounds depend on the radii through $D$, which stays bounded on the
+logit interval.
+\end{proof}
+
+\paragraph{Changing the origin or separating the two adversaries.}
+Take $z=(0,0,\log4)$, so $p=(1,1,4)/6$. With $d_i=|z_i-a|$ and
+$0\le a\le\log4$, one has $B=2\log(4)/3+a/3$. For fixed
+$\epsilon>0$ the unique minimizer of the leading coefficient is $a=0$,
+whereas the softmax mean is $2\log(4)/3$. Uniformity in
+\eqref{eq:joint-first} implies that every sequence of exact minimizing
+origins in this interval converges to zero as $u\to0$.
+
+For a different row take $z=(\log2,0,0)$ and $a=d=\log(2)/2$, so every
+radius is $ud$ and $p=(1/2,1/4,1/4)$. Set $\kappa=d/4$. For a
+nonconstant vertex with probability mass $v$ at the positive endpoint,
+the coefficient in \eqref{eq:joint-critical} divided by $d^2$ is
+$2v(1-v)+v/2$. The possible masses are $1/4,1/2,3/4$, giving a maximum
+of $3/4$. The two separate maxima give $1/2+3/8=7/8$. Thus even at
+leading order the sum of the individual worst cases can overstate the
+joint loss, here by one sixth of the joint coefficient.

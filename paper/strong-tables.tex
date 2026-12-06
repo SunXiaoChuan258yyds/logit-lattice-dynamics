@@ -1,0 +1,11 @@
+\begin{table}[t]
+\caption{Readback at 0.01 nat on 384 shared-phase packets per checkpoint. First two columns: fractions resolved after at most two U4 block reads under the registered policies. Last column: fraction resolved by the phase reader for which every arbitrary-endpoint two-read policy admits an opposite completion (retrospective), with paired article bootstrap intervals.}
+\label{tab:read}
+\centering\small
+\begin{tabular}{lrrl}\toprule
+Checkpoint & Phase & Endpoints & Any-policy lower\\\midrule
+DistilGPT2 & 99.2\% & 62.5\% & 25.8\% [19.0,32.8]\\
+OPT-125m & 98.7\% & 49.2\% & 34.4\% [26.0,43.0]\\
+Pythia-1B & 98.2\% & 38.8\% & 31.5\% [22.7,41.1]\\
+\bottomrule\end{tabular}
+\end{table}

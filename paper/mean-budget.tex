@@ -1,0 +1,9 @@
+\paragraph{An average replacement budget across contexts.}
+For $N$ equally weighted contexts let $W_i(v)$ denote \eqref{eq:joint-risk} at context $i$, each with its own admissible error. Suppose only the average contamination fraction is bounded by $\eta$. Let $m=\lfloor N\eta\rfloor$, $\theta=N\eta-m$, $\Delta_i=W_i(1)-W_i(0)$. For $m<N$ the unnormalized total worst excess equals
+\[
+ \sum_i W_i(0)+
+ \max_j\left[W_j(\theta)-W_j(0)+
+           \sum_{i\in I_m(j)}\Delta_i\right],
+\]
+where $I_m(j)$ indexes the $m$ largest increments excluding $j$.
+Indeed $W_i$ is increasing and convex in its fraction. A maximum on the capped simplex of allocations is attained at a vertex, with $m$ fully replaced contexts and at most one fractional allocation. Sorting the full increments once determines all the exclusion sums. At $\eta=1$ the value is $\sum_iW_i(1)$. Applying the same expression to simultaneously valid lower or upper endpoints bounds the answer, since it is the maximum of sums of selected row values. This result holds for a fixed error vector per context; an adversary that can change its error conditionally on a latent replacement indicator has different information.

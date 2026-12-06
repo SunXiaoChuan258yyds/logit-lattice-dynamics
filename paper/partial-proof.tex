@@ -1,0 +1,151 @@
+\section{How much can partial readback certify?}\label{app:partial-readback}
+Consider a single realized error $e$ with $|e_i|\le t_i$ and known
+$p=\sm(z)$. Reading a block reveals all its errors exactly. Blocks form a
+fixed partition and have equal cost. For a set $S$ of read coordinates, let
+$T=S^c$ and let $d$ be the observed values. The range of $D_p(e)$ over all
+consistent completions is a closed interval by continuity. Its width
+$w_D(S,d)$ is the smallest possible width of a valid interval on this
+transcript. Half this width is the optimal worst-case absolute error of a
+point estimate, attained by the interval midpoint.
+
+\begin{prop}[Completion bounds and worst observed values]\label{th:partial-finite}
+Suppose $S$ is nonempty. Put $s=\sum_{i\in S}p_i$,
+$A=\sum_{i\in S}p_i e^{d_i}$, $c=\log(A/s)$,
+$L=sc-\sum_{i\in S}p_i d_i$, and $h(v)=e^v-1-v$. Every completion satisfies
+\[
+ L\ \le\ D_p(e)\ \le\
+ L+\sum_{i\in T}p_i\max\{h(-t_i-c),h(t_i-c)\}.
+\]
+The exact minimum uses $e_i=\min(t_i,\max(-t_i,c_*))$ on $T$, where
+\begin{equation}\label{eq:readback-root}
+ e^{c_*}=A+\sum_{i\in T}p_i\exp\{\min(t_i,\max(-t_i,c_*))\}.
+\end{equation}
+The exact maximum occurs at a vertex of the unknown box. For every fixed
+$S$, the worst width over all read values is
+\[
+ \max_d w_D(S,d)=\max\{w_D(S,t_S),w_D(S,-t_S)\}.
+\]
+\end{prop}
+\begin{proof}
+If the unknown coordinates may take arbitrary real values, setting all to
+$c$ makes their derivatives $q_i-p_i$ zero. Convexity gives the minimum
+$L$. For a constrained completion, putting $v_i=e_i-c$ on $T$ gives the
+identity
+\[
+ D_p(e)-L=\log\!\left(1+\sum_{i\in T}p_i(e^{v_i}-1)\right)
+             -\sum_{i\in T}p_i v_i .
+\]
+The upper bound follows from $\log(1+x)\le x$. In the constrained problem,
+the sign of $q_i-p_i$ is the sign of $e_i-\log\sum_kp_k e^{e_k}$.
+Thus the clipped values in \eqref{eq:readback-root} satisfy the lower-end,
+interior and upper-end optimality conditions. After division by $e^{c_*}$,
+the right side is strictly decreasing in $c_*$, owing to $A>0$;
+it runs from infinity to zero. This proves existence and uniqueness.
+Convexity gives the vertex assertion. To bound the maximum one may use
+the prefix relaxation of Theorem~\ref{th:finite-center}, initializing the
+exponential sum with $A+\sum_{i\in T}p_i e^{-t_i}$ and filling only
+coordinates in $T$. The same split-coordinate rounding guarantee applies.
+
+Write $B_y=\sum_{i\in T}p_i e^{y_i}$. For two completions $y,v$ on $T$
+the difference in loss is
+\[
+ \log\frac{A+B_y}{A+B_v}-\sum_{i\in T}p_i(y_i-v_i).
+\]
+Its derivative in $A$ has constant sign. Taking the maximum over $y,v$
+therefore requires checking only the smallest and largest possible $A$,
+attained respectively by $d=-t_S$ and $d=t_S$.
+\end{proof}
+With $S$ empty the minimum is zero and the maximum is the full box risk.
+With $T$ empty the width is zero. All these completion bounds hold after
+each read, including when reading stops as soon as a desired width is reached.
+
+\begin{thm}[Worst-case adaptive and fixed queries at second order]
+\label{th:partial-adaptive}
+Let $V(e)=\operatorname{Var}_p(e)/2$. For at most $m$ block queries on
+every execution, deterministic adaptive and fixed queries have exactly
+the same optimal worst-transcript width for $V$. Let $D$ be the sum of
+the two largest radii for $K\ge2$. For $D_p(e)$ the best fixed-query
+width exceeds the optimal adaptive width by at most $D^3/(9\sqrt3)$.
+\end{thm}
+\begin{proof}
+Extend the observed vector by zeros on $T$ and any completion $y$ by
+zeros on $S$. Put $b=\sum_{i\in S}p_i d_i$. The part of $V(d+y)$
+that varies with $y$ is $V(y)-b\,p^\top y$. Its width is a maximum,
+over pairs of completions, of affine functions of $b$. It is convex in $b$,
+and even because $y$ and $-y$ are both permissible. Hence, for \emph{every}
+fixed $S$, its worst width $H_S$ is attained at the same full input
+$e_i=+t_i$ for all $i$. Following an adaptive policy on that input yields
+some $S$ using at most $m$ blocks. Every completion matching those observed
+values follows the same path, so that policy has width at least $H_S$.
+Choosing a fixed set minimizing $H_S$ attains the lower bound.
+
+For any allowed $e$, the tilted third central moment used in
+Proposition~\ref{th:joint-scales} gives $|D_p(e)-V(e)|\le D^3/(36\sqrt3)$.
+Thus for any fixed policy its worst width changes by at most $D^3/(18\sqrt3)$
+on replacing one objective by the other. Applying this estimate to both
+policy classes gives the stated bound. For $t_i=u d_i$ it is cubic in
+$u$. The query budget here is a pathwise maximum. Expected query counts
+under a distribution of inputs impose a different constraint.
+\end{proof}
+At finite precision, put $w_S^\pm=w_D(S,\pm t_S)$ and minimize over sets
+of at most $m$ blocks. The two extremal input paths also give
+\[
+ \max\{\min_S w_S^+,\,\min_S w_S^-\}\ \le\
+ \inf_{\rm adaptive}\sup_{\rm transcripts} w_D\ \le\
+ \min_S\max\{w_S^+,w_S^-\}.
+\]
+The last quantity is the exact fixed-query optimum by
+Proposition~\ref{th:partial-finite}. If one set minimizes both endpoint
+widths, that set is optimal even among adaptive policies.
+
+\paragraph{A fixed design with a factor-three guarantee.}
+Write $A_T=\sum_{i\in T}p_i(1-p_i)t_i^2$ and
+$M_T=\sum_{i\in T}p_i t_i$, and define $M_S$ similarly. The exact
+quadratic worst-transcript width in Theorem~\ref{th:partial-adaptive}
+satisfies
+\begin{equation}\label{eq:readback-three}
+ \max\{A_T/2,\,2M_S M_T\}\ \le\ H_S\ \le\
+ A_T+2M_S M_T\ \le\ 3H_S .
+\end{equation}
+Indeed $2V(y)=\sum_{i<j}p_ip_j(y_i-y_j)^2\le 2A_T$, with $y=0$ on $S$.
+The range of $-M_Sp^\top y$ has width $2M_SM_T$. For the lower bounds,
+independent symmetric endpoint signs on $T$ give
+$\mathbb E[V(y)-M_S p^\top y]=A_T/2$, while $y=0$ has value zero.
+The two completions $y=\pm t_T$ have differences $2M_S M_T$.
+
+Minimizing the middle upper bound in \eqref{eq:readback-three} gives a
+factor-three approximation to the best adaptive quadratic width. For a
+fixed number of blocks it can be optimized in polynomial time. Put
+$M=M_S+M_T$. The identity $-2M_T^2=\min_b(2b^2-4b M_T)$ reduces
+the choice at each $b\in[0,M]$ to retaining the required number of unread
+blocks of smallest score $A_{\rm block}+(2M-4b)M_{\rm block}$. The scores
+are lines in $b$; testing one ordering between each consecutive pair of
+intersection values suffices. At a tied optimum either adjacent ordering
+gives the same linearized value, and minimizing over $b$ for that set can
+only decrease its score. A grid of spacing $h$ including $0,M$ gives
+additive error at most $h^2/2$ in the surrogate, since using $b$ in place
+of the optimal $M_T$ costs exactly $2(b-M_T)^2$.
+
+\paragraph{What the all-zero transcript can certify.}
+Let $D_T$ be the sum of the two largest radii after setting those on $S$
+to zero. Define $c_\pm(x)=(e^{\pm x}-1\mp x)/x^2$ and
+$c_\pm(0)=1/2$. Then
+\[
+ c_-(D_T) A_T\ \le\ w_D(S,0)\ \le\ 2c_+(D_T)A_T .
+\]
+For $|e_i|\le t_i$ and $e_S=0$, the ratio of each tilted probability
+$q_i(\theta e)$ to $p_i$ lies between $e^{-\theta D_T}$ and
+$e^{\theta D_T}$. Minimizing the squared deviations from a constant gives
+the same comparison between tilted and original variances. Integrating
+against $(1-\theta)\,d\theta$ on $[0,1]$ bounds $D_p(e)$ between
+$c_-(D_T)\operatorname{Var}_p(e)$ and $c_+(D_T)\operatorname{Var}_p(e)$.
+The independent signs and the deterministic variance bound used above
+give the result. In particular, querying the largest block contributions
+to $A_T$ is within $2c_+(D)/c_-(D)$ of the optimal zero-transcript width,
+uniformly over $p$ when that width is positive.
+
+The zero transcript can substantially understate what another observation
+leaves unresolved. For $p=(1/2,1/2)$ read $e_1=d>0$ and leave
+$|e_2|\le h<d$. The loss is $\log\cosh((d-e_2)/2)$.
+Its width is $h\tanh(d/2)+O(h^3)$ as $h\to0$, whereas reading $e_1=0$
+leaves width $\log\cosh(h/2)=h^2/8+O(h^4)$.

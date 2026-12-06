@@ -1,0 +1,170 @@
+\subsection{Computational limits at a fixed positive radius}\label{app:box-complexity}
+
+Suppose $u=0$ and $\tau=t>0$, so the origin has no effect. Write
+$\mathcal S(p)=\{\sum_{i\in I}p_i:I\subseteq\{1,\ldots,K\}\}$.
+At a vertex the positive signs have total mass $v\in\mathcal S(p)$, giving
+\[
+ R_t(p)=\max_{v\in\mathcal S(p)}g_t(v),\qquad
+ g_t(v)=\log(1+(e^{2t}-1)v)-2tv .
+\]
+This subset representation is the fixed-parameter step in the proof of
+Proposition~3.1 of \citet{bobkov2006subgaussian}. Their subgaussian constant
+also takes a supremum over the parameter, and then depends on the attainable
+mass nearest $1/2$. At a prescribed $t$, $g_t$ is strictly concave. Its maximum
+on $[0,1]$ occurs at
+\[
+ v_t=\frac{1}{2t}-\frac{1}{e^{2t}-1}\in(0,1/2).
+\]
+Indeed $g_t'(0)>0$ and $g_t'(1/2)=2\tanh(t)-2t<0$.
+Only the attainable masses immediately below and above $v_t$ need be compared.
+
+\begin{thm}[Precision dependence]\label{th:box-hardness}
+Fix any rational $t>0$. Given binary-encoded dyadic probabilities $p$ and a
+dyadic threshold $\theta$, it is NP-hard to distinguish
+$R_t(p)\ge\theta+2^{-b}$ from $R_t(p)\le\theta-2^{-b}$ when
+$b$ is supplied in unary. The same holds with dyadic logits as input and
+$p=\sm(z)$. For rational probabilities the common-radius problem admits a
+fully polynomial relative approximation scheme.
+\end{thm}
+\begin{proof}
+Let $a_1,\ldots,a_n$ be positive integers in an instance of
+\textsc{Partition}, and $S=\sum_i a_i$. Put $M=(e^{2t}-1)^2$,
+$m=(1-e^{-2t})^2$, and $G=g_t(v_t)$. Since $m\le-g_t''\le M$,
+\[
+ \frac m2(v-v_t)^2\le G-g_t(v)\le\frac M2(v-v_t)^2 .
+\]
+Choose positive dyadic constants $d<\min(v_t,1-2v_t)/8$ and
+$\gamma<e^{-2t}/4$. Let $h=d\,2^{-\lceil\log_2 S\rceil}$ and choose a dyadic
+$c$ with $|c-v_t|\le\gamma h$. Use the $n+2$ probabilities
+\[
+ 2ha_1,\ldots,2ha_n,\quad c-hS,\quad 1-c-hS .
+\]
+They are positive and sum to one. A subset using neither of the last two atoms
+has mass at most $2d<v_t-d$. A subset containing the last atom has mass
+at least $1-c-hS>v_t+d$. Every remaining subset has mass
+$c+h(2k-S)$ where $k$ is an attainable integer sum from the instance.
+
+In a yes instance $c$ is attainable and $G-R_t\le m h^2/32$ since
+$M\gamma^2<m/16$. In a no instance every attainable mass is at distance at
+least $h/2$ from $v_t$, so $G-R_t\ge m h^2/8$. Choose a dyadic $\theta$
+within $mh^2/128$ of $G-5mh^2/64$. Both cases have margin at least
+$5mh^2/128$. At fixed $t$, evaluation of the displayed exponentials and
+logarithms to $O_t(1+\log S)$ fractional bits by their convergent series
+takes polynomial time. All constructed inputs have polynomial bit length,
+and one may choose $2^{-b}\le mh^2/64$ with $b=O_t(1+\log S)$.
+
+For the logit version round $\log p_i$ to dyadics with absolute error at most
+$mh^2/[128(2+2t)]$. At fixed $e\in[-t,t]^K$ the gradient in $z$ of
+$D_{\sm(z)}(e)$ equals $q-p-(p_i(e_i-\sum_jp_je_j))_i$ with
+$q=\sm(z+e)$. Its $\ell_1$ norm is at most $2+2t$. The resulting change
+in the maximum is at most $mh^2/128$, leaving the stated promise gap.
+The new logits have magnitude $O_t(1+\log S)$ and require polynomially
+many bits.
+
+Discard zero-mass atoms for the approximation scheme. Let $0<\varepsilon<1$ and use the classical
+trimmed subset-sum lists \citep[Sec.~35.5]{cormen2009algorithms}. Starting at $\{0\}$,
+merge the current list with its translate by $p_i$. In increasing order retain
+zero, the first positive mass, and subsequently a mass whenever it exceeds
+$(1+\varepsilon/(2K))$ times the last retained mass.
+After $i$ steps each attainable $x$ has a retained $y$ with
+$x(1+\varepsilon/(2K))^{-i}\le y\le x$. This follows by induction since
+adding the same nonnegative weight preserves the multiplicative bound.
+Concavity and $g_t(0)=0$ give $g_t(y)\ge(y/x)g_t(x)$ for $x>0$. At the
+maximizer this preserves a factor of at least $1-\varepsilon/2$.
+The lists have $O(1+K\log(1/p_{\min})/\varepsilon)$ entries and all
+retained masses are exact rational subset sums. For $K\ge2$ the curvature
+bound and the two zero endpoint values give
+$R_t\ge g_t(p_{\min})\ge mp_{\min}(1-p_{\min})/2\ge mp_{\min}/4$.
+Evaluating each final candidate to absolute accuracy
+$\varepsilon mp_{\min}/16$ and returning the subset with the largest computed score
+therefore gives a feasible value at least $(1-\varepsilon)R_t$ in polynomial
+bit time. For $K=1$ the risk is zero.
+\end{proof}
+
+When $p_i=w_i/W$ with integer weights, ordinary subset-sum dynamic
+programming constructs all attainable numerators using $O(KW)$ Boolean
+operations and $O(W)$ bits. Evaluating the resulting candidates gives the
+risk to any prescribed precision. The reduction concerns high precision:
+$S$ may be exponential in the input length. Related partition reductions
+apply to maximum variance on a weighted star \citep{farhadi2022variance},
+which is a quadratic counterpart of this fixed-radius problem.
+
+\paragraph{Hardness for nearly uniform rows.}
+The hardness in Theorem~\ref{th:box-hardness} persists under
+$\max_i p_i/\min_i p_i\le1+\eta$, for any fixed $\eta>0$, with either
+encoding. To see this, put $v=v_t$, $\eta_0=\min(\eta,1)$ and choose a fixed
+dyadic $0<\beta<\eta_0(1-2v)/128$. Since $t$ is nonzero rational,
+$e^{2t}$ is transcendental and $v$ is irrational. Let $C$ be a fixed integer
+exceeding $1/v$. Starting at $C(n+1)$, find an integer $K$ with
+$\beta< Kv-\lfloor Kv\rfloor<2\beta$. The search takes a bounded number
+of trials for fixed $t,\eta$. Indeed, the density of irrational rotations
+gives a finite $H$ for which the largest circular gap among
+$\{jv\bmod 1:0\le j\le H\}$ is less than $\beta/16$. This condition can be
+certified by successively refining dyadic enclosures and increasing $H$.
+Every translate of these points meets $(1.45\beta,1.55\beta)$.
+Testing the fractional part with error at most $\beta/10$ on the circle
+and accepting values in $[1.3\beta,1.7\beta]$ thus finds $K$ in at most
+$H+1$ trials using $O_{t,\eta}(1+\log K)$ fractional bits for $v$.
+
+Write $J=\lfloor Kv\rfloor$, $\delta=Kv-J$ and define
+\[
+ d=\frac{\delta}{K-2J},\qquad h=\frac dS,\qquad B=\frac{1-2d}{K}.
+\]
+Give the first $n$ atoms masses $B+2ha_i$ and the remaining $K-n$ atoms
+mass $B$. They sum to one and $JB+d=v$. Also
+$\beta/K<d<2\beta/[K(1-2v)]$, $B\ge1/(2K)$ and $2d/B<\eta_0/16$.
+Since $n\le J\le K-n$, any subset of the original integers can be padded
+to $J$ atoms. If their sum is $k$, the resulting mass is $v+h(2k-S)$.
+A subset of any other cardinality has distance at least $B-d>h$ from $v$.
+For these intermediate real masses the risk thus equals $G$ in a yes
+instance and is at most $G-\xi/2$ in a no instance, where
+$\xi=m\beta^2/(K S)^2$.
+
+To obtain the required finite inputs, round the first $K-1$ masses to dyadics
+within $E=\min\{\xi/[128K(e^{2t}+t)],\,\eta_0/(128K^2)\}$ and choose the
+last by normalization. The maximum change of one mass is at most $KE$, and
+the sum of absolute changes is at most $2KE$. For any two probability vectors
+on the same support,
+\[
+ |R_t(p)-R_t(p')|\le(e^{2t}+t)\|p-p'\|_1 .
+\]
+This follows from $e^{-t}\le\sum_i p_i e^{e_i}\le e^t$ and
+$|p^\top e-p'^\top e|\le t\|p-p'\|_1$. Hence the risk changes by at most
+$\xi/64$, and since $KE\le \eta_0 B/64$ the required ratio still holds.
+Alternatively round the logarithms of the intermediate masses within
+$\min\{\xi/[64(2+2t)],\eta_0/64\}$. The gradient estimate in the theorem
+gives the same risk tolerance, and pairwise probability ratios increase by
+a factor at most $e^{\eta_0/32}$. In either encoding a dyadic threshold
+within $\xi/32$ of $G-\xi/4$ separates the cases with margin at least
+$\xi/8$. The construction uses $K=O_{t,\eta}(n)$ atoms with
+$O_{t,\eta}(1+\log(KS))$ fractional bits. Exactly uniform rows have just
+$K+1$ attainable masses, so direct comparison of the two neighbors suffices.
+
+\paragraph{Ties in the radius scan.}
+Suppose the relaxation in Theorem~\ref{th:finite-center} splits a group
+of coordinates having the same radius $t>0$. Sort their probabilities as
+$w_1\le\cdots\le w_l$, and set $s_0=0$, $s_i=\sum_{k=1}^i w_k$,
+$\Delta=\max_i(w_i-s_{i-1})$. The positive mass required within this group
+can be bracketed by two feasible subset masses at distance at most $\Delta$.
+To see this, at step $i$ the target belongs to $[0,s_i]$. If it belongs to
+$[0,s_{i-1}]$, omit $w_i$ and continue. If it belongs to $[w_i,s_i]$
+and the first interval did not apply, take $w_i$, subtract it from the target
+and continue. Otherwise the two endpoints $s_{i-1},w_i$ are feasible and
+their separation is at most $\Delta$. This constructs the two vertices in
+linear time after sorting. Moreover every positive gap $(s_{i-1},w_i)$ is
+empty even after the larger weights are added, so $\Delta$ is exactly the
+largest gap between consecutive attainable masses.
+
+All coordinates outside the group keep their scan values. Within the group
+the tangent bound is constant, and the two values of $Z/Z(x^*)$ differ by
+at most $2t\Delta$, since $Z(x^*)=\sinh(t)/t$. The rounding argument in
+Theorem~\ref{th:finite-center} gives a feasible vertex with
+\[
+                    U-D_p(e)\le \frac{t^2\Delta^2}{2}.
+\]
+For instance, with a common radius and weights
+$1,2,4,\ldots,2^{K-1}$ divided by $2^K-1$, all multiples of
+$1/(2^K-1)$ are attainable. Checking the two neighbors of $v_t$ gives
+the exact discrete optimum. The bound on the difference from the continuous
+optimum is at most $t^2/[2(2^K-1)^2]$, although the largest atom exceeds $1/2$.
+

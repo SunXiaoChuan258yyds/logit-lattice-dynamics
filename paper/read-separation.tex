@@ -1,0 +1,89 @@
+\section{A one-block decision that can require reading half the cache}
+\label{app:read-separation}
+
+\begin{prop}\label{prop:physical-read-separation}
+For every even $N\ge2$ there is a groupwise four-bit affine cache with
+$N$ blocks of 64 logits for which a shared-phase reader always decides the
+$0.01$-nat forward-KL budget with one block. A reader required to be
+correct for every pattern of adjacent choices needs more than $N/2$
+blocks on a packet that the shared-phase writer produces with probability
+$1/2$. This holds even for adaptive queries.
+\end{prop}
+\begin{proof}
+Repeat the same 64 entries in each block: one $0$, one $15/2$,
+31 entries of $57/8$ (type A), and 31 of $29/4$ (type B).
+The unsigned four-bit min--max grid has spacing $1/2$. The two anchors
+are fixed. The fractional parts for A and B are $1/4$ and $1/2$.
+Subtracting the binary32-rounded probability-weighted mean preserves
+these grid spacings and errors exactly. Indeed this mean lies between
+$4$ and $15/2$, so subtracting it from each nonzero logit is exact by
+Sterbenz's lemma. Its negation, the centered zero anchor, is also exact.
+
+Write $W=(1,e^{15/2},31e^{57/8},31e^{29/4})$ and
+$P_i=W_i/\sum_j W_j$. For common errors $u,v$ on A and B the loss is
+\[
+ f(u,v)=\log(P_1+P_2+P_3e^u+P_4e^v)-P_3u-P_4v .
+\]
+The low and high errors are $-1/8,3/8$ for A and $-1/4,1/4$ for B.
+A shared uniform phase $U$ raises a bit when $U\ge1-r_i$.
+There are three possible transcripts in every block. All low passes,
+only B high fails, and all high passes. In this order their losses lie in
+$(.00230,.00232)$, $(.01698,.01700)$ and $(.00282,.00284)$, respectively.
+Hence any one block suffices; both verdicts occur with positive probability.
+
+On the all-low packet, consider any transcript using at most $N/2$
+distinct blocks. Raise B in exactly $N/2$ unread blocks while keeping
+every other code low. This is a legal adjacent completion with the same
+transcript. Its loss is
+\[
+ \log\!\big(P_1+P_2+P_3e^{-1/8}
+            +\tfrac12P_4(e^{-1/4}+e^{1/4})\big)+P_3/8
+ \ \in\ (.01903,.01906).
+\]
+Thus the same reads can yield opposite budget decisions under the product
+model. The all-low packet occurs at $U<1/2$ under the shared-phase model.
+All four numerical enclosures follow by outward-rounded interval
+evaluation of the displayed expressions. The accompanying check uses
+50-digit decimal arithmetic.
+\end{proof}
+
+\paragraph{An observable lower bound for any two-block strategy.}
+For a realized packet with an established decision, choose a full allowed
+error vector $w$ giving the opposite decision if available. For every pair
+of distinct blocks $i,j$, overwrite those blocks in $w$ with the observed
+packet entries. If every resulting completion still has the opposite
+decision, no reader correct for the product of the endpoint sets can
+decide this packet with two reads. A shorter transcript extends to a
+two-block transcript. This argument also applies to adaptive block
+selection since the overwritten values reproduce the same sequence of
+answers. Computing the exponential and linear changes for each block once
+makes it possible to check each pair in constant time. We use the
+increasing-scan minimum when the realized packet fails and a feasible
+decreasing-scan vertex when it passes. Failure to find a witness by this
+test leaves the two-read question open.
+
+\paragraph{All decision runs can be necessary.}
+For every even $K\ge2$ and every common step $\Delta>0$, there are
+coordinate-specific grid anchors and a budget for which all $K+1$ phase
+states alternate in verdict. This example uses fixed codebooks with
+freely chosen anchors. Take all clean logits equal to zero, so $p_i=1/K$.
+Put $d=\Delta/K$ and set $s_j=0$ for even $j$, $s_j=\eta$ for odd $j$,
+where $\eta>0$ will be small. For $0\le j\le K$ and $1\le i\le K$ set
+\[
+ Z_j=c\exp(jd+s_j),\qquad
+ x_i=\frac{K(Z_i-Z_{i-1})}{e^\Delta-1}.
+\]
+At $\eta=0$ the $x_i$ are strictly increasing and their largest-to-smallest
+ratio is $e^{(K-1)d}<e^\Delta$. Choose $c>0$ so all $x_i$ are strictly
+between $e^{-\Delta}$ and $1$. These strict conditions persist for all
+sufficiently small $\eta>0$. Give coordinate $i$ the two representatives
+$\log x_i$ and $\log x_i+\Delta$; its fractional part is
+$r_i=-\log x_i/\Delta$. A shared phase raises coordinates in order of
+decreasing $r_i$, which is the order $i=1,\ldots,K$. Since
+$Z_K=e^\Delta Z_0$, summing the defining increments gives
+$K^{-1}\sum_i x_i=Z_0$. After $j$ upgrades the normalizer therefore
+equals $Z_j$, while the mean error has increased by $jd$.
+Consequently $D_j-D_0=\log(Z_j/Z_0)-jd=s_j$. At budget
+$D_0+\eta/2$ each successive state reverses the verdict and every state
+occurs on an interval of positive phase probability. The exact
+single-coordinate bound is thus $\lceil\log_2(K+1)\rceil$ in this family.

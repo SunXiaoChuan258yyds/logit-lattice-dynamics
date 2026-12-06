@@ -1,0 +1,52 @@
+{
+  "article_ids_sha256": "1280c0e996e1b01c6ca238580eca3a961599197f1102514c6a4f24ff149cd3fd",
+  "articles": 60,
+  "backbone_device": "cuda",
+  "clean_scores_sha256": "4f4482bf1c0a63ff1c4755597a1d5b701259ccf3100c1ceea73927dee3d225e3",
+  "corpus_sha256": "5f1bea067869d04849c0f975a2b29c4ff47d867f484f5010ea5e861eab246d91",
+  "cuda": "12.6",
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "dtype": "float32",
+  "eligible": 59,
+  "exclusions": [
+    "0d6b7fe2deb6647c197813a8355711977db5f74544667f48b12c838fb99f18a4"
+  ],
+  "inference_and_io_seconds": 4.810832399991341,
+  "joint_scores_sha256": "810303fe69549a9d46254f585053c349e5df84d2ac428b62248daf1723d0f2ae",
+  "model": "distilgpt2",
+  "model_files_sha256": {
+    "config.json": "4ec5947c1d59fee6212cdf3b0ec1a53eac02092554c5ff0a733488cbd2c64f3a",
+    "model.safetensors": "e1ff18884359fe8beb795a5f414feb85a6ce3d929ad019c0d958c039d2b94a1b",
+    "tokenizer.json": "8414cab924d8b9b33013f0d221c5862f365ee9be39c5c2bfae8a5a9e970478a6",
+    "tokenizer_config.json": "5e04eb606e3a1583530a42e36c2a6b6615c86f34fe77e44d9ddeb43ff940931f"
+  },
+  "name": "distilgpt2",
+  "numpy": "2.5.5",
+  "parameters": 81912576,
+  "peak_gpu_allocated": 384812544,
+  "positions": [
+    32,
+    64,
+    96,
+    128,
+    160,
+    192,
+    224,
+    256,
+    288,
+    320,
+    352,
+    384,
+    416,
+    448,
+    480,
+    512
+  ],
+  "protocol_lock": "2e08d112e616648a2660e175c9340d4e6e370168",
+  "revision": "2290a62682d06624634c1f46a6ad5be0f47f38aa",
+  "tf32": false,
+  "token_sequences_sha256": "686c08b76801a1f29da49bb8355ded596ba2a65a9a0cce2b60bfd8f330a590fb",
+  "torch": "2.14.0+cu126",
+  "transformers": "4.48.3",
+  "vocabulary": 50257
+}
