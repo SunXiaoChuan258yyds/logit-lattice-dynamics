@@ -30,11 +30,13 @@ def weights(n):
     return np.stack([np.bincount(rng.integers(n,size=n),minlength=n)/n for _ in range(4000)])
 
 
-def check(root):
-    forecast=json.loads((root/"forecasts/transfer/predictions.json").read_text(encoding="utf8"))["predictions"]
-    result=json.loads((root/"results/transfer/summary.json").read_text(encoding="utf8"))
-    c,ops,cal=read_documents(root/"forecasts/transfer/calibration.csv.gz")
-    t,ops2,test=read_documents(root/"results/transfer/heldout.csv.gz")
+def check(root, panel="transfer"):
+    forecast_dir=root/"forecasts"/panel
+    result_dir=root/"results"/panel
+    forecast=json.loads((forecast_dir/"predictions.json").read_text(encoding="utf8"))["predictions"]
+    result=json.loads((result_dir/"summary.json").read_text(encoding="utf8"))
+    c,ops,cal=read_documents(forecast_dir/"calibration.csv.gz")
+    t,ops2,test=read_documents(result_dir/"heldout.csv.gz")
     if len(c)!=64 or len(t)!=128 or ops!=ops2 or len(ops)!=9 or set(c)&set(t):
         raise ValueError("Panels disagree")
     wc,wt=weights(64),weights(128)
@@ -82,4 +84,6 @@ def check(root):
 if __name__=="__main__":
     ap=argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--root",type=Path,default=ROOT)
-    check(ap.parse_args().root)
+    ap.add_argument("--panel",choices=("transfer","transfer-1b"),default="transfer")
+    args=ap.parse_args()
+    check(args.root,args.panel)
