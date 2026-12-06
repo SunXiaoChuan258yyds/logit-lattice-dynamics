@@ -1,0 +1,36 @@
+\section{Which properties of the phase law can loss identify?}
+\label{app:probe}
+Let the quantizer have uniform marginal phases $U_i$ with an arbitrary joint law independent of the input, label and probe choices. Fresh draws are used on repeated queries. Coordinates outside the active set are set at lattice points. At zero all $K$ logits are tied. For a set $T$, put $z_i=h(1-t_i)$ for $i\in T$, where $0<t_i<1$, and set all other logits to zero. Define $B_i=\mathbf 1_{\{U_i\ge t_i\}}$, $b=(e^h-1)/K$. The output of a probe is expected hard-target cross-entropy for a specified target. Unbiasedness gives its expected log normalizer by adding the known target logit. A permanently pinned target is an alternative. After subtracting $\ln K$ the resulting observable is
+\[
+ F(T)=\mathbb E\ln\!\left(1+b\sum_{i\in T}B_i\right).
+\]
+With a pinned additional class it counts towards $K$. These interventions change the input; they can be implemented by a test output head and do not require sampling natural occurrences of tied rows.
+
+\begin{thm}[Recovery from scalar loss and a matching interaction obstruction]\label{th:generalprobe}
+For $S$ of size $d\ge1$, write
+\[
+ C_d(b)=\sum_{j=0}^d(-1)^{d-j}{d\choose j}\ln(1+bj).
+\]
+The subset contrast $\sum_{T\subseteq S}(-1)^{d-|T|}F(T)$ equals $C_d(b)\Pr(B_i=1,\ i\in S)$, where $(-1)^{d-1}C_d(b)>0$. Errors of at most $\epsilon$ in each expected probe cause an error at most $2^d\epsilon/|C_d(b)|$ in the inferred probability. For every $2\le d\le K$ there are two input-independent laws with uniform marginal phases that agree on \emph{all} queries varying at most $d-1$ coordinates off the lattice, yet differ on one $d$-coordinate expected loss by $2^{1-d}|C_d(b)|$.
+\end{thm}
+
+\begin{proof}
+For a fixed draw the alternating sum cancels in pairs if any $B_i$ in $S$ vanishes. If every one is one the sum is exactly $C_d(b)$. Taking expectations proves the identity. The integral $\ln(1+x)=\int_0^\infty e^{-u}(1-e^{-xu})\,du/u$ yields
+\[
+ |C_d(b)|=\int_0^\infty e^{-u}(1-e^{-bu})^d\,du/u .
+\]
+The integrand is positive and has order $u^{d-1}$ near zero. The noise bound follows from the triangle inequality. For the obstruction take $d$ fair bits uniform on even or odd total parity, and for each bit $A_i$ set $U_i=(A_i+V_i)/2$ with independent uniform jitters $V_i$. Any proper subset is independent uniform under both laws. Other coordinates can be independent uniform phases common in distribution to both constructions. At lattice logits rounding is deterministic. Thus any permitted low-order query (including an adaptive sequence with fresh phases) has identical conditional output law. At thresholds $1/2$, the magnitude of the change in the probability of all ones is $2^{1-d}$. Lower-order terms cancel. Both models have equal marginal target contributions, so the full loss differs by the stated amount.
+\end{proof}
+
+Varying the thresholds recovers all finite-dimensional survival probabilities. This is an identifiability result with exact expectations. Higher interactions can be expensive to estimate. For $b$ small, expanding the logarithm gives $|C_d(b)|=(d-1)!\,b^d+O_d(b^{d+1})$, so fine grids or a large unmasked vocabulary attenuate high-order contrasts. A practical probe can instead isolate a small head. The extrapolation from such probes to a wide vocabulary assumes that the lane law persists when the head size changes.
+
+\paragraph{A finite-sample decoder for independent blocks.}
+Let two lanes either share a single uniform draw or use independent uniform draws. With $t_i=t_j=1/2$, the probability that both round up is $1/2$ or $1/4$. The mean score gap is $g=|C_2(b)|/4$. Each pinned-target log loss has range $L=\ln(1+2b)$. Midpoint classification and Hoeffding's inequality bound the probability of any wrong edge among $M$ comparisons by $2M\exp[-ng^2/(2L^2)]$ for $n$ independent repetitions per edge. For $b=1$ the bound at large $n$ is independent of the deployed vocabulary size. Tied-row scalar observations cannot tell which named lanes of equally sized blocks share phases, because permuting coordinates preserves the distribution of the normalizer and the expected target term. A pair probe breaks that symmetry. Equal pairwise laws need not imply independent blocks; the parity construction gives an explicit failure outside this model.
+
+\paragraph{Boundary of a shift test.}
+On a constant row $z_i=hs$, $0\le s\le1$, let $P_s=K^{-1}\sum_i\mathbf1_{\{U_i\ge1-s\}}$. The excess over $\ln K$ is $\mathbb E g_h(P_s)$ for $g_h(p)=\ln(1+(e^h-1)p)-hp$. It is nonnegative and vanishes at every offset exactly when all phases coincide almost surely. Indeed $g_h(p)>0$ for $0<p<1$. Integrating over $s$, one has
+\[
+ \int_0^1\mathbb E[P_s(1-P_s)]\,ds
+ =K^{-2}\sum_{i<j}\mathbb E|U_i-U_j|.
+\]
+Both factors in $P_s(1-P_s)$ count ordered pairs of separated thresholds; a given unordered pair is separated on an interval of length $|U_i-U_j|$. For a common phase, translation of any row shifts the single uniform phase modulo one and adds a common rounded multiple of $h$, hence preserves its probability law. This yields a necessary and sufficient scalar calibration test for universal shift invariance within this additive-uniform-marginal model. A finite subset of offsets only tests dissociation at those offsets. No assertion about deterministic floating-point matrix multiplication follows.

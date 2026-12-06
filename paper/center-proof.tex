@@ -1,0 +1,35 @@
+\section{A minimax choice of logit origin}\label{app:center}
+Rounding to nearest after subtracting $a$ produces errors $e_i=Q(z_i-a)-(z_i-a)$. For normal finite values with unit roundoff $u$, $|e_i|\le u|z_i-a|$. A half-subnormal spacing $\tau$ can be added to cover underflow under gradual underflow. We assume no overflow. Put $p=\sm(z)$, $\mu=\sum_i p_i z_i$, $V=\sum_i p_i(z_i-\mu)^2$. Define
+\[
+ D_p(e)=\ln\sum_i p_i\exp(e_i)-\sum_i p_i e_i.
+\]
+This equals $\mathrm{KL}(p\,\Vert\,\sm(z+e))$. For a target distribution $r$, excess cross-entropy equals $D_p(e)+(p-r)^Te$. Transfer of this label-free quantity to observed hard-target loss depends on calibration against the application distribution.
+
+\begin{thm}[The minimax leading term and a finite certificate]\label{th:center}
+For fixed finite $z$, let $\mathcal R_u(a)=\sup_{|e_i|\le u|z_i-a|}D_p(e)$. As $u\to0$,
+\[
+ \inf_{a\in\mathbb R}\mathcal R_u(a)
+ =\tfrac12u^2 V+O_z(u^3), \qquad
+ \mathcal R_u(\mu)=\tfrac12u^2 V+O_z(u^3).
+\]
+For any finite $u$ and $|e_i|\le t_i=u|z_i-a|+\tau$,
+\[
+ D_p(e)\le \mathcal U(a):=\tfrac12\sum_i p_i t_i^2\exp(t_i).
+\]
+For $V>0$ and $\tau=0$, the ratio of $\mathcal U(\mu)$ to the minimax risk tends to one as $u\to0$.
+\end{thm}
+\begin{proof}
+For every $a$, the box contains $e_i=u(z_i-a)$. Invariance of $D_p$ under a common shift makes its value independent of $a$. Expanding the cumulant generating function of $z_i-\mu$ under $p$ gives $u^2V/2+O_z(u^3)$. This lower bound is simultaneous for all $a$, including choices depending on $u$. For the upper bound, $\ln x\le x-1$ gives $D_p(e)\le\sum_i p_i(\exp(e_i)-1-e_i)$, and Taylor's formula bounds each parenthesized term by $t_i^2\exp(t_i)/2$. At $a=\mu$, $\tau=0$, the leading coefficient is $V/2$. If every logit is equal, subtracting $\mu$ gives zero risk.
+\end{proof}
+The optimization concerns robustness to errors allowed by relative precision. A deterministic BF16 cast need not attain the worst-case perturbation, and the optimal origin for one observed cast can differ from $\mu$.
+
+\paragraph{When the leading coefficient changes.}
+For fixed $a$, set $d_i=|z_i-a|$. The coefficient of $u^2/2$ in $\mathcal R_u(a)$ is exactly
+\[
+ \sum_i p_i d_i^2-\min_{\sigma_i\in\{-1,1\}}
+                \left(\sum_i p_i\sigma_i d_i\right)^2 .
+\]
+The expansion of $D_p$ is uniform on the fixed compact box scaled by $u$. Its quadratic term is $\mathrm{Var}_p(e)/2$, a convex function of the perturbation. A maximum occurs at a vertex. At $\mu$ the signed sum can vanish. Other origins can share the optimum. For two classes every origin between the two logits gives the same worst-case range. For three classes take $z=(0,0,t)$, $t>0$, and $a=t$. Opposite signs on the two identical lower logits give variance $2p_1 t^2$, which exceeds $2p_1p_3t^2=V$. Thus subtracting the row maximum can be strictly suboptimal for the leading minimax criterion. An exactly representable row can have zero realized loss at several different origins.
+
+\paragraph{Hard targets and implementation.}
+A target at index $y$ satisfies $\Delta\ell_y=D_p(e)+\sum_i p_i e_i-e_y$. The difference between mean labeled loss and self-KL can have either sign and has magnitude at most $\sum_i|r_i-p_i|t_i$. The weighted certificate can remain small when distant, negligible-probability classes spoil a maximum-coordinate bound. Computing $\mu$ requires a clean or sufficiently accurate softmax. It is a reference intervention and a certificate for a stored row. Subtracting one common vector from all rows of the output weight matrix acts earlier, before the matrix multiplication, and is a distinct, previously proposed reparameterization.
