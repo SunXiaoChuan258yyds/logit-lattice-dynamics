@@ -1,0 +1,51 @@
+{
+  "mode": "lfm-cpu",
+  "status": "post-hoc; native library and sampled positions held fixed",
+  "n": 192,
+  "method": "one independent uniform integer per stratum in vocabulary-ID order",
+  "max_native_teacher_tv": 3.683972084743877e-11,
+  "max_candidate_log_error": 3.00073831704125e-11,
+  "max_fp32_control_l1_to_grid": 3.812266626815504e-08,
+  "methods": {
+    "adaptive16": {
+      "conditional_pair_rms": 8.955969455148284e-05,
+      "empirical_32seed_gap_rmse": 8.815412926509008e-05,
+      "correct_choice_rate": 1.0,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "seed0_covered": 120,
+      "seed0_decisive": 108,
+      "witness_sha256": "a97c6e2f03bc97714323a7b3b375d1b7bacf7aa81fdcaf17e2deb0e012c08ad5"
+    },
+    "fixed16": {
+      "conditional_pair_rms": 8.781067118537533e-05,
+      "empirical_32seed_gap_rmse": 8.59682038996816e-05,
+      "correct_choice_rate": 1.0,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "seed0_covered": 120,
+      "seed0_decisive": 109,
+      "witness_sha256": "662854df7c2b7514dec39f5a2eefe1c8f55a3189066b6f39399f67d84e73d7b3"
+    },
+    "relative16": {
+      "conditional_pair_rms": 8.788517845387168e-05,
+      "empirical_32seed_gap_rmse": 8.86148677645852e-05,
+      "correct_choice_rate": 1.0,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "seed0_covered": 120,
+      "seed0_decisive": 107,
+      "witness_sha256": "51e63d68b0e6356c0e7a8295882e2d44207ae7fc729929e97c48b5cd1bc586d5"
+    },
+    "head_tail": {
+      "conditional_pair_rms": 0.00010511732045859185,
+      "empirical_32seed_gap_rmse": 0.00010680710519645145,
+      "correct_choice_rate": 1.0,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "seed0_covered": 120,
+      "seed0_decisive": 107,
+      "witness_sha256": "bf9712db15521155cb539a7391b610633a20138197f94e2b9813bdd4dcda6d32"
+    }
+  }
+}

@@ -1,0 +1,1880 @@
+{
+  "articles": 60,
+  "backend": "b13032 CPU",
+  "base_bytes": 219306944,
+  "candidate_bytes": 226384832,
+  "corpus_revision": "b08601e04326c79dfdd32d625aee71d232d685c3",
+  "corpus_sha256": "204929b7ff9d6184953f867dedb860e40aa69c078fc1e54b3baaa8fb28511c4c",
+  "dll_sha256": {
+    "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+    "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+    "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+    "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+    "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+    "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+    "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+    "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+    "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+    "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+    "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+    "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+    "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+    "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+    "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+    "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+    "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+    "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+    "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+    "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+    "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+    "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+    "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+    "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+    "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+    "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+    "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+    "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+    "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+  },
+  "eligible": 60,
+  "gguf_revision": "8fdc9d526b7ed346b19257551b05816c7912ecc2",
+  "hidden_dimension": 1024,
+  "llama_cpp_build": "b13032",
+  "logit_format": "C-order little-endian float32 NPY; payload_sha256 excludes NPY header",
+  "logit_shape": [
+    192,
+    65536
+  ],
+  "n_ctx_batch_ubatch": 512,
+  "n_gpu_layers": 0,
+  "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+  "positions": [
+    128,
+    256,
+    384,
+    512
+  ],
+  "preregistration": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+  "quantizer_sha256": "83d3375aba61ec5b13f957e59fe94ea7ee4177a39a4a3b619a00e810eb1834e2",
+  "row_order": "doc key ascending, then observed prefix length ascending",
+  "saved_bytes": 485097472,
+  "selected": 48,
+  "source_model": "LFM2-350M-F16.gguf",
+  "split": "validation",
+  "teacher_bytes": 711482304,
+  "teacher_sha256": "379ffdcbf08147c0313f6f1ce7ff558a2bc935eda633f4b46c52347032419c42",
+  "tensor_count": 148,
+  "tensor_inventory_sha256": "57465f8ba0e8e028e36740438a4069727a03c6d6e93ea90ee5744f97e8a828e2",
+  "variants": {
+    "base": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {},
+      "command": [
+        "llama-quantize.exe",
+        "LFM2-350M-F16.gguf",
+        "full-Q4_0.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 219306944,
+      "gguf_file": "full-Q4_0.gguf",
+      "gguf_sha256": "8e3ebc1c608dc8683adf8c3b3e6a40e2f4eab22aa33b908bff2ac03a1c16d796",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "full-Q4_0.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 92
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "base-logits.npy",
+        "payload_sha256": "bf6b586effc7acbb2e38e5202b314d4fea33631edc52d5aab8a4891cd152569d",
+        "sha256": "8b0962f8fe884774dabffd96dde2472e4be1b83a0df59f3476359f190d1cbf05"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 58.73576329997741,
+      "unchanged_tensors_from_base": null
+    },
+    "teacher": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {},
+      "command": [],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 711482304,
+      "gguf_file": "LFM2-350M-F16.gguf",
+      "gguf_sha256": "379ffdcbf08147c0313f6f1ce7ff558a2bc935eda633f4b46c52347032419c42",
+      "head": {
+        "bytes": 134217728,
+        "dtype": "F16",
+        "file": "LFM2-350M-F16.gguf",
+        "offset": 2383808,
+        "sha256": "405481f67beb5be755e5e0bd9a63946723c124cba17695f9f4ec27fc3f997185",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "1": 93
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "F16"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "teacher-logits.npy",
+        "payload_sha256": "52af48d5f396a5fad1064aa67ac74ce42bd2230bf280022fa8aaccd5373d66f9",
+        "sha256": "bd893d80df3454b6301074a4a430e4e1e19f56a14cf833b81ca98c9ba782c98c"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 138.5602210999932,
+      "unchanged_tensors_from_base": null
+    },
+    "upgrade-00": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.0.ffn_down.weight": {
+          "base": "75c0a0268e598d66f2f22fb3e01ddec63108e05cdf14bd87c28c23118da62d79",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "1d510a28933404b113f5883ac6e252a030d205e2713989c076d52ee3df2827a3"
+        },
+        "blk.0.ffn_gate.weight": {
+          "base": "6501fb0bd76a236687f0452f2f063c2c99f479e4adbde9b9b435eddff9224980",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "5be7fb75ab092f817120cd60b61e88347158e90cb26d627ed849334665fa6d85"
+        },
+        "blk.0.ffn_up.weight": {
+          "base": "7fe410aff7b1b74dacc0ddca1ac8303c496c4c9ff082dbf01b345c928f57f1b7",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "3c7552ad83e7cc336cc46db4ade33b617bd299c87632767d2d3d6e08614ad571"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.0\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-00.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-00.gguf",
+      "gguf_sha256": "0f31f024fc28b5148426d962017209383498d7697b75e770bb44cace37d6dfc7",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-00.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-00.npy",
+        "payload_sha256": "b5704f9501ec9f62a14c29150dbb5a9cb46907a1dcd720d68dbc1fd972c3a87e",
+        "sha256": "7ffbf0c65e6e03d263e325594485b8d5e96fcefbc1a422e797262e6bd9bf2847"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 82.53734450001502,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-01": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.1.ffn_down.weight": {
+          "base": "8ef22600b190abe7a6d84c29375361bd38bc851193be8952897ce5f8589c6ea7",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "3de841c9d90520b91dfcd4b8f6c87c58cc1d131570c7ec4584276fde14346d1f"
+        },
+        "blk.1.ffn_gate.weight": {
+          "base": "0fc14cf477669d19a872a1b1f977c06b3672bf47470cbea080bcc96434f812bd",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "c43a6039bd8dc2af96030bf2f8fed77c52879e9c5c1c11284ce1fad8f48f5c76"
+        },
+        "blk.1.ffn_up.weight": {
+          "base": "91ce89f92483260febe9a9d872a00397093199cbf26f33d212b05426fa4280c5",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "d9a81fc847acf0079cca39a20db0e9256c42da6b814c9bc7b56842cd0eb08b33"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.1\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-01.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-01.gguf",
+      "gguf_sha256": "35ddb38d4dc605575e9a782a5a7cca09796f18b02a6a6ba765c85436a68973ac",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-01.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-01.npy",
+        "payload_sha256": "63320145011161a12d2788380ebeec4918fdf1025d8e2734a7cba0553fcd804c",
+        "sha256": "5debf8f4a3f053fef56a07742279948fdc94e5c1831ef62a538884f48c84aa06"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 64.66068259999156,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-02": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.2.ffn_down.weight": {
+          "base": "d7fbbfabbc80f243f6fd6a4498e003d548a3c86433ceaece322a40fb676f81d6",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "6950689ffb15deff26a257bb5711d065379a7e95999cec6e8d4305068995005e"
+        },
+        "blk.2.ffn_gate.weight": {
+          "base": "b4c8123f6e555e06feff862c6b1fb34933eacdf267cf510892a79e4a59dfc55f",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "09b642ede593fc863fa8e9c1beb0c55ae7f3d865a0e44197fb6d8064b4ecf7ab"
+        },
+        "blk.2.ffn_up.weight": {
+          "base": "325ca943bdd0ba5b18edfe8c777e49984bfd39adf8c90ec9db258c0dccd1a70f",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "32cbb2c36aa6bf1b0b2def680daf8e6eb3fedfd45b577114d8db0f0c55fa0784"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.2\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-02.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-02.gguf",
+      "gguf_sha256": "5702a98d5328795f5824638c756e4166299b15ab588d197df59356a3bfef2df7",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-02.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-02.npy",
+        "payload_sha256": "0b86f2ca9cee53433535e1ec8a1c1314f2b65db2b139f06f7ab86c8be637c657",
+        "sha256": "1dcf06c9a4fbc4d50f2285df8bf9b0be3b6ca18554548cd668c3894ce5b342ce"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 70.3114875999745,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-03": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.3.ffn_down.weight": {
+          "base": "17d21bdcfd7c056e186d8e468039f22865bda0d0077b4f2181f9e74ae76141d5",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "f48ddec6c77ace817d47625e47619ddd02d256452e9a2a9c0a32a6e83317d994"
+        },
+        "blk.3.ffn_gate.weight": {
+          "base": "c5da52100f4da7337638637c6acf5af995d357c8e7644874e0450595fb388745",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "5c61d7e0f4efe63254c956d05160ac5790296cd830b027171bf13bede15fa405"
+        },
+        "blk.3.ffn_up.weight": {
+          "base": "f1a7c50e444cf1d8769ce2f02e8de0f215dcd26cf1232a6a6b6e3b70dd539434",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "3b12382eac402e25d56e0048320c82db9ff85a4fd47d9b2881cdea88a19d7141"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.3\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-03.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-03.gguf",
+      "gguf_sha256": "f560a45f6e10e174ba17d5f5b4607aeb1fd0630f77df7540964e378182fb063f",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-03.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-03.npy",
+        "payload_sha256": "ffa601e5a04c42cc3a838fcc3e5c8da26842d2aa2eb6b615d543aadbf9414049",
+        "sha256": "75d03f587294cebc8d673be8ac714029d52bd94c974979aadca0f36e15e043ca"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 92.3243520000251,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-04": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.4.ffn_down.weight": {
+          "base": "67c8b2d269302b5f2b2bc44ac41a91c1f40c48286d52fe58532ab5158932ce73",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "d5810f22287b8fbc9e039abed9be272f0400b833e86afbd9b6106e3833e484a5"
+        },
+        "blk.4.ffn_gate.weight": {
+          "base": "8d3190e9e434127710f7a15946b28157587deba1434a0899ac58c39e7306746b",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "5473994e33bbf528503d3fa1172a78d2c02ddb28149a2a8f93248dfc966b0ec9"
+        },
+        "blk.4.ffn_up.weight": {
+          "base": "87ea92dba857635ff2456eeef632d98069a9404599200ae3cf6668d4b11245ef",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "dd9f0ca2eab8453fc029f37678057fd26a1f0a5a5fc46aae83a2598e3f97e36f"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.4\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-04.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-04.gguf",
+      "gguf_sha256": "4e1f7c3a215480e3f0f913a8247a22bf702a8d5adc3f30a1dc0d506d7a0da152",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-04.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-04.npy",
+        "payload_sha256": "bc67ea531e0a0b1ffc7b3cb9231b759d562063133b8ce34a1d7654954b9f741e",
+        "sha256": "6f7a63c3eacd2bd798faa3434272cd0b69d63cf7177e924a8208ce5ba221152a"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 101.10252790001687,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-05": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.5.ffn_down.weight": {
+          "base": "46ef256283620e75c49124c60358e6e2d56ff241184e7288ab0e5f4735702776",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "873348f245981a920c1750b721ec6e1de2c4cfeda087acdbd5da2fb810fcab2f"
+        },
+        "blk.5.ffn_gate.weight": {
+          "base": "8009063f4fb3250d9ef161e0744a05ad02d5700a54a0022a00bedb900f16a4b9",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "5f6e02957e2082e6704b3eb71624edd3cba762ab054240f441674c57eda992b0"
+        },
+        "blk.5.ffn_up.weight": {
+          "base": "db6ba88e44169f3076c88053278328efabb145115656e0663dcf1460ff3e265a",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "8a484d1fda89ed11bf8e4c5ba7ce82f5c80bf3616ea5c6e43d5fca915a05ffe2"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.5\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-05.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-05.gguf",
+      "gguf_sha256": "29bbbf2d863fe72dbcf39d9c0a155e87d811757ff346a16602f5e11edeb127a9",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-05.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-05.npy",
+        "payload_sha256": "2982fe3e76054212e0361c80ebfb20a736bc7c90b81f77ad719a43eb64a3f10e",
+        "sha256": "9412510d448cddedd0c4bc4f65faecfae6675e111d99bb42d7cc35beb1e690ca"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 103.10133810003754,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-06": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.6.ffn_down.weight": {
+          "base": "b2f6021b25514af4d524cfb7e0bf9579ce956d12a32f5bf6d5551c8f29816869",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "d88ecc2300b45c66f4dcb45bea0bc530a1c807a2a59ab9cb9958507da15e50d1"
+        },
+        "blk.6.ffn_gate.weight": {
+          "base": "fb04efdf97f64d6c564371caa169ea8b4fd68e61d6c89941a237eda0f691938b",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "bcc823429ddfb16132df02ff6295ceab8586dc2aef7599cae1130245ebeb3e98"
+        },
+        "blk.6.ffn_up.weight": {
+          "base": "e91d7ef44b64ce5c5709d5e19bb768f36231d492508354613efc7e201c0e8914",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "a11c0a9fc23249fa4cd86f5862940e7303762c3efafdd9b1d3e93d97d6e01bf9"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.6\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-06.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-06.gguf",
+      "gguf_sha256": "08cf7b424aa97bbc02d234e72bd9a61040b748909f5eb2678b11e6e80c6ea9d9",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-06.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-06.npy",
+        "payload_sha256": "d8c5c8899e2f41e951976fbf8cc8c541eefaa83dd0b9be46aa46c15e732e2ca1",
+        "sha256": "2224d4cfc98a905f24210b698d548a0ad2f909a97a6048d18ab7479b2f57fea1"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 107.30770000000484,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-07": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.7.ffn_down.weight": {
+          "base": "39d907a72c3726c69b2db77bdf580bacc693f5daa8220f1ec6dfeb95599baacf",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "a03835c7d2d27246bd598c572912a7e91171e439265d4205e7b2e13a88c8bb65"
+        },
+        "blk.7.ffn_gate.weight": {
+          "base": "480e4137993327e5422f2b4dd1077f1892e4c4856dc46f72d1fbee470fd14957",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "7a4736270e135374ea1c218b4919493c04587be8398dff83ea814547b40589e8"
+        },
+        "blk.7.ffn_up.weight": {
+          "base": "134bf370bfdd8da61d47151ef40bb24e6826a96df09cee250288cbcc881ab143",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "b65519f2fa2e10e1dc0650e01e667a007c4f76a7adc92f345eb51f4faacd7c1e"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.7\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-07.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-07.gguf",
+      "gguf_sha256": "8943de4717af203314655cfb2a7f99490fee05abb52f48cae1ce21c8bfef90b8",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-07.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-07.npy",
+        "payload_sha256": "c823b4b574e784696c09eca537ec088b9a07dd7e7bb16bd33ffb9e12058a01c1",
+        "sha256": "93f6d38c2a821b48284ff27f30265e7d5791c45558b32ac75e756bb78c366fae"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 108.74468429997796,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-08": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.8.ffn_down.weight": {
+          "base": "adc16b715ac7a5eae428e1a7693e33b0a97a4c60d702bd8b00545a1d3db39af4",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "fbcd8b22acb3be4f311c103ca4d582f6cd724f742a4f3145e92b564a053a0253"
+        },
+        "blk.8.ffn_gate.weight": {
+          "base": "adab45019f80a7a3d3fc90cdb1c1bf066307cb9708a14b3b44f15f9a231601de",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "6a159ff257300115180e98ab0c55b6858a006c3f9fd39ec4e0753fb07c84cca8"
+        },
+        "blk.8.ffn_up.weight": {
+          "base": "5a0f46fb7cfd0fe7b8138e3b76dcc99265120370c3fc37684a4e0c56f1e60508",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "8c19a4aa4ec73a8860f72bf6f1a64a1c8b0d63c0df4baa7950fed1dfc70849d0"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.8\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-08.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-08.gguf",
+      "gguf_sha256": "c0fcb0e4a254f5b94eda0e6f45b42ab5848b2d9649599143b7a5d757ceebc840",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-08.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-08.npy",
+        "payload_sha256": "c937e9f4d1c5f7c430657d8176ff9399ed6aea3c0983625c7ee80fe283b4597e",
+        "sha256": "9460b5024d97017af031fe71142a0a812ca9ba99630e39497d6d30242c2759ca"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 83.72199190000538,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-09": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.9.ffn_down.weight": {
+          "base": "e108ab0ecad65de0dc49d362b43663310c84682258171fe258a38e9878585e42",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "c3f5cbfd2db35301dc9554b2bbad97c7a16fc109fb894c2032f99a178c0b9b0b"
+        },
+        "blk.9.ffn_gate.weight": {
+          "base": "9e726a8c77350722102ee321a92cdced7990725ad978506dc2bc4fdacfb0fb78",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "c28d7627370090382ec6ba292ff3cd0f3f07da9020db1591fe7132201861fc92"
+        },
+        "blk.9.ffn_up.weight": {
+          "base": "9aa12f3f14ddda975a9362eafef2cb6531a01213d262b982993cd19dcbd0cfc6",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "7ec588e8a9daa46e72401f1e4bbba33eb1823fc17a296ea4182747bd697ecefe"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.9\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-09.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-09.gguf",
+      "gguf_sha256": "5e853b4edee319a27ffc63580f119e22ab0ba50d0c0af52c841017145301d40b",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-09.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-09.npy",
+        "payload_sha256": "841af30f6b3be35e8f9485269f91a51784705bc8630610907dd24ecb3df42763",
+        "sha256": "d81bdb937fd8a3830e8a01ca87115092f528f340d1851e7f4c8fb0eba594e73c"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 88.86121589998947,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-10": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.10.ffn_down.weight": {
+          "base": "376c4ed36bd41e4ea0ca73afaa45f1cd35bc43421a29a08a7847c17546e5cbd9",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "a1e187e7e2e229b41355a0e0255cba1807261867fe1773a26d268055ffde463e"
+        },
+        "blk.10.ffn_gate.weight": {
+          "base": "65b18497d3e057daa44405e7d24498399d4cd040c1d1bf0dd14656c2df056a8e",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "e71278bb4cea4429057c7a60da882fb127371150d9f43fd148d86d3f49bc759f"
+        },
+        "blk.10.ffn_up.weight": {
+          "base": "79883fd4c2990d6a7b637f28e7f47a52804710078fd9eebad1ede00eb403e882",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "aedf7b596cabda2b47fd62f0ff30aaa6926c52df641e528d024484b643bae23f"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.10\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-10.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-10.gguf",
+      "gguf_sha256": "b01cb0752e65232b05db397641f470453898bd71ef907dab922bc4e9b2d80dc9",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-10.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-10.npy",
+        "payload_sha256": "42e451efe598d00044c926cf36cb8dac1a0ce83ff23e8eb650855aca7bf33ce3",
+        "sha256": "eba397737d1406b070767e695cc2c301f43b69c41e1c07845c06f03035cc95cd"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 86.54498649999732,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-11": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.11.ffn_down.weight": {
+          "base": "f44aba55c1efce518fe46c8b276bfbcbb9a462c6857bb4c3b8574f38388b8067",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "a87c60a2eefcbb4799d71df49dc506a79e2f577c1520abffabeb6aa6299f15af"
+        },
+        "blk.11.ffn_gate.weight": {
+          "base": "17f405fb9efd219a31eca7af469bc526175dfc4fae1388fe07465405a1e1abfe",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "0ec8f5b8d53c4e93bb1d84821b19414d4d4bec13d9ce41a1ae6fdf23a64fadce"
+        },
+        "blk.11.ffn_up.weight": {
+          "base": "84c5dd9d957f29f8c3188c3eeeb7cf1d893d7e4cee0db82ce38163ee78ff29be",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "63bcee4cc353d5bab944957852fb73b89fbb250a2fa3013e1eb68bea404f3e6f"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.11\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-11.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-11.gguf",
+      "gguf_sha256": "3e56f84a0ae826be92f9453ce543f6364cb26dabaf6b4c9aa2d95dbc262d69cb",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-11.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-11.npy",
+        "payload_sha256": "3b9a62fd4f922d5c0b9e93a07ad5f8086e3c3732e6af2a2c15dd8f2a4b3ea1f8",
+        "sha256": "888f532d3d2297e5856a49c8f3f3cc6092b8ed56dc33fd2195344750b32521c5"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 79.08307890000287,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-12": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.12.ffn_down.weight": {
+          "base": "1ac3d7cd1b1e6727b203e427a2060bccef38441963dbb032710c695e94a4ad60",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "702c30f63dac93bf2bc2d7000979f6470682c830e38d1ffe11637faa54e69aa8"
+        },
+        "blk.12.ffn_gate.weight": {
+          "base": "42f292c9a27b915bd8e521c686a202495717de2104f29f1f7662bde7682c16e3",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "f893b8e5e4a4402a5d4787a0861acc03c7ca1c3b62e7abd953e736b774bdde9b"
+        },
+        "blk.12.ffn_up.weight": {
+          "base": "d95f7242decf6279cb24ee8db86ee3d735429e7c380179f753a64673173168c3",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "13ec8d744c9fffaaee6913fa4b878dccde9bd9535223907ba3bf3da648d2e695"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.12\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-12.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-12.gguf",
+      "gguf_sha256": "836b55844ffcb93c3c68923de08231dcbb45a4b21f1405764a72996ea7a093e3",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-12.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-12.npy",
+        "payload_sha256": "fa777c7ec7ae60aa7babf5dc6a2edb56af9d2809742bc53deb6f72892db34ea4",
+        "sha256": "6be6360e03552286074292641218093662f4cf8fdc8d328bfa4ec8dd751a23ad"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 97.75060889997985,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-13": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.13.ffn_down.weight": {
+          "base": "f23840251b18c4c9e685031c38e7e28064c90e46b2db10ae0304beb0d9bd0179",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "e66fda563464bb8d7926ef4cc5e269dafdcc765d41b63e39146631d8ca296588"
+        },
+        "blk.13.ffn_gate.weight": {
+          "base": "1e860f0c34b6a6baa57fd94d5b20d80d7fbfaf4035829006a361961fb67222d6",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "6624a1bf8b37932793c81e5205ad537f977e01dd3f856770b10c1d8e4524f8d6"
+        },
+        "blk.13.ffn_up.weight": {
+          "base": "2348c230a78405e638bb67cd56e9fa3cbfc83c8e596211fd33d4101d415425b3",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "dfcf076172e04a575bdcab2f8426a0870c2b0dd913d98174178de1fbf637feef"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.13\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-13.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-13.gguf",
+      "gguf_sha256": "a8b098f8d46ebe077d39ce1bf70ee7d8da91c17ec52aa736ea579af85f5161ce",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-13.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-13.npy",
+        "payload_sha256": "d67754480ad72db27ac0d7c9f3c13fbb89fa1bad1a1cffc6a008efd7293e5873",
+        "sha256": "74f4fa98ca6dd38c60386e20925340c5b2c4578c232dd5144b7dfd8a083f6a9d"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 89.31174740003189,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-14": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.14.ffn_down.weight": {
+          "base": "7405f28f3e053472a314a9f7b3026358db836a558a2c65d9e65a055d92d32503",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "643233199f69be191301b18f8ea579f519b5788657879a76b23db639b481d8a3"
+        },
+        "blk.14.ffn_gate.weight": {
+          "base": "6627e5abd33b2a7c0b113f02fec1338ffdabf9c8ebdb20c9dc467453be097a7e",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "6d579ee4ae86d5180db5e43945afbb181e8811bf2e1cf7ba13dc38963bdddf2f"
+        },
+        "blk.14.ffn_up.weight": {
+          "base": "408c593ed441f3a1b1a023585e1f9d2696d96795b21490c2c3e4c59df38edb3d",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "242bfa387e432b4f474426b79a025c688a22db2a80d88dc5c9aaa9161e1f3726"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.14\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-14.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-14.gguf",
+      "gguf_sha256": "a4f73624fc501517b215d87177df9e29b6b028a55fd0cec38ef16b878e69fa60",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-14.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-14.npy",
+        "payload_sha256": "5b568d894268216f17475db3ed64911ca882487c8c83c39fe524763d1388c385",
+        "sha256": "2896320f20a8285b088c7e4f1e882444f8296cd1fd86960f5d8b8ece96bf97d3"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 79.44903770001838,
+      "unchanged_tensors_from_base": 145
+    },
+    "upgrade-15": {
+      "backend": "b13032 CPU",
+      "changed_tensors": {
+        "blk.15.ffn_down.weight": {
+          "base": "d7f91d6444d7993d13c79aa4be274b74239b3118f17e20227c8e070a1a4dbcc5",
+          "shape": [
+            1024,
+            4608
+          ],
+          "upgrade": "4edc54e50fb1077b70d5bd89161d77f2242c599cd69b6a065d6659a44aab28b5"
+        },
+        "blk.15.ffn_gate.weight": {
+          "base": "17575182a947dac3db395b3338f83cfb359cf87f58b95fc4bb2ca7d049e9083d",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "36fa699ad3a8ffdb87eaaebab394f7f1e8ee0bc3102dda852506c8d865c40317"
+        },
+        "blk.15.ffn_up.weight": {
+          "base": "b626e2ff0ccc1550799f5fa34e7b2e31ab9ae8a39b069cf5abd1633217d8740a",
+          "shape": [
+            4608,
+            1024
+          ],
+          "upgrade": "360700616de6c828cb5c689a85a657f7a6f0ddf4c763f8f2d2ae66d6505d3a93"
+        }
+      },
+      "command": [
+        "llama-quantize.exe",
+        "--tensor-type",
+        "^blk\\.15\\.ffn_(gate|up|down)\\.weight$=q8_0",
+        "LFM2-350M-F16.gguf",
+        "upgrade-15.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "dll_sha256": {
+        "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+        "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+        "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+        "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+        "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+        "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+        "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+        "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+        "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+        "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+        "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+        "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+        "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+        "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+        "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+        "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+        "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+        "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+        "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+        "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+        "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+        "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+        "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+        "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+        "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+        "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+        "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+        "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+        "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+      },
+      "gguf_bytes": 226384832,
+      "gguf_file": "upgrade-15.gguf",
+      "gguf_sha256": "b55f839cb68bf50b47056abdc7e0866b0920a7bdb3934ab99ccab07a16ec6674",
+      "head": {
+        "bytes": 55050240,
+        "dtype": "Q6_K",
+        "file": "upgrade-15.gguf",
+        "offset": 2383808,
+        "sha256": "96424f350f1f912c19900b71d199fa4d7c9c5238befbe2b064fe0a6646c5e138",
+        "shape": [
+          65536,
+          1024
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 55,
+          "14": 1,
+          "2": 89,
+          "8": 3
+        },
+        "tensors": 148,
+        "tied": true,
+        "tokenizer_sha256": "9ff9f88d7c732357297306aa1f3f90675ad86c04b51ccb4fc9f65a4be0631897",
+        "type": "Q6_K"
+      },
+      "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+      "logits": {
+        "bytes": 50331776,
+        "file": "upgrade-15.npy",
+        "payload_sha256": "c67a70d6e797d04db7bdd5c9297db3c51319ce4281b0c879677fbcca2e61b4ad",
+        "sha256": "855f88655e55950a28dec2afb1aa8ef296421568bb190595b6c7cb290b983ef9"
+      },
+      "panel_sha256": "d64195e496cbf233ace320e0fb4315593cd96363f4e2cf12008a901306bad232",
+      "seconds": 73.37403449998237,
+      "unchanged_tensors_from_base": 145
+    }
+  },
+  "vocab": 65536
+}

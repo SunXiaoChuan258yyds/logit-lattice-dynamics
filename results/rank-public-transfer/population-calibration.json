@@ -1,0 +1,28 @@
+{
+  "positions": 20480,
+  "A": 0.15866331476383405,
+  "B": 0.1558755648301498,
+  "true_gap": 0.0027877499336842492,
+  "sampled_gap": 0.003242418293574509,
+  "sampled_minus_true": 0.0004546683598902596,
+  "sampled_design_se": 0.006899920937883507,
+  "sampled_lo95": -0.010281178240850997,
+  "sampled_hi95": 0.016766014828000015,
+  "sampled_interval_covers": true,
+  "exact_design_se": 0.006545040621234064,
+  "simulation": {
+    "designation": "post hoc, dense losses only",
+    "design": "two uniform distinct blocks per stratum",
+    "draws": 10000,
+    "seed": 20261207,
+    "generator": "NumPy PCG64",
+    "mean_estimate": 0.0028734868836144145,
+    "empirical_sd": 0.006564413150493945,
+    "mean_design_se": 0.005987128163264553,
+    "mean_estimated_variance": 4.2783040290104817e-05,
+    "exact_design_variance": 4.283755673360399e-05,
+    "coverage95": 0.9354,
+    "coverage_count": 9354,
+    "opposite_sample_winner_count": 2998
+  }
+}

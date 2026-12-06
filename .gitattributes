@@ -17,3 +17,15 @@ results/candidate-ranking/*.json -text
 results/candidate-controls/*.json -text
 results/layer-selection/*.json -text
 results/rank-floor/*.json -text
+results/lfm-transfer/*.json -text
+results/lfm-transfer-cpu/*.json -text
+
+# Preserve measurement and manifest bytes used in the transfer reproducibility receipts.
+results/rank-public-transfer/** -text
+results/lfm-transfer*/** -text
+results/transfer-*/** -text
+results/adaptive-head-*/** -text
+results/variable-rate-*/** -text
+results/reference-storage/** -text
+results/reviewer-grouped-*/** -text
+results/grouped-tail-holdout/** -text

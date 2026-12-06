@@ -1,0 +1,99 @@
+{
+  "panel": "lfm-cpu",
+  "rows": 192,
+  "candidates": 16,
+  "pairs": 120,
+  "budget": 3076,
+  "seeds": 32,
+  "status": "exploratory",
+  "ideal_randomness": "independent uniform integers; replay uses PCG64",
+  "scale": "conditional root mean pair variance in nats per token; 32-seed scores are a separate statistic",
+  "max_native_teacher_TV_upper": 3.683972084743877e-11,
+  "max_native_candidate_log_error_upper": 3.00073831704125e-11,
+  "methods": {
+    "head_tail": {
+      "conditional_pair_rms": 0.00012179344111978674
+    },
+    "teacher_iid": {
+      "conditional_pair_rms": 0.0005223990863032047
+    },
+    "median": {
+      "conditional_pair_rms": 0.00011955109402401337
+    },
+    "mean": {
+      "conditional_pair_rms": 0.00017708410557247287
+    },
+    "adaptive16": {
+      "conditional_pair_rms": 0.00010295754238041961,
+      "k_range": [
+        70,
+        486
+      ],
+      "median_k": 358.5,
+      "mean_T": 0.10461178453018267,
+      "median_N": 820.0,
+      "empirical_32seed_gap_rmse": 0.00010508108133834413,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "correct_choice_rate": 1.0,
+      "seed0_decisive": 110,
+      "seed0_covered": 120,
+      "max_halfwidth": 0.00273043021632757,
+      "witness_sha256": "a875c256b6e1254b404a315972b97fcc90442b1e32bf8080b9330bba77cd6838"
+    },
+    "fixed16": {
+      "conditional_pair_rms": 0.0001055506809249734,
+      "k_range": [
+        256,
+        256
+      ],
+      "median_k": 256.0,
+      "mean_T": 0.11950503662228584,
+      "median_N": 1026.0,
+      "empirical_32seed_gap_rmse": 0.00010988683381352685,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "correct_choice_rate": 1.0,
+      "seed0_decisive": 108,
+      "seed0_covered": 120,
+      "max_halfwidth": 0.0027921749253073834,
+      "witness_sha256": "e12a6095934d68f10a5050360489a79d59d025ea18aac7995412532f342fb72a"
+    },
+    "adaptive32": {
+      "conditional_pair_rms": 0.00012005712250921625,
+      "k_range": [
+        161,
+        313
+      ],
+      "median_k": 229.0,
+      "mean_T": 0.12561811627868127,
+      "median_N": 850.0,
+      "empirical_32seed_gap_rmse": 0.00012105470335021612,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "correct_choice_rate": 1.0,
+      "seed0_decisive": 106,
+      "seed0_covered": 120,
+      "max_halfwidth": 0.0031733542752459846,
+      "witness_sha256": "b2e220dce14aae94ed54a1cee9cfd253f411f88a79fd91bb50d92979ad2d3583"
+    },
+    "relative16": {
+      "conditional_pair_rms": 0.00010957333123165826,
+      "k_range": [
+        42,
+        334
+      ],
+      "median_k": 218.0,
+      "mean_T": 0.1284504368280371,
+      "median_N": 1101.0,
+      "empirical_32seed_gap_rmse": 0.00010862835587214007,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "correct_choice_rate": 1.0,
+      "seed0_decisive": 108,
+      "seed0_covered": 120,
+      "max_halfwidth": 0.002895013485454699,
+      "witness_sha256": "2de5198ce303da70444731009827376eff610e90a87e4eb5a7fc5fe7dc045df9"
+    }
+  }
+}

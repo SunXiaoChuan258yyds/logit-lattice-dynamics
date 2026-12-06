@@ -1,0 +1,88 @@
+{
+  "analysis": "post-hoc, first two articles by original title hash",
+  "cpu_dll_sha256": {
+    "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+    "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+    "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+    "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+    "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+    "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+    "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+    "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+    "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+    "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+    "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+    "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+    "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+    "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+    "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+    "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+    "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+    "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+    "llama-batched-bench-impl.dll": "ee258f546ab25cd83f9b7f7ad7f4eb2304cb1fb4502df1c625db1004463b3c17",
+    "llama-bench-impl.dll": "d48be63e94e681f50d1213dd1dded2759056adb66238b548b50edd5eb7cc71e2",
+    "llama-cli-impl.dll": "f130dc558a1e689ebbb66c93f89f0ebda92a543458ce8b36f39931891c9174cd",
+    "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+    "llama-completion-impl.dll": "c3a9f7678904b40fc6190ccca78930b83d49d346bbc7ec280b2dce24de97c5a0",
+    "llama-fit-params-impl.dll": "06230b2dd5b19658cdd145a8c32e5c1d3066c28a3e72f0ec525b72acf0fce53d",
+    "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+    "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+    "llama-server-impl.dll": "ab344c526d1983910d2f1af6efb0a3279dfda0cfcdb5571238964ac139d2cfec",
+    "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+    "mtmd.dll": "e123368c5c18058cdc3010301069a4cff052de33706b0894735072b182dff3a8"
+  },
+  "models": {
+    "base": {
+      "argmax_agreement": 3,
+      "cpu_payload_sha256": "944d9752f3bebaa50e670e747aa9832157b8e4d6782f6a867a9b30c14df43774",
+      "cpu_target_nll": 6.517841141358533,
+      "cpu_teacher_to_model_kl": 1.0046864674180518,
+      "cpu_to_gpu_kl": 0.9136858455631887,
+      "gpu_payload_sha256": "962dc8849e9766b07af9bf73fa093863f583aa15a9c236307dc183d0559f3a7a",
+      "gpu_target_nll": 6.302921197965792,
+      "gpu_teacher_to_model_kl": 1.1172911068827298,
+      "gpu_to_cpu_kl": 0.8515741372485766,
+      "max_abs_logit": 8.099963188171387,
+      "mean_abs_logit": 1.0751064866781235
+    },
+    "teacher": {
+      "argmax_agreement": 2,
+      "cpu_payload_sha256": "05d2c566cbbeb5fef5de1567ad05a7942ff0be9ae4a4fcd80d5bccc37bcc1a8d",
+      "cpu_target_nll": 6.288092620236737,
+      "cpu_teacher_to_model_kl": 0.0,
+      "cpu_to_gpu_kl": 0.8040790062623805,
+      "gpu_payload_sha256": "6446e814b7b537ca61a9dc9e05f5abb702cb4f34d05bb4bb80c432976ff01a66",
+      "gpu_target_nll": 6.4965198652426075,
+      "gpu_teacher_to_model_kl": 0.0,
+      "gpu_to_cpu_kl": 0.8976528499611237,
+      "max_abs_logit": 8.407171249389648,
+      "mean_abs_logit": 0.9900748357176781
+    },
+    "upgrade-01": {
+      "argmax_agreement": 1,
+      "cpu_payload_sha256": "e366c6bd410c984ef6ad0ffb2d0464ecc1d491be56e664651024d09e3f7000a6",
+      "cpu_target_nll": 6.260833505527218,
+      "cpu_teacher_to_model_kl": 0.8321504088757319,
+      "cpu_to_gpu_kl": 1.0894671033236492,
+      "gpu_payload_sha256": "148704092ed6102a4a32acda3c0c00d6bafe3a1e567a5c5bded2b3e266afe981",
+      "gpu_target_nll": 6.525264335947092,
+      "gpu_teacher_to_model_kl": 1.0936779908478649,
+      "gpu_to_cpu_kl": 0.998247176298073,
+      "max_abs_logit": 8.936488151550293,
+      "mean_abs_logit": 1.1938065364956856
+    }
+  },
+  "positions": [
+    128,
+    256,
+    384,
+    512
+  ],
+  "rows_sha256": "f4b0c03b0b5cb0bb9b942d07b2c95c06dd957f1593a7de7962d40c2b75f90e99",
+  "upgrade_01_minus_base": {
+    "cpu_target_nll": -0.2570076358313145,
+    "cpu_teacher_to_model_kl": -0.1725360585423199,
+    "gpu_target_nll": 0.22234313798130056,
+    "gpu_teacher_to_model_kl": -0.023613116034864934
+  }
+}

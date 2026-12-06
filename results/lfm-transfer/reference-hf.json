@@ -1,0 +1,37 @@
+{
+  "dtype": "float32 original BF16 weights; TF32 disabled; eager attention; no cache",
+  "gguf_embedding_f16_sha256": "405481f67beb5be755e5e0bd9a63946723c124cba17695f9f4ec27fc3f997185",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "metrics": {
+    "native_cpu": {
+      "argmax_agreement": 8,
+      "backend_nll": 6.288092620236737,
+      "backend_to_hf_kl": 8.036787064518093e-06,
+      "hf_nll": 6.288509215877983,
+      "hf_to_backend_kl": 8.032288791669525e-06,
+      "max_abs_logit": 0.018344402313232422
+    },
+    "native_vulkan": {
+      "argmax_agreement": 2,
+      "backend_nll": 6.4965198652426075,
+      "backend_to_hf_kl": 0.898498779481032,
+      "hf_nll": 6.288509215877983,
+      "hf_to_backend_kl": 0.8061706866841023,
+      "max_abs_logit": 8.419866561889648
+    },
+    "transformers_packed": {
+      "argmax_agreement": 8,
+      "backend_nll": 6.2885108475636,
+      "backend_to_hf_kl": 2.785832313412686e-11,
+      "hf_nll": 6.288509215877983,
+      "hf_to_backend_kl": 2.785839284863116e-11,
+      "max_abs_logit": 4.3392181396484375e-05
+    }
+  },
+  "rows": 8,
+  "solo_payload_sha256": "2d90ace24b47a07333cc56896042b30bff4334563799ae6b8604f7734f9f91bf",
+  "source_revision": "f37d3f5c8c5484bc01dad379a595cf4c68c4e70e",
+  "source_sha256": "387638dc889ff1a1395c3c2ab9605211e4c7e16f2d375361dd4e423b909a254e",
+  "torch": "2.14.0+cu126",
+  "transformers": "4.56.2"
+}

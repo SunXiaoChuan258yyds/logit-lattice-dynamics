@@ -1,0 +1,59 @@
+{
+  "draws": 10000,
+  "interval_scope": "marginal paired percentile intervals; observed winners selected on these data",
+  "lock": "387f9c7a235e601a1f9bc9200609d5a8d95e64f6",
+  "paired_bootstrap_documents": 48,
+  "panels": {
+    "endpoint_512": {
+      "boot_different_dense_argmins": 7755,
+      "bootstrap_reselect_vulkan_on_cpu_regret_ci": [
+        0.0,
+        0.09258508832021496
+      ],
+      "cpu_best": 1,
+      "cpu_material_reversals": 53,
+      "cpu_winner_regret_on_vulkan": 0.0,
+      "cpu_winner_regret_on_vulkan_paired_ci": [
+        0.0,
+        0.0
+      ],
+      "pair_count": 120,
+      "prediction_at_least_one_cpu_material_reversal": true,
+      "prediction_vulkan_choice_cpu_regret_ge_margin": false,
+      "reversals": 54,
+      "vulkan_best": 1,
+      "vulkan_winner_regret_on_cpu": 0.0,
+      "vulkan_winner_regret_on_cpu_paired_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    "four_positions": {
+      "boot_different_dense_argmins": 4589,
+      "bootstrap_reselect_vulkan_on_cpu_regret_ci": [
+        0.0,
+        0.03702195222738406
+      ],
+      "cpu_best": 1,
+      "cpu_material_reversals": 40,
+      "cpu_winner_regret_on_vulkan": 0.0,
+      "cpu_winner_regret_on_vulkan_paired_ci": [
+        0.0,
+        0.0
+      ],
+      "pair_count": 120,
+      "prediction_at_least_one_cpu_material_reversal": true,
+      "prediction_vulkan_choice_cpu_regret_ge_margin": false,
+      "reversals": 40,
+      "vulkan_best": 1,
+      "vulkan_winner_regret_on_cpu": 0.0,
+      "vulkan_winner_regret_on_cpu_paired_ci": [
+        0.0,
+        0.0
+      ]
+    }
+  },
+  "same_gguf_and_panel": true,
+  "seed": 20261207,
+  "streams_checked": 36
+}

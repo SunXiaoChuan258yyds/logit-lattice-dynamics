@@ -1,0 +1,77 @@
+{
+  "backend": "vulkan-no-flash",
+  "hf_to_512_graph_argmax_agreement": 8,
+  "hf_to_512_graph_mean_kl": 0.0010087296699823193,
+  "model": "teacher",
+  "original_stream_sha256": "6446e814b7b537ca61a9dc9e05f5abb702cb4f34d05bb4bb80c432976ff01a66",
+  "post_hoc": true,
+  "real_suffix_swaps": [
+    {
+      "changed_tokens": 377,
+      "doc": "026d28d148db2ee1599674d9b5bb65aa1acf4be25d15b43ded73b43faf12da3d",
+      "kl": 0.0,
+      "max_abs": 0.0,
+      "other_doc": "0385acba02a0de758459c87ee3ea4ab31a11131a9a0afe3d18d6d96f6426942e",
+      "prefix": 128
+    },
+    {
+      "changed_tokens": 250,
+      "doc": "026d28d148db2ee1599674d9b5bb65aa1acf4be25d15b43ded73b43faf12da3d",
+      "kl": 0.0,
+      "max_abs": 0.0,
+      "other_doc": "0385acba02a0de758459c87ee3ea4ab31a11131a9a0afe3d18d6d96f6426942e",
+      "prefix": 256
+    },
+    {
+      "changed_tokens": 126,
+      "doc": "026d28d148db2ee1599674d9b5bb65aa1acf4be25d15b43ded73b43faf12da3d",
+      "kl": 0.0,
+      "max_abs": 0.0,
+      "other_doc": "0385acba02a0de758459c87ee3ea4ab31a11131a9a0afe3d18d6d96f6426942e",
+      "prefix": 384
+    },
+    {
+      "changed_tokens": 377,
+      "doc": "0385acba02a0de758459c87ee3ea4ab31a11131a9a0afe3d18d6d96f6426942e",
+      "kl": 0.0,
+      "max_abs": 0.0,
+      "other_doc": "026d28d148db2ee1599674d9b5bb65aa1acf4be25d15b43ded73b43faf12da3d",
+      "prefix": 128
+    },
+    {
+      "changed_tokens": 250,
+      "doc": "0385acba02a0de758459c87ee3ea4ab31a11131a9a0afe3d18d6d96f6426942e",
+      "kl": 0.0,
+      "max_abs": 0.0,
+      "other_doc": "026d28d148db2ee1599674d9b5bb65aa1acf4be25d15b43ded73b43faf12da3d",
+      "prefix": 256
+    },
+    {
+      "changed_tokens": 126,
+      "doc": "0385acba02a0de758459c87ee3ea4ab31a11131a9a0afe3d18d6d96f6426942e",
+      "kl": 0.0,
+      "max_abs": 0.0,
+      "other_doc": "026d28d148db2ee1599674d9b5bb65aa1acf4be25d15b43ded73b43faf12da3d",
+      "prefix": 384
+    }
+  ],
+  "regenerated_stream_sha256": "db28511730b90829b00c0506c8713f0ad9acfa80223a8184c3523c21b3ce683c",
+  "repeated_every_doc_sha256": "db28511730b90829b00c0506c8713f0ad9acfa80223a8184c3523c21b3ce683c",
+  "repeated_max_abs": 0.0,
+  "rows": 8,
+  "same_stream": false,
+  "separate_process": true,
+  "solo_argmax_agreement": 8,
+  "solo_max_abs": 0.28066301345825195,
+  "solo_mean_kl": 0.0006795037504498088,
+  "solo_row_kl": [
+    0.001413263475944814,
+    0.0028038282479726996,
+    0.0,
+    0.0,
+    0.000541200019578644,
+    0.0006777382601023121,
+    0.0,
+    0.0
+  ]
+}

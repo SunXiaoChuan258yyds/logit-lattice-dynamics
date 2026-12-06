@@ -1,0 +1,125 @@
+{
+  "budget": 492160,
+  "candidates": 2,
+  "conditional_rms_reduction": {
+    "equal": 0.6519974966006639,
+    "fixed": 0.6515446486276906
+  },
+  "encode_all_96_seconds": 10.130142500041984,
+  "exact_grid_candidate_ce": [
+    1.0869042172887085,
+    1.0911403452900104
+  ],
+  "first_teacher_pass_seconds": 6.606595400022343,
+  "largest_ten_percent_mass_share": 0.7024440335842167,
+  "lock": "188e983da66acf72b9ba4a3ede800749153d0e79",
+  "mass_summary": {
+    "max": 0.1673232913017273,
+    "median": 0.0008769333362579346,
+    "min": 6.508827209472656e-05,
+    "q25": 0.00042688846588134766,
+    "q75": 0.0042105019092559814
+  },
+  "max_candidate_log_error_upper": 1.1107187162565279e-10,
+  "max_measured_grid_pair_bias": 1.3304912727107876e-12,
+  "max_teacher_grid_tv_upper": 1.3868896105504618e-10,
+  "methods": {
+    "equal": {
+      "bytes": 492160,
+      "conditional_pair_rms": 2.4539376826588396e-05,
+      "correct_seeds": 32,
+      "empirical_32seed_gap_rmse": 3.1142599276743505e-05,
+      "head_bytes": 245760,
+      "max_samples": 384,
+      "mean_regret": 0.0,
+      "median_samples": 384.0,
+      "min_samples": 383,
+      "offset_bytes": 644,
+      "original_target_theoretical_rms": 2.4539376826588433e-05,
+      "padding_bytes": 0,
+      "sample_bytes": 245756,
+      "seed0_winner": 0,
+      "sha256": "73827c968f64c9be393f58a77dfa59f18cf1d7e6a10c8a41def9d7e70b090c5c",
+      "total_ids": 61439,
+      "winner_counts": [
+        32,
+        0
+      ],
+      "worst_regret": 0.0
+    },
+    "fixed": {
+      "bytes": 492160,
+      "conditional_pair_rms": 2.450748577652937e-05,
+      "correct_seeds": 32,
+      "empirical_32seed_gap_rmse": 3.110161234211349e-05,
+      "head_bytes": 245760,
+      "max_samples": 385,
+      "mean_regret": 0.0,
+      "median_samples": 385.0,
+      "min_samples": 385,
+      "offset_bytes": 0,
+      "original_target_theoretical_rms": 2.4507485776529405e-05,
+      "padding_bytes": 0,
+      "sample_bytes": 246400,
+      "seed0_winner": 0,
+      "sha256": "384a780b721b676ab54f49a74c87c5f20c09191b9b3f0961bf9094328f47529b",
+      "total_ids": 61600,
+      "winner_counts": [
+        32,
+        0
+      ],
+      "worst_regret": 0.0
+    },
+    "variable": {
+      "bytes": 492160,
+      "conditional_pair_rms": 8.539764567512418e-06,
+      "correct_seeds": 32,
+      "empirical_32seed_gap_rmse": 8.162688366668953e-06,
+      "head_bytes": 245760,
+      "max_samples": 9571,
+      "mean_regret": 0.0,
+      "median_samples": 51.5,
+      "min_samples": 5,
+      "offset_bytes": 644,
+      "original_target_theoretical_rms": 8.539764567512523e-06,
+      "padding_bytes": 0,
+      "sample_bytes": 245756,
+      "seed0_winner": 0,
+      "sha256": "5bb57f842167a5afbd32036ff8258040bac68807a436fdae250c2249a268ead0",
+      "total_ids": 61439,
+      "winner_counts": [
+        32,
+        0
+      ],
+      "worst_regret": 0.0
+    }
+  },
+  "pairs": 1,
+  "panel": "qwen-holdout",
+  "passes_prespecified_25pct_comparison": true,
+  "rows": 160,
+  "score_all_96_seconds": 35.73630019999109,
+  "seed0_replay": {
+    "candidate_dot_seconds": {
+      "equal": 0.013653300004079938,
+      "fixed": 0.040591400291305035,
+      "variable": 0.012433399562723935
+    },
+    "full_replay_seconds": 3.448352299979888,
+    "max_abs_mean_difference": 0.0,
+    "random_access_order_i64le_sha256": "1d3e82fb59ece57fca0bd607e1e9d5343f27484f41961d1d5d939db89743e16e",
+    "random_file_read_seconds": {
+      "equal": 0.02789849997498095,
+      "fixed": 0.02682899998035282,
+      "variable": 0.025958299986086786
+    },
+    "random_read_seconds": 0.08070479996968061,
+    "rows": 160
+  },
+  "status": "held-out",
+  "true_candidate_ce": [
+    1.086904217892609,
+    1.0911403458925804
+  ],
+  "true_winner": 0
+}
