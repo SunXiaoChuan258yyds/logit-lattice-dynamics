@@ -1,5 +1,18 @@
 # 当前研究版本与移交
 
+本轮研究比较稀疏教师缓存与完整教师分布对真实量化候选的排序。在 59 篇 WikiText 文章的等字节选层试验中，默认 K=32,768 选对了层。K=512 选错了层，实际损失超过预注册界限。另一项 EWT 整网量化试验的两项主预测均未达到。[中文证据导航与完整复算命令](RANKING_RESULTS.md) · [英文论文](../paper/main.pdf) · [中文摘要](../paper/decision-zh.pdf)
+
+| 用途 | 本轮资料 |
+|---|---|
+| 核对预测与失败条件 | [EWT 整网候选](RANKING_PROTOCOL.md) · [WikiText 等字节选层](LAYER_SELECTION_PROTOCOL.md) |
+| 复算统计与核验原始输出 | [EWT 候选逐行得分](../results/candidate-ranking/measurements.csv) · [WikiText 逐层得分](../results/layer-selection/measurements.csv) · [31 个完整输出流的复核](../results/layer-selection/replay-verification.json) |
+| 区分可访问信息与数值机制 | [稀疏评分源码](RANK_CONSUMER.md) · [自评分证书](RANK_FLOOR_AUDIT.md) · [隐状态重放](RANK_HIDDEN_CONTROL.md) · [头部和尾部的对照](../results/layer-selection/ablation-summary.json) |
+| 查阅审阅材料 | 本轮作者侧独立评审为 4/6（弱接收），可信度 4/5，尚无强接收依据。[完整评审](RANKING_REFEREE.md) · [审阅问题与处理](../REVIEW_ISSUES.md) · [数学审校](RANK_MATH_REVIEW.md) |
+
+## 此前版本的论文、评分与移交
+
+以下页数及评分对应此前的缓存编码稿。其当时交付的论文和压缩包可由固定提交取回。[上一轮正式快照](https://github.com/SunXiaoChuan258yyds/logit-lattice-dynamics/tree/05f3b7dcaf3cb1625ee1122ded24ff5800df4055)
+
 英文论文为 **Optimal Encoding and Partial Readback of Logit Caches**。阅读入口为 45 页[英文论文](../paper/main.pdf)和一页[中文摘要](../paper/decision-zh.pdf)。[研究结果](CACHE_RESULTS.md)列出理论、原始数据和失败预测。 [最终作者侧独立评审](FINAL_CACHE_REVIEW.md)给出 4/6，可信度 4/5；审阅后在论文中加入了同索引非自适应读取与两种同预算选点基线的比较。独立审稿不是正式会议录用，本文尚无会议决定。
 
 | 用途 | 入口 |

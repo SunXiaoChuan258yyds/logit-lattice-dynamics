@@ -6,17 +6,17 @@
 \makeatletter
 \renewcommand{\Notice@String}{Anonymous research manuscript.}
 \makeatother
-\hypersetup{pdftitle={Optimal Encoding and Partial Readback of Logit Caches},pdfsubject={Research manuscript},pdfauthor={}}
+\hypersetup{pdftitle={What Can a Compressed Teacher Cache Certify?},pdfsubject={Research manuscript},pdfauthor={}}
 \newtheorem{thm}{Theorem}
 \newtheorem{prop}[thm]{Proposition}
 \newcommand{\E}{\mathbb E}
 \newcommand{\one}{\mathbf 1}
 \newcommand{\sm}{\operatorname{softmax}}
 \newcommand{\Hh}{\mathcal H}
-\icmltitlerunning{Optimal Encoding and Partial Readback of Logit Caches}
+\icmltitlerunning{What Can a Compressed Teacher Cache Certify?}
 \begin{document}
 \twocolumn[
-\icmltitle{Optimal Encoding and Partial Readback of Logit Caches}
+\icmltitle{What Can a Compressed Teacher Cache Certify?}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
@@ -25,7 +25,7 @@
 \makeatletter
 \gdef\icmlcorrespondingauthor@text{anonymous authors (details withheld)}
 \makeatother
-\icmlkeywords{language models, numerical precision, learning dynamics, stochastic rounding}
+\icmlkeywords{language models, teacher caches, model selection, quantization}
 \vskip 0.3in
 ]
 \printAffiliationsAndNotice{}
@@ -35,10 +35,12 @@ Output precision can materially alter a reported language-model evaluation. The 
 \section*{AI Disclosure Statement}
 OpenAI Codex agents contributed to research ideation, mathematical derivations, literature search, experiment design, implementation, execution, numerical analysis, and manuscript drafting. Independent agent passes, deterministic calculations and held-out measurements were used to check the results. Model outputs were not used as training labels or as a scoring judge. No claim of human validation is made.
 \bibliographystyle{icml2027}
-\bibliography{../refs,../refs-conference,../refs-native,../refs-decision,../refs-strong,../refs-complexity}
+\bibliography{../refs,../refs-conference,../refs-native,../refs-decision,../refs-strong,../refs-complexity,../refs-ranking}
 \clearpage
 \appendix
 \onecolumn
+\input{rank-appendix}
+\input{dense-evidence}
 \input{cell-proof}
 \input{midpoint}
 \input{read-separation}

@@ -1,4 +1,16 @@
-# Optimal Encoding and Partial Readback of Logit Caches
+# 稀疏教师缓存能否选对量化模型？
+
+在 SmolLM2-135M 上分别只量化一个 Transformer 块，30 个候选文件的大小完全一致。按完整教师分布计算，WikiText 测试集上第 26 层最适合量化。公开评分规则的默认设置 K=32,768 也选中第 26 层，435 对比较中有 4 对次序相反，差距均低于预设的 0.0001 nat/token。将缓存缩到 K=512 后，评分选中了真实排名第 21 的第 8 层，平均 KL 多出 0.00011353 nat/token。[中文结果与复算入口](docs/RANKING_RESULTS.md) · [英文论文](paper/main.pdf) · [中文摘要](paper/decision-zh.pdf)
+
+两次预注册分别检验整网候选排序和等字节选层。文中保留未达到的预测、同权限下直接重放教师输出层的对照，以及头部舍入和尾部均匀化的探索性分解。[整网协议](docs/RANKING_PROTOCOL.md) · [等字节选层协议](docs/LAYER_SELECTION_PROTOCOL.md) · [原始测量](results/layer-selection/measurements.csv) · [版本与资料](docs/RELEASE.md)
+
+本轮作者侧独立评审给出 **4/6（弱接收），可信度 4/5**。评审认为现有证据支持讨论压缩评分的可靠性，尚不足以给出强接收判断。这是本地研究评估。[完整评审报告](docs/RANKING_REFEREE.md)
+
+## 此前的缓存编码与部分读取研究
+
+下文保留原有研究记录。此前论文、摘要及其当时的完整材料可在固定版本阅读。[上一轮交付快照](https://github.com/SunXiaoChuan258yyds/logit-lattice-dynamics/tree/05f3b7dcaf3cb1625ee1122ded24ff5800df4055)
+
+### Optimal Encoding and Partial Readback of Logit Caches
 
 **When does reading two blocks of a rounded logit cache determine whether its realized forward KL exceeds 0.01 nat?** The answer depends on what the reader knows about the writer. With a shared threshold the sharp individual-query count is determined by the number of consecutive verdict runs. With arbitrary adjacent outputs even an adaptive reader can need more than half the blocks on exactly the same packet.
 

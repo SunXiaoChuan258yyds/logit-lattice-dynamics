@@ -1,0 +1,63 @@
+{
+  "audited_token_ids": [
+    0,
+    2,
+    6,
+    15,
+    49,
+    133,
+    301,
+    500,
+    966,
+    2003,
+    6003,
+    10106,
+    21500,
+    32772,
+    44991,
+    49151
+  ],
+  "changed_suffix_prefix_max_abs": {
+    "hidden": 0.0,
+    "logits": 0.0
+  },
+  "default_head_sha256": [
+    "d4f0911fd701f1a7cd3d35f80cbf8fbb30f9955112326c48c23b12d01763a34a"
+  ],
+  "documents": 48,
+  "fixed_head_projection_diagnostics": {
+    "fixed-Q4_0": {
+      "bf16_rne_max_abs": 8.987262845039368e-06,
+      "raw_max_abs": 0.1877520931642387
+    },
+    "fixed-Q4_1": {
+      "bf16_rne_max_abs": 9.59332101047039e-06,
+      "raw_max_abs": 0.15811882371642838
+    },
+    "fixed-Q5_0": {
+      "bf16_rne_max_abs": 1.2496951967477798e-05,
+      "raw_max_abs": 0.13711989712106742
+    },
+    "fixed-Q5_1": {
+      "bf16_rne_max_abs": 9.31834802031517e-06,
+      "raw_max_abs": 0.1178043882705424
+    },
+    "fixed-Q8_0": {
+      "bf16_rne_max_abs": 1.082615926861763e-05,
+      "raw_max_abs": 0.16353698990064913
+    },
+    "teacher": {
+      "bf16_rne_max_abs": 1.3710930943489075e-05,
+      "raw_max_abs": 0.13308494944081417
+    }
+  },
+  "hash_verified_arrays": 16,
+  "native_variants": 8,
+  "rows": 192,
+  "shared_head": "d4d9c148303f41396ec906f1dc536da659c5944d9bba12e04db583932f5effa0",
+  "teacher_logits_only_vs_dual_output_max_abs": 0.0,
+  "teacher_replay_max_abs": {
+    "hidden": 0.0,
+    "logits": 0.0
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "candidates": 30,
+  "comparisons": {
+    "32768": {
+      "max_mean_error_fp32_vs_rounded_uniform": 1.092337869935435e-07,
+      "max_row_error_fp32_vs_rounded_uniform": 6.109749720750561e-06,
+      "methods": {
+        "exact_uniform": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 1
+        },
+        "rounded_conditional": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 4
+        },
+        "rounded_conditional_mass32": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 4
+        },
+        "rounded_uniform": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 4
+        },
+        "rounded_uniform_mass32": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 4
+        },
+        "source32": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 4
+        },
+        "true_conditional": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 0
+        }
+      },
+      "source32_vs_rounded_uniform_pair_disagreements": 0,
+      "source_reversals_by_individual_transform": {
+        "both": {
+          "all": 1,
+          "material": 0
+        },
+        "neither": {
+          "all": 0,
+          "material": 0
+        },
+        "rounding_only": {
+          "all": 3,
+          "material": 0
+        },
+        "uniform_only": {
+          "all": 0,
+          "material": 0
+        }
+      }
+    },
+    "512": {
+      "max_mean_error_fp32_vs_rounded_uniform": 2.3317416011914283e-07,
+      "max_row_error_fp32_vs_rounded_uniform": 3.939787799642257e-06,
+      "methods": {
+        "exact_uniform": {
+          "best": 8,
+          "clipped_rows": 0,
+          "material_reversals": 21,
+          "regret": 0.00011352742262396877,
+          "reversals": 154
+        },
+        "rounded_conditional": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 1
+        },
+        "rounded_conditional_mass32": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 1
+        },
+        "rounded_uniform": {
+          "best": 8,
+          "clipped_rows": 0,
+          "material_reversals": 21,
+          "regret": 0.00011352742262396877,
+          "reversals": 154
+        },
+        "rounded_uniform_mass32": {
+          "best": 8,
+          "clipped_rows": 0,
+          "material_reversals": 21,
+          "regret": 0.00011352742262396877,
+          "reversals": 154
+        },
+        "source32": {
+          "best": 8,
+          "clipped_rows": 0,
+          "material_reversals": 21,
+          "regret": 0.00011352742262396877,
+          "reversals": 154
+        },
+        "true_conditional": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 0
+        }
+      },
+      "source32_vs_rounded_uniform_pair_disagreements": 0,
+      "source_reversals_by_individual_transform": {
+        "both": {
+          "all": 1,
+          "material": 0
+        },
+        "neither": {
+          "all": 0,
+          "material": 0
+        },
+        "rounding_only": {
+          "all": 0,
+          "material": 0
+        },
+        "uniform_only": {
+          "all": 153,
+          "material": 21
+        }
+      }
+    },
+    "8192": {
+      "max_mean_error_fp32_vs_rounded_uniform": 8.905302299570816e-08,
+      "max_row_error_fp32_vs_rounded_uniform": 4.583591279932629e-06,
+      "methods": {
+        "exact_uniform": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 10
+        },
+        "rounded_conditional": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 1
+        },
+        "rounded_conditional_mass32": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 1
+        },
+        "rounded_uniform": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 11
+        },
+        "rounded_uniform_mass32": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 11
+        },
+        "source32": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 11
+        },
+        "true_conditional": {
+          "best": 26,
+          "clipped_rows": 0,
+          "material_reversals": 0,
+          "regret": 0.0,
+          "reversals": 0
+        }
+      },
+      "source32_vs_rounded_uniform_pair_disagreements": 0,
+      "source_reversals_by_individual_transform": {
+        "both": {
+          "all": 1,
+          "material": 0
+        },
+        "neither": {
+          "all": 2,
+          "material": 0
+        },
+        "rounding_only": {
+          "all": 0,
+          "material": 0
+        },
+        "uniform_only": {
+          "all": 8,
+          "material": 0
+        }
+      }
+    }
+  },
+  "diagnostics": {
+    "32768": {
+      "max_effective_mass": 1.0021213663116746,
+      "max_tail_mass32_difference": 3.8863347995299335e-07,
+      "min_effective_mass": 1.0,
+      "rows_guarded": 117
+    },
+    "512": {
+      "max_effective_mass": 1.001557004325134,
+      "max_tail_mass32_difference": 3.804571762078268e-07,
+      "min_effective_mass": 1.0,
+      "rows_guarded": 12
+    },
+    "8192": {
+      "max_effective_mass": 1.0015758288292276,
+      "max_tail_mass32_difference": 3.537367901929045e-07,
+      "min_effective_mass": 1.0,
+      "rows_guarded": 43
+    }
+  },
+  "rows": 21240,
+  "status": "Exploratory control requested before the investigators inspected the complete WikiText rankings. The original preregistration did not specify this analysis.",
+  "table_sha256": "5e16eb2fc61d7b3ff31b85b5a0a4f5ae992508a704d094ada0c3b4caacf1b631",
+  "unique_prefixes": 236
+}

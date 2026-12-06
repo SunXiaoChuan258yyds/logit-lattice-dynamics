@@ -268,6 +268,22 @@ def run(output):
     phase_summary = phase_free_summary.summarize()
     same(phase_summary, load_json(ROOT / "results/phase-free/summary.json"), "phase-free")
     (out / "tables/phase-free.json").write_text(json.dumps(phase_summary, indent=2) + "\n", encoding="utf8")
+    import rank_summary
+    import rank_layers_summary
+    import rank_figure
+    candidate = rank_summary.summarize(ROOT / "results/candidate-ranking")
+    layers, contrasts = rank_layers_summary.summarize(ROOT / "results/layer-selection")
+    for name, rebuilt in (("candidate-ranking", candidate), ("layer-selection", layers)):
+        same(rebuilt, load_json(ROOT / "results" / name / "summary.json"), name)
+        (out / "tables" / (name + ".json")).write_text(json.dumps(rebuilt, indent=2) + "\n", encoding="utf8")
+    with (out / "tables/layer-pairs.csv").open("w", encoding="utf8", newline="") as f:
+        writer = csv.DictWriter(f, fieldnames=list(contrasts[0]), lineterminator="\n")
+        writer.writeheader()
+        writer.writerows(contrasts)
+    with (out / "tables/layer-pairs.csv").open(newline="") as a, (ROOT / "results/layer-selection/pair-summary.csv").open(newline="") as b:
+        same(list(csv.DictReader(a)), list(csv.DictReader(b)), "layer-pairs")
+    rank_figure.draw(layers, figures / "ranking-decisions.png")
+    print("Verified both frozen ranking panels and all 1,305 layer contrasts.")
     print("Verified sparse equal-byte packets and phase-free audit decisions.")
     print("Verified the table-LM and Reuters scores and all 42 transformer trajectories.")
     print(f"Figure and its numerical data: {figures}")

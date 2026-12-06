@@ -1,0 +1,366 @@
+{
+  "archive_sha256": "04c1a3b5716e9b84843325049d6acca03e5a5ade3a8d2345f6e1546f155c1d68",
+  "candidates": [
+    "fixed-Q4_0",
+    "fixed-Q4_1",
+    "fixed-Q5_0",
+    "fixed-Q5_1",
+    "fixed-Q8_0",
+    "default-Q4_0",
+    "default-Q8_0"
+  ],
+  "corpus_sha256": "0612e45914359e4b36d187ef2bfeaf66fc8933210925be985c5fbf6a9e311036",
+  "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "dimension": 576,
+  "docs": 48,
+  "head": {
+    "bytes": 56623104,
+    "dtype": "bf16_le",
+    "file": "SmolLM2-135M-BF16.gguf",
+    "offset": 1785152,
+    "sha256": "d4d9c148303f41396ec906f1dc536da659c5944d9bba12e04db583932f5effa0",
+    "shape": [
+      49152,
+      576
+    ],
+    "tensor": "token_embd.weight",
+    "tensor_types": {
+      "0": 61,
+      "30": 211
+    },
+    "tensors": 272,
+    "tied": true,
+    "tokenizer_sha256": "86d0cbcf9cb28eaf7dc91b84486d4b43d3a802b1a7b8494e3a337897a2bc5683",
+    "type": "BF16"
+  },
+  "host": "Windows-10-10.0.26200-SP0",
+  "inference_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+  "llama_cpp": "b13032",
+  "lock": "3aef3782facc9be6ac867fb5af986a3dd1d14deb",
+  "model": "ggml-org/SmolLM2-135M-GGUF",
+  "numpy": "2.2.6",
+  "outputs": {
+    "default-Q4_0": {
+      "gguf_bytes": 91726400,
+      "gguf_sha256": "da9cbc0073bce7aa11741d7767dda12b79e7e81f8dcd48cedda87f335550d8d3",
+      "head": {
+        "bytes": 30081024,
+        "dtype": "Q8_0",
+        "file": "candidate.gguf",
+        "offset": 1787456,
+        "sha256": "d4f0911fd701f1a7cd3d35f80cbf8fbb30f9955112326c48c23b12d01763a34a",
+        "shape": [
+          49152,
+          576
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 61,
+          "2": 210,
+          "8": 1
+        },
+        "tensors": 272,
+        "tied": true,
+        "tokenizer_sha256": "86d0cbcf9cb28eaf7dc91b84486d4b43d3a802b1a7b8494e3a337897a2bc5683",
+        "type": "Q8_0"
+      },
+      "hidden": "hidden-default-Q4_0.npy",
+      "hidden_sha256": "426ef63d8c40c73e71e7f78ac2ec2eb67a4097cd252bd44e262ec7104bf82d41",
+      "quantizer_command": [
+        "llama-quantize.exe",
+        "SmolLM2-135M-BF16.gguf",
+        "candidate.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "scores": "scores-default-Q4_0.npy",
+      "scores_sha256": "a80f753d24c873a5aa181f5704037fc8725cb5bebd0cd594783f5cd8db81c685",
+      "seconds": 4.3799593999865465
+    },
+    "default-Q8_0": {
+      "gguf_bytes": 144810560,
+      "gguf_sha256": "813966e2b5e5aba261f6f198849a13b815db3c77bf4e389e72aa1e0f35a0d455",
+      "head": {
+        "bytes": 30081024,
+        "dtype": "Q8_0",
+        "file": "candidate.gguf",
+        "offset": 1787456,
+        "sha256": "d4f0911fd701f1a7cd3d35f80cbf8fbb30f9955112326c48c23b12d01763a34a",
+        "shape": [
+          49152,
+          576
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 61,
+          "8": 211
+        },
+        "tensors": 272,
+        "tied": true,
+        "tokenizer_sha256": "86d0cbcf9cb28eaf7dc91b84486d4b43d3a802b1a7b8494e3a337897a2bc5683",
+        "type": "Q8_0"
+      },
+      "hidden": "hidden-default-Q8_0.npy",
+      "hidden_sha256": "d99175db92042ca3609b1e9d25ba7616e1800a461825786252fbc7e3bd744829",
+      "quantizer_command": [
+        "llama-quantize.exe",
+        "SmolLM2-135M-BF16.gguf",
+        "candidate.gguf",
+        "Q8_0",
+        "4"
+      ],
+      "scores": "scores-default-Q8_0.npy",
+      "scores_sha256": "10334efc9cb4a340133c70458c134ba96cf9091ff8f7461d39d38336f1560870",
+      "seconds": 5.4758063000044785
+    },
+    "fixed-Q4_0": {
+      "gguf_bytes": 118268480,
+      "gguf_sha256": "ebab6bdd2f067b101c04f8b563567a0a60edc2bfbb30778d6bcc9f53fcd954a3",
+      "head": {
+        "bytes": 56623104,
+        "dtype": "bf16_le",
+        "file": "candidate.gguf",
+        "offset": 1787456,
+        "sha256": "d4d9c148303f41396ec906f1dc536da659c5944d9bba12e04db583932f5effa0",
+        "shape": [
+          49152,
+          576
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 61,
+          "2": 210,
+          "30": 1
+        },
+        "tensors": 272,
+        "tied": true,
+        "tokenizer_sha256": "86d0cbcf9cb28eaf7dc91b84486d4b43d3a802b1a7b8494e3a337897a2bc5683",
+        "type": "BF16"
+      },
+      "hidden": "hidden-fixed-Q4_0.npy",
+      "hidden_sha256": "93a014ea09b6437be13b00e71b1a3749dc3396d7f19d4ca9496c6152aef96bae",
+      "quantizer_command": [
+        "llama-quantize.exe",
+        "--token-embedding-type",
+        "bf16",
+        "--output-tensor-type",
+        "bf16",
+        "SmolLM2-135M-BF16.gguf",
+        "candidate.gguf",
+        "Q4_0",
+        "4"
+      ],
+      "scores": "scores-fixed-Q4_0.npy",
+      "scores_sha256": "0cd89d8244f139eb5d3dbd672cbe8efff13c25381e7f03610d3c5038172c2b86",
+      "seconds": 3.7243250999599695
+    },
+    "fixed-Q4_1": {
+      "gguf_bytes": 124904000,
+      "gguf_sha256": "1196336b8a47d0648e8518b40931d30799a05f6f05a140be9105778394d2211c",
+      "head": {
+        "bytes": 56623104,
+        "dtype": "bf16_le",
+        "file": "candidate.gguf",
+        "offset": 1787456,
+        "sha256": "d4d9c148303f41396ec906f1dc536da659c5944d9bba12e04db583932f5effa0",
+        "shape": [
+          49152,
+          576
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 61,
+          "3": 210,
+          "30": 1
+        },
+        "tensors": 272,
+        "tied": true,
+        "tokenizer_sha256": "86d0cbcf9cb28eaf7dc91b84486d4b43d3a802b1a7b8494e3a337897a2bc5683",
+        "type": "BF16"
+      },
+      "hidden": "hidden-fixed-Q4_1.npy",
+      "hidden_sha256": "7712e815e94ad99418a400f050dbb88e84f00b12e373635fe9cd9a2bef6ff35f",
+      "quantizer_command": [
+        "llama-quantize.exe",
+        "--token-embedding-type",
+        "bf16",
+        "--output-tensor-type",
+        "bf16",
+        "SmolLM2-135M-BF16.gguf",
+        "candidate.gguf",
+        "Q4_1",
+        "4"
+      ],
+      "scores": "scores-fixed-Q4_1.npy",
+      "scores_sha256": "77c4e6fc7404c9074983149ff730142d4d9907cf28ff971595fdb4b05326235e",
+      "seconds": 5.494081599987112
+    },
+    "fixed-Q5_0": {
+      "gguf_bytes": 131539520,
+      "gguf_sha256": "68848a8af4f85f092967209769984912ee377798b11ed44c1010728a8fcbb381",
+      "head": {
+        "bytes": 56623104,
+        "dtype": "bf16_le",
+        "file": "candidate.gguf",
+        "offset": 1787456,
+        "sha256": "d4d9c148303f41396ec906f1dc536da659c5944d9bba12e04db583932f5effa0",
+        "shape": [
+          49152,
+          576
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 61,
+          "30": 1,
+          "6": 210
+        },
+        "tensors": 272,
+        "tied": true,
+        "tokenizer_sha256": "86d0cbcf9cb28eaf7dc91b84486d4b43d3a802b1a7b8494e3a337897a2bc5683",
+        "type": "BF16"
+      },
+      "hidden": "hidden-fixed-Q5_0.npy",
+      "hidden_sha256": "a8cd1fdcb529f3615845993330fd548b4379ed5aa5bc9275dce5e0b0229ab431",
+      "quantizer_command": [
+        "llama-quantize.exe",
+        "--token-embedding-type",
+        "bf16",
+        "--output-tensor-type",
+        "bf16",
+        "SmolLM2-135M-BF16.gguf",
+        "candidate.gguf",
+        "Q5_0",
+        "4"
+      ],
+      "scores": "scores-fixed-Q5_0.npy",
+      "scores_sha256": "b7afba3c5c9944ed669610e15e798eca2fab1c3f4f099e3fc4e5ff9b38a6e0f3",
+      "seconds": 8.015816700004507
+    },
+    "fixed-Q5_1": {
+      "gguf_bytes": 138175040,
+      "gguf_sha256": "93af93a8e3d6eb061bb18707b537dd0f153ea6a04b3c3ab18f1f1f13f9df47c9",
+      "head": {
+        "bytes": 56623104,
+        "dtype": "bf16_le",
+        "file": "candidate.gguf",
+        "offset": 1787456,
+        "sha256": "d4d9c148303f41396ec906f1dc536da659c5944d9bba12e04db583932f5effa0",
+        "shape": [
+          49152,
+          576
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 61,
+          "30": 1,
+          "7": 210
+        },
+        "tensors": 272,
+        "tied": true,
+        "tokenizer_sha256": "86d0cbcf9cb28eaf7dc91b84486d4b43d3a802b1a7b8494e3a337897a2bc5683",
+        "type": "BF16"
+      },
+      "hidden": "hidden-fixed-Q5_1.npy",
+      "hidden_sha256": "35704f8b5bab337281aac27f57385305160a7cf91ed392a9c25224122142c2c1",
+      "quantizer_command": [
+        "llama-quantize.exe",
+        "--token-embedding-type",
+        "bf16",
+        "--output-tensor-type",
+        "bf16",
+        "SmolLM2-135M-BF16.gguf",
+        "candidate.gguf",
+        "Q5_1",
+        "4"
+      ],
+      "scores": "scores-fixed-Q5_1.npy",
+      "scores_sha256": "b8d1d3a66787f18331ad3bab1ed5e8c4ff65cbc19e850fd63287351184cc9a94",
+      "seconds": 6.3694533000234514
+    },
+    "fixed-Q8_0": {
+      "gguf_bytes": 171352640,
+      "gguf_sha256": "a37fc089d4d049d70f4289ed011030a60c6479231c6fbf73246da2f1ead1e9bf",
+      "head": {
+        "bytes": 56623104,
+        "dtype": "bf16_le",
+        "file": "candidate.gguf",
+        "offset": 1787456,
+        "sha256": "d4d9c148303f41396ec906f1dc536da659c5944d9bba12e04db583932f5effa0",
+        "shape": [
+          49152,
+          576
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 61,
+          "30": 1,
+          "8": 210
+        },
+        "tensors": 272,
+        "tied": true,
+        "tokenizer_sha256": "86d0cbcf9cb28eaf7dc91b84486d4b43d3a802b1a7b8494e3a337897a2bc5683",
+        "type": "BF16"
+      },
+      "hidden": "hidden-fixed-Q8_0.npy",
+      "hidden_sha256": "c1f29cb0abdbd579ae78fd43c3540aabf021e5df9220830554ffb100b18597c0",
+      "quantizer_command": [
+        "llama-quantize.exe",
+        "--token-embedding-type",
+        "bf16",
+        "--output-tensor-type",
+        "bf16",
+        "SmolLM2-135M-BF16.gguf",
+        "candidate.gguf",
+        "Q8_0",
+        "4"
+      ],
+      "scores": "scores-fixed-Q8_0.npy",
+      "scores_sha256": "8419e89b8d4b24f62be13c021cd0331d3cce4a3b1e6db4fc774ff80316e699fe",
+      "seconds": 5.086157799989451
+    },
+    "teacher": {
+      "gguf_bytes": 270885440,
+      "gguf_sha256": "9d00c56fe60a70659db0d905dfec6b95ea52b8d5f3f8c9b1229448b04402e6bf",
+      "head": {
+        "bytes": 56623104,
+        "dtype": "bf16_le",
+        "file": "SmolLM2-135M-BF16.gguf",
+        "offset": 1785152,
+        "sha256": "d4d9c148303f41396ec906f1dc536da659c5944d9bba12e04db583932f5effa0",
+        "shape": [
+          49152,
+          576
+        ],
+        "tensor": "token_embd.weight",
+        "tensor_types": {
+          "0": 61,
+          "30": 211
+        },
+        "tensors": 272,
+        "tied": true,
+        "tokenizer_sha256": "86d0cbcf9cb28eaf7dc91b84486d4b43d3a802b1a7b8494e3a337897a2bc5683",
+        "type": "BF16"
+      },
+      "hidden": "hidden-teacher.npy",
+      "hidden_sha256": "846fa5e329877513bc19dac0929ed4e96478ab01b6e5496731e1c2a6a6337bfe",
+      "quantizer_command": [],
+      "scores": "scores-teacher.npy",
+      "scores_sha256": "ee94913aeffab96dc5773b0d74c398d390debc1368e75e1c5bfb63eb4e8c1a56",
+      "seconds": 3.9194035000400618
+    }
+  },
+  "panel": "panel.json",
+  "panel_sha256": "18ed398611b175da438f37065d0c4eca0d5eeb01c3f734ba054ed511df7f1256",
+  "positions": [
+    8,
+    16,
+    24,
+    32
+  ],
+  "python": "3.10.10",
+  "quantizer_dll_sha256": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+  "revision": "1076b85d135017971845b19b8d07df1479155988",
+  "rows": 192,
+  "vocabulary": 49152,
+  "weight_sha256": "9d00c56fe60a70659db0d905dfec6b95ea52b8d5f3f8c9b1229448b04402e6bf"
+}

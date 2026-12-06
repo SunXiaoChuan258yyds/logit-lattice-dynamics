@@ -1,0 +1,28 @@
+\section{Which block should be quantized?}
+Single-layer quantization sensitivity is commonly measured by output KL \citep[Eq.~2]{cai2020zeroq}. In each of 30 otherwise identical SmolLM2-135M files we quantized the seven projection matrices of just one block to Q8\_0. Each choice saves exactly 3,317,760 bytes (1.225\%). The other 265 tensors, vocabulary, inputs and evaluation positions are held fixed. For 59 held-out WikiText articles we evaluated the same four prefixes per article, 236 rows in all. The best action minimizes mean original-teacher KL, with a registered material difference of $10^{-4}$ nat/token. We registered the whole grid, default $K$, two secondary settings, and both a pairwise and a selection forecast after observing EWT but before collecting the layer scores.
+
+\begin{table}[t]
+\caption{Choice among 30 equal-size files. Material counts reversed pairs whose true absolute gap reaches $10^{-4}$. Regret is original-teacher mean KL above the optimum in units of $10^{-4}$ nat/token.}
+\label{tab:layer-selection}
+\centering\small\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{rrrrrr}
+\toprule
+$K$ & Flips/435 & Material & Block & True rank & Regret\\
+\midrule
+32,768 & 4 & 0 & 26 & 1 & 0\\
+8,192 & 11 & 0 & 26 & 1 & 0\\
+512 & 154 & 21 & 8 & 21 & 1.135\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At the public default, four strict mean pair orders reversed even though all 435 comparisons were close to the common floor by the tool's criterion. None reached the materiality threshold or had simultaneous opposite-sign intervals. The best block remained 26. Both default forecasts failed. At $K=512$, the cache chose block 8, placing it ahead of the true optimum by $0.00001915$ nat/token under its own scoring rule. Their full-teacher risks were $0.00024730$ and $0.00013377$. The observed regret exceeded the threshold on this panel. The marginal paired article-bootstrap interval for the true difference was $[0.00006032,0.00017832]$, and for the cache difference it was $[-0.00020307,0.00014798]$. Neither quantifies a population guarantee about a pair chosen after scoring. Across 10,000 article resamples the two argmins disagreed in 6.91\%, 14.30\% and 90.40\% of draws as $K$ decreased. These resamples hold the checkpoint and corpus sampling scheme fixed.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.89\textwidth]{../figures/ranking-decisions.png}
+\caption{Left: three-token example with head mass $e^{-1/2}$, tail asymmetry $s=.06$ and logit displacement $t(0,-1,1)$. Each curve shows the change from its own score at $t=0$. Right: one point per quantized block and cache size on WikiText. Rank 1 minimizes the respective mean. The square at $(21,1)$ is the change of action at $K=512$.}
+\label{fig:rank-decisions}
+\end{figure*}
+
+\paragraph{Which part of the cache changed the decision?}
+In a retrospective factorial check we kept the selected IDs, candidates and positions fixed. At $K=512$, using exact head probabilities and replacing only the tail shape by a uniform distribution reproduced all 154 reversed pairs and the wrong winner. Rounding the head while retaining the true conditional tail reversed just one pair and kept block 26. At $K=32768$ the latter intervention reproduced precisely the four actual reversals, while tail replacement alone reversed only one pair. At $K=8192$ the respective counts were one and ten, and the joint change reversed eleven. The BF16-head intervention includes the scoring rule's residual-mass guard. No row score was clipped to zero. All these comparisons use the same 236 rows.

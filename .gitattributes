@@ -10,3 +10,10 @@
 *.gz binary
 *.zip binary
 *.bin binary
+*.npy binary
+*.f32 binary
+# Preserve the recorded bytes of the ranking experiment receipts.
+results/candidate-ranking/*.json -text
+results/candidate-controls/*.json -text
+results/layer-selection/*.json -text
+results/rank-floor/*.json -text

@@ -1,5 +1,19 @@
 # 本轮缓存论文的审阅记录
 
+## 稀疏教师评分与等字节选层
+
+| 审阅问题 | 本轮检查与结论 |
+|---|---|
+| 公共工具的自评分能否保证两个候选的真实次序？ | 从两者得分中同时减去自评分不会改变次序。压缩改变教师对两个候选的对数概率差所取的期望；舍入后的质量保护及逐行截断也需按源码执行。公开 Qwen 比较缺少可供本研究验证的完整教师行。[源码与实际用途](docs/RANK_CONSUMER.md) · [定理与反例](docs/RANK_CERT_THEORY.md) |
+| 新证书在真实模型上增加了多少可判定次序？ | 在 EWT 五个固定头候选的十对排序中，用原始隐状态的矩摘要只判定 7 对，未达至少 8 对的预测。以头部舍入区间和尾部概率上限为基线，加入自评分约束在三个 K 下均未增加整批可判定数。[预注册与数据](docs/RANKING_PROTOCOL.md) · [基线比较](docs/RANK_FLOOR_AUDIT.md) |
+| 同权限下是否有更强、更便宜的基线？ | 持有教师隐状态、原始矩阵和对应 CPU 内核时，保存 1,152 字节的 BF16 隐状态，再作一次输出投影，能逐位重建 EWT 面板的全部教师 logits，全部 21 对排序可复现。只接收外部 top-K 缓存的读者缺少这些输入。[实现与资源条件](docs/RANK_HIDDEN_CONTROL.md) |
+| 同一磁盘预算下，哪种反序会改变最终决策？ | 30 个单层候选的 GGUF 均为 267,567,680 字节。默认 K 的四对反序均小于预设实际差距，所选层与真值相同。K=512 的 154 对反序中有 21 对达到阈值，所选层的完整 KL 增加 0.00011353 nat/token。[选层汇总](results/layer-selection/summary.json) |
+| 能否把全部反序归于均匀尾？ | 同一批真实候选、相同 top-K 词标下，K=512 的单独尾部均匀化重现全部 154 对反序。默认 K 的单独头部舍入与残余质量改变重现全部四对；均匀尾单独只重现其中一对。原 FP32 算式与升至 binary64 的完整算式在三个 K 的总体次序相同。[探索性分解](results/layer-selection/ablation-summary.json) |
+
+作者侧独立评审给出 4/6（弱接收），可信度 4/5。单一小型架构、默认设置选对最优层、强基线在相同读者权限下的表现，共同限制了贡献的适用范围。现有证据未达到强接收的判断。[本轮独立评审](docs/RANKING_REFEREE.md) · [结果与命令](docs/RANKING_RESULTS.md) · [独立数学核验](docs/RANK_MATH_REVIEW.md)
+
+## 此前版本的审阅记录
+
 ## Equal-cost and deployment revision, 6 December 2026
 
 The external writer review found a broadcast threshold in gradient quantization and a uniform-tail teacher cache in a separate scoring system. A deployed U4 teacher writer with the precise partial-read decision still has no verified example here. A margin-sensitive arbitrary-packet alternative gives a lower/upper complexity comparison, with 425 decisions and 727 abstentions at 64 prescribed plus 64 sampled coordinates on the retrospective packet panel. The new prospective sparse experiment missed its joint target on every checkpoint. The prior itself and its byte charge are both part of that comparison. These limitations accompany the theory submission recommendation. [Pinned sources](docs/WRITER_IMPLEMENTATIONS.md) · [Frozen comparison](docs/SPARSE_TAIL_PROTOCOL.md) · [Raw outcomes](results/sparse-tail/README.md) · [Revised local editorial assessment](docs/DEPLOYMENT_EDITORIAL_REVIEW.md)
