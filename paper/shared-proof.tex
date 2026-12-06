@@ -1,0 +1,55 @@
+\subsection{A convergence theorem for a shared linear head}
+Fix features $x_i\in\mathbb R^d$, offsets $o_i\in\mathbb R^K$, target probability vectors $y_i$ and weights $p_i>0$ summing to one. The logits are $z_i(W)=W^Tx_i+o_i$. Write $q(z)$ for the shared-phase mean softmax at width $h$, and define
+\[
+ G(W)=\sum_i p_i x_i\big(q(z_i(W))-y_i\big)^T,
+ \qquad L=\lambda_{\max}\!\left(\sum_i p_ix_ix_i^T\right)>0.
+\]
+Use the Frobenius inner product on weights. Although $G$ can have a nonsymmetric Jacobian, its explicit update admits a global step-size guarantee.
+
+\paragraph{Theorem.} For every $V,W$ one has
+\[
+ \langle G(V)-G(W),V-W\rangle
+ \ \geq\ \frac{h}{2L}\|G(V)-G(W)\|_F^2 .
+\]
+If $G$ has a zero, $W_{t+1}=W_t-\eta G(W_t)$ converges to a zero from every initialization whenever $0<\eta<h/L$. For $\lambda>0$, $G(W)+\lambda W$ has a unique zero. Its explicit update contracts Frobenius distances by at most $1-\eta\lambda$ whenever $0<\eta\le h/(L+h\lambda)$. These assertions allow rank changes, multiple grid cells and shared features of arbitrary rank.
+
+\paragraph{Proof.} Away from ties of fractional logit parts, increasing coordinate $j$ by $d$ changes the integer forward on a phase interval of length $d/h$ for small $d>0$. On this interval the mass of class $j$ increases by at most one and all other masses decrease. Thus $J=Dq$ has $0\le J_{jj}\le1/h$ and $J_{ij}\le0$ for $i\ne j$. Its columns sum to zero by conservation of probability, and its rows sum to zero by common-translation invariance. Consequently $I-hJ$ is doubly stochastic. For any doubly stochastic $B$, Jensen's inequality gives $\|Bv\|_2^2\le\sum_{ij}B_{ij}v_j^2=\|v\|_2^2$. The probabilities are continuous and piecewise affine on a locally finite polyhedral subdivision. Integrating along a segment, or taking a limit of segments transverse to its faces, shows $z\mapsto z-hq(z)$ is globally nonexpansive. Squaring its distance inequality gives $\langle\Delta q,\Delta z\rangle\ge(h/2)\|\Delta q\|^2$. Summing this inequality over contexts gives the theorem's first bound because $\|\sum_i p_ix_i\Delta q_i^T\|_F^2\le L\sum_i p_i\|\Delta q_i\|^2$.
+
+For a zero $W_*$ of $G$, the squared distance to it drops by at least $\eta(h/L-\eta)\|G(W_t)\|_F^2$ at each update. The iterates are bounded, their residual norms tend to zero, and every limit point is a zero by continuity. Distances to any such limit point decrease, proving convergence in finite dimensions. With ridge, write the update as $(1-\eta\lambda)[W-\eta G(W)/(1-\eta\lambda)]$. The bracketed map is nonexpansive up to step $h/L$ by the first inequality. The contraction principle now gives existence, uniqueness and the rate. $\square$
+
+\paragraph{Response seen at a new context.} Flatten $W$ in feature-major order. Within the initial affine pieces the ridge field has matrix
+\[
+ A=\lambda I+\sum_i p_i x_ix_i^T\otimes J_i.
+\]
+It need not equal $\lambda I+(\sum_i p_ix_ix_i^T)\otimes(\sum_i p_iJ_i)$. For a gap readout $c^T$ at a new feature $x$, after opposite displacements $\pm D$ at an equilibrium the predicted half-difference is $b^T(I-\eta A)^t v$, where $b=x\otimes c$ and $v$ is the vector of $D$. This is exact until a branch leaves its starting pieces. More precisely a scalar multiplier $r^t$ reproduces this one observable for all $t\ge0$ exactly in the affine system if and only if
+\[
+ b^T (M-rI)M^j v=0,\qquad 0\le j<dK,\qquad M=I-\eta A,
+\]
+where $d$ is the feature dimension. Necessity follows from consecutive time differences, and sufficiency from the characteristic polynomial. A single exponential fit to the norm need not reproduce signed held-out readouts.
+
+An error bound also applies after a piece boundary. For any proposed path $\widetilde W_t$ and true ridge mean-field path initialized at the same weights, put $T(W)=W-\eta(G(W)+\lambda W)$ and $e_t=\|\widetilde W_{t+1}-T(\widetilde W_t)\|_F$. Then
+\[
+ \|W_t-\widetilde W_t\|_F\le \sum_{j=0}^{t-1}(1-\eta\lambda)^{t-1-j}e_j .
+\]
+This follows by iterating the contraction inequality. Multiplication by $\|x\|\|c\|$ bounds the error in an unseen linear gap; half the sum of the two branch radii bounds the error of their half-difference before that multiplication. The residual uses training features and the proposed weights. Stochastic sampling requires a separate error term.
+
+\paragraph{A rotating response with three classes.}
+Set $K=3$, $h=\ln 2$, let all features equal $1$, and use equal weights on three contexts. Their fixed offsets are the three cyclic permutations of $(h/2,h/4,0)$ and their three one-hot targets are cyclic permutations as well. The shared trainable bias $w=0$ is a zero of the mean field by symmetry. For the first context, differentiation across the two distinct adjacent rank gaps gives
+\[
+ hJ=
+ \begin{pmatrix}
+ 1/6&-1/10&-1/15\\
+ -1/12&3/20&-1/15\\
+ -1/12&-1/20&2/15
+ \end{pmatrix}.
+\]
+Indeed increasing the upper group relative to the lower group contributes $1/(3+j)$ times its centered indicator per unit of the $j$th gap in $z/h$, for $j=1,2$. Cyclic averaging therefore gives
+\[
+ hA=
+ \begin{pmatrix}
+ 3/20&-1/12&-1/15\\
+ -1/15&3/20&-1/12\\
+ -1/12&-1/15&3/20
+ \end{pmatrix}.
+\]
+Its two eigenvalues on the centered plane are $9/40\pm i\sqrt{3}/120$. For $0<\eta<h$, the update on that plane is a genuine rotation followed by a strict contraction: a real circulant matrix is normal, and $|1-(\eta/h)(9/40+i\sqrt3/120)|<1$. Small centered initial pulses remain in the neighborhood with the original cyclic orders and spans below $h$, so the rotating responses hold for all times. This is an explicit obstruction to real scalar decay clocks. The Frobenius contraction theorem and this oscillatory example concern different properties of the same update.
