@@ -79,3 +79,5 @@ python experiments/variable_rate.py lfm-cpu --stratified --replay-only
 python experiments/variable_rate.py qwen-holdout --stratified
 python experiments/variable_rate.py qwen-holdout --stratified --replay-only
 ```
+
+The additional retrospective check on the original 640 Qwen positions also uses one integer-stratified sampler for both allocations. The fixed, offset-charged equal and mass-based gap standard deviations are 17.674, 17.632, 2.958 micro-nats. These positions had already informed the allocation study. [Per-position conditional variances and serialized samples](../results/variable-rate-strata-qwen/)
