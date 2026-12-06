@@ -1,0 +1,41 @@
+\section{Deployment checks: shared randomness and sparse reconstruction}
+\label{sec:deployment}
+What external implementations support the assumptions of the readback theorem?
+Google AQT accepts user-specified noise-sharing axes and draws a tensor of length one on each shared axis before adding its noise to the input. Wang et al.\ use one seven-bit threshold per token, broadcast across its hidden dimension, in INT8 gradient quantization on TPU. This provides a realized use of shared noise in training. Its operands are gradients. The teacher cache, U4 physical grouping and downstream readback contract of our experiment are separate choices. A deterministic contrast is the output recorder in \texttt{llama.cpp}: it clips the row range and uses a nearest-integer U16 code. Precise source revisions and code locations accompany the release in \texttt{docs/WRITER\_IMPLEMENTATIONS.md}.\footnote{\href{https://arxiv.org/abs/2610.36587v1}{Wang et al., 2026, Sec.~III-B.2};
+\href{https://github.com/google/aqt/blob/cdf2d0b3301115cce32aed88025b4bf82bcd3e23/aqt/jax/v2/stochastic_rounding.py}{AQT generator};
+\href{https://github.com/ggml-org/llama.cpp/blob/918fe468dbaae80bcdaf975c1b368023f2578ead/tools/perplexity/perplexity.cpp}{llama.cpp recorder}.}
+
+\paragraph{A physically priced sparse control.}
+The open \href{https://github.com/asher/mlx-kld/blob/320fd6e3c6cb6e5ec4218021a1a7124f68d9f9a2/src/mlx_kld/kld_math.py}{mlx-kld} scoring cache uses a uniform omitted tail. Its self-scoring KL places the reconstructed teacher first. Here the original teacher is first. We locked the following comparison before writing the new sparse packets (\texttt{f099451b}). Each test panel contains two positions from each of the same 48 Federalist essays. We fit a separate one-byte-per-token distribution for each checkpoint on its 944 WikiText rows. An evaluation file occupies exactly $96\times4096$ bytes, including this shared distribution when used. The alternatives spend those bytes on additional exceptions. A row carries a seven-byte header and four bytes per exception. The decoder normalizes the FP16 head and the scaled tail. This tests fidelity of the whole decoded distribution at temperature one.
+
+\begin{center}\small
+\begin{tabular}{lrrrr}\toprule
+&\multicolumn{2}{c}{Uniform tail}&\multicolumn{2}{c}{WikiText prior}\\
+Checkpoint & Top-$k$ & Interval & Top-$k$ & Refit exceptions\\\midrule
+DistilGPT2 & .07760 & .07760 & .10897 & .09069\\
+OPT-125m  & .06723 & .06723 & .11103 & .09219\\
+Pythia-1B & .03714 & .03714 & .06596 & .05575\\\bottomrule
+\end{tabular}
+\end{center}
+Entries are mean forward KL (nat/row). We predicted at least 10\% improvement over uniform top-$k$ and 5\% over top-$k$ with the same prior. Refitting lowered mean KL relative to the latter by 16.8\%, 17.0\% and 15.5\%, yet it incurred \emph{higher} distortion than uniform top-$k$ at every checkpoint. The paired excesses over uniform top-$k$ were .01309 [.00892,.01758], .02495 [.01864,.03150], and .01860 [.01242,.02557] nat (marginal 95\% essay-bootstrap intervals). The joint forecast failed for all three. Prior estimation across corpora and charging the prior to 96 rows are both part of this comparison. A constant tail can be a strong baseline at this scale.
+
+\paragraph{Why the ordinary support can win.}
+For a positive teacher distribution $p$, exact retained probabilities, and $m$ omitted tokens $T$ filled uniformly, write $P_T=\sum_{i\in T}p_i$. The distortion equals
+\[
+ C(T)=\sum_{i\in T}p_i\log p_i-P_T\log(P_T/m).
+\]
+Equivalently minimize $\sum_{i\in T}[p_i\log(p_i/c)-p_i+c]$ over $c>0$. For fixed $c$ each term is convex in $p_i$, so $m$ smallest costs can be chosen consecutively in the sorted probabilities. For fixed $T$ the minimizing $c$ is its arithmetic mean. Evaluating the $k+1$ sorted windows therefore attains the global optimum in ideal arithmetic. This specializes the Bregman centroid and trimming principles (\href{https://jmlr.org/papers/v6/banerjee05b.html}{Banerjee et al., 2005}; \href{https://arxiv.org/abs/1812.04356}{Br\'echeteau et al., 2018}). After serializing the selected supports in our study, its distortion equaled that of ordinary top-$k$ in every measured row. Mandatory FP16 encoding of exception values can break the ideal support property; an exhaustive interval-verified example is provided in \texttt{docs/SPARSE\_SUPPORT\_THEORY.md}. The uniform result does not give a global optimum for a nonuniform tail.
+
+\paragraph{Dropping the shared-threshold promise.}
+A separate retrospective check used independent randomized \emph{reads} of a committed adjacent-code packet. Its reference-side coordinate probabilities and bounds depend only on the clean row and legal grid. At nominal 95\% pointwise coverage and a .01-nat budget, 64 deterministic coordinates followed where necessary by 64 random coordinates classified 90, 187 and 148 of the same 384 packets per checkpoint. Their reference advice cost 1,200 bytes per row. This tradeoff covers arbitrary legal dependence within the packet. Most decisions remained unresolved at this budget. Proof, finite-population limitations, exact advice format and costs are in \texttt{docs/PHASE\_FREE\_AUDIT.md}.
+
+For a fixed legal packet let $l_i,h_i$ be the two possible errors, $x_i$ its realized high-code indicator, and $Z_\pm$ the all-high and all-low exponential sums with $Z_+$ the larger. Put $a=1/Z_+$, $b=1/Z_-$ and
+\[
+c_i(t)=p_i[t(e^{h_i}-e^{l_i})-(h_i-l_i)],\qquad
+s_i=\max(|c_i(a)|,|c_i(b)|).
+\]
+Outside a reference-selected exact head $H$, sample $n$ independent coordinates with probabilities proportional to $s_i$. Write $L=\sum_{i\notin H}s_i$. The variational identity $\log Z=\min_{t\in[a,b]}(tZ-\log t-1)$ represents the unknown correction to the centered KL objective as $\sum_i(x_i-\tfrac12)c_i(t)$. Each importance-weighted sample has range at most $L$ at each endpoint. Its estimation error is affine in $t$, so Hoeffding's inequality at both endpoints bounds the error of the minimized objective by
+\[
+L\sqrt{\log(4/\delta)/(2n)}
+\]
+with probability at least $1-\delta$ for each fixed packet. When $L=0$ the head suffices. This probability concerns independent auditor randomness. It gives no conditional error guarantee among the decisions returned. Our binary64 replay checks actual outcomes; a directed-error implementation must also enclose the reference arithmetic. On an explicit repeated group64 family with two margin-separated high-block counts, any procedure required to decide on every such packet needs $\Omega(\min\{G,(L_0/\gamma)^2\log(1/(4\delta))\})$ block reads for $0<\delta<1/4$, with $G$ blocks, empty-head sensitivity $L_0$ and margin $\gamma$ at feasible grid spacings. Uniformly permuting the high blocks reduces their distinction to an adaptive hypergeometric test. The supplement provides the construction and constants.

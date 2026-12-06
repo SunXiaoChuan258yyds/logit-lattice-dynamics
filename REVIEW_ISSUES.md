@@ -1,5 +1,9 @@
 # 本轮缓存论文的审阅记录
 
+## Equal-cost and deployment revision, 6 December 2026
+
+The external writer review found a broadcast threshold in gradient quantization and a uniform-tail teacher cache in a separate scoring system. A deployed U4 teacher writer with the precise partial-read decision still has no verified example here. A margin-sensitive arbitrary-packet alternative gives a lower/upper complexity comparison, with 425 decisions and 727 abstentions at 64 prescribed plus 64 sampled coordinates on the retrospective packet panel. The new prospective sparse experiment missed its joint target on every checkpoint. The prior itself and its byte charge are both part of that comparison. These limitations accompany the theory submission recommendation. [Pinned sources](docs/WRITER_IMPLEMENTATIONS.md) · [Frozen comparison](docs/SPARSE_TAIL_PROTOCOL.md) · [Raw outcomes](results/sparse-tail/README.md) · [Revised local editorial assessment](docs/DEPLOYMENT_EDITORIAL_REVIEW.md)
+
 两份本地评审对首稿给出 4/6。加入无需读入干净行的下游核验器、分块相位对照及新语料后，[新版独立审稿](docs/FINAL_CACHE_REVIEW.md) 仍建议 4/6。关于部署适用范围暂缺第三方证据。关于预算位、完整码本、同字节稀疏编码、读权限和近邻工作的逐条证据与修订见 [当前研究结论](docs/CACHE_RESULTS.md)、[独立审稿](docs/INDEPENDENT_CACHE_REVIEW.md) 与 [含贡献披露的审稿](docs/STRONG_REFEREE.md)。
 
 ## 先前版本保留记录

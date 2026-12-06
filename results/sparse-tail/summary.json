@@ -1,0 +1,113 @@
+{
+  "distilgpt2": {
+    "mean_kl": {
+      "uniform_top": 0.07760415053943673,
+      "uniform_interval": 0.07760415053943673,
+      "prior_top": 0.10896719218723257,
+      "prior_trim": 0.09069275565275946
+    },
+    "paired": {
+      "uniform_top__prior_trim": {
+        "gain_nat": -0.013088605113322724,
+        "fraction": -0.168658570738061,
+        "ci": [
+          -0.017584270143325597,
+          -0.008922169840783718
+        ],
+        "passed": false
+      },
+      "prior_top__prior_trim": {
+        "gain_nat": 0.018274436534473127,
+        "fraction": 0.16770585868701773,
+        "ci": [
+          0.013038425864358265,
+          0.024472994466454845
+        ],
+        "passed": true
+      },
+      "uniform_top__uniform_interval": {
+        "gain_nat": 0.0,
+        "fraction": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "passed": null
+      }
+    }
+  },
+  "opt-125m": {
+    "mean_kl": {
+      "uniform_top": 0.06723397503294502,
+      "uniform_interval": 0.06723397503294502,
+      "prior_top": 0.11102714506341516,
+      "prior_trim": 0.09218624730086811
+    },
+    "paired": {
+      "uniform_top__prior_trim": {
+        "gain_nat": -0.02495227226792307,
+        "fraction": -0.3711259412476552,
+        "ci": [
+          -0.03149986915935959,
+          -0.018637480519196014
+        ],
+        "passed": false
+      },
+      "prior_top__prior_trim": {
+        "gain_nat": 0.018840897762547052,
+        "fraction": 0.1696963184254241,
+        "ci": [
+          0.01284724779219364,
+          0.026367675784112334
+        ],
+        "passed": true
+      },
+      "uniform_top__uniform_interval": {
+        "gain_nat": 0.0,
+        "fraction": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "passed": null
+      }
+    }
+  },
+  "pythia-1b": {
+    "mean_kl": {
+      "uniform_top": 0.0371444160687296,
+      "uniform_interval": 0.0371444160687296,
+      "prior_top": 0.06595926520847382,
+      "prior_trim": 0.05574535945790652
+    },
+    "paired": {
+      "uniform_top__prior_trim": {
+        "gain_nat": -0.018600943389176915,
+        "fraction": -0.500773611698699,
+        "ci": [
+          -0.02556530513175018,
+          -0.012422732660845193
+        ],
+        "passed": false
+      },
+      "prior_top__prior_trim": {
+        "gain_nat": 0.010213905750567312,
+        "fraction": 0.15485172125985305,
+        "ci": [
+          0.00636824997045274,
+          0.015059126476672869
+        ],
+        "passed": true
+      },
+      "uniform_top__uniform_interval": {
+        "gain_nat": 0.0,
+        "fraction": 0.0,
+        "ci": [
+          0.0,
+          0.0
+        ],
+        "passed": null
+      }
+    }
+  }
+}

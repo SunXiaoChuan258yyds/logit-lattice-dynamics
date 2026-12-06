@@ -259,6 +259,16 @@ def run(output):
     revision_results.run(out, same)
     import strong_results
     strong_results.run(out, same)
+    import sparse_tail
+    archive = ROOT / "results/sparse-tail"
+    rebuilt = sparse_tail.verify_and_summarize(archive)
+    same(rebuilt, load_json(archive / "summary.json"), "sparse-tail")
+    (out / "tables/sparse-tail.json").write_text(json.dumps(rebuilt, indent=2) + "\n", encoding="utf8")
+    import phase_free_summary
+    phase_summary = phase_free_summary.summarize()
+    same(phase_summary, load_json(ROOT / "results/phase-free/summary.json"), "phase-free")
+    (out / "tables/phase-free.json").write_text(json.dumps(phase_summary, indent=2) + "\n", encoding="utf8")
+    print("Verified sparse equal-byte packets and phase-free audit decisions.")
     print("Verified the table-LM and Reuters scores and all 42 transformer trajectories.")
     print(f"Figure and its numerical data: {figures}")
 

@@ -4,6 +4,8 @@
 
 [English manuscript](paper/main.pdf) · [中文一页摘要](paper/decision-zh.pdf) · [Evidence and failed predictions](docs/CACHE_RESULTS.md) · [Final independent assessment](docs/FINAL_CACHE_REVIEW.md) · [Release and verification](docs/RELEASE.md) · [Reusable research skill](skills/ml-theory-paper/SKILL.md)
 
+The deployment appendix checks published writer implementations and adds an equal-total-byte sparse comparison. At 4,096 bytes per row ordinary top-k with a uniform tail had the lowest mean teacher-to-cache KL at all three checkpoints. The registered cross-corpus prior forecast failed at all three. [Packets, data and reproduction](results/sparse-tail/README.md) · [Writer implementations](docs/WRITER_IMPLEMENTATIONS.md) · [Phase-free randomized audit](docs/PHASE_FREE_AUDIT.md) · [Updated assessment](docs/DEPLOYMENT_EDITORIAL_REVIEW.md)
+
 Across three checkpoints the known-phase procedure resolved 98.2–99.2% of realizations within two reads. On a separately locked Federalist test, the downstream reader classified all 1,152 realized packets using only a reference index of at most seven bytes and at most two physical blocks, with no clean logits or scales supplied at read time. A matched-codebook optimum exists, but on AG News the best adjacent U4 packet lowered mean KL over nearest rounding by only 2.2–3.4%. On the full-codebook control, matched-byte sparse FP16 was more accurate at all three checkpoints. These tests concern the fidelity of teacher distributions and the information needed to audit a packet.
 
 ~~~sh

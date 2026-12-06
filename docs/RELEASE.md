@@ -1,6 +1,6 @@
 # 当前研究版本与移交
 
-英文论文为 **Optimal Encoding and Partial Readback of Logit Caches**。阅读入口为 44 页[英文论文](../paper/main.pdf)和一页[中文摘要](../paper/decision-zh.pdf)。[研究结果](CACHE_RESULTS.md)列出理论、原始数据和失败预测。 [最终作者侧独立评审](FINAL_CACHE_REVIEW.md)给出 4/6，可信度 4/5；审阅后在论文中加入了同索引非自适应读取与两种同预算选点基线的比较。独立审稿不是正式会议录用，本文尚无会议决定。
+英文论文为 **Optimal Encoding and Partial Readback of Logit Caches**。阅读入口为 45 页[英文论文](../paper/main.pdf)和一页[中文摘要](../paper/decision-zh.pdf)。[研究结果](CACHE_RESULTS.md)列出理论、原始数据和失败预测。 [最终作者侧独立评审](FINAL_CACHE_REVIEW.md)给出 4/6，可信度 4/5；审阅后在论文中加入了同索引非自适应读取与两种同预算选点基线的比较。独立审稿不是正式会议录用，本文尚无会议决定。
 
 | 用途 | 入口 |
 |---|---|
@@ -11,7 +11,11 @@
 | 对照文献许可、原文和版本 | [本轮核对](CACHE_REFERENCES.md) · [此前索引](参考文献索引.md) |
 | 复用技能 | [ml-theory-paper](../skills/ml-theory-paper/SKILL.md)。可将整个技能目录复制到个人 Codex 技能目录。 |
 
-## 两个交付包
+## 最新补充
+
+最新稿包括等总字节稀疏缓存的预注册失败结果、实际写入软件的代码位置、无共享阈值时的随机读取试验，以及重新评阅。根目录的轻量审阅 ZIP 可以在 CPU 上复算；个人完整交付在本机另有含大型模型、环境依赖和源数据的分卷 ZIP。[新增结果](../results/sparse-tail/README.md) · [修订评阅](DEPLOYMENT_EDITORIAL_REVIEW.md)
+
+## 此前版本的交付结构
 
 仓库根的 `review-package.zip` 是从源提交导出的便携项目快照。它提供论文、图表、协议、代码、逐行研究结果、评语及技能；为避免递归，快照不包含存放它本身的 ZIP，也不含随后生成的交付收据。本机的大型完整包另含同一项目最终发行提交的 Git 历史、检查点、研究输入、数值缓存、十五个新增物理/参考数据文件、论文附件、单项和整包校验信息。大包根目录的《先读我.md》列出所选取的目录和可以离线运行的完整性检查。
 
