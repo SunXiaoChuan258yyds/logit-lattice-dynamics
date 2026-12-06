@@ -1,0 +1,79 @@
+{
+  "python": "3.12.14",
+  "torch": "2.14.0+cu126",
+  "numpy": "2.5.3",
+  "device": "cuda",
+  "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+  "peak_allocated_bytes": 80032768,
+  "seconds": 313.653516099992,
+  "parameters": 42939,
+  "corpora": {
+    "brown": {
+      "archive": "brown.zip",
+      "sha256": "9b275f9b3b95d7bd66ccfb7cd259f445a13bbe5d1f4107aba09fd3e8364bafa6",
+      "n_train": 128,
+      "n_cal": 12,
+      "n_valid": 24
+    },
+    "movie_reviews": {
+      "archive": "movie_reviews.zip",
+      "sha256": "a41211ae685019137410268134db6a1a14428c89b671eb83056151a878539008",
+      "n_train": 128,
+      "n_cal": 12,
+      "n_valid": 24
+    }
+  },
+  "seeds": [
+    17011,
+    17021,
+    17027,
+    17033,
+    17041,
+    17047
+  ],
+  "arms": [
+    [
+      "float",
+      0.0
+    ],
+    [
+      "shared",
+      0.125
+    ],
+    [
+      "independent",
+      0.125
+    ],
+    [
+      "fixed",
+      0.125
+    ],
+    [
+      "shared",
+      12.0
+    ],
+    [
+      "independent",
+      12.0
+    ],
+    [
+      "fixed",
+      12.0
+    ]
+  ],
+  "checkpoints": [
+    0,
+    1,
+    2,
+    4,
+    8,
+    16,
+    32,
+    64,
+    128
+  ],
+  "targets_per_step": 768,
+  "targets_per_document_evaluation": 96,
+  "draws": 128,
+  "total_training_targets": 4128768
+}

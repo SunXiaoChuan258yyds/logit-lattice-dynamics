@@ -1,0 +1,43 @@
+\input{numbers}
+\paragraph{Character language models.}
+The first test trained all $27\times27$ bigram scores from tied rows. Text was lowercased into 26 letters and a space. Each corpus supplied 128 training and 96 held-out documents; no transition crosses a document boundary. The conditional training frequencies were mixed with 5\% uniform mass, guaranteeing the equilibrium condition for both tested coarse widths, 8 and 16. Validation scored the unsmoothed next characters. Each step used one update per context with learning rate 1; eight independent phase streams supplied 16 stratified forward samples per row. The training step evaluated rounded softmaxes directly; the predictor used only training counts. The entire forecast for both corpora and all four horizons was saved before either corpus was scored (commit \texttt{bbfdbba}). The second corpus was tested after the first passed. Primary gaps were scored over every adjacent rank, context and prespecified time, including ties.
+
+\begin{table}[ht]\centering\small
+\caption{Rank-resolved forecasts versus a common-clock oracle. Gap MAE averages widths 8 and 16 at updates 16, 64, 256 and 1024. Loss columns are held-out nats/character at width 16, update 1024. All initial losses were $\log27=3.29584$.}
+\begin{tabular}{lrrrrrr}\toprule
+ & Rank MAE & Oracle MAE & Reduction & Draw $R$ & Mean prob.\ $M$ & Clean $L$\\\midrule
+Brown &\BrownRank&\BrownOracle&\BrownGain&\BrownTabDraw&\BrownTabMix&\BrownTabClean\\
+Cornell reviews &\MovieRank&\MovieOracle&\MovieGain&\MovieTabDraw&\MovieTabMix&\MovieTabClean\\\bottomrule
+\end{tabular}\end{table}
+
+At each horizon, spacing and seed, the oracle knows the equilibrium gaps and picks the best single fraction of approach to them on the \emph{test trajectories}, using a weighted median. Both corpora passed the 20\% MAE-improvement gate. At width 16 the paired document/phase-seed intervals put draw loss above, and mean-probability loss below, the initial level by more than the required 0.02 nat. At width 0.25 both losses fell. Uncertainty in this comparison reflects documents and sampling of the phase. The initial rows are fixed.
+
+\paragraph{Changing the sign in a word model.}
+A separate one-update test on Reuters-21578 used 127 training-vocabulary words and an out-of-vocabulary token. Two preceding word embeddings, a tanh transfer and an affine output formed a feedforward word LM. All parameters were trainable; a zero output matrix means that only the final affine readout moves in the first step. The first 256 selected training documents supplied the update; 128 other training documents supplied displacement histograms and target advantages for \eqref{eq:onset}. Six initializations were used. Before looking at the 160 documents from the official test partition, the numerical forecast fixed the root at \ForecastRoot\ logit units and the bracket at \LowerWidth\ and \UpperWidth\ (\texttt{6ef879d}). We then rounded the observed held-out logits with 64 stratified phases per row and scored the original word targets.
+
+At the two ends of this bracket the observed changes were \LowerChange\ and \UpperChange\ nats/word (paired 95\% document and initialization intervals). The largest observed row span was \MaxSpan. The single-spacing assertion therefore failed at the preregistered width of one; both bracket endpoints and all seven fixed widths above one met its condition. We retained all eight fixed spacings in scoring. Their mean absolute curve errors were \OnsetRank\ for \eqref{eq:onset}, \OnsetFisher\ for a quadratic expansion at the uniform row that knows the perturbation ranks, \OnsetClean\ for unrounded transfer and \OnsetSecant\ for a secant fitted to two calibration precisions. This test predicts an interval containing the held-out sign crossover. It does not give a universal threshold in bits.
+
+\paragraph{Does the contrast transfer to a shared network?}
+A two-block, four-head causal Transformer with 42,939 trainable parameters was trained from six random initializations. Each run used the same paired sequences, AdamW settings and 98,304 target-character exposures. The seven arms used full precision, shared phase, independent phases or deterministic rounding at two spacings. We kept checkpoints from steps 0 through 128. The registered primary change was step 32 minus step 0 (\texttt{043aa63}); the model need not begin at tied logits. Both corpora fed the same network. Each contributed 128 training, 12 temperature-calibration and 24 validation documents, disjoint within this experiment. Some documents appeared in the earlier table experiment. The architecture test supplies a separate training intervention; Reuters supplies the independent corpus. Table~\ref{tab:transfer} gives changes and descriptive percentile intervals with 4,000 paired, crossed draws over initializations and documents. Each row of the stochastic evaluation used 128 forward phases.
+
+\begin{table}[ht]\centering\scriptsize
+\caption{Full-network validation loss changes, nats/character. The random metrics coincide for deterministic outputs. The full release also reports fixed and independent fine-grid arms.}
+\label{tab:transfer}
+\setlength{\tabcolsep}{3pt}
+\begin{tabular}{lrrrr}\toprule
+ & Brown draw & Brown mean prob. & Reviews draw & Reviews mean prob.\\\midrule
+FP32 &\FloatRow\\
+Shared, $h=.125$ &\FineRow\\
+Shared, $h=12$ &\CoarseRow\\
+Independent, $h=12$ &\IndRow\\
+Fixed, $h=12$ &\FixRow\\\bottomrule
+\end{tabular}\end{table}
+
+Coarse shared rounding passed the preregistered sign and effect-size gates in both domains. Coordinate-independent phases also separated the signs. This falsifies the interpretation that a sign split identifies common-phase errors. The coarse fixed arm initially reported a flat quantized loss; at step 128 it exceeded 6 nats/character in both domains. On the coarse shared arm, allowing a separate calibrated, constant softmax temperature for each score recovered both directions but missed the size of the draw change by 0.633 and 0.608 nat/character in Brown and reviews, respectively. That exceeded its 0.02 tolerance. On the ordinary float-trained arm, all four document/seed intervals for a final BF16 output cast at steps 32 and 128 fell within $\pm0.001$ nat/character. This check probes storage of final logits, without lower-precision matrix multiplication or backward passes.
+
+\begin{figure}[ht]\centering
+\includegraphics[width=\linewidth]{../figures/main.png}
+\caption{Loss trajectories, ordered-gap forecasts and the sign crossover. The CPU reproduction script regenerates the points and lines from the archived document and model measurements.}
+\end{figure}
+
+\input{checkpoint-text}

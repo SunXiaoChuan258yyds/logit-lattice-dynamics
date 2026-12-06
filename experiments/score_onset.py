@@ -11,9 +11,14 @@ def main(out):
     raw=np.load(ROOT/"results/onset/measurements.npz")
     y=raw["sampled"]
     n=raw["length"]
-    theory=raw["integrated"]
+    # The locked implementation used a single-cell extrapolation at every width.
+    # Its domain check failed for part of h=1. Keep that original column and use
+    # the independently integrated, unrestricted grid for the numerical audit.
+    proxy=raw["integrated"]
+    with np.load(ROOT/"results/onset/integral-audit.npz") as audit:
+        theory=audit["exact"]
+        np.testing.assert_array_equal(n, audit["length"])
     actual=np.average(y,axis=1,weights=n)
-    expected=np.array([f["curve"] for f in lock["forecasts"]])
     rng=np.random.default_rng(182771)
     ns,nd,_=y.shape
     ds=rng.multinomial(nd,np.full(nd,1/nd),size=2000)
@@ -30,13 +35,13 @@ def main(out):
         err=np.abs(f-actual)
         score[name]=dict(mae=float(err[:,:len(WIDTHS)].mean()), forecast=f.mean(axis=0).tolist())
     gains={k:1-score["curve"]["mae"]/score[k]["mae"] for k in ("clean","fisher","secant")}
-    # All rows are below the admissible span cap; the exact root can be recovered from the observed
-    # corpus by a separate pass in onset.py. Here report the spacing bracket verified by real draws.
+    # The bracket is verified from directly sampled losses, independently of the audit.
     meta=json.loads((ROOT/"results/onset/metadata.json").read_text(encoding="utf8"))
     admissible=meta["max_span"]<=min(lock["grid"])
     outdata=dict(grid=lock["grid"],calibration_crossover=lock["root"],mean=actual.mean(0).tolist(),
         crossed95=full_ci,document95=bounds(by_doc.mean(1)),seed95=bounds(ss@actual),
         integrated_mean=np.average(theory,axis=1,weights=n).mean(0).tolist(),
+        original_single_cell_proxy=np.average(proxy,axis=1,weights=n).mean(0).tolist(),
         max_cell_mean_mc_error=float(np.abs(np.average(y-theory,axis=1,weights=n).mean(0)).max()),
         scores=score, improvement=gains, largest_span=meta["max_span"],single_cell=bool(admissible),
         pass_bracket=bool(full_ci[-2][1]<0<full_ci[-1][0]), pass_baselines=bool(min(gains["clean"],gains["fisher"])>.2))

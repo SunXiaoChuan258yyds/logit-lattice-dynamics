@@ -1,0 +1,11 @@
+# Main figure and numerical source data
+
+[Main figure](main.png) · [Plotted values and validation checkpoints](main-data.csv)
+
+Panels A and B plot the loss of a single rounded prediction and the loss of the mean predicted probability. The model is a fully trained two-layer character Transformer. Brown and movie-review documents have equal weight by domain. Each band is a pointwise 95% percentile interval, with the six shared initialization seeds resampled jointly across domains and 24 documents resampled separately within each domain. All nine scheduled checkpoints are shown. The two lines overlap at the fine spacing.
+
+Panel C compares mean absolute errors of the predicted ordered logit gaps in a separate 27-character table model. Each dot averages the two prescribed spacings, four training checkpoints, all rows and ranks, and eight phase seeds. Whiskers resample the eight phase seeds. The common-fraction comparator is fitted to the measured gaps separately by width, checkpoint and seed. The rank-specific prediction was fixed before measurement.
+
+Panel D compares the sealed one-update forecast with document-weighted sampled loss changes on the official Reuters test split. Error bars resample 160 documents and six initializations. The vertical line is the zero predicted from calibration documents. The open marker at spacing 1 flags the failed single-cell condition at that spacing. Measurements there still use actual rounded logits; the displayed forecast point is an extrapolation of the sealed formula. The other nine widths cover the realized maximum logit span. A straight line joins consecutive forecast points on a base-two log axis.
+
+The `panel` column in the CSV identifies each displayed point. Rows marked `three_times` also give the original, single-draw, and probability-average validation losses at updates 0, 32 and 128 for each of seven training conditions and both corpora. The root CPU program rebuilds these values from the 42 compressed trajectory files. Running it in a separate directory also checks the published source-data table and TeX cells. PNG dimensions are 2,464 × 1,728 pixels at 320 DPI. The file carries the figure title and provenance and has an opaque background.

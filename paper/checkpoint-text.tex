@@ -1,0 +1,22 @@
+\paragraph{Frozen public checkpoint.}
+We evaluated Pythia-14m on 512 next-token positions from 32 US inaugural addresses and 512 from 32 Usenet posts. Clean cross-entropies were 4.5595 and 4.8067 nats/token. Converting only the final FP32 logits to native BF16 changed hard-target loss by $-0.00039$ ($95\%$ paired document bootstrap interval $[-0.00172,0.00089]$) and $-0.00049$ ($[-0.00167,0.00074]$), respectively. Both intervals lie inside the registered $\pm0.002$ band. Reference-to-native KL was $0.000156$ $[0.000147,0.000165]$ and $0.000134$ $[0.000126,0.000142]$, below the $0.001$ threshold. No row had a maximum native spacing as large as its logit span. This isolates the final cast at one ordinary checkpoint. Chen et al.'s failed runs also incur operand and matrix-product errors \cite{chen2026lossspikes}.
+
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{3.5pt}
+\caption{Excess cross-entropy over clean Pythia-14m (nats/token). The forecast precedes scoring, using the exact single-spacing formula or the preregistered high-resolution fallback. Each row receives 256 independent shared-phase draws. Brackets give 95\% document bootstrap intervals for mean draw loss. Ensemble loss averages target probabilities within each row before taking the logarithm.}
+\label{tab:checkpoint}
+\begin{tabular}{r r r r r r r}
+\toprule
+&\multicolumn{3}{c}{Inaugural addresses}&\multicolumn{3}{c}{Usenet posts}\\
+\cmidrule(lr){2-4}\cmidrule(lr){5-7}
+$h$&Forecast&Draw [interval]&Ensemble&Forecast&Draw [interval]&Ensemble\\
+\midrule
+1 &\CheckpointOne\\
+8 &\CheckpointEight\\
+32 &\CheckpointThirtyTwo\\
+128 &\CheckpointOneTwentyEight\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+At $h=32$, the high-resolution fallback on rows spanning multiple grid spacings led to a large overprediction in both sources (Table~\ref{tab:checkpoint}). At $h=128$ all rows qualified for the exact fixed-logit formula. Exact phase integration attained $93.1\%$ and $93.4\%$ of the mean upper bound in \eqref{eq:bound}, and $73.2\%$ and $77.3\%$ of sampled phases tied every logit, respectively. The single-spacing comparison tests the arithmetic, while the native measurement tests the applicability of that coarse regime in these texts.

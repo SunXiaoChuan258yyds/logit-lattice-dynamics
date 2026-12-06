@@ -1,0 +1,33 @@
+\documentclass[UTF8,11pt,a4paper,fontset=fandol]{ctexart}
+\usepackage[margin=23mm]{geometry}
+\usepackage{amsmath,booktabs,hyperref,xcolor}
+\hypersetup{colorlinks=true,urlcolor=teal!65!black}
+\setlength\parindent{0pt}\setlength\parskip{6pt}
+\pagestyle{empty}
+\begin{document}
+{\Large\bfseries 为什么语言模型预测得更准，记录的 loss 却上升？}
+
+{\small 研究决策摘要 \quad 单次随机舍入、平均预测与训练曲线}
+
+\textbf{判断。} 推荐将本文作为受控输出量化的训练动力学论文讨论投稿。模型输出带有随机性时，一次部署所付的交叉熵，与多次预测先平均概率再取对数的交叉熵，回答两个不同问题。前者在训练中上升时，后者仍可能明确下降。
+
+\textbf{机制和阈值。} 让同一行 logits 共享一个均匀的随机舍入相位，网格间距为 $h$，反传对舍入采用恒等导数。对于可自由训练的一行概率，若 $h\ge\log(\pi_{\max}/\pi_{\min})$，预测概率次序中第 $j$ 与第 $j+1$ 类的间隙约需 $h(j+K/(e^h-1))/\eta$ 次更新才能响应，$K$ 为类别数，$\eta$ 为步长。平均概率最终可以完全校准，单次预测的损失却随粗网格间距线性增加。起点各类得分相同时，一步损失何时反号有另一条可检验的公式。
+
+\begin{center}\small
+\begin{tabular}{lrr}\toprule
+全参数 Transformer，第 32 步减第 0 步 & 单次评分 & 平均概率后评分\\\midrule
+Brown，粗网格 $h=12$ & $+0.7054$ & $-0.4905$\\
+影评，粗网格 $h=12$ & $+0.7419$ & $-0.4773$\\
+Brown，细网格 $h=0.125$ & $-0.8022$ & $-0.8021$\\\bottomrule
+\end{tabular}
+\end{center}
+
+单位为 nat/字符。两个域共享训练轨迹，六个初始化。预先封存的逐秩公式在两种字符模型上，比允许事后选最佳速度的单时钟对照分别少 82.2\%、81.9\% 的误差。在独立 Reuters 词级模型上，校准预测一步损失在 $h=9.283$ 附近反号；实际在 $6.962$ 和 $11.603$ 处分别变化 $-0.1034$、$+0.0704$ nat/词，配对区间均排除零。
+
+\textbf{最强反方意见。} 粗网格是控制变量。独立相位也产生反号，故仅凭反号无法认定误差来自共享相位。真实 Pythia-14m 检查点的原生 BF16 末端转换，在两组文档中的平均差与区间均落在预设的 $[-0.002,0.002]$ nat/子词范围内。宽度 32 的近似预测失败。这项证据只覆盖输出转换，对自然训练尖峰的归因仍需失稳过程中的权重、乘加与反传证据。
+
+\textbf{给训练团队的判断。} 比较随机输出配置时，在同一验证位置并列记录单次评分、平均概率后评分和关闭量化的评分。按实际部署方式选择主指标。
+
+\textbf{复算及阅读。} 在项目根目录执行 \texttt{python reproduce.py}。英文论文、原始文档级结果、可编译源文件、四篇首读原文和离线复核包均在
+\href{https://github.com/SunXiaoChuan258yyds/logit-lattice-dynamics}{公开研究仓库}。
+\end{document}
