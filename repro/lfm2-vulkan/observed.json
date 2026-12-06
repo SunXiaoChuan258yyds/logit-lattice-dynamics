@@ -1,0 +1,207 @@
+{
+  "fixture_sha256": "3ec973686659a18e0cb91f326ca0d5408df22c739d045cfbd4f926dee513dbd4",
+  "host": {
+    "cpu": "Intel Core Ultra 9 185H",
+    "driver": "561.00",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "os": "Windows 11 build 26200",
+    "vram_mib": 8188
+  },
+  "model_sha256": "379ffdcbf08147c0313f6f1ce7ff558a2bc935eda633f4b46c52347032419c42",
+  "paths_note": "Model path shortened and ephemeral port elided. Numeric observations are unchanged.",
+  "server_sha256": "89cf6c57ec784e1b214de8ba8c0aa680f6dd6956488e94a9871d39dab1d887bf",
+  "settings": [
+    {
+      "argmax_agreement": 3,
+      "flags": [
+        "-m",
+        "LFM2-350M-F16.gguf",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "<ephemeral localhost port>",
+        "--device",
+        "Vulkan1",
+        "-ngl",
+        "99",
+        "-c",
+        "1024",
+        "-b",
+        "512",
+        "-ub",
+        "512",
+        "-np",
+        "1",
+        "-t",
+        "4",
+        "--no-warmup",
+        "--no-webui",
+        "-fa",
+        "auto"
+      ],
+      "rows": [
+        {
+          "common_top_32": 14,
+          "doc": "026d28d148db2ee1599674d9b5bb65aa1acf4be25d15b43ded73b43faf12da3d",
+          "max_abs_logprob_common": 3.277340904889913,
+          "position": 128,
+          "reference_argmax": 730,
+          "server_argmax": 730
+        },
+        {
+          "common_top_32": 16,
+          "doc": "026d28d148db2ee1599674d9b5bb65aa1acf4be25d15b43ded73b43faf12da3d",
+          "max_abs_logprob_common": 2.7172698427285433,
+          "position": 256,
+          "reference_argmax": 34098,
+          "server_argmax": 1534
+        },
+        {
+          "common_top_32": 32,
+          "doc": "026d28d148db2ee1599674d9b5bb65aa1acf4be25d15b43ded73b43faf12da3d",
+          "max_abs_logprob_common": 1.989007959266671,
+          "position": 384,
+          "reference_argmax": 1086,
+          "server_argmax": 1374
+        },
+        {
+          "common_top_32": 29,
+          "doc": "026d28d148db2ee1599674d9b5bb65aa1acf4be25d15b43ded73b43faf12da3d",
+          "max_abs_logprob_common": 3.515002240089574,
+          "position": 512,
+          "reference_argmax": 2263,
+          "server_argmax": 7659
+        },
+        {
+          "common_top_32": 29,
+          "doc": "0385acba02a0de758459c87ee3ea4ab31a11131a9a0afe3d18d6d96f6426942e",
+          "max_abs_logprob_common": 4.1292106006838285,
+          "position": 128,
+          "reference_argmax": 530,
+          "server_argmax": 530
+        },
+        {
+          "common_top_32": 17,
+          "doc": "0385acba02a0de758459c87ee3ea4ab31a11131a9a0afe3d18d6d96f6426942e",
+          "max_abs_logprob_common": 2.515517911025195,
+          "position": 256,
+          "reference_argmax": 16976,
+          "server_argmax": 7
+        },
+        {
+          "common_top_32": 28,
+          "doc": "0385acba02a0de758459c87ee3ea4ab31a11131a9a0afe3d18d6d96f6426942e",
+          "max_abs_logprob_common": 2.865551700731877,
+          "position": 384,
+          "reference_argmax": 1348,
+          "server_argmax": 1348
+        },
+        {
+          "common_top_32": 28,
+          "doc": "0385acba02a0de758459c87ee3ea4ab31a11131a9a0afe3d18d6d96f6426942e",
+          "max_abs_logprob_common": 1.918838039120381,
+          "position": 512,
+          "reference_argmax": 1701,
+          "server_argmax": 803
+        }
+      ],
+      "setting": "auto"
+    },
+    {
+      "argmax_agreement": 8,
+      "flags": [
+        "-m",
+        "LFM2-350M-F16.gguf",
+        "--host",
+        "127.0.0.1",
+        "--port",
+        "<ephemeral localhost port>",
+        "--device",
+        "Vulkan1",
+        "-ngl",
+        "99",
+        "-c",
+        "1024",
+        "-b",
+        "512",
+        "-ub",
+        "512",
+        "-np",
+        "1",
+        "-t",
+        "4",
+        "--no-warmup",
+        "--no-webui",
+        "-fa",
+        "off"
+      ],
+      "rows": [
+        {
+          "common_top_32": 32,
+          "doc": "026d28d148db2ee1599674d9b5bb65aa1acf4be25d15b43ded73b43faf12da3d",
+          "max_abs_logprob_common": 0.13477994602760823,
+          "position": 128,
+          "reference_argmax": 730,
+          "server_argmax": 730
+        },
+        {
+          "common_top_32": 32,
+          "doc": "026d28d148db2ee1599674d9b5bb65aa1acf4be25d15b43ded73b43faf12da3d",
+          "max_abs_logprob_common": 0.195608491793704,
+          "position": 256,
+          "reference_argmax": 34098,
+          "server_argmax": 34098
+        },
+        {
+          "common_top_32": 32,
+          "doc": "026d28d148db2ee1599674d9b5bb65aa1acf4be25d15b43ded73b43faf12da3d",
+          "max_abs_logprob_common": 0.026119956871041072,
+          "position": 384,
+          "reference_argmax": 1086,
+          "server_argmax": 1086
+        },
+        {
+          "common_top_32": 32,
+          "doc": "026d28d148db2ee1599674d9b5bb65aa1acf4be25d15b43ded73b43faf12da3d",
+          "max_abs_logprob_common": 0.08124543294509401,
+          "position": 512,
+          "reference_argmax": 2263,
+          "server_argmax": 2263
+        },
+        {
+          "common_top_32": 32,
+          "doc": "0385acba02a0de758459c87ee3ea4ab31a11131a9a0afe3d18d6d96f6426942e",
+          "max_abs_logprob_common": 0.0698412563108004,
+          "position": 128,
+          "reference_argmax": 530,
+          "server_argmax": 530
+        },
+        {
+          "common_top_32": 32,
+          "doc": "0385acba02a0de758459c87ee3ea4ab31a11131a9a0afe3d18d6d96f6426942e",
+          "max_abs_logprob_common": 0.07169918148884324,
+          "position": 256,
+          "reference_argmax": 16976,
+          "server_argmax": 16976
+        },
+        {
+          "common_top_32": 32,
+          "doc": "0385acba02a0de758459c87ee3ea4ab31a11131a9a0afe3d18d6d96f6426942e",
+          "max_abs_logprob_common": 0.09113622651421682,
+          "position": 384,
+          "reference_argmax": 1348,
+          "server_argmax": 1348
+        },
+        {
+          "common_top_32": 32,
+          "doc": "0385acba02a0de758459c87ee3ea4ab31a11131a9a0afe3d18d6d96f6426942e",
+          "max_abs_logprob_common": 0.07105256625050771,
+          "position": 512,
+          "reference_argmax": 1701,
+          "server_argmax": 1701
+        }
+      ],
+      "setting": "off"
+    }
+  ]
+}

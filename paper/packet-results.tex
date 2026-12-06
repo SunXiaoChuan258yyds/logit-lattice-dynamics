@@ -1,0 +1,11 @@
+\begin{table}[t]\centering\small
+\caption{Gap RMSE at 3,076 bytes per position, in $10^{-6}$ nat/token. The LFM columns share models and articles but use different inference backends. Qwen uses 640 sampled positions. Each entry aggregates all candidate pairs. Randomized packets use 32 seeds.}
+\label{tab:packets}\begin{tabular}{lrrr}\toprule
+Reference & LFM GPU & LFM CPU & Qwen\\\midrule
+Top-512 & 1,659.2 & 879.1 & 79.7\\
+Compact top-$K$ & 1,256.8 & 677.2 & 79.7\\
+Teacher IDs & 1,227.5 & 530.8 & 245.9\\
+Likelihood ratio & 18,726.5 & 2,359.8 & 1,988.1\\
+Signed correction & 338.4 & 164.4 & 33.2\\
+Head plus sampled tail & 292.7 & 127.3 & 24.7\\
+\bottomrule\end{tabular}\end{table}

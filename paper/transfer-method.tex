@@ -1,0 +1,29 @@
+\section{A reusable correction for a compressed reference}
+At a position let the writer know the teacher $p$ and the distribution $a$ that its reader can reconstruct. Let $t=\frac12\|p-a\|_1$. If $t>0$, set $\alpha=(p-a)_+/t$ and $\beta=(a-p)_+/t$. The writer stores $t$ and draws $L$ independent pairs of token IDs, positive $I_\ell\sim\alpha$ and negative $J_\ell\sim\beta$. A later reader with candidate contrast $d=\log q_B-\log q_A$ estimates its full-teacher gap by
+\[
+ \widehat\Delta=a^\top d+\frac{t}{L}\sum_{\ell=1}^L(d_{I_\ell}-d_{J_\ell}).
+\]
+At $t=0$ the reconstruction is exact. The estimator is unbiased in exact arithmetic because $p-a=t(\alpha-\beta)$. The writer does not know the future candidates. Positive and negative measure corrections and sampling from a normalized positive residual have established precedents \citep{mohamed2020monte,leviathan2023fast}. We ask how the coupling of the stored IDs should be chosen for an unknown comparison.
+
+\begin{thm}[Minimax pairing for an unseen comparison]\label{th:pair-minimax}
+Fix the two signed residual marginals. Write $s(\nu)=\max_S\nu(S)(1-\nu(S))$. Among all couplings $\pi$ of one positive and one negative token, the least possible worst-case variance over candidate contrasts of oscillation at most $R$ is
+\[
+ \inf_\pi\sup_{\max d-\min d\le R}
+ \operatorname{Var}_\pi[t(d_I-d_J)]
+ =t^2R^2\{s(\alpha)+s(\beta)\}.
+\]
+Independent draws attain the bound.
+\end{thm}
+\emph{Proof.} For unit oscillation shift the scores to $[0,1]$. Variance is a convex quadratic in their entries. Its maximum on the cube is attained by an indicator, with variance $s(\nu)$. The supports of the two marginals are disjoint, so independent draws attain the sum of the two separate maxima. For an arbitrary coupling take two maximizing indicators. If their covariance is positive, complement the second one. This keeps its variance and makes the covariance nonpositive, giving the lower bound for the variance of the difference. Rescale by $tR$. Every real token score vector can occur as a candidate log ratio up to a constant: tilt any positive candidate by its exponential and normalize. \hfill$\square$
+
+The result concerns the coupling of two prescribed residual draws. It does not optimize over all compressed representations. In particular, if a future direction is already known, coupling the two ID scores in increasing order can reduce that direction's variance. With $L$ independent pairs the bound divides by $L$. At fixed target oscillation a small TV distance can therefore make correcting $a$ much cheaper than resampling the entire teacher. It need not reduce variance for every particular comparison.
+
+\paragraph{A reader-side error bar.} Across $N$ equally weighted positions let $R_i$ be the full-vocabulary oscillation of the given candidate log ratio. For $H$ fixed candidate pairs, Hoeffding's inequality applied to the positive and negative draws separately and a union bound give simultaneous halfwidths
+\[
+ h=\frac{1}{N}\sqrt{\log(2H/\delta)
+            \sum_{i=1}^{N}t_i^2 R_i^2/L_i}.
+\]
+The estimate and span in each halfwidth refer to the corresponding pair. This familywise statement permits selecting a winner from the specified library. Protection against arbitrary new candidates designed after seeing the packet can be far more expensive. For a single realized row the exact worst error over contrasts of oscillation at most $R$ equals $Rt[\operatorname{TV}(\widehat\alpha,\alpha)+\operatorname{TV}(\widehat\beta,\beta)]$. Indeed the two empirical errors are supported on disjoint sets and a zero-sum signed measure attains its positive mass on an indicator. If both true residual supports are large and diffuse, most of this mass can remain unobserved. A fixed-panel probability bound addresses packet draws, not generalization to different documents.
+
+\paragraph{Equal byte costs.}
+We charge 3,076 bytes per position, including IDs and all stored scalars. The output-only writer retains 256 top IDs and BF16 log probabilities. These define a normalized head-plus-uniform-tail $a$. The remainder stores a four-byte $t$ and the paired IDs. The LFM vocabulary permits 16-bit IDs (512 pairs), while the external Qwen vocabulary requires 32-bit IDs (192 pairs). Comparators include the largest compact top-$K$ fitting the cap ($K=768$ for LFM and $K=512$ for Qwen), IID teacher IDs \citep{anshumann2025sparse}, sampled IDs with teacher log probabilities for Schulman's $k_3$ estimate \citep{schulman2020kl}, and a deterministic head with conditionally sampled tail. With an already available base quantization we also evaluate an anchor that spends all but four bytes on paired token IDs. Its full reference projection must be available to the reader. These access requirements differ from the hidden-replay control.

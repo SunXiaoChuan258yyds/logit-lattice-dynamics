@@ -26,3 +26,5 @@ At the public default, four strict mean pair orders reversed even though all 435
 
 \paragraph{Which part of the cache changed the decision?}
 In a retrospective factorial check we kept the selected IDs, candidates and positions fixed. At $K=512$, using exact head probabilities and replacing only the tail shape by a uniform distribution reproduced all 154 reversed pairs and the wrong winner. Rounding the head while retaining the true conditional tail reversed just one pair and kept block 26. At $K=32768$ the latter intervention reproduced precisely the four actual reversals, while tail replacement alone reversed only one pair. At $K=8192$ the respective counts were one and ten, and the joint change reversed eleven. The BF16-head intervention includes the scoring rule's residual-mass guard. No row score was clipped to zero. All these comparisons use the same 236 rows.
+
+\input{grouped-tail}

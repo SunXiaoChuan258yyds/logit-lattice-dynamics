@@ -30,10 +30,10 @@ def file_sha(path):
         return h.hexdigest()
 
 
-def articles(path):
+def articles(path, expected_sha=CORPUS):
     import pyarrow.parquet as pq
-    if file_sha(path) != CORPUS:
-        raise ValueError('WikiText test bytes differ from the registered source')
+    if file_sha(path) != expected_sha:
+        raise ValueError('WikiText parquet bytes differ from the registered source')
     result = {}
     paragraphs = None
     lines = [''] + [v.strip() for v in pq.read_table(path, columns=['text'])['text'].to_pylist()] + ['']

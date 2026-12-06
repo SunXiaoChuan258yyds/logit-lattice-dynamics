@@ -1,0 +1,19 @@
+panel,method,label,gap_rmse,choice_frequency,pairs,seed0_resolved
+lfm,public,Top-512,0.0016592193666023678,1.0,120,
+lfm,compact,Compact top-$K$,0.0012567570996403728,1.0,120,
+lfm,iid,Teacher IDs,0.0012275082016178693,1.0,120,75
+lfm,k3,Likelihood ratio,0.018726497713006572,0.9375,120,
+lfm,residual,Signed correction,0.0003384084968395302,1.0,120,97
+lfm,head_tail,Head plus sampled tail,0.00029267852595318426,1.0,120,105
+lfm-cpu,public,Top-512,0.0008790821887138612,1.0,120,
+lfm-cpu,compact,Compact top-$K$,0.0006771503772447305,1.0,120,
+lfm-cpu,iid,Teacher IDs,0.0005308023660287742,1.0,120,70
+lfm-cpu,k3,Likelihood ratio,0.0023598471749519934,1.0,120,
+lfm-cpu,residual,Signed correction,0.0001643794388499361,1.0,120,104
+lfm-cpu,head_tail,Head plus sampled tail,0.00012727043242521602,1.0,120,107
+qwen,public,Top-512,7.969128646517776e-05,1.0,1,
+qwen,compact,Compact top-$K$,7.969128646517776e-05,1.0,1,
+qwen,iid,Teacher IDs,0.00024588525995543575,1.0,1,0
+qwen,k3,Likelihood ratio,0.001988114001491839,0.96875,1,
+qwen,residual,Signed correction,3.315084041382276e-05,1.0,1,1
+qwen,head_tail,Head plus sampled tail,2.4668807935271686e-05,1.0,1,1

@@ -37,7 +37,7 @@ class Projection:
         self.cpu.ggml_cpu_init()
         self.batch = batch
         self.v,self.d = head['shape']
-        types = {'BF16':30,'Q8_0':8}
+        types = {'F32':0,'F16':1,'Q4_0':2,'Q8_0':8,'Q4_K':12,'Q6_K':14,'BF16':30}
         capacity = head['bytes'] + 4*batch*(self.v+self.d) + (24<<20)
         self.ctx=self.base.ggml_init(Init(capacity,None,False))
         weight=self.base.ggml_new_tensor_2d(self.ctx,types[head['type']],self.d,self.v)

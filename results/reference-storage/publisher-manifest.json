@@ -1,0 +1,333 @@
+{
+ "dataset": "qwen38-flash-next-bf16-logits",
+ "teacher_model": "Qwen/Qwen3.8-Flash-Next",
+ "teacher_revision": "de4b8e4d43b917e7706784d8bb445c9af86a3540",
+ "reference_engine": "exllamav3 (BF16 weights, FP32 logits dump)",
+ "vocab_size": 248320,
+ "valid_token_ids": 248077,
+ "cases": 21,
+ "positions": 32359,
+ "license": "Qwen Community License 1.0 (model outputs)",
+ "files": [
+  {
+   "path": "candidate-turboderp-exl3-3.05bpw/manifest.json",
+   "bytes": 196277,
+   "sha256": "d1796e49e0625e23993cdd2541de12a05ceeaf310655bddf5145ef29ea8c2ad7"
+  },
+  {
+   "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r0.f32",
+   "bytes": 2034237440,
+   "sha256": "96b3e6e59dba1ffe73fd672c697a1451a9b541078a22d2dcff5acdcf0fc1ba49"
+  },
+  {
+   "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r1.f32",
+   "bytes": 2034237440,
+   "sha256": "81b98f23c022b2744960164f8da7b752e276af6a1c47ad56941f8cb4453baa38"
+  },
+  {
+   "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r2.f32",
+   "bytes": 2034237440,
+   "sha256": "b39329613317c2b08adb302f26a14ae74ca472d0189f49a798db05698e841851"
+  },
+  {
+   "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r3.f32",
+   "bytes": 2034237440,
+   "sha256": "a227b504385fef5f9768321fdea11501a2f66caddd9b07742ec00f69c27df1a1"
+  },
+  {
+   "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r4.f32",
+   "bytes": 2034237440,
+   "sha256": "4f448422c6c40ff904007488c1b79fb12efecccfeab4b8c59b0acbc43e1439a7"
+  },
+  {
+   "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r5.f32",
+   "bytes": 2034237440,
+   "sha256": "4ff4f3f326e62fb9526c2180dc98109f55750c89179ea21207ec69d04da5dbd6"
+  },
+  {
+   "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r6.f32",
+   "bytes": 2034237440,
+   "sha256": "f26337fc4710919ce842275718c8b0bedcac4520b73a83c01da9c5d6ea7ae25d"
+  },
+  {
+   "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r7.f32",
+   "bytes": 2034237440,
+   "sha256": "c5166206f7e6e58b547a7f3d772d8e78ff15591dbbffa4e4b9061ee0121a9b45"
+  },
+  {
+   "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r8.f32",
+   "bytes": 2034237440,
+   "sha256": "1cab8e1fda27d49347f370b5391d80049012446f86b235a5d89851e462fcd2ae"
+  },
+  {
+   "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r9.f32",
+   "bytes": 2034237440,
+   "sha256": "7ad9626b7ffeb150491b438d35d5974b3a6684c8921d689627b9fe5b22a311c2"
+  },
+  {
+   "path": "candidate-xestrata/agent_code_513.f32",
+   "bytes": 509552640,
+   "sha256": "2597053edb9f0fa6a61c4c0f1ecd0a4a4d90d1a155bf3c3ccc8bce2bc0c70e7a"
+  },
+  {
+   "path": "candidate-xestrata/arithmetic_65.f32",
+   "bytes": 54630400,
+   "sha256": "9d2e6195282fe76a41c4102de753dbc9794e1548f9c2faec23743d5fe8f5e657"
+  },
+  {
+   "path": "candidate-xestrata/code_4097.f32",
+   "bytes": 4069468160,
+   "sha256": "6b8af4e7c0d418db6ccd068438a2c46b2b02b7b9c5d8cd6d4134e7ff1c233149"
+  },
+  {
+   "path": "candidate-xestrata/en_prose_129.f32",
+   "bytes": 128133120,
+   "sha256": "43fab3d46954ef88bad1060621a3948efdffe51fb7461b4c374df3eaed99f2f0"
+  },
+  {
+   "path": "candidate-xestrata/ja_prose_129.f32",
+   "bytes": 128133120,
+   "sha256": "2ab9767ce918bd54b041b1757ebd62c7bc64f7f9f3e8cc1b7111d612d22ef1ad"
+  },
+  {
+   "path": "candidate-xestrata/manifest.json",
+   "bytes": 311759,
+   "sha256": "b968d08fd573888e375fb4f938bd3a96d5e4947e03db0e4cbc48f208f6dc8363"
+  },
+  {
+   "path": "candidate-xestrata/natural_4097.f32",
+   "bytes": 4069468160,
+   "sha256": "95ead1c480971a08e0d35ffd1bc86f1893e2fe98445ced3ecc9f950a5834a876"
+  },
+  {
+   "path": "candidate-xestrata/python_code_513.f32",
+   "bytes": 509552640,
+   "sha256": "3a73a5057d3a1953543cc957c9f9bff9675b1fe66b128af52d855fc0c54e7e43"
+  },
+  {
+   "path": "candidate-xestrata/rust_code_257.f32",
+   "bytes": 255272960,
+   "sha256": "4104263c0a965d63a858f640c130af3c31574bcdc1286c8c0dec9c1ecf4a26e0"
+  },
+  {
+   "path": "candidate-xestrata/sql_code_1025.f32",
+   "bytes": 1018112000,
+   "sha256": "d58c8fdebdd1eb0017c52a08f7366972346cf491ec624d2a23dc96a6f87eaef2"
+  },
+  {
+   "path": "candidate-xestrata/structured_257.f32",
+   "bytes": 255272960,
+   "sha256": "1e3e979ac8c501e1a7bfc6777990fa6efe6f983acff40c2d037dc39b04ab2e58"
+  },
+  {
+   "path": "candidate-xestrata/wiki2_r0.f32",
+   "bytes": 2088867840,
+   "sha256": "3d3dbea3f8a71903d09bbd5386c86d80d69e0188ddd151980976615234b64195"
+  },
+  {
+   "path": "candidate-xestrata/wiki2_r1.f32",
+   "bytes": 2088867840,
+   "sha256": "6b6a85451a507eb3ae23e480e8972c874836f2523b0b7e44824646bf442c1e6c"
+  },
+  {
+   "path": "candidate-xestrata/wiki2_r2.f32",
+   "bytes": 2088867840,
+   "sha256": "bdc46a56391e5c458f1d0f1b789e57c2408bd325821913b5638b8624deba583a"
+  },
+  {
+   "path": "candidate-xestrata/wiki2_r3.f32",
+   "bytes": 2088867840,
+   "sha256": "1307024d5a2c3e35fab6d55dadfc9083db03f48265d6258228fc941c11900c03"
+  },
+  {
+   "path": "candidate-xestrata/wiki2_r4.f32",
+   "bytes": 2088867840,
+   "sha256": "1ed4a8268cae966699ebfc7318d7b5a2485ba659c9c0408a2da6ca1f4daf71f7"
+  },
+  {
+   "path": "candidate-xestrata/wiki2_r5.f32",
+   "bytes": 2088867840,
+   "sha256": "55d26ac06142afb3585d39623076b457464fc3891125b9912fdc5f48d50bb041"
+  },
+  {
+   "path": "candidate-xestrata/wiki2_r6.f32",
+   "bytes": 2088867840,
+   "sha256": "78bf1e65b240ee996b9998d447f9d5b29c499ff157e9b18b3807d1e9f182ea24"
+  },
+  {
+   "path": "candidate-xestrata/wiki2_r7.f32",
+   "bytes": 2088867840,
+   "sha256": "dac3e5b7ad3481012ae7bac80aaef66a749ab3d99f63f7de1fda5c3cf5a2db2d"
+  },
+  {
+   "path": "candidate-xestrata/wiki2_r8.f32",
+   "bytes": 2088867840,
+   "sha256": "947447c2a7730faf0ec6924ee53b21270f311612ed8424aded05128a1af3cf58"
+  },
+  {
+   "path": "candidate-xestrata/wiki2_r9.f32",
+   "bytes": 2088867840,
+   "sha256": "5857761f2762788680ea4c81384d70f47683aa8973459cfddea0c56c9e3c474d"
+  },
+  {
+   "path": "candidate-xestrata/zh_tech_257.f32",
+   "bytes": 255272960,
+   "sha256": "d0c0e9c0c60e60c7be0a00fb0f619f0357cc00a58d4976541a1b5b85df8b9fcb"
+  },
+  {
+   "path": "compare.py",
+   "bytes": 5884,
+   "sha256": "f9346764ae212ce43f9f634574fc7de2f271dd058743fbd66f358146a32df5f3"
+  },
+  {
+   "path": "corpus/all-cases.json",
+   "bytes": 184870,
+   "sha256": "57dc1c3fc845ddc76b49886f0016a186fda7fa5843decf529a282f35c87cd760"
+  },
+  {
+   "path": "corpus/wiki2-scored-inputs.json",
+   "bytes": 114290,
+   "sha256": "dfdee9072706edf57d8be08392cc224062baf42652450c2bdb65def377fcf09a"
+  },
+  {
+   "path": "reference/agent_code_513.f32",
+   "bytes": 509552640,
+   "sha256": "a8f7e386f498c573d45701686e9f5d4cb14654db8382d7eac446c51770a11ba9"
+  },
+  {
+   "path": "reference/arithmetic_65.f32",
+   "bytes": 54630400,
+   "sha256": "defd883cc546adcdc0c97edb85a51780ffc65c0b0e92729a07a7cb4648f74ea7"
+  },
+  {
+   "path": "reference/code_4097.f32",
+   "bytes": 4069468160,
+   "sha256": "369c43aa8fe09c2c7e1e35b1e9248edfe4f794755a24574b310bf9f642a3e40c"
+  },
+  {
+   "path": "reference/en_prose_129.f32",
+   "bytes": 128133120,
+   "sha256": "fba652016329a3daf6855bd208b1d51cb1d102a24c094de7166d7eb6ca36e107"
+  },
+  {
+   "path": "reference/ja_prose_129.f32",
+   "bytes": 128133120,
+   "sha256": "b9380b097866ddcb913abecdb2e67fee8251fda9ea3a226fe322fe2a296b33d7"
+  },
+  {
+   "path": "reference/manifest.json",
+   "bytes": 311791,
+   "sha256": "8c1d4f66a81457e0b6ea0fbbff6a9b6b41e46d74aed0979f57edeca19d581b9e"
+  },
+  {
+   "path": "reference/natural_4097.f32",
+   "bytes": 4069468160,
+   "sha256": "7c49c94ca894af05eaac7a8d640327055bc578956e1ccfa6ff97122fd308941d"
+  },
+  {
+   "path": "reference/python_code_513.f32",
+   "bytes": 509552640,
+   "sha256": "4389dfd6915bb15da0f95d680e4fccaca9bb4115c0931f5eebaf4a6d47f0d0a2"
+  },
+  {
+   "path": "reference/rust_code_257.f32",
+   "bytes": 255272960,
+   "sha256": "f9f343b2efe56003e28ee2e5d618f6d1c76a7bbb39eae4700c0e928c039736d0"
+  },
+  {
+   "path": "reference/sql_code_1025.f32",
+   "bytes": 1018112000,
+   "sha256": "bd0e38a320af2882fde2ad4eee62e133d1c09013b152092861791334c9a7a03c"
+  },
+  {
+   "path": "reference/structured_257.f32",
+   "bytes": 255272960,
+   "sha256": "30f23fcad97b17a4bcd740c76a411a995263582495739247daf10bccbd7d5e68"
+  },
+  {
+   "path": "reference/wiki2_r0.f32",
+   "bytes": 2088867840,
+   "sha256": "e6bd534fa98229347bcf3af5ecba80cdb8633ed2d787374d14aed0bae476226e"
+  },
+  {
+   "path": "reference/wiki2_r1.f32",
+   "bytes": 2088867840,
+   "sha256": "ba1732c8888732066106e0e74b304ce42a14dd449d3018583b1e1120af5f2758"
+  },
+  {
+   "path": "reference/wiki2_r2.f32",
+   "bytes": 2088867840,
+   "sha256": "59b81ada8c545c69561e552d56f2fbc319d5752ce465b785b1e69c77717d1c39"
+  },
+  {
+   "path": "reference/wiki2_r3.f32",
+   "bytes": 2088867840,
+   "sha256": "7a8f1806c8c04ae0721c2a21d1123b82cddff842809b62498b62e588eb0c5595"
+  },
+  {
+   "path": "reference/wiki2_r4.f32",
+   "bytes": 2088867840,
+   "sha256": "62e12426eafecbf6b6973762fb7da9e4c8070ffeeffba3896fbf86dc07f8c365"
+  },
+  {
+   "path": "reference/wiki2_r5.f32",
+   "bytes": 2088867840,
+   "sha256": "f2f38c6e21e6d3307547bc25b588cce3e91592d2ba93dd5b2fee1c2c9ec5ea04"
+  },
+  {
+   "path": "reference/wiki2_r6.f32",
+   "bytes": 2088867840,
+   "sha256": "f6a09068739e4da01be4b9080d37c193363366799401f3140f817f60ed41172d"
+  },
+  {
+   "path": "reference/wiki2_r7.f32",
+   "bytes": 2088867840,
+   "sha256": "8ce583cc9ce56d6a87b459db6b89cfda4150a765b40273bc6493afee294fbc24"
+  },
+  {
+   "path": "reference/wiki2_r8.f32",
+   "bytes": 2088867840,
+   "sha256": "c894fc66494786bee3de0382d2ac207aae66c91f59f0cc0311ff6e45575b665a"
+  },
+  {
+   "path": "reference/wiki2_r9.f32",
+   "bytes": 2088867840,
+   "sha256": "3a8dd3936524bd612fa5a426aaf1dbfca072cabefcb1d3d1116924c4eb66a4ca"
+  },
+  {
+   "path": "reference/zh_tech_257.f32",
+   "bytes": 255272960,
+   "sha256": "616c1a7af86a0e4664ef612bce49614a20d6d232a4ff3a8ef3083f6ace8f468d"
+  },
+  {
+   "path": "results/engine-crosscheck.json",
+   "bytes": 463,
+   "sha256": "cecd4923caff96d7c0195238d34ed6dcf133615e65fea3dfadb73b004ac05812"
+  },
+  {
+   "path": "results/kl-cand-noise.json",
+   "bytes": 7013,
+   "sha256": "b18adb7a0db7c6e6374c5d9bf16a1e99c4333403ae3237f7fa56cd011a53408d"
+  },
+  {
+   "path": "results/kl-wiki2-td.json",
+   "bytes": 885708,
+   "sha256": "690a9f036f870d1ef949f7395e315ddacf0766dab4f1deaf5adff5e385ebc306"
+  },
+  {
+   "path": "results/kl-wiki2-xe.json",
+   "bytes": 885642,
+   "sha256": "c8d39298520e69ea146dfe1bc077d4284eaad8cc35baa8ef9efc1085e74b5b73"
+  },
+  {
+   "path": "results/kl-xestrata-vs-bf16.json",
+   "bytes": 1408600,
+   "sha256": "f0a886cdee930b78278647b9b1409373cd3e385bf803e6ea19ae1d19328cada3"
+  },
+  {
+   "path": "vocab.json",
+   "bytes": 1873527,
+   "sha256": "c7f7063ff03cf655bd4c4a32484ab2bf9c43b363099938fef6f2a3b38e968de2"
+  }
+ ]
+}

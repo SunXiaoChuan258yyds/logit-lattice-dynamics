@@ -1,0 +1,71 @@
+{
+  "status": "exploratory after primary protocol and results",
+  "mode": "lfm",
+  "row_count": 192,
+  "candidate_count": 16,
+  "true_best": 1,
+  "pairs": 120,
+  "packet_seeds": 32,
+  "bytes_per_row": 3076,
+  "base_scores_sha256": "06f8ecb548304f250c9506dd8e8d049dce611ae7eff705a5295bac0ebbdbfad9",
+  "stratification": "One independent 53-bit integer per equal-probability stratum, vocabulary ID order",
+  "seed0_packet_stream_sha256": {
+    "residual": "c8c0fd787e7e96f8f3d0a33ce0cfb4ca08a7417759e0a100eff2c132723d65ab",
+    "iid": "fedfbc415d43853a04c48ee25446f6c75aee47b1c56f2d5960dd8376d5d93f37",
+    "k3": "2ac55744abf19041b4675a6d1b71b61fc2bf0b0f037c09341cc0124fdb35c7d2",
+    "head_tail": "c51425d240393b812a5c1714985abbfa0894d6baf67ba91cbb2859100f6bc878",
+    "anchor": "8051bcfbf162afcb64a04cb0fd77ea0c318771e1cad628e6a048eb95dc46c110"
+  },
+  "methods": {
+    "residual": {
+      "gap_rmse": 0.00030888558884555013,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "mean_reversals": 0.3125,
+      "mean_material_reversals": 0.3125,
+      "correct_choice_rate": 1.0,
+      "deploy_seed0_choice": 1,
+      "deploy_seed0_regret": 0.0
+    },
+    "iid": {
+      "gap_rmse": 0.000440881958029839,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "mean_reversals": 0.375,
+      "mean_material_reversals": 0.375,
+      "correct_choice_rate": 1.0,
+      "deploy_seed0_choice": 1,
+      "deploy_seed0_regret": 0.0
+    },
+    "k3": {
+      "gap_rmse": 0.014658990917517116,
+      "mean_regret": 0.0013242318129971925,
+      "worst_regret": 0.04237541801591016,
+      "mean_reversals": 8.875,
+      "mean_material_reversals": 8.875,
+      "correct_choice_rate": 0.96875,
+      "deploy_seed0_choice": 1,
+      "deploy_seed0_regret": 0.0
+    },
+    "head_tail": {
+      "gap_rmse": 0.00024185290972486453,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "mean_reversals": 0.28125,
+      "mean_material_reversals": 0.28125,
+      "correct_choice_rate": 1.0,
+      "deploy_seed0_choice": 1,
+      "deploy_seed0_regret": 0.0
+    },
+    "anchor": {
+      "gap_rmse": 0.0005041089166357476,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "mean_reversals": 0.46875,
+      "mean_material_reversals": 0.46875,
+      "correct_choice_rate": 1.0,
+      "deploy_seed0_choice": 1,
+      "deploy_seed0_regret": 0.0
+    }
+  }
+}

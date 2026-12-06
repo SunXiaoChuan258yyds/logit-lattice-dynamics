@@ -1,0 +1,60 @@
+{
+  "status": "exploratory after primary protocol and results",
+  "mode": "qwen",
+  "row_count": 640,
+  "candidate_count": 2,
+  "true_best": 1,
+  "pairs": 1,
+  "packet_seeds": 32,
+  "bytes_per_row": 3076,
+  "base_scores_sha256": "8dd2667387cb9afa6ac6190ff461010447e26e7189e9c9ef09756b5c2f44494d",
+  "stratification": "One independent 53-bit integer per equal-probability stratum, vocabulary ID order",
+  "seed0_packet_stream_sha256": {
+    "residual": "b0a2d6009ac3e1c48869adfb4c96798bf730dc6a23e8b8dfc003e406d8a41d53",
+    "iid": "0c51e8d7373879e8669858d7af72abe27f7d3dc51741c8523c29cc7f9437d892",
+    "k3": "e849c41c7c2aa2581dfe5356dc142697b958fbe70c29f8f444b19076b6ac9e4d",
+    "head_tail": "41d895c5203ab8bbda31cefb6992d84d38d57464a5a6c1366e40a7d9d4d08e28"
+  },
+  "methods": {
+    "residual": {
+      "gap_rmse": 2.4618316372462947e-05,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "mean_reversals": 0.0,
+      "mean_material_reversals": 0.0,
+      "correct_choice_rate": 1.0,
+      "deploy_seed0_choice": 1,
+      "deploy_seed0_regret": 0.0
+    },
+    "iid": {
+      "gap_rmse": 5.2731764290502855e-05,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "mean_reversals": 0.0,
+      "mean_material_reversals": 0.0,
+      "correct_choice_rate": 1.0,
+      "deploy_seed0_choice": 1,
+      "deploy_seed0_regret": 0.0
+    },
+    "k3": {
+      "gap_rmse": 0.0020312300009259305,
+      "mean_regret": 0.00010132557167421251,
+      "worst_regret": 0.0032424182935748003,
+      "mean_reversals": 0.03125,
+      "mean_material_reversals": 0.03125,
+      "correct_choice_rate": 0.96875,
+      "deploy_seed0_choice": 1,
+      "deploy_seed0_regret": 0.0
+    },
+    "head_tail": {
+      "gap_rmse": 1.540525208565808e-05,
+      "mean_regret": 0.0,
+      "worst_regret": 0.0,
+      "mean_reversals": 0.0,
+      "mean_material_reversals": 0.0,
+      "correct_choice_rate": 1.0,
+      "deploy_seed0_choice": 1,
+      "deploy_seed0_regret": 0.0
+    }
+  }
+}

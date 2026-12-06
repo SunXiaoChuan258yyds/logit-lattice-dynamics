@@ -1,0 +1,73 @@
+\documentclass{article}
+\usepackage{microtype,graphicx,subcaption,booktabs}
+\usepackage{xurl,hyperref}
+\usepackage{icml2027}
+\usepackage{amsmath,amssymb,amsthm,mathtools}
+\makeatletter
+\renewcommand{\Notice@String}{Anonymous research manuscript.}
+\makeatother
+\hypersetup{pdftitle={Supporting Studies on Logit Caches and Numerical Training},pdfsubject={Research manuscript},pdfauthor={}}
+\newtheorem{thm}{Theorem}
+\newtheorem{prop}[thm]{Proposition}
+\newcommand{\E}{\mathbb E}
+\newcommand{\one}{\mathbf 1}
+\newcommand{\sm}{\operatorname{softmax}}
+\newcommand{\Hh}{\mathcal H}
+\icmltitlerunning{Supporting Studies on Logit Caches and Numerical Training}
+\begin{document}
+\twocolumn[
+\icmltitle{Supporting Studies on Logit Caches and Numerical Training}
+\begin{icmlauthorlist}
+\icmlauthor{Anonymous Authors}{anon}
+\end{icmlauthorlist}
+\icmlaffiliation{anon}{Anonymous Institution}
+\icmlcorrespondingauthor{Anonymous authors}{}
+\makeatletter
+\gdef\icmlcorrespondingauthor@text{anonymous authors (details withheld)}
+\makeatother
+\icmlkeywords{language models, teacher caches, model selection, quantization}
+\vskip 0.3in
+]
+\printAffiliationsAndNotice{}
+
+\begin{abstract}
+This companion collects the proofs, datasets and prospective experiments on fixed-grid cache encoding, partial packet readback and numerical training dynamics conducted before the candidate-ranking studies. The main manuscript treats the decision between candidate models. Individual studies in this companion retain their own targets, assumptions, predictions and negative results.
+\end{abstract}
+\clearpage
+\onecolumn
+\appendix
+\input{dense-evidence}
+\input{cell-proof}
+\input{midpoint}
+\input{read-separation}
+\input{block-support}
+\input{reference-index}
+\input{partial-proof}
+\input{joint-cert}
+\input{mean-budget}
+\input{marginal-envelope}
+\input{earlier-evidence}
+\input{center-proof}
+\input{finite-center}
+\input{complexity}
+\input{decision-proof}
+\input{probe-proof}
+\input{training-overview}
+\input{row-proofs}
+\section{From separate rows to shared features and finite batches}
+\input{shared-proof}
+\input{noise-proof}
+\section{Experimental settings, outcomes and uncertainty}
+\input{shared-results}
+\input{noise-results}
+\input{gemm-results}
+\input{trajectory-results}
+\input{origin-results}
+\subsection{Prospective budget decisions at two checkpoints}
+\input{transfer-table}
+\input{transfer-1b-table}
+\input{results-text}
+\input{deployment}
+\bibliographystyle{icml2027}
+\bibliography{../refs,../refs-conference,../refs-native,../refs-decision,../refs-strong,../refs-complexity,../refs-ranking,../refs-transfer}
+\end{document}

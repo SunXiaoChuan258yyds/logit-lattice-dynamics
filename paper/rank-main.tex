@@ -10,6 +10,8 @@ Let $p=q_0$ and $q_\theta=\sm(z_0+B\theta)$ on an open neighborhood of zero. The
 
 For example, take a top-one teacher $(h,w+s,w-s)$, with $h=e^{-1/2}$, $w=(1-h)/2$ and $0<s<w$. Its head log probability is BF16-representable. Its uniform-tail reconstruction is $(h,w,w)$ and its positive floor $-w\log(1-s^2/w^2)$ tends to zero. For the logit direction $(0,1,-1)$ the two moments differ. The theorem gives neighboring candidates with a strict reversal. This shows why a floor alone cannot guarantee a ranking. How often a finite collection of actual quantizations changes order is a separate empirical question.
 
+For smooth nonlinear logits, matching just the tangent moments can leave reversals of order $\|\theta\|^2$. Appendix~\ref{app:curved} gives the curvature obstruction and a sufficient finite-margin condition.
+
 \paragraph{What should a reference store?}
 For an arbitrary positive teacher and a known output family $q_h=\sm(z_0+Wh)$, the vector $\mu=W^\top p$ suffices for all pairwise differences. Two teachers with different means yield different orders for some pair in the unrestricted family. Indeed their means are interior to the relative convex hull of the token rows. After quotienting out constant-logit directions, the convex function $A(h)-\mu^\top h$ is coercive and has a unique minimizer. At the minimizer for one teacher the objective for the other has nonzero gradient. The mean-parameter identity is standard exponential-family theory \citep{wainwright2008graphical}. Its relevance here is that a reference summary can be judged against the family of future decisions. A general-purpose sparse output cache has different access requirements.
 

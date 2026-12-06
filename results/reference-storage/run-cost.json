@@ -1,0 +1,50 @@
+{
+  "protocol": "e584245fb99b59bf5387ef62441e00ed802639cb",
+  "dataset_revision": "5294aa9ab94b0956742fc4c6528c21c1c3c08e42",
+  "raw_files": 30,
+  "accepted_raw_ranges": 1920,
+  "accepted_raw_payload_bytes": 62119731200,
+  "streamed_positions": 20480,
+  "parallel_http_limit": 8,
+  "rows_per_range": 32,
+  "rows_per_score_batch": 4,
+  "acquisition_stage_wall_seconds": 3319.70050239563,
+  "acquisition_user_cpu_seconds": 1137.109375,
+  "acquisition_kernel_cpu_seconds": 1271.65625,
+  "process_peak_working_set_or_observed_lower_bound_bytes": 503701504,
+  "peak_working_set_read_after_exit": true,
+  "startup_raw_bytes_prefetched_before_acquisition_clock": 204615680,
+  "new_peak_raw_disk_spool_bytes": 204615680,
+  "new_raw_logit_ranges_retained": 0,
+  "old_sample_ranges_retained_and_hash_checked": 240,
+  "recorded_range_retries": 1,
+  "network_exceptions": [
+    {
+      "case": 1,
+      "start": 1198888960,
+      "end": 1230673919,
+      "source": "A",
+      "attempt": 1,
+      "error": "The read operation timed out"
+    }
+  ],
+  "gross_wire_bytes_including_headers_and_incomplete_attempts": null,
+  "candidate_forward_passes_rerun": 0,
+  "scoring_only_old_sample": {
+    "positions": 640,
+    "methods": [
+      "dense",
+      "llama",
+      "k512",
+      "k1032",
+      "k8192",
+      "k32768"
+    ],
+    "batch_size": 4,
+    "score_wall_seconds": 45.229637000127696,
+    "score_process_cpu_seconds": 43.34375,
+    "forward_passes": 0,
+    "range_index_sha256": "735f7e23de80b5e0028044c6b87e35e53ab20264aff606f381ca92875a603867",
+    "numpy": "2.2.6"
+  }
+}

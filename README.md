@@ -1,10 +1,29 @@
-# 稀疏教师缓存能否选对量化模型？
+# 压缩教师缓存能选对量化模型吗？
+
+**同一份教师缓存可以选错模型，错误的大小取决于候选对、尾部读法和评估了哪些位置。** 在 30 个等体积的 SmolLM2 干预中，默认设置选对了层；缩到 top-512 后选中了真实排第 21 的层。用相同缓存把尾部读成一个事件可以纠正该选择，但同一规则在预留的 Qwen 面板上增大了误差。LFM2 的独立核查还发现，切换推理后端会使完整教师的 120 对候选中有 40 对交换顺序，两个后端仍选同一最优层。
+
+在同总字节的 Qwen 预留试验中，根据教师的剩余质量调节各位置的抽样数量，精确条件标准差从 24.51 降至 8.54 微 nat。三种方法的 32 个种子均选对了这个面板的赢家。全量基准、失败预测、成本和外推范围在研究结果中分列。[英文主文](paper/main.pdf) · [中文摘要](paper/decision-zh.pdf) · [研究结果及复算](docs/TRANSFER_RESULTS.md) · [配套证明和此前研究](paper/companion.pdf) · [本地独立评审](docs/TRANSFER_REFEREE.md)
+
+从本仓库根目录，在安装 requirements.txt 后运行：
+
+~~~shell
+python reproduce.py --transfer-only --output reproduced
+~~~
+
+命令从归档逐位置资料重建核心表，含 20,480 个外部位置的参考预算研究、未用位置的两项检验和两个后端的 16 候选面板。去掉 `--transfer-only` 可同时复算历史实验。原始推理与回读权限见[资料和许可](docs/TRANSFER_ASSETS.md)。用于后续研究的选题与写作流程随包附在 [ml-theory-paper 技能](skills/ml-theory-paper/SKILL.md)。
+
+## 独立审稿判断
+
+未参与设计的本地审稿人对最终英文稿给出 **4/6（弱接收），可信度 4/5**。受控的误选与可复核的实测支持发表讨论。最强限制是默认精度和第二个原生模型均选对最优层，外部部署只有一对候选，无法据此推断其他模型的误选频率。另一位审稿人在提出同字节读法和分配对照后披露其参与。稿件尚未向会议提交。[整稿独立审阅](docs/FINAL_TRANSFER_REVIEW.md) · [含研究贡献披露的审校](docs/TRANSFER_REFEREE.md)
+
+## 上一版的 SmolLM2 研究记录
+
 
 在 SmolLM2-135M 上分别只量化一个 Transformer 块，30 个候选文件的大小完全一致。按完整教师分布计算，WikiText 测试集上第 26 层最适合量化。公开评分规则的默认设置 K=32,768 也选中第 26 层，435 对比较中有 4 对次序相反，差距均低于预设的 0.0001 nat/token。将缓存缩到 K=512 后，评分选中了真实排名第 21 的第 8 层，平均 KL 多出 0.00011353 nat/token。[中文结果与复算入口](docs/RANKING_RESULTS.md) · [英文论文](paper/main.pdf) · [中文摘要](paper/decision-zh.pdf)
 
 两次预注册分别检验整网候选排序和等字节选层。文中保留未达到的预测、同权限下直接重放教师输出层的对照，以及头部舍入和尾部均匀化的探索性分解。[整网协议](docs/RANKING_PROTOCOL.md) · [等字节选层协议](docs/LAYER_SELECTION_PROTOCOL.md) · [原始测量](results/layer-selection/measurements.csv) · [版本与资料](docs/RELEASE.md)
 
-本轮作者侧独立评审给出 **4/6（弱接收），可信度 4/5**。评审认为现有证据支持讨论压缩评分的可靠性，尚不足以给出强接收判断。这是本地研究评估。[完整评审报告](docs/RANKING_REFEREE.md)
+上一版作者侧独立评审给出 **4/6（弱接收），可信度 4/5**。评审认为现有证据支持讨论压缩评分的可靠性，尚不足以给出强接收判断。该评分对应 2026-12-06 的旧稿。[完整评审报告](docs/RANKING_REFEREE.md)
 
 ## 此前的缓存编码与部分读取研究
 
@@ -14,7 +33,7 @@
 
 **When does reading two blocks of a rounded logit cache determine whether its realized forward KL exceeds 0.01 nat?** The answer depends on what the reader knows about the writer. With a shared threshold the sharp individual-query count is determined by the number of consecutive verdict runs. With arbitrary adjacent outputs even an adaptive reader can need more than half the blocks on exactly the same packet.
 
-[English manuscript](paper/main.pdf) · [中文一页摘要](paper/decision-zh.pdf) · [Evidence and failed predictions](docs/CACHE_RESULTS.md) · [Final independent assessment](docs/FINAL_CACHE_REVIEW.md) · [Release and verification](docs/RELEASE.md) · [Reusable research skill](skills/ml-theory-paper/SKILL.md)
+[Supporting volume](paper/companion.pdf) · [中文一页摘要](paper/decision-zh.pdf) · [Evidence and failed predictions](docs/CACHE_RESULTS.md) · [Final independent assessment](docs/FINAL_CACHE_REVIEW.md) · [Release and verification](docs/RELEASE.md) · [Reusable research skill](skills/ml-theory-paper/SKILL.md)
 
 The deployment appendix checks published writer implementations and adds an equal-total-byte sparse comparison. At 4,096 bytes per row ordinary top-k with a uniform tail had the lowest mean teacher-to-cache KL at all three checkpoints. The registered cross-corpus prior forecast failed at all three. [Packets, data and reproduction](results/sparse-tail/README.md) · [Writer implementations](docs/WRITER_IMPLEMENTATIONS.md) · [Phase-free randomized audit](docs/PHASE_FREE_AUDIT.md) · [Updated assessment](docs/DEPLOYMENT_EDITORIAL_REVIEW.md)
 

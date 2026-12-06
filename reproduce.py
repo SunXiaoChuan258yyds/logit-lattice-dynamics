@@ -225,12 +225,16 @@ def draw_figure(rows, out):
         plt.close(fig)
 
 
-def run(output):
+def run(output, transfer_only=False):
     out = output.resolve()
     protected = [ROOT / x for x in ("forecasts", "results", "tables", "figures", "experiments", "paper", "tests")]
     if out == ROOT or ROOT.is_relative_to(out) or any(out.is_relative_to(p) for p in protected):
         raise ValueError("Choose a separate reproduction directory to preserve the archived inputs.")
     out.mkdir(parents=True, exist_ok=True)
+    if transfer_only:
+        import transfer_replay
+        transfer_replay.run(out,same)
+        return
     table_regression(out)
     rows, endpoints = transformer_data()
     rows.extend(other_panels(out))
@@ -283,6 +287,8 @@ def run(output):
     with (out / "tables/layer-pairs.csv").open(newline="") as a, (ROOT / "results/layer-selection/pair-summary.csv").open(newline="") as b:
         same(list(csv.DictReader(a)), list(csv.DictReader(b)), "layer-pairs")
     rank_figure.draw(layers, figures / "ranking-decisions.png")
+    import transfer_replay
+    transfer_replay.run(out, same)
     print("Verified both frozen ranking panels and all 1,305 layer contrasts.")
     print("Verified sparse equal-byte packets and phase-free audit decisions.")
     print("Verified the table-LM and Reuters scores and all 42 transformer trajectories.")
@@ -292,4 +298,6 @@ def run(output):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=Path("reproduced"))
-    run(parser.parse_args().output)
+    parser.add_argument("--transfer-only", action="store_true", help="recompute the transfer study and its two main tables")
+    args=parser.parse_args()
+    run(args.output,args.transfer_only)

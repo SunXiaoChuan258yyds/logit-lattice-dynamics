@@ -6,17 +6,17 @@
 \makeatletter
 \renewcommand{\Notice@String}{Anonymous research manuscript.}
 \makeatother
-\hypersetup{pdftitle={What Can a Compressed Teacher Cache Certify?},pdfsubject={Research manuscript},pdfauthor={}}
+\hypersetup{pdftitle={When Does a Compressed Teacher Preserve Quantization Rankings?},pdfsubject={Research manuscript},pdfauthor={}}
 \newtheorem{thm}{Theorem}
 \newtheorem{prop}[thm]{Proposition}
 \newcommand{\E}{\mathbb E}
 \newcommand{\one}{\mathbf 1}
 \newcommand{\sm}{\operatorname{softmax}}
 \newcommand{\Hh}{\mathcal H}
-\icmltitlerunning{What Can a Compressed Teacher Cache Certify?}
+\icmltitlerunning{Model Selection with a Compressed Teacher}
 \begin{document}
 \twocolumn[
-\icmltitle{What Can a Compressed Teacher Cache Certify?}
+\icmltitle{When Does a Compressed Teacher Preserve Quantization Rankings?}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
@@ -31,45 +31,14 @@
 \printAffiliationsAndNotice{}
 \input{strong-body}
 \section*{Impact Statement}
-Output precision can materially alter a reported language-model evaluation. The released measurements and checks can help verify evaluation pipelines and avoid training decisions based on arithmetic drift. The text corpora contain historical and online language; the project releases numerical evidence and retrieval instructions. The experiments do not assess social performance, factual accuracy or individual users.
+Output precision can materially alter a reported language-model evaluation. The released measurements and checks can help an evaluator identify a change of quantization ranking caused by its scoring convention, inference backend or choice of positions. The text corpora contain historical and online language; the project releases numerical evidence and retrieval instructions. The experiments do not assess social performance, factual accuracy or individual users.
 \section*{AI Disclosure Statement}
 OpenAI Codex agents contributed to research ideation, mathematical derivations, literature search, experiment design, implementation, execution, numerical analysis, and manuscript drafting. Independent agent passes, deterministic calculations and held-out measurements were used to check the results. Model outputs were not used as training labels or as a scoring judge. No claim of human validation is made.
 \bibliographystyle{icml2027}
-\bibliography{../refs,../refs-conference,../refs-native,../refs-decision,../refs-strong,../refs-complexity,../refs-ranking}
+\bibliography{../refs,../refs-conference,../refs-native,../refs-decision,../refs-strong,../refs-complexity,../refs-ranking,../refs-transfer}
 \clearpage
 \appendix
 \onecolumn
 \input{rank-appendix}
-\input{dense-evidence}
-\input{cell-proof}
-\input{midpoint}
-\input{read-separation}
-\input{block-support}
-\input{reference-index}
-\input{partial-proof}
-\input{joint-cert}
-\input{mean-budget}
-\input{marginal-envelope}
-\input{earlier-evidence}
-\input{center-proof}
-\input{finite-center}
-\input{complexity}
-\input{decision-proof}
-\input{probe-proof}
-\input{training-overview}
-\input{row-proofs}
-\section{From separate rows to shared features and finite batches}
-\input{shared-proof}
-\input{noise-proof}
-\section{Experimental settings, outcomes and uncertainty}
-\input{shared-results}
-\input{noise-results}
-\input{gemm-results}
-\input{trajectory-results}
-\input{origin-results}
-\subsection{Prospective budget decisions at two checkpoints}
-\input{transfer-table}
-\input{transfer-1b-table}
-\input{results-text}
-\input{deployment}
+\input{transfer-appendix}
 \end{document}

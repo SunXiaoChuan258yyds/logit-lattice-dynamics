@@ -1,0 +1,13 @@
+\paragraph{Trading vocabulary precision for evaluation positions.}
+Consider a fixed inventory of $N$ teacher positions, a dense pair difference $y_i$ at each position and a cheaper score $c_i$ for the same candidates. The dense value costs $C$ bytes, a cheap packet costs $c$ bytes and a sampled index costs $j$ bytes. For a cap $B$, dense sampling allows $n=\lfloor B/(C+j)\rfloor$ records. Storing cheap packets everywhere leaves $m=\lfloor(B-Nc)/(C+j)\rfloor$ dense checks. If $1\le m,n<N$, the all-position cheap mean plus the average of $y_i-c_i$ on a uniform sample of $m$ positions estimates the full mean without bias. It improves gap RMSE over dense sampling exactly when
+\[
+ \left(\frac1m-\frac1N\right)S^2_{y-c}
+ <
+ \left(\frac1n-\frac1N\right)S^2_y,
+\]
+where $S^2$ is the finite-population variance with divisor $N-1$. This follows from the sampling-without-replacement variance formula. For window-stratified sampling replace each side by the sum of squared window weights times its within-window variance factor. For the deterministic all-position cache the corresponding RMSE is its absolute mean bias. Thus the batch can sometimes be ranked more accurately by a simple cache without spending any bytes on dense checks. For an unobserved candidate pair, its residual variance and bias are unknown. These formulas evaluate designs on a measurable benchmark; their use for optimizing future pairs needs separate information. Evaluating candidates at all $N$ positions can also cost substantially more inference than evaluating at $n$ dense positions.
+
+\input{population-results}
+
+
+The complete-file comparison is in Table~\ref{tab:storage}. At this cap 127 dense rows gave an exact gap RMSE of $0.011876$. Scoring all positions at top-512 with 64 dense audit rows lowered it to $0.00013312$, an $89.2$-fold reduction. The correct-choice frequency rose from 60.33\% to 100\% in the 10,000 sampled designs. For this fully observed finite population, Cantelli\textquotesingle{}s inequality bounds the mixed design\textquotesingle{}s wrong-or-tie probability by $\sigma^2/(\sigma^2+\Delta^2)<0.00228$. This uses the population variance unavailable to a prospective reader. Both registered thresholds passed. The deterministic full-panel top-1032 score also chose $B$, and its absolute gap error on this pair was only $0.00000478$, about 28 times smaller than the hybrid RMSE. Top-512 alone had error $0.00000648$. The correction buys design-unbiasedness for a future fixed pair at the cost of additional sampling variance. The two all-position designs need candidate outputs at 20,480 positions versus 127 for dense-only. The comparison fixes teacher-reference storage and makes no equal-inference-cost claim.

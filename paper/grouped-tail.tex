@@ -1,0 +1,9 @@
+\paragraph{Can a reader repair the decision using the same bytes?}
+A second public reader treats the omitted tokens as one event \citep{sammcjreader}. We applied this rule to the same stored top-512 BF16 fields as the uniform-tail reader, holding the guarded tail mass and normalization fixed. The grouped reader uses the candidate's actual probability $q(T)$ of the omitted set. On SmolLM, it selected the correct block 26, reduced the 154 reversals to four, and removed all 21 material reversals. Pair-gap RMSE fell from $229.0$ to $23.0$ micro-nats. This is a retrospective reader intervention on the same 31 SHA-verified native streams. The public grouped implementation stores its tail mass separately. Our experiment isolates the reading rule and uses the original writer's fields.
+
+With the exact teacher head, KL's chain rule gives
+\[
+ D(p\|q)=D(p_{\rm group}\|q_{\rm group})
+         +p(T)D(p(\cdot|T)\|q(\cdot|T)).
+\]
+The omitted conditional term is candidate-specific. Thus even a lower bound on each candidate's true score may select the wrong one. For example, take $p=(1/2,3/8,1/8)$, $q_A=(1/2,1/8,3/8)$ and $q_B=(3/5,3/10,1/10)$, retaining the first coordinate. Grouping gives $0$ and $\frac12\log(25/24)$; full KL gives $\frac14\log3$ and $\frac12\log(25/24)$. The strict orders are opposite. The complete results below compare two readers of one head and include cases in which grouping increases the error.

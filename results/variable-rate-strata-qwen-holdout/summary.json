@@ -1,0 +1,131 @@
+{
+  "budget": 492160,
+  "candidates": 2,
+  "conditional_rms_reduction": {
+    "equal": 0.7201152208017922,
+    "fixed": 0.7180334084234659
+  },
+  "encode_all_96_seconds": 14.659861399966758,
+  "exact_grid_candidate_ce": [
+    1.0869042172887085,
+    1.0911403452900104
+  ],
+  "first_teacher_pass_seconds": 7.011530899966601,
+  "largest_ten_percent_mass_share": 0.7024440335842167,
+  "lock": null,
+  "mass_summary": {
+    "max": 0.1673232913017273,
+    "median": 0.0008769333362579346,
+    "min": 6.508827209472656e-05,
+    "q25": 0.00042688846588134766,
+    "q75": 0.0042105019092559814
+  },
+  "max_candidate_log_error_upper": 1.1107187162565279e-10,
+  "max_measured_grid_pair_bias": 1.3304912727107876e-12,
+  "max_teacher_grid_tv_upper": 1.3868896105504618e-10,
+  "methods": {
+    "equal": {
+      "bytes": 492160,
+      "conditional_pair_rms": 2.281775747741322e-05,
+      "correct_seeds": 32,
+      "empirical_32seed_gap_rmse": 2.0539964905833264e-05,
+      "head_bytes": 245760,
+      "max_samples": 384,
+      "mean_regret": 0.0,
+      "median_samples": 384.0,
+      "min_samples": 383,
+      "offset_bytes": 644,
+      "original_target_theoretical_rms": 2.281775747741326e-05,
+      "padding_bytes": 0,
+      "sample_bytes": 245756,
+      "seed0_winner": 0,
+      "sha256": "cfe998accb0d307fb1123337a585f3dc7627769a3370de17078ceebc589c2450",
+      "total_ids": 61439,
+      "winner_counts": [
+        32,
+        0
+      ],
+      "worst_regret": 0.0
+    },
+    "fixed": {
+      "bytes": 492160,
+      "conditional_pair_rms": 2.2649289682358023e-05,
+      "correct_seeds": 32,
+      "empirical_32seed_gap_rmse": 2.373464193034225e-05,
+      "head_bytes": 245760,
+      "max_samples": 385,
+      "mean_regret": 0.0,
+      "median_samples": 385.0,
+      "min_samples": 385,
+      "offset_bytes": 0,
+      "original_target_theoretical_rms": 2.264928968235806e-05,
+      "padding_bytes": 0,
+      "sample_bytes": 246400,
+      "seed0_winner": 0,
+      "sha256": "ae2bc0141be359453d0f1a280e034f20a90059a556a56abc927ee03d6a95bad4",
+      "total_ids": 61600,
+      "winner_counts": [
+        32,
+        0
+      ],
+      "worst_regret": 0.0
+    },
+    "variable": {
+      "bytes": 492160,
+      "conditional_pair_rms": 6.3863430133640525e-06,
+      "correct_seeds": 32,
+      "empirical_32seed_gap_rmse": 5.327209366734082e-06,
+      "head_bytes": 245760,
+      "max_samples": 9571,
+      "mean_regret": 0.0,
+      "median_samples": 51.5,
+      "min_samples": 5,
+      "offset_bytes": 644,
+      "original_target_theoretical_rms": 6.3863430133641905e-06,
+      "padding_bytes": 0,
+      "sample_bytes": 245756,
+      "seed0_winner": 0,
+      "sha256": "b18542cb9acddcededf33f180b7c5ca0369f60b288dea6fefb5e2bba9280732e",
+      "total_ids": 61439,
+      "winner_counts": [
+        32,
+        0
+      ],
+      "worst_regret": 0.0
+    }
+  },
+  "pairs": 1,
+  "panel": "qwen-holdout",
+  "parent_iid_protocol": "188e983da66acf72b9ba4a3ede800749153d0e79",
+  "rows": 160,
+  "sampling": "independent integer strata",
+  "score_all_96_seconds": 92.31859709997661,
+  "seed0_replay": {
+    "candidate_dot_seconds": {
+      "equal": 0.0212899002362974,
+      "fixed": 0.06066999991890043,
+      "variable": 0.020368699682876468
+    },
+    "direct_scalar_pair_sd": {
+      "equal": 2.2817757477413206e-05,
+      "fixed": 2.264928968235803e-05,
+      "variable": 6.386343013364056e-06
+    },
+    "full_replay_seconds": 28.73668999999063,
+    "max_abs_mean_difference": 0.0,
+    "random_access_order_i64le_sha256": "1d3e82fb59ece57fca0bd607e1e9d5343f27484f41961d1d5d939db89743e16e",
+    "random_file_read_seconds": {
+      "equal": 0.01992769999196753,
+      "fixed": 0.022638499969616532,
+      "variable": 0.021625900000799447
+    },
+    "random_read_seconds": 0.06420470000011846,
+    "rows": 160
+  },
+  "status": "post-hoc stratified comparison after the IID holdout result",
+  "true_candidate_ce": [
+    1.086904217892609,
+    1.0911403458925804
+  ],
+  "true_winner": 0
+}

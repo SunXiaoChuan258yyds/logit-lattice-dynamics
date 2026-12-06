@@ -1,0 +1,5 @@
+design,label,candidates_per_model,dense_checks,charged_bytes,gap_rmse,correct
+dense_individual,Dense only,127,127,126023624,0.011875825519547197,0.6033
+sparse_k512_all,"All rows, top-512",20480,0,62996480,6.476952911779049e-06,1.0
+sparse_k1032_all,"All rows, top-1032",20480,0,126894080,4.783059024618917e-06,1.0
+mixed_individual,Top-512 + audits,20480,64,126504448,0.00013311880086083367,1.0

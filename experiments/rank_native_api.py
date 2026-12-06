@@ -52,6 +52,7 @@ class Runtime:
             'init_from_model': (Ptr, Ptr, ContextParams), 'get_memory': (Ptr, Ptr), 'memory_clear': (None, Ptr, Bool),
             'decode': (Int, Ptr, Batch), 'get_logits_ith': (float_ptr, Ptr, Int),
             'get_embeddings_ith': (float_ptr, Ptr, Int), 'free': (None, Ptr), 'model_free': (None, Ptr),
+            'set_embeddings': (None,Ptr,Bool),
         }
         for name, (result, *args) in signatures.items():
             fn = getattr(self.dll, 'llama_' + name)
@@ -61,10 +62,13 @@ class Runtime:
 
 
 class Model:
-    def __init__(self, runtime, path, threads=4, embeddings=True):
+    def __init__(self, runtime, path, threads=4, embeddings=True, *, context_size=64, gpu_layers=0, device=None, flash_attn=None):
         self.api = runtime
         model = runtime.model_default_params()
-        model.n_gpu_layers = 0
+        model.n_gpu_layers = gpu_layers
+        if device is not None:
+            self.devices=(Ptr*2)(device,None)
+            model.devices=C.cast(self.devices,Ptr)
         self.model = runtime.model_load_from_file(os.fsencode(path.resolve()), model)
         if not self.model:
             raise RuntimeError(f'Cannot open {path}')
@@ -72,7 +76,9 @@ class Model:
         self.v = runtime.vocab_n_tokens(self.vocab)
         self.d = runtime.model_n_embd(self.model)
         context = runtime.context_default_params()
-        context.n_ctx = context.n_batch = context.n_ubatch = 64
+        if flash_attn is not None:
+            context.flash_attn_type = int(flash_attn)
+        context.n_ctx = context.n_batch = context.n_ubatch = context_size
         context.pooling_type = context.attention_type = 0  # none, causal
         self.embeddings = embeddings
         context.embeddings = embeddings  # expose raw post-final-norm hidden as well as output logits

@@ -1,0 +1,8 @@
+design,status,unit,allocation,dense_rows,dense_value_bytes,dense_index_bytes,sparse_bytes,candidate_positions_per_checkpoint,charged_bytes,cap,slack,draw_index_sha256
+dense_individual,frozen,position,13 13 13 13 13 13 13 12 12 12,127,126023116,508,0,127,126023624,127015424,991800,83d262d14d87aeb53f95207d94f5ff264354eaec3d4066f4d8fd4fca523ca82a
+mixed_individual,frozen,position,7 7 7 7 6 6 6 6 6 6,64,63507712,256,62996480,20480,126504448,127015424,510976,02ab9d3df6e4e22933164c1d80e13190eabcc6c326214556c25cd4c6c23d4457
+dense_contiguous,frozen,"8 contiguous, window-stratified",2 2 2 2 2 1 1 1 1 1,120,119076960,480,0,120,119077440,127015424,7937984,8d2d2dae432cb8577fbb9853402a4e6c6b40f43bb5a61ebde636fb060dc8c1b2
+dense_eight_blocks_srs,"frozen fallback, dense observations only","8 contiguous, overall SRS",8,64,63507712,256,0,64,63507968,127015424,63507456,13c6ce2812ce367d98c0439039d2d94668189d1bd9824d48c256b9ab6453e178
+mixed_eight_blocks_srs,"supplement, shared global block design","8 contiguous, overall SRS",8,64,63507712,256,62996480,20480,126504448,127015424,510976,13c6ce2812ce367d98c0439039d2d94668189d1bd9824d48c256b9ab6453e178
+sparse_k512_all,frozen,complete inventory,,0,0,0,62996480,20480,62996480,127015424,64018944,
+sparse_k1032_all,frozen,complete inventory,,0,0,0,126894080,20480,126894080,127015424,121344,
