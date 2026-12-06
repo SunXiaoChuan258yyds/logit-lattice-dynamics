@@ -1,0 +1,996 @@
+{
+  "official_reference_anchors": [
+    {
+      "repo": "Qwen/Qwen3.5-0.8B",
+      "rev": "2fc06364715b967f1860aea9cf38778875588b17",
+      "file": "model.safetensors-00001-of-00001.safetensors",
+      "anchors": [
+        {
+          "hf_name": "model.language_model.norm.weight",
+          "gguf_name": "output_norm.weight",
+          "absolute_offset": 1504849032,
+          "byte_count": 2048,
+          "shape": [
+            1024
+          ],
+          "sha256": "30832e6642a9c1555485d5c9553a35e539278c33ce3b7a9665e06cd2c5598381",
+          "f32_plus_one_sha256": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4"
+        },
+        {
+          "hf_name": "model.language_model.layers.0.input_layernorm.weight",
+          "gguf_name": "blk.0.attn_norm.weight",
+          "absolute_offset": 508629576,
+          "byte_count": 2048,
+          "shape": [
+            1024
+          ],
+          "sha256": "032420ad60956b0e62b5f4afbfc3a51a7148c79946f746ea4eb6b0ceb6c67e37",
+          "f32_plus_one_sha256": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df"
+        },
+        {
+          "hf_name": "model.language_model.layers.3.post_attention_layernorm.weight",
+          "gguf_name": "blk.3.post_attention_norm.weight",
+          "absolute_offset": 1237908456,
+          "byte_count": 2048,
+          "shape": [
+            1024
+          ],
+          "sha256": "480c483e9af2962e8213512464316402dd657d0dcfa37119a58409689330c7a2",
+          "f32_plus_one_sha256": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735"
+        },
+        {
+          "hf_name": "model.language_model.layers.23.input_layernorm.weight",
+          "gguf_name": "blk.23.attn_norm.weight",
+          "absolute_offset": 1179181032,
+          "byte_count": 2048,
+          "shape": [
+            1024
+          ],
+          "sha256": "6f359e536fa150538dd0c5a7fc1c2dd233e5ef144e2f4801bc67ec2ca5c519bd",
+          "f32_plus_one_sha256": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b"
+        }
+      ]
+    },
+    {
+      "repo": "Qwen/Qwen3.5-0.8B-Base",
+      "rev": "dc7cdfe2ee4154fa7e30f5b51ca41bfa40174e68",
+      "file": "model.safetensors-00001-of-00001.safetensors",
+      "anchors": [
+        {
+          "hf_name": "model.language_model.norm.weight",
+          "gguf_name": "output_norm.weight",
+          "absolute_offset": 1504849032,
+          "byte_count": 2048,
+          "shape": [
+            1024
+          ],
+          "sha256": "1ef597bf7b98b2de492b6f2159c954a070eb4db13d6a835909f9b35838fe19e2",
+          "f32_plus_one_sha256": "8d43a22703cc9482237bdb2493b75209e190fa53ce023aa6c605b108c2cde4de"
+        },
+        {
+          "hf_name": "model.language_model.layers.0.input_layernorm.weight",
+          "gguf_name": "blk.0.attn_norm.weight",
+          "absolute_offset": 508629576,
+          "byte_count": 2048,
+          "shape": [
+            1024
+          ],
+          "sha256": "dde8e463503e73622ccde21b96cdc22d6bdb82597453194e9b141c8ca9fc77f5",
+          "f32_plus_one_sha256": "4ba140ee91fa4f765b4b588481c1db0c9a95caaffb7c2d0a56199cf1bcc481c8"
+        },
+        {
+          "hf_name": "model.language_model.layers.3.post_attention_layernorm.weight",
+          "gguf_name": "blk.3.post_attention_norm.weight",
+          "absolute_offset": 1237908456,
+          "byte_count": 2048,
+          "shape": [
+            1024
+          ],
+          "sha256": "8d7b35bf431d7b470d5ee3bc0ccd32ea9d1f5c9f20e1b7c7564c2eb302b329e0",
+          "f32_plus_one_sha256": "20bf8b61fb2db129658d9ca655d640b80a2781761495349b4ca9014083e42ab3"
+        },
+        {
+          "hf_name": "model.language_model.layers.23.input_layernorm.weight",
+          "gguf_name": "blk.23.attn_norm.weight",
+          "absolute_offset": 1179181032,
+          "byte_count": 2048,
+          "shape": [
+            1024
+          ],
+          "sha256": "8a58b8a47d0b7e4811476eb13b2d730b2b80548327d4aeb6547c3c6f2d42139f",
+          "f32_plus_one_sha256": "4a59ac758e2f25b3cc2d5d6b5b1058e446e9bb486e40dad28c2cb5377de08401"
+        }
+      ]
+    }
+  ],
+  "public_gguf_files": [
+    {
+      "repo": "mradermacher/Qwen3.5-0.8B-GGUF",
+      "rev": "78fc4c891ff7dee2e8286c3f4cdc8a26f7544a07",
+      "size": 527503680,
+      "filename": "Qwen3.5-0.8B.Q4_K_M.gguf",
+      "lfs_sha256": "2c49cd8cb9c15a451dd6087b8ae9676f1fc2556501bb0717cc1ba3fcae413c27",
+      "num_tensors": 320,
+      "header_bytes": 10961984,
+      "payload_bytes": 516541696,
+      "tensor_layout_sha256": "7d404f1f2c3559b4bfc350748733671fff862de2cc5f9e69c5c91a3d5beab715",
+      "metadata": {
+        "general.architecture": "qwen35",
+        "general.type": "model",
+        "general.name": "Qwen3.5 0.8B",
+        "general.basename": "Qwen3.5",
+        "general.size_label": "0.8B",
+        "general.license": "apache-2.0",
+        "general.license.link": "https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/main/LICENSE",
+        "general.base_model.0.name": "Qwen3.5 0.8B Base",
+        "general.base_model.0.organization": "Qwen",
+        "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B-Base",
+        "general.url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-GGUF",
+        "general.source.url": "https://huggingface.co/Qwen/Qwen3.5-0.8B"
+      },
+      "tensor_slices": [
+        {
+          "gguf_name": "token_embd.weight",
+          "dimensions": [
+            1024,
+            248320
+          ],
+          "ggml_type_id": 14,
+          "absolute_offset": 10968128,
+          "byte_count": 2048,
+          "sha256": "f20309c2848fb87f017c8b85fd2e880708fa8285fddaccfbc74737e7752ac032"
+        },
+        {
+          "gguf_name": "blk.0.ffn_gate.weight",
+          "dimensions": [
+            1024,
+            3584
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 228076608,
+          "byte_count": 2048,
+          "sha256": "d5c6819559e3d82f1230cacc386b039836de2d2d37f47e96fdfb44c284021589"
+        },
+        {
+          "gguf_name": "blk.3.attn_q.weight",
+          "dimensions": [
+            1024,
+            4096
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 262885312,
+          "byte_count": 2048,
+          "sha256": "b75305b77b99f68466331030f94a091011380a4ae88fc16888e5f17308c30ade"
+        },
+        {
+          "gguf_name": "blk.11.attn_output.weight",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 362553024,
+          "byte_count": 2048,
+          "sha256": "792e36448000cd97005224530edf920e95976cb8ea09767974fdcc6e417591a9"
+        },
+        {
+          "gguf_name": "blk.23.ffn_down.weight",
+          "dimensions": [
+            3584,
+            1024
+          ],
+          "ggml_type_id": 14,
+          "absolute_offset": 520362304,
+          "byte_count": 2048,
+          "sha256": "9b18fe1026f4d0b5eab5401694e7cde8091c890498c2aaeaf66b5b6d444acadf"
+        },
+        {
+          "gguf_name": "blk.0.ssm_out.weight",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 232326848,
+          "byte_count": 2048,
+          "sha256": "83f46f26e54116be9cce750806bdeccb9420a51be2d0ef8aceafe73b3007c21f"
+        }
+      ],
+      "model_id": "static",
+      "fingerprints": [
+        {
+          "gguf_name": "output_norm.weight",
+          "absolute_offset": 10961984,
+          "byte_count": 4096,
+          "sha256": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        },
+        {
+          "gguf_name": "blk.0.attn_norm.weight",
+          "absolute_offset": 220734528,
+          "byte_count": 4096,
+          "sha256": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        },
+        {
+          "gguf_name": "blk.3.post_attention_norm.weight",
+          "absolute_offset": 271866816,
+          "byte_count": 4096,
+          "sha256": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.002685546875
+        },
+        {
+          "gguf_name": "blk.23.attn_norm.weight",
+          "absolute_offset": 516386112,
+          "byte_count": 4096,
+          "sha256": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        }
+      ]
+    },
+    {
+      "repo": "mradermacher/Qwen3.5-0.8B-i1-GGUF",
+      "rev": "f71c3f0f5cb66f9fe783521e600c7cb2cfc6c15c",
+      "size": 527503936,
+      "filename": "Qwen3.5-0.8B.i1-Q4_K_M.gguf",
+      "lfs_sha256": "d495586e4a85852951988a54dc87061ec5943b8d7233d899a94cf90c7169164d",
+      "num_tensors": 320,
+      "header_bytes": 10962240,
+      "payload_bytes": 516541696,
+      "tensor_layout_sha256": "7d404f1f2c3559b4bfc350748733671fff862de2cc5f9e69c5c91a3d5beab715",
+      "metadata": {
+        "general.architecture": "qwen35",
+        "general.type": "model",
+        "general.name": "Qwen3.5 0.8B",
+        "general.basename": "Qwen3.5",
+        "general.size_label": "0.8B",
+        "general.license": "apache-2.0",
+        "general.license.link": "https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/main/LICENSE",
+        "general.base_model.0.name": "Qwen3.5 0.8B Base",
+        "general.base_model.0.organization": "Qwen",
+        "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B-Base",
+        "general.url": "https://huggingface.co/mradermacher/Qwen3.5-0.8B-i1-GGUF",
+        "general.source.url": "https://huggingface.co/Qwen/Qwen3.5-0.8B"
+      },
+      "tensor_slices": [
+        {
+          "gguf_name": "token_embd.weight",
+          "dimensions": [
+            1024,
+            248320
+          ],
+          "ggml_type_id": 14,
+          "absolute_offset": 10968384,
+          "byte_count": 2048,
+          "sha256": "f20309c2848fb87f017c8b85fd2e880708fa8285fddaccfbc74737e7752ac032"
+        },
+        {
+          "gguf_name": "blk.0.ffn_gate.weight",
+          "dimensions": [
+            1024,
+            3584
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 228076864,
+          "byte_count": 2048,
+          "sha256": "b6243662bbbe2f0137b67f6b3c3f12d3a5788ddaf50269258d28e59dfa231a20"
+        },
+        {
+          "gguf_name": "blk.3.attn_q.weight",
+          "dimensions": [
+            1024,
+            4096
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 262885568,
+          "byte_count": 2048,
+          "sha256": "c6644ae98b12d674ace475313bdac8933e774f7fd569cc7233a9d8ecfa8cc6cd"
+        },
+        {
+          "gguf_name": "blk.11.attn_output.weight",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 362553280,
+          "byte_count": 2048,
+          "sha256": "0726f9939e6ab7db12c48f11e4f954bb39a6b6ba82bb9b380db4845f9b92b71d"
+        },
+        {
+          "gguf_name": "blk.23.ffn_down.weight",
+          "dimensions": [
+            3584,
+            1024
+          ],
+          "ggml_type_id": 14,
+          "absolute_offset": 520362560,
+          "byte_count": 2048,
+          "sha256": "537f1a8d191746db32dc0ee103e18b4cb13d5ed96ab7e547a429647f6e60c46f"
+        },
+        {
+          "gguf_name": "blk.0.ssm_out.weight",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 232327104,
+          "byte_count": 2048,
+          "sha256": "95039dfbb8eb29053c1b6d0fef3cd374c5546718ef290f0e66f1b4852d447ccc"
+        }
+      ],
+      "model_id": "importance",
+      "fingerprints": [
+        {
+          "gguf_name": "output_norm.weight",
+          "absolute_offset": 10962240,
+          "byte_count": 4096,
+          "sha256": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        },
+        {
+          "gguf_name": "blk.0.attn_norm.weight",
+          "absolute_offset": 220734784,
+          "byte_count": 4096,
+          "sha256": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        },
+        {
+          "gguf_name": "blk.3.post_attention_norm.weight",
+          "absolute_offset": 271867072,
+          "byte_count": 4096,
+          "sha256": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.002685546875
+        },
+        {
+          "gguf_name": "blk.23.attn_norm.weight",
+          "absolute_offset": 516386368,
+          "byte_count": 4096,
+          "sha256": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        }
+      ]
+    },
+    {
+      "repo": "Romarchive/Qwen3.5-0.8B-GGUF",
+      "rev": "f43f017c6b5534d2ac450062ec5e2cc07cec71a0",
+      "size": 527503200,
+      "filename": "Qwen3.5 0.8B Q4_K_M (2026)[Romarchive].gguf",
+      "lfs_sha256": "acf62996fa13149daf3b3174bd73d6c9b0678451e8ae226570a765907b1ab2ef",
+      "num_tensors": 320,
+      "header_bytes": 10961504,
+      "payload_bytes": 516541696,
+      "tensor_layout_sha256": "7d404f1f2c3559b4bfc350748733671fff862de2cc5f9e69c5c91a3d5beab715",
+      "metadata": {
+        "general.architecture": "qwen35",
+        "general.type": "model",
+        "general.name": "Qwen",
+        "general.size_label": "752M",
+        "general.license": "apache-2.0",
+        "general.license.link": "https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/main/LICENSE",
+        "general.base_model.0.name": "Qwen3.5 0.8B Base",
+        "general.base_model.0.organization": "Qwen",
+        "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B-Base"
+      },
+      "tensor_slices": [
+        {
+          "gguf_name": "token_embd.weight",
+          "dimensions": [
+            1024,
+            248320
+          ],
+          "ggml_type_id": 14,
+          "absolute_offset": 10967648,
+          "byte_count": 2048,
+          "sha256": "495629f7017598f81b51fcc926e27328cd2b3f13ee0aefc9c49e88379149f508"
+        },
+        {
+          "gguf_name": "blk.0.ffn_gate.weight",
+          "dimensions": [
+            1024,
+            3584
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 228076128,
+          "byte_count": 2048,
+          "sha256": "6b4f43a106090bd5c55799911d2a67b3bb2ad5422677a9b294d47e1ec04d99a5"
+        },
+        {
+          "gguf_name": "blk.3.attn_q.weight",
+          "dimensions": [
+            1024,
+            4096
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 262884832,
+          "byte_count": 2048,
+          "sha256": "c268d825ae51f9c8651372d9190282ddfe48aa24272bb46fe4bebb6e2437727d"
+        },
+        {
+          "gguf_name": "blk.11.attn_output.weight",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 362552544,
+          "byte_count": 2048,
+          "sha256": "dae4b7df68949405a10068af6d416cb140116679f119331ee2ceda58ade68ddb"
+        },
+        {
+          "gguf_name": "blk.23.ffn_down.weight",
+          "dimensions": [
+            3584,
+            1024
+          ],
+          "ggml_type_id": 14,
+          "absolute_offset": 520361824,
+          "byte_count": 2048,
+          "sha256": "730018a6dc84ef9097e0945f55d0f2069b9058daa475c0dfb06bf63600d46480"
+        },
+        {
+          "gguf_name": "blk.0.ssm_out.weight",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 232326368,
+          "byte_count": 2048,
+          "sha256": "2806f7905e0bd934507cdc479ba6f5f3b30de7f0f7b7aea3df501efb4f7cfc2c"
+        }
+      ],
+      "model_id": "rom",
+      "fingerprints": [
+        {
+          "gguf_name": "output_norm.weight",
+          "absolute_offset": 10961504,
+          "byte_count": 4096,
+          "sha256": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        },
+        {
+          "gguf_name": "blk.0.attn_norm.weight",
+          "absolute_offset": 220734048,
+          "byte_count": 4096,
+          "sha256": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        },
+        {
+          "gguf_name": "blk.3.post_attention_norm.weight",
+          "absolute_offset": 271866336,
+          "byte_count": 4096,
+          "sha256": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.002685546875
+        },
+        {
+          "gguf_name": "blk.23.attn_norm.weight",
+          "absolute_offset": 516385632,
+          "byte_count": 4096,
+          "sha256": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        }
+      ]
+    },
+    {
+      "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+      "rev": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+      "size": 532517120,
+      "filename": "Qwen3.5-0.8B-Q4_K_M.gguf",
+      "lfs_sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517",
+      "num_tensors": 320,
+      "header_bytes": 10961920,
+      "payload_bytes": 521555200,
+      "tensor_layout_sha256": "fc56dc3ed7d90306f5f5968058bb92c846734f082d3e47b9fcc7a8958e88bf99",
+      "metadata": {
+        "general.architecture": "qwen35",
+        "general.type": "model",
+        "general.name": "Qwen3.5-0.8B",
+        "general.basename": "Qwen3.5-0.8B",
+        "general.quantized_by": "Unsloth",
+        "general.size_label": "0.8B",
+        "general.license": "apache-2.0",
+        "general.license.link": "https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/main/LICENSE",
+        "general.repo_url": "https://huggingface.co/unsloth",
+        "general.base_model.0.name": "Qwen3.5 0.8B",
+        "general.base_model.0.organization": "Qwen",
+        "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B"
+      },
+      "tensor_slices": [
+        {
+          "gguf_name": "token_embd.weight",
+          "dimensions": [
+            1024,
+            248320
+          ],
+          "ggml_type_id": 14,
+          "absolute_offset": 10968064,
+          "byte_count": 2048,
+          "sha256": "f20309c2848fb87f017c8b85fd2e880708fa8285fddaccfbc74737e7752ac032"
+        },
+        {
+          "gguf_name": "blk.0.ffn_gate.weight",
+          "dimensions": [
+            1024,
+            3584
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 228076544,
+          "byte_count": 2048,
+          "sha256": "37a546b03eece1a44e486e0f259191194966789142350e2917513bb3d5c55b63"
+        },
+        {
+          "gguf_name": "blk.3.attn_q.weight",
+          "dimensions": [
+            1024,
+            4096
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 263720832,
+          "byte_count": 2048,
+          "sha256": "bbb34c1888ccebbb6607aecaf5923117642623a098db214f0a5d17fc8fd753f7"
+        },
+        {
+          "gguf_name": "blk.11.attn_output.weight",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 365059712,
+          "byte_count": 2048,
+          "sha256": "971b693efc19eb66ac2b11525f8a139d164c24ac74fa498d36549c28b2f3fb33"
+        },
+        {
+          "gguf_name": "blk.23.ffn_down.weight",
+          "dimensions": [
+            3584,
+            1024
+          ],
+          "ggml_type_id": 14,
+          "absolute_offset": 525375744,
+          "byte_count": 2048,
+          "sha256": "dda518bce6c47c76b623bb62860ebc662f1a8607dc34b4de15076a944143c192"
+        },
+        {
+          "gguf_name": "blk.0.ssm_out.weight",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "ggml_type_id": 13,
+          "absolute_offset": 232343168,
+          "byte_count": 2048,
+          "sha256": "eb3b89866cd349f2db65d11ff6e83cbef202524a23f41bf3acff6d930928b7e2"
+        }
+      ],
+      "model_id": "unsloth",
+      "fingerprints": [
+        {
+          "gguf_name": "output_norm.weight",
+          "absolute_offset": 10961920,
+          "byte_count": 4096,
+          "sha256": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        },
+        {
+          "gguf_name": "blk.0.attn_norm.weight",
+          "absolute_offset": 220734464,
+          "byte_count": 4096,
+          "sha256": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        },
+        {
+          "gguf_name": "blk.3.post_attention_norm.weight",
+          "absolute_offset": 272702336,
+          "byte_count": 4096,
+          "sha256": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.002685546875
+        },
+        {
+          "gguf_name": "blk.23.attn_norm.weight",
+          "absolute_offset": 521399552,
+          "byte_count": 4096,
+          "sha256": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        }
+      ]
+    },
+    {
+      "repo": "turintech/Qwen3.5-0.8B-Artemis-GGUF",
+      "rev": "f54960d4620b338f8f83e61dad7c7b0badb23b33",
+      "size": 532402496,
+      "filename": "Qwen3.5-0.8B-Artemis-Q4_K_M.gguf",
+      "lfs_sha256": "01e0651f0fc5d0f9a3d1a68166fbdf12ab4d3bb135b3d725d694f42becfaa5a4",
+      "num_tensors": 320,
+      "header_bytes": 10961984,
+      "payload_bytes": 521440512,
+      "tensor_layout_sha256": "ce5879b8f0b329e4e23b8c1796ebeeaf5f569bf3f8a43a01cf226eb601a724c7",
+      "metadata": {
+        "general.architecture": "qwen35",
+        "general.type": "model",
+        "general.name": "Qwen3.5 0.8B Artemis",
+        "general.basename": "Qwen3.5",
+        "general.size_label": "0.8B",
+        "general.license": "apache-2.0",
+        "general.license.link": "https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/main/LICENSE",
+        "general.base_model.0.name": "Qwen3.5 0.8B Base",
+        "general.base_model.0.organization": "Qwen",
+        "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B-Base",
+        "general.quantized_by": "TurinTech",
+        "general.repo_url": "https://huggingface.co/turintech"
+      },
+      "tensor_slices": [
+        {
+          "gguf_name": "token_embd.weight",
+          "dimensions": [
+            1024,
+            248320
+          ],
+          "ggml_type_id": 13,
+          "absolute_offset": 10968128,
+          "byte_count": 2048,
+          "sha256": "d0840bfe1078498d73f7e8d7826f333f9f1987bb6f1ac526c78c30800bc19ca5"
+        },
+        {
+          "gguf_name": "blk.0.ffn_gate.weight",
+          "dimensions": [
+            1024,
+            3584
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 194866240,
+          "byte_count": 2048,
+          "sha256": "b30769bde45347abbdb8f5aa723dfaa5a1d0ea0fbce7bfbb8a14ca91e142a6ff"
+        },
+        {
+          "gguf_name": "blk.3.attn_q.weight",
+          "dimensions": [
+            1024,
+            4096
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 234104768,
+          "byte_count": 2048,
+          "sha256": "af25b34f77b2dc0c8cb3a2cbdcb06fb96d1ab1e7e1c92a8ce2bd43f216599fc2"
+        },
+        {
+          "gguf_name": "blk.11.attn_output.weight",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "ggml_type_id": 14,
+          "absolute_offset": 347260608,
+          "byte_count": 2048,
+          "sha256": "1cf16271586e7ff50b5c54baf14eb4cc5a72786e725d6fda713b436e4083231a"
+        },
+        {
+          "gguf_name": "blk.23.ffn_down.weight",
+          "dimensions": [
+            3584,
+            1024
+          ],
+          "ggml_type_id": 14,
+          "absolute_offset": 523856192,
+          "byte_count": 2048,
+          "sha256": "8188610b1ba2ff66ff6412644f3e5d3ef45c0b6b91e8aa0bbd539341ddbfe52d"
+        },
+        {
+          "gguf_name": "blk.0.ssm_out.weight",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "ggml_type_id": 8,
+          "absolute_offset": 199622336,
+          "byte_count": 2048,
+          "sha256": "4de3c95caa7542183389eb892f6870f790b1875586a916c1faaa595168ed2bbd"
+        }
+      ],
+      "model_id": "artemis",
+      "fingerprints": [
+        {
+          "gguf_name": "output_norm.weight",
+          "absolute_offset": 10961984,
+          "byte_count": 4096,
+          "sha256": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        },
+        {
+          "gguf_name": "blk.0.attn_norm.weight",
+          "absolute_offset": 188011584,
+          "byte_count": 4096,
+          "sha256": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        },
+        {
+          "gguf_name": "blk.3.post_attention_norm.weight",
+          "absolute_offset": 244462528,
+          "byte_count": 4096,
+          "sha256": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.002685546875
+        },
+        {
+          "gguf_name": "blk.23.attn_norm.weight",
+          "absolute_offset": 519339328,
+          "byte_count": 4096,
+          "sha256": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        }
+      ]
+    },
+    {
+      "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+      "rev": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+      "size": 1516744736,
+      "filename": "Qwen3.5-0.8B-BF16.gguf",
+      "lfs_sha256": "cedf89af31c9041b601fa58303285bc46d99c51baee1b13f5e919626ca526ee5",
+      "num_tensors": 320,
+      "header_bytes": 10961696,
+      "payload_bytes": 1505783040,
+      "tensor_layout_sha256": "5d20091d01c29d50fc61a1d28192538bd3b19c650d237ae124b70c92ae380c31",
+      "metadata": {
+        "general.architecture": "qwen35",
+        "general.type": "model",
+        "general.name": "Qwen3.5-0.8B",
+        "general.basename": "Qwen3.5-0.8B",
+        "general.quantized_by": "Unsloth",
+        "general.size_label": "0.8B",
+        "general.license": "apache-2.0",
+        "general.license.link": "https://huggingface.co/Qwen/Qwen3.5-0.8B/blob/main/LICENSE",
+        "general.repo_url": "https://huggingface.co/unsloth",
+        "general.base_model.0.name": "Qwen3.5 0.8B",
+        "general.base_model.0.organization": "Qwen",
+        "general.base_model.0.repo_url": "https://huggingface.co/Qwen/Qwen3.5-0.8B"
+      },
+      "tensor_slices": [
+        {
+          "gguf_name": "token_embd.weight",
+          "dimensions": [
+            1024,
+            248320
+          ],
+          "ggml_type_id": 30,
+          "absolute_offset": 10963744,
+          "byte_count": 2048,
+          "sha256": "4a670512cb490d81086a638536078e0c3e0632e204f612ab464044ff92cec3d5"
+        },
+        {
+          "gguf_name": "blk.0.ffn_gate.weight",
+          "dimensions": [
+            1024,
+            3584
+          ],
+          "ggml_type_id": 30,
+          "absolute_offset": 548003232,
+          "byte_count": 2048,
+          "sha256": "6890a9cd10693dff2847d851b3252c3099a321f4297a78068f5cb1ddc8239869"
+        },
+        {
+          "gguf_name": "blk.3.attn_q.weight",
+          "dimensions": [
+            1024,
+            4096
+          ],
+          "ggml_type_id": 30,
+          "absolute_offset": 1254773664,
+          "byte_count": 2048,
+          "sha256": "fef63165a98759a4159936535efb179737c00464977de0cf56fb60bae5caf83c"
+        },
+        {
+          "gguf_name": "blk.11.attn_output.weight",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "ggml_type_id": 30,
+          "absolute_offset": 672093856,
+          "byte_count": 2048,
+          "sha256": "5e4347102f74c788d6502c07469f885cbb0e93b592a4bd4f88cd94c8f72d84fe"
+        },
+        {
+          "gguf_name": "blk.23.ffn_down.weight",
+          "dimensions": [
+            3584,
+            1024
+          ],
+          "ggml_type_id": 30,
+          "absolute_offset": 1190794144,
+          "byte_count": 2048,
+          "sha256": "d7f818102d8fce0527ac9f215b860e141ad6c0f292d02ced276392eb47647f37"
+        },
+        {
+          "gguf_name": "blk.0.ssm_out.weight",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "ggml_type_id": 30,
+          "absolute_offset": 536468896,
+          "byte_count": 2048,
+          "sha256": "197b73b6839ae0ebb35b6f60e99675d30f967c9b5f6530811259971451e1feff"
+        }
+      ],
+      "model_id": "control",
+      "fingerprints": [
+        {
+          "gguf_name": "output_norm.weight",
+          "absolute_offset": 1516740640,
+          "byte_count": 4096,
+          "sha256": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        },
+        {
+          "gguf_name": "blk.0.attn_norm.weight",
+          "absolute_offset": 519521056,
+          "byte_count": 4096,
+          "sha256": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        },
+        {
+          "gguf_name": "blk.3.post_attention_norm.weight",
+          "absolute_offset": 1249522592,
+          "byte_count": 4096,
+          "sha256": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.002685546875
+        },
+        {
+          "gguf_name": "blk.23.attn_norm.weight",
+          "absolute_offset": 1190788000,
+          "byte_count": 4096,
+          "sha256": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        }
+      ]
+    },
+    {
+      "repo": "lmstudio-community/Qwen3.5-0.8B-GGUF",
+      "rev": "26bab2c9369648924251c0ebb3dae012f5147707",
+      "size": 527502816,
+      "filename": "Qwen3.5-0.8B-Q4_K_M.gguf",
+      "lfs_sha256": "f5b14da98939b60bbe1019a964eba656407e1e0b64f1fe3003ff6d650e93bfec",
+      "num_tensors": 320,
+      "header_bytes": 10961120,
+      "payload_bytes": 516541696,
+      "tensor_layout_sha256": "7d404f1f2c3559b4bfc350748733671fff862de2cc5f9e69c5c91a3d5beab715",
+      "metadata": {
+        "general.architecture": "qwen35",
+        "general.type": "model",
+        "general.name": "Qwen_Qwen3.5 0.8B",
+        "general.basename": "Qwen_Qwen3.5",
+        "general.size_label": "0.8B"
+      },
+      "tensor_slices": [
+        {
+          "gguf_name": "token_embd.weight",
+          "dimensions": [
+            1024,
+            248320
+          ],
+          "ggml_type_id": 14,
+          "absolute_offset": 10967264,
+          "byte_count": 2048,
+          "sha256": "f20309c2848fb87f017c8b85fd2e880708fa8285fddaccfbc74737e7752ac032"
+        },
+        {
+          "gguf_name": "blk.0.ffn_gate.weight",
+          "dimensions": [
+            1024,
+            3584
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 228075744,
+          "byte_count": 2048,
+          "sha256": "d5c6819559e3d82f1230cacc386b039836de2d2d37f47e96fdfb44c284021589"
+        },
+        {
+          "gguf_name": "blk.3.attn_q.weight",
+          "dimensions": [
+            1024,
+            4096
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 262884448,
+          "byte_count": 2048,
+          "sha256": "b75305b77b99f68466331030f94a091011380a4ae88fc16888e5f17308c30ade"
+        },
+        {
+          "gguf_name": "blk.11.attn_output.weight",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 362552160,
+          "byte_count": 2048,
+          "sha256": "792e36448000cd97005224530edf920e95976cb8ea09767974fdcc6e417591a9"
+        },
+        {
+          "gguf_name": "blk.23.ffn_down.weight",
+          "dimensions": [
+            3584,
+            1024
+          ],
+          "ggml_type_id": 14,
+          "absolute_offset": 520361440,
+          "byte_count": 2048,
+          "sha256": "9b18fe1026f4d0b5eab5401694e7cde8091c890498c2aaeaf66b5b6d444acadf"
+        },
+        {
+          "gguf_name": "blk.0.ssm_out.weight",
+          "dimensions": [
+            2048,
+            1024
+          ],
+          "ggml_type_id": 12,
+          "absolute_offset": 232325984,
+          "byte_count": 2048,
+          "sha256": "83f46f26e54116be9cce750806bdeccb9420a51be2d0ef8aceafe73b3007c21f"
+        }
+      ],
+      "model_id": "lm_studio_screened",
+      "fingerprints": [
+        {
+          "gguf_name": "output_norm.weight",
+          "absolute_offset": 10961120,
+          "byte_count": 4096,
+          "sha256": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        },
+        {
+          "gguf_name": "blk.0.attn_norm.weight",
+          "absolute_offset": 220733664,
+          "byte_count": 4096,
+          "sha256": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        },
+        {
+          "gguf_name": "blk.3.post_attention_norm.weight",
+          "absolute_offset": 271865952,
+          "byte_count": 4096,
+          "sha256": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.002685546875
+        },
+        {
+          "gguf_name": "blk.23.attn_norm.weight",
+          "absolute_offset": 516385248,
+          "byte_count": 4096,
+          "sha256": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "instruct_max_abs": 0.0,
+          "base_max_abs": 0.00390625
+        }
+      ]
+    }
+  ],
+  "layout_digest_recipe": "SHA256 compact UTF-8 JSON of sorted lists [tensor name, GGUF dimensions in file order, integer GGML type, byte offset relative to data start]; no spaces, separators comma and colon",
+  "report_scope": "Exact identity of four complete norm vectors and sampled quantized tensor bytes. Source file SHA256 fields are LFS object IDs; only requested byte ranges were downloaded by this audit."
+}
