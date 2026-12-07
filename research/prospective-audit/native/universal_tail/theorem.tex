@@ -1,0 +1,82 @@
+\section{A cache written before the candidates are known}\label{app:universal}
+Fix one teacher row. Its known head leaves \(k\) tail entries with total
+probability \(M>0\) and individual upper bound \(c\). A deterministic
+encoder sees the entire row and writes one of \(K\) messages before the
+two candidate distributions \(q_0,q_1\) arrive. They may be any positive
+softmaxes with \(\operatorname{osc}\log(q_1/q_0)\le B\) for \(B>0\), where oscillation
+is maximum minus minimum. A reader may randomize between the two files.
+
+\begin{thm}\label{thm:future}
+For a message cell of total-variation diameter \(D\), the minimax excess loss over all subsequent candidate pairs is \(BD/2\) for deterministic choice and \(BD/4\) for
+randomized choice in expectation, taking suprema over compatible teachers.
+Put \(r=\lceil M/c\rceil\). If \(2r\le k\), the least number of messages
+permitting a strict improvement on the best no-message guarantee for
+either rule is \(k-2r+2\).
+\end{thm}
+\begin{proof}
+Write \(h=\log(q_1/q_0)\). Total-variation duality bounds the width of
+the possible gap \(p\cdot h\) by \(BD\). If both signs occur, write its
+endpoints as \(-a,b\). The least worst deterministic regret is
+\(\min(a,b)\); mixing the two files gives \(ab/(a+b)\). These are at
+most \(BD/2\) and \(BD/4\), respectively. A one-sign interval costs zero.
+Conversely take any distinct \(p,p'\) in the cell and
+\(S=\{i:p_i>p'_i\}\). For \(t=B[p(S)+p'(S)]/2\) choose a positive
+\(q_0\) with \(q_0(S)=(e^t-1)/(e^B-1)\), then set
+\(q_{1i}=q_{0i}\exp(B\mathbf 1_S(i)-t)\). Both candidates normalize
+and their gaps are opposite with magnitude \(B\,\mathrm{TV}(p,p')/2\).
+Taking suprema proves both constants.
+
+Uniform tails on disjoint \(r\)-subsets have distance \(M\), the
+no-message diameter. Each improvement therefore gives a proper coloring
+of the Kneser graph on the \(r\)-subsets of \(\{1,\ldots,k\}\).
+Its chromatic number is \(m=k-2r+2\) \citep{lovasz1978kneser}.
+For a general feasible tail, let \(S\) consist of its \(r\) largest
+coordinates (ties by index) and send the color \(\min(\min S,m)\).
+Equal-color supports intersect: either a specific index is shared or
+both sets lie in the final \(2r-1\) indices. Every selected coordinate
+has mass at least \(\delta=[M-(r-1)c]/(k-r+1)>0\).
+Thus every message cell has diameter at most \(M-\delta\).
+For strictly positive teachers, mix all subset tails with an arbitrarily
+small common proportion of the uniform tail before applying the coloring
+lower bound. Distances approach \(M\).
+\end{proof}
+
+\paragraph{A finite tolerance.}
+Set \(\epsilon=2\gamma/(BM)\) for deterministic choice or
+\(\epsilon=4\gamma/(BM)\) for randomized choice. If \(\epsilon<1\), then
+for every \(r\le s\le\lfloor k/2\rfloor\), any fixed-length cache guarantee
+requires at least
+\[
+ \left\lceil\log_2\max\!\left\{m,\,
+ \binom{k}{s}\bigg/\sum_{j=0}^{\lfloor s\epsilon\rfloor}
+   \binom{s}{j}\binom{k-s}{j}\right\}\right\rceil
+\]
+extra bits. Uniform \(s\)-subset tails at \(j\) token replacements are
+\(Mj/s\) apart. Within a cell the permitted subsets all lie in the
+corresponding ball around any one member. Its size is the denominator.
+Small common smoothing preserves every strict exclusion for this finite
+family. The discrete diameter coloring is known \citep[Sec.~5]{mccammond2000borsuk}.
+The KL normalization and the extension from support sets to capped
+probabilities supply the decision interpretation.
+
+There is a constructive upper bound at every tolerance. For \(k\ge2\)
+take \(m_0=\lceil(k-1)/\epsilon\rceil\). Report the first \(k-1\) tail
+masses rounded down in units of \(M/m_0\). Their integer sum is at most
+\(m_0\), giving at most \(\binom{m_0+k-1}{k-1}\) messages. The known total
+makes the cell diameter at most the sum of the first \(k-1\) coordinate
+errors between any two rows, hence at most \(M\epsilon\). Conversely if
+\(0<M<kc\), the feasible tail vectors have positive volume in those
+\(k-1\) coordinates. Each cell of diameter at most \(M\epsilon\) fits a
+box of side \(M\epsilon\), since a single event differs by at most total
+variation. For fixed \(k,M,c,B\) this elementary covering argument
+matches the required bit count to \((k-1)\log_2(1/\gamma)+O(1)\) as
+\(\gamma\downarrow0\).
+
+The quantifiers matter. A writer that sees a fixed pair could send its better file in one bit for this single row. A finite library sharing one conditional tail law
+needs no supplementary message to rank its files. Nor does the sharp
+threshold apply under free public encoder randomness and loss averaged
+over that randomness. A one-bit encoder can pick a uniform public color,
+report whether the actual color matches and use the improved rule on a
+match, strictly lowering worst expected regret. These results concern
+single-row arbitrary candidates. They do not multiply across correlated
+network positions.

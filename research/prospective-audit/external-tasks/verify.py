@@ -106,11 +106,26 @@ def main(raw):
             assert o["teacher_bytes"]["primary"]==f["qeval"]["bytes"]+f["dual"]["native_bytes"]<=f["cap"]
             assert o["teacher_bytes"]["with_extra"]==o["teacher_bytes"]["primary"]+extra*t["teacher_bytes"]
             assert o["teacher_bytes"]["direct"]==f["cap"]
-            assert close(o["seconds"]["primary"],f["qeval"]["seconds"]+f["common_seconds"]+f["preparation_seconds"]+f["dual"]["native_seconds"])
+            adequate=cheap in qualified;after=final or t["fallback_pick"]
+            assert o["events"]=={"qeval_strict_error":cheap!=tru,"qeval_material_error":not adequate,
+                "stock_material_error":full["stock_pick"] not in qualified,"above_four":f["dual"]["first_bits"]!=4,
+                "adequate_default_withheld_at_four":adequate and cheap not in f["dual"]["stages"]["4"]["adequate"],
+                "changed_adequate":final is not None and final!=cheap and adequate,
+                "in_budget_material_correction":not adequate and final in qualified,"in_budget_bad_release":final is not None and final not in qualified,
+                "in_budget_good_release":final in qualified,"in_budget_abstain":extra,"unnecessary_escalation":adequate and f["dual"]["first_bits"]!=4,
+                "extra_purchase":extra,"extra_material_correction":extra and not adequate and after in qualified,
+                "contingent_unresolved":after is None,"contingent_bad_release":after is not None and after not in qualified,
+                "maximum_only_abstain":f["maximum"]["pick"] is None,"direct_abstain":full["pick"] is None}
+            base=f["common_seconds"];query=f["qeval"]["seconds"];prep=f["preparation_seconds"]
+            expected={"qeval_only":base+query,"stock_only":base+full["stock_seconds"],
+                      "maximum":base+query+prep+f["maximum"]["native_seconds"],"primary":base+query+prep+f["dual"]["native_seconds"],
+                      "direct":base+query+prep+full["seconds"],"extra_if_needed":t["seconds"] if extra else 0}
+            assert all(close(o["seconds"][k],v) for k,v in expected.items())
             for n,g in q["observed_answer"].items():
                 if g["documents"]:
                     assert 0<=g["word_hits"]<=g["documents"]<=f["n"]
                     assert close(g["word_accuracy"],g["word_hits"]/g["documents"]) and close(math.log(g["word_perplexity"]),g["mean_word_nll"])
+                    assert close(g["mean_word_nll"]*g["documents"],g["token_nll"]*g["held_out_tokens"])
             cases["primary" if sid=="primary" else "secondary"].append(o)
         for n in p["scopes"]["primary"]["names"]:
             reconstructed=[v for i in range(1,9) for v in r["scopes"][f"window-{i:02d}"]["truth"]["row_kl"][n]]

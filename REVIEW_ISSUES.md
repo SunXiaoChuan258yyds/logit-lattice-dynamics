@@ -1,6 +1,10 @@
 # 本轮缓存论文的审阅记录
 
-## 本次定稿的复核入口
+## 两位评审对上一版的分歧
+
+13 页稿收到 5/6 和 4/6。随后加入发布者预设的四项外部决策，并在评分前公开全部预测。四项主任务均无需纠错。32 个预选小窗口中仅一次纠正教师 KL 的实质错误，所选模型反而少答对两个末词。本次定稿将主张限于固定面板和既定指标的可核验认证。需要读者判断的是这项数值保证对其评估流程的价值。无须额外判断即可运行完整复算。[协议与结果](research/prospective-audit/external-tasks/README.md) · [较低评分的原评语](research/prospective-audit/reviews/5dc2902-fresh.md)
+
+## 此前定稿的复核入口
 
 同一份 15 页稿的两份独立本地评语均为 4/6。两位都要求核实从完整缓存能否给真实选型提供保证，以及真实误选究竟依赖多窄的预算带。此次在 96 个实际位置逐字节验证了 12 位不足、16 位首次能保证唯一合格文件且不能保证严格名次，同时保留两种便宜点读法已选对的全部场合。[逐版评语](research/prospective-audit/版本复盘.md) · [实际相容输出](research/prospective-audit/native/fullword/WITNESS.md) · [两字段证明及重放](research/prospective-audit/native/fullword/normalizer/README.md)
 

@@ -24,32 +24,15 @@ selection among the five files with their own native prefixes.
 \paragraph{What did the guarantee change?}
 The eight packet-only predictions were published before scoring the dense
 teacher. Both point baselines and the released action selected the strict
-dense winner on all eight panels. The winner itself varied between two
-files (Table~\ref{tab:tiny}). The four-bit reader withheld every cheap
+dense winner on all eight panels. The winner was IQ3\_S on six panels and IQ3\_M on two. The four-bit reader withheld every cheap
 recommendation, all of which proved adequate. The progressive reader
 issued eight valid certificates with zero action changes and zero dense
 fallbacks. The preregistered requirement to correct at least one material
 default error failed. The sets of documents are disjoint; the model
 library and the source of text are shared across all panels.
 
-\begin{table}[t]\centering
-\caption{Eight fixed-budget TinyLlama panels. Each contains 12 distinct
-articles. IQ3\_S and IQ3\_M are the two observed winners among five
-candidates. Margin is the observed runner-up's excess in units of
-\(\gamma\). Width is the first purchased stage certifying the chosen file.
-MB includes qeval and the native prefix (decimal).}\label{tab:tiny}
-\small\setlength{\tabcolsep}{4pt}
-\begin{tabular}{crrrr}\toprule
-Panel & Winner & Margin & Bits & MB\\\midrule
-1 & IQ3\_S & 49.45 & 8 & 1.610 \\
-2 & IQ3\_S & 143.51 & 6 & 1.226 \\
-3 & IQ3\_S & 52.81 & 8 & 1.610 \\
-4 & IQ3\_S & 7.18 & 12 & 2.378 \\
-5 & IQ3\_M & 44.09 & 8 & 1.610 \\
-6 & IQ3\_S & 10.38 & 12 & 2.378 \\
-7 & IQ3\_M & 52.77 & 8 & 1.610 \\
-8 & IQ3\_S & 38.04 & 8 & 1.610 \\
-\bottomrule\end{tabular}\end{table}
+First certification required six bits on one panel, eight on five and twelve on two.
+
 
 The eight progressive decisions read 14,034,784 teacher bytes, compared
 with 25,170,784 for qeval plus the direct 16-bit certificate, a
@@ -61,3 +44,6 @@ baselines offered no worst-teacher guarantee. These timings sum measured
 components on one Windows host, including shared preparation where
 needed; hardware, cache reuse and library implementations affect them.
 The 576 forwards and packet production are separate one-time costs.
+Under a serial additional-transfer model with equal per-byte charges,
+the 11.136 MB saved offset 18.87 extra seconds only below roughly
+0.590 MB/s. The calculation assumes no overlap of transfer and computation.

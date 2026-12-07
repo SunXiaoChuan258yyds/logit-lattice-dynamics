@@ -1,4 +1,4 @@
-"""Build the compact referee package and check its three numerical replays in isolation."""
+"""Build the compact referee package and check its numerical replays in isolation."""
 from pathlib import Path
 import argparse
 import os
@@ -11,7 +11,7 @@ HERE = Path(__file__).resolve().parent
 STUDY = HERE.parent
 ROOT = STUDY.parents[1]
 CHECKS = ("native/fullword/verify_mass_witness.py", "native/fullword/normalizer/verify.py",
-          "tiny-deployment/verify.py")
+          "tiny-deployment/verify.py", "native/universal_tail/limits.py", "external-tasks/verify.py")
 
 
 def traced_files(checks):
@@ -49,7 +49,9 @@ def build(output):
     files = traced_files(CHECKS)
     files.update((ROOT/"paper/main.pdf", STUDY/"中文报告.pdf", STUDY/"版本复盘.md",
                   STUDY/"native/fullword/WITNESS.md", STUDY/"native/fullword/normalizer/README.md",
-                  STUDY/"tiny-deployment/AMENDMENT.md", STUDY/"tiny-deployment/PROTOCOL.md"))
+                  STUDY/"tiny-deployment/AMENDMENT.md", STUDY/"tiny-deployment/PROTOCOL.md",
+                  STUDY/"native/universal_tail/theorem.tex", STUDY/"native/universal_tail/AUDIT.md",
+                  STUDY/"external-tasks/PROTOCOL.md", STUDY/"external-tasks/SENSITIVITY.md"))
     files.update(HERE.glob("*.md"))
     intro = """# 稿件复核摘要
 
@@ -57,7 +59,7 @@ def build(output):
 
 对应的双文件候选集合只占 256 字节宽的部署预算带。另用外部确定的 512 MiB 容量检验 TinyLlama。原六文件的原生分词预检失败；保留所有 96 篇文档，用五个共享原生分词的文件进行事先公开修订的比较。八个面板的实际结果可用下列命令逐行复核，详细结论见中文报告和论文。
 
-从解压根目录执行，需 Python 3 和 NumPy。检查读取本包中的配对数据和见证。逐词元原始 logits、模型及机器函数重跑环境位于全集。
+另有两项可以独立复核。任意未来候选的最小消息定理在三个公开高概率缓存的 480 行上计算下界；两个新架构的四项公开发布决策使用预先选定的 96 篇 LAMBADA 文本，同时保留所有默认、认证和回退结果。主文和中文报告给出适用范围。\n\n从解压根目录执行，需 Python 3 和 NumPy。检查读取本包中的配对数据和见证。逐词元原始 logits、模型及机器函数重跑环境位于全集。
 
 """
     intro += "\n".join("    python -B research/prospective-audit/"+cmd for cmd in CHECKS) + "\n"

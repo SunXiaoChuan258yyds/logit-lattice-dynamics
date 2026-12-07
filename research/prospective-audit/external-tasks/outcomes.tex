@@ -1,0 +1,84 @@
+\section{Four publisher release decisions on LAMBADA}
+An auditor deciding between a static quantization and its
+importance-weighted counterpart need not impose a file-size cutoff
+to create a pair. One publisher cross-links both variants for the same
+checkpoint and four-bit K-block preset. Before scoring, we enumerated
+Q4\_K\_S and Q4\_K\_M for Danube3-500M-base and OLMo-1B-hf. These
+families were selected from model and release metadata; the four
+family--preset combinations are the entire registered task list.
+We used 96 systematically spaced English LAMBADA test contexts and
+the single prediction position immediately before each held-out final
+word. Within family all files share the same context and candidate
+output axis. The headline denominator is four tasks on two families.
+Eight groups of twelve documents give repeated, paired sensitivity
+comparisons for each task.
+
+The cheap choice minimizes qeval top-128 on all 96 rows.
+A release needs an outward upper excess at most \(10^{-4}\) against
+its paired file. The hard teacher budget is qeval plus the size of
+one native 16-bit record per row. The registered progressive reader uses
+the shared maximum throughout and invokes the total-mass bound at twelve
+or sixteen bits if a choice is still unresolved. A complete FP32 read
+after abstention exceeds the primary budget. All decisions and deletion predictions were published before opening FP32 teacher scores.
+
+\begin{table}[t]\centering
+\caption{All four publisher release decisions on 96 LAMBADA documents.
+The first two columns are average forward KL, in nat/position. The last two give correct final words out of 96. Each decision was certified at eight bits.}\label{tab:publisher}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{lrrrr}\toprule
+Release & KL(i1) & KL(static) & Hits(i1) & Hits(static)\\\midrule
+Danube S & .04907 & .07875 & 50 & 50\\
+Danube M & .04428 & .06447 & 54 & 54\\
+OLMo S   & .03486 & .05396 & 53 & 53\\
+OLMo M   & .02771 & .04521 & 58 & 54\\
+\bottomrule\end{tabular}\end{table}
+
+In all four primary tasks qeval selected the importance-weighted file
+(i1). Its true excess was zero. Each choice and its strict order
+survived deleting any one document or any one entire window. Progressive
+certification read 16.40 MB in 15.26 s across the four tasks; direct
+full-word certification read 32.20 MB in 12.60 s. Neither policy abstained.
+Qeval alone needed 0.59 MB. The 960 model-document forwards consumed
+77,445 tokens and 1,028 wall seconds summed over models.
+A shared reference was captured once per family and document.
+
+\begin{figure*}[t]\centering
+\includegraphics[width=.92\textwidth]{../research/prospective-audit/external-tasks/windows.pdf}
+\caption{All 32 preregistered 12-document comparisons. Points join the
+two readings of the same window; negative favors i1. S and M are the
+publisher's Q4\_K\_S and Q4\_K\_M presets. The only switch of sign is
+Danube M, window 6. The four release pairs use the same document windows.}
+\label{fig:publisher}\end{figure*}
+
+\paragraph{A short panel changes the action and the loss one would optimize.}
+The 32 secondary windows contained one material default error
+(Figure~\ref{fig:publisher}). In Danube M window 6, qeval favored static
+by 0.0014071, whereas dense teacher KL favored i1 by
+0.00286533 (\(28.65\gamma\)). At twelve bits the purchased interval for
+i1 minus static was \([-0.00348036,-0.00228248]\). The policy switched
+to i1 after 594,620 of 786,620 available bytes. Certification took
+0.175 s, compared with 0.126 s for the full-word reader. The stock
+sixteen-bit point score chose the dense winner; the maximum-only
+reader also obtained the certificate at twelve bits. Across windows,
+31 adequate defaults were initially withheld, with no bad releases or
+full-teacher fallbacks. The first adequate stages were six bits in 11
+windows, eight in 19 and twelve in two.
+
+A post-reveal check accounts for the switch by the KL chain rule.
+With the actual top-128 token IDs, merging the other words into one
+category gives an i1-minus-static gap of \(+0.00140721\) in exact
+distribution arithmetic evaluated in binary64. Restoring the conditional
+divergences within that category contributes \(-0.00427254\); the
+difference between qeval and the regrouped score is below \(8\cdot10^{-8}\).
+Thus the omitted tail contrast explains both the sign and magnitude.
+Across all 384 paired document comparisons, all 15 individual sign changes
+are attributable to this term.
+
+On the corrected window, static predicted 9 of the 12 final words,
+and i1 and the reference each predicted 7. The observed mean
+word NLL was 1.8495 for static and 2.1412 for i1. Over all 96 Danube M
+documents both students predicted 54 final words; static again had
+lower word NLL (2.3030 versus 2.3724). A verified improvement in
+teacher imitation can therefore select a model with worse observed
+word loss and accuracy. These are paired observations on the fixed
+documents; the window test supplies no population frequency.

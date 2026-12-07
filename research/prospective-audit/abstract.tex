@@ -1,21 +1,20 @@
 \begin{abstract}
 Two quantizations can exchange rank under teacher outputs that produce
-exactly the same complete evaluation cache. Can those bytes nevertheless
-identify a model guaranteed to be close enough to the best? We answer this
-question on a published five-file Qwen library, using forward KL on a fixed
-panel and a tolerance of \(10^{-4}\) nat/token. In one two-file comparison,
-identical twelve-bit records admit teachers for which either choice loses
-by more than the tolerance; even randomized choice incurs at least
-1.97 tolerances in worst expected excess. Sixteen bits are first sufficient among
-\(4,6,8,12,16\): strict ranking remains impossible, yet the full codes,
-scale and stored log normalizer together certify one file. Its worst possible excess is between \(0.5948\) and \(0.7791\)
-tolerances, while the observed competing file loses by \(3.147\).
-The upper bound uses the audited numerical contract of two actual cache
-producers; an 816-byte per-panel supplement gives a portable alternative.
-On four preregistered Pythia and Granite panels, eight bits certify every
-chosen file, whereas equal-byte sampling of whole articles certifies none.
-In a separate 512 MiB TinyLlama test the winner changed across document
-panels, yet cheap scoring chose correctly in all eight. Progressive
-certification read 44\% fewer bytes than direct full-word certification
-and took more local computation time.
+exactly the same evaluation cache. Can those bytes still guarantee a
+near-optimal choice? On a public Qwen file pair, identical twelve-bit
+records admit teachers for which either file loses by more than the
+\(10^{-4}\) nat/token tolerance; randomized choice incurs at least
+\(1.97\) tolerances in worst expected excess. Sixteen bits are first
+sufficient among \(4,6,8,12,16\). Strict rank remains unidentified, yet
+the original codes, scale and log normalizer guarantee one file's excess
+is at most \(0.7791\) tolerances under two audited writers. More generally,
+for two unknown future candidates with log-ratio oscillation at most \(B\),
+we characterize the exact worst regret of a message cell by its
+total-variation diameter and derive a sharp message threshold for capped
+tails. In four preregistered Danube and OLMo release decisions on LAMBADA,
+qeval chose correctly and eight bits certified each choice. Across 32
+shorter document windows it made one material error; twelve bits
+corrected an excess of \(28.65\) tolerances. The corrected file predicted
+fewer actual final words. Progressive certificates roughly halved teacher
+traffic compared with full-word certification and increased local query time.
 \end{abstract}
