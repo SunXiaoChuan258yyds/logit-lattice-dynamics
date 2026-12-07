@@ -3,6 +3,8 @@ import csv
 import hashlib
 import json
 import math
+import subprocess
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -130,6 +132,13 @@ def run(out):
     lfm=ROOT/"results/market_cross_family"
     if replay_lfm(lfm)!=json.loads((lfm/"summary.json").read_bytes()):
         raise ArithmeticError("Independent-family replay costs changed")
+    exact_verifier=ROOT/"research/verification-cost/lfm-exact/verify.py"
+    subprocess.run([sys.executable,"-B",str(exact_verifier),"--out",str(dest/"lfm-exact.json")],
+                   check=True)
+    forecast_verifier=ROOT/"research/verification-cost/forecast/verify.py"
+    subprocess.run([sys.executable,"-B",str(forecast_verifier)],check=True)
+    shared_replay=ROOT/"research/verification-cost/shared/replay.py"
+    subprocess.run([sys.executable,"-B",str(shared_replay)],check=True)
     from market_fixed_order import compare
     if compare(raw)!=json.loads((raw/"fixed-orders.json").read_bytes()):
         raise ArithmeticError("Fixed-order replay controls changed")

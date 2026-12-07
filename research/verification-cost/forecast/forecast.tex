@@ -1,0 +1,80 @@
+% Independent section. Requires amsmath, amssymb and booktabs.
+\section{How early can the evaluator predict its stopping cost?}
+\label{app:forecast}
+
+Seven full case replies can leave thirteen further reads necessary even when, on the actual teacher, just one further read suffices. We establish this for five released Qwen3.5-0.8B quantizations, a fixed read order and the physical top-512 packet. Two FP32 teacher panels have identical packets and agree exactly on all 56 opened rows. The prescribed certificate first succeeds on case 8 for one teacher and case 20 for the other. Both endpoints can already be bounded from the common information available after seven cases.
+
+\paragraph{Quantity to forecast.}
+There are $n$ cases and $m$ candidate actions. Let $d_i^{ab}=s_{ia}-s_{ib}$ be the true loss difference of candidates $a$ and $b$, summed over the scored rows of case $i$. The evaluator knows outer bounds $d_i^{ab}\le U_i^{ab}$ in both directions and $U_i^{aa}=0$. Thus $-U_i^{ba}$ bounds the same difference from below. It fixes an order $\pi$ before reading the full teacher. A read reveals all scores of one case. On a prefix $P_t$ of $t$ cases, the least certified excess loss is
+\begin{equation}
+ B_t=\min_a\max_b
+ \left(\sum_{i\in P_t}d_i^{ab}+\sum_{i\notin P_t}U_i^{ab}\right).
+ \label{eq:forecast-stop}
+\end{equation}
+After the first $s$ replies, the target is $T_s=\min\{t\ge s:B_t\le\tau\}$. Once a candidate passes it continues to pass, because replacing an outer bound by its true value can only decrease its bound against that rival. Therefore $T_s=\max(s,T_0)$. At full read $B_n=0$. This stopping time is defined for the chosen order and the specific certificate in \eqref{eq:forecast-stop}. Taking a minimum over subsets with knowledge of their replies defines a different cost.
+
+\paragraph{Forecast from a partially observed panel.}
+Fix a trial horizon $t\ge s$. Split the cases into the observed prefix $P$, the next $t-s$ cases $F$, and the cases $H$ still unopened at $t$. Set
+\begin{align}
+ C_{ab}&=\sum_{i\in P} d_i^{ab}+\sum_{i\in F}U_i^{ab},
+ &R_{ab}&=\sum_{i\in H}U_i^{ab}.
+ \label{eq:forecast-cr}
+\end{align}
+With enclosed observations we use their upper endpoints in $C_{ab}$. Equivalently, forming $C$ subtracts the observed reductions $U_i^{ab}-d_i^{ab}$ from the initial bounds for the first $t$ cases. These reductions use only the returned replies. The vector $y$ of candidate scores on $P\cup F$ belongs to
+\[
+ \mathcal D(C)=\{y\in\mathbb R^m:y_a-y_b\le C_{ab}\quad\forall a,b\}.
+\]
+Let $C^\star$ be the shortest-path closure, which replaces $C_{ab}$ with the least sum of bounds along a path from $a$ to $b$. It describes the same nonempty feasible set and has zero diagonal. Define $G(y)=\min_a\max_b(y_a-y_b+R_{ab})$.
+
+\paragraph{Two tests.}
+There exists $y\in\mathcal D(C)$ with $G(y)\le\tau$ exactly when
+\begin{equation}
+ \min_a\max_b\{R_{ab}-C^\star_{ba}\}\le\tau.
+ \label{eq:forecast-possible}
+\end{equation}
+Indeed $y_a-y_b\ge-C^\star_{ba}$ for each $b$. For fixed $a$, choosing $y_i=C^\star_{ia}$ attains these lower bounds simultaneously. The triangle inequalities for $C^\star$ give feasibility. This simultaneous attainment matters when a candidate must beat several rivals with the same score vector.
+
+Every $y\in\mathcal D(C)$ satisfies $G(y)\le\tau$ exactly when the following test finds no feasible assignment. For each $a$, choose a rival $b(a)\ne a$ and add
+\begin{equation}
+ y_{b(a)}-y_a < R_{a,b(a)}-\tau
+ \label{eq:forecast-strict}
+\end{equation}
+to the original difference constraints. A feasible assignment supplies one violated certificate inequality for every action. Conversely, when $G(y)>\tau$, each action has such a rival. It is enough to test $(m-1)^m$ choices, with infeasible partial assignments pruned. In this five-action experiment the unpruned bound is $4^5$. Shortest-path closure and negative-cycle feasibility for difference constraints are standard.%
+\footnote{See S.~Wimmer and P.~Lammich, \emph{Difference Bound Matrices}, Archive of Formal Proofs, 2024. The forecast uses this representation of the jointly possible partial scores.}
+
+The first horizon satisfying \eqref{eq:forecast-possible} bounds $T_s$ from below. The first horizon at which \eqref{eq:forecast-strict} admits no complete assignment bounds $T_s$ from above. Both statements follow by applying the tests to the true partial scores. The set $\mathcal D(C)$ can strictly contain the sums of jointly realizable case replies, so these bounds need not attain their endpoints on every packet. For two actions with independent, fully attainable closed case intervals, aggregation gives the full interval $[c,d]$ of partial differences. If the remaining difference lies in $[l,u]$, both actions fail precisely when the partial difference lies in the open interval $(\tau-u,-\tau-l)$. Intersecting with $[c,d]$ then gives exact tests, including equality at the threshold.
+
+\paragraph{Numerical direction.}
+The physical packet records a 32-bit token ID and the floor of $2^{40}$ times its head probability as a 64-bit integer. It uses 1,032,192 bytes for 168 rows. Each unopened contrast endpoint is rounded outwards, then accumulated on the $2^{-40}$ grid. The tolerance is $\gamma=1/10000$ nat/token, so $\tau=168/10000$ in total-loss units. Integer bounds with denominator $168\cdot2^{40}=184717953466368$ are compared to $\gamma$ by cross-multiplication. The strict inequalities in \eqref{eq:forecast-strict} require special care. Clear denominators, then reduce each strict integer-weight edge by $1/(m+1)$. Any simple cycle that includes a strict edge in a feasible system initially has positive integer weight, hence at least one. The reduction on a simple cycle is at most $m/(m+1)$. The adjusted system remains feasible by the negative-cycle criterion; feasibility of the adjusted system implies each of the original strict inequalities. Small independent enumerations on 300 two- and three-action problems checked both tests, including their equality cases.
+
+\paragraph{Ordered and random reads.}
+The fixed order sorts cases by decreasing $\max_{a,b}(U_i^{ab}+U_i^{ba})$, with case names breaking ties. It uses the packet and candidate outputs alone. Each of the 21 cases costs one read and contains eight scored rows. On the original teacher this order first succeeds on read 8. For comparison, the previously frozen 1,000 random permutations of the same cases have median stopping time 14 and range 9--17. Every archived permutation cost was independently reproduced. Table~\ref{tab:forecast-orders} distinguishes the predicted interval from the observed time and shows how many random orders the lower bound can exclude before an eighth read.
+
+\begin{table}[t]
+\centering
+\small
+\caption{Prospective bounds on total reads, evaluated retrospectively. The random-order column gives the medians of the separate endpoints across 1,000 orders. The last column counts orders whose lower bound exceeds eight.}
+\label{tab:forecast-orders}
+\begin{tabular}{rrrr}
+\toprule
+Opened & Fixed order & Random medians & Count\\
+\midrule
+0 & $[4,20]$ & $[7,21]$ & 224\\
+3 & $[6,20]$ & $[9,21]$ & 587\\
+5 & $[7,20]$ & $[10,21]$ & 872\\
+7 & $[8,20]$ & $[11,21]$ & 988\\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The average amount by which the lower bound falls short of the actual time decreased from 6.188 to 2.823 reads between the first and last checkpoints. At each checkpoint, only 52 of 1,000 random orders had an upper bound below 21, and each such bound was 20. Thus the lower endpoint can rule out early finishes. The upper endpoint usually leaves full replay possible. The order frequencies condition on this realized panel and do not describe variation over teachers or documents.
+
+\paragraph{An attainable 12-read separation.}
+For each checkpoint $s$, retain the original FP32 teacher on its first $s$ cases. In every remaining row, permute the original FP32 logits strictly below the 512th value so as to maximize the Artemis-minus-Unsloth contrast. All boundary ties, head logits and padded columns remain fixed. The multiset of valid logits is preserved, so the partition function, ordered head and integer probability fields are unchanged. The same permutation for a given row supplies one alternative teacher for all five candidates. We reconstructed all 168 alternative arrays and matched each SHA-256 to the archived physical witness. We then computed outward enclosures for all ten candidate contrasts in every row and checked the fixed-order stopping time of each mixed panel.
+
+For $s=0,3,5,7$ the alternative panels first certified on reads $10,14,16,20$, respectively, while the original panel certified on read 8 throughout. At read 7 on the original teacher the least certified average excess loss was at least $0.001833772190$ nat/token, and at read 8 it was at most $0.000025707080$. For the four alternative panels, the lower bounds one read before stopping were $0.001671337338$, $0.001055038837$, $0.001488342589$ and $0.000199305707$, respectively, all above $0.0001$. One read later the certified upper bound in each case was zero. Table~\ref{tab:forecast-orders} and the two actual completions show that both endpoints of $[8,20]$ are sharp after seven replies.
+
+At that checkpoint the evaluator sees the same packet, five candidate streams and 56 complete FP32 row replies in both experiments. Any interval covering all compatible independent FP32 teachers must contain both 8 and 20. Any point forecast has worst-case absolute error at least 6 reads. This also holds for expected absolute error of a randomized forecast against the equal mixture of these two observations, by $|x-8|+|x-20|\ge12$. The mixture is a two-instance lower-bound argument. No frequency of occurrence among independently trained networks is implied; the construction permits independently chosen teacher rows.
+
+\paragraph{Status and reproducibility.}
+This is a retrospective audit. The 21-case results and the original two-candidate FP32 permutation witness were available before the forecast calculation. A local protocol, without a separate public preregistration, fixed the order, four checkpoints and replay seed before evaluating this calculation. The five-action check of all 1,680 pair intervals was added after observing the two-action separation. These steps provide a finite-panel certificate and an indistinguishability example, with no prospective held-out or new-corpus claim. The tables, protocol, integer crossing intervals, portable verification program and optional raw-FP32 reconstruction are distributed in the accompanying forecast directory.

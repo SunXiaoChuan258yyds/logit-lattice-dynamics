@@ -39,3 +39,7 @@ experiments/transfer_packets.py -text
 results/market/** -text whitespace=cr-at-eol
 results/market-corpus/** -text whitespace=cr-at-eol
 results/market_cross_family/** -text whitespace=cr-at-eol
+
+# Physical enclosures and per-case forecasts are byte-identified receipts.
+research/verification-cost/**/*.csv -text whitespace=cr-at-eol
+research/verification-cost/**/*.json -text whitespace=cr-at-eol

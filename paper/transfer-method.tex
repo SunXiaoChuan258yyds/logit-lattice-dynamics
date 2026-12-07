@@ -1,4 +1,4 @@
-\section{A reusable correction for a compressed reference}
+\section{A reusable correction for a compressed reference}\label{sec:sampling-designs}
 At a position let the writer know the teacher $p$ and the distribution $a$ that its reader can reconstruct. Let $t=\frac12\|p-a\|_1$. If $t>0$, set $\alpha=(p-a)_+/t$ and $\beta=(a-p)_+/t$. The writer stores $t$ and draws $L$ independent pairs of token IDs, positive $I_\ell\sim\alpha$ and negative $J_\ell\sim\beta$. A later reader with candidate contrast $d=\log q_B-\log q_A$ estimates its full-teacher gap by
 \[
  \widehat\Delta=a^\top d+\frac{t}{L}\sum_{\ell=1}^L(d_{I_\ell}-d_{J_\ell}).
