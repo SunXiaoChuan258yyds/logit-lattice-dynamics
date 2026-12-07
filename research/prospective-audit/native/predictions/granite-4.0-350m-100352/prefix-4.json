@@ -1,0 +1,108 @@
+{
+  "budget_bits": 4,
+  "candidate_sha256": {
+    "devquasar-1d7d48ed": "59a8c0ba9f4e8c5dceb9d7ac4d472d3cb980fa6d88c731840387ef154a1c4027",
+    "ibm-granite-99ed3dfe": "d25188b1c37318ed6f33aa4056018190351fb1a4d0fea04446e86721dd02387a",
+    "unsloth-9a5a78f4": "57628f8fecaa0e4969450c6924dd05e2adcd1a4a999a0aeff52ac33d3ab11360"
+  },
+  "cells": {
+    "gum-dev": {
+      "all_rows": 96,
+      "b13032_point_choice": null,
+      "b13032_truncated_point_kl": {},
+      "bin_center_choice": "unsloth-9a5a78f4",
+      "bin_center_cross_entropy": {
+        "devquasar-1d7d48ed": 3.322883903297956,
+        "ibm-granite-99ed3dfe": 3.314959919267816,
+        "unsloth-9a5a78f4": 3.240215623317537
+      },
+      "byte_cap": 4817708,
+      "bytes_read": 4817708,
+      "candidate_rows_evaluated": 288,
+      "certified_gamma_actions": [],
+      "certified_strict_winners": [],
+      "interval_midpoint_choice": "unsloth-9a5a78f4",
+      "logical_ranges": 1,
+      "native_full_bytes": 19268396,
+      "opened_rows": 96,
+      "pair_intervals": {
+        "devquasar-1d7d48ed/ibm-granite-99ed3dfe": [
+          -0.0683884482988298,
+          0.08447132785631162
+        ],
+        "devquasar-1d7d48ed/unsloth-9a5a78f4": [
+          -0.1281634130955429,
+          0.28761356281678285
+        ],
+        "ibm-granite-99ed3dfe/unsloth-9a5a78f4": [
+          -0.12553910128177473,
+          0.27092816530319297
+        ]
+      },
+      "projected_interval_midpoint": {
+        "devquasar-1d7d48ed": 0.043883257319680444,
+        "ibm-granite-99ed3dfe": 0.03232654611598411,
+        "unsloth-9a5a78f4": -0.07620980343566455
+      },
+      "strict_decided_pairs": 0,
+      "tolerance": 0.0001,
+      "upper_regret": {
+        "devquasar-1d7d48ed": 0.28761356281678285,
+        "ibm-granite-99ed3dfe": 0.27092816530319297,
+        "unsloth-9a5a78f4": 0.1281634130955429
+      }
+    },
+    "simplewiki": {
+      "all_rows": 96,
+      "b13032_point_choice": null,
+      "b13032_truncated_point_kl": {},
+      "bin_center_choice": "unsloth-9a5a78f4",
+      "bin_center_cross_entropy": {
+        "devquasar-1d7d48ed": 3.1465234764900933,
+        "ibm-granite-99ed3dfe": 3.130302465928222,
+        "unsloth-9a5a78f4": 3.0674093216413176
+      },
+      "byte_cap": 4817708,
+      "bytes_read": 4817708,
+      "candidate_rows_evaluated": 288,
+      "certified_gamma_actions": [],
+      "certified_strict_winners": [],
+      "interval_midpoint_choice": "unsloth-9a5a78f4",
+      "logical_ranges": 1,
+      "native_full_bytes": 19268396,
+      "opened_rows": 96,
+      "pair_intervals": {
+        "devquasar-1d7d48ed/ibm-granite-99ed3dfe": [
+          -0.05795003497499713,
+          0.09132007424762381
+        ],
+        "devquasar-1d7d48ed/unsloth-9a5a78f4": [
+          -0.1241757277747339,
+          0.28978165041157844
+        ],
+        "ibm-granite-99ed3dfe/unsloth-9a5a78f4": [
+          -0.13588662871778864,
+          0.26779844008083287
+        ]
+      },
+      "projected_interval_midpoint": {
+        "devquasar-1d7d48ed": 0.04974399047736781,
+        "ibm-granite-99ed3dfe": 0.024635443022604384,
+        "unsloth-9a5a78f4": -0.0743794334999722
+      },
+      "strict_decided_pairs": 0,
+      "tolerance": 0.0001,
+      "upper_regret": {
+        "devquasar-1d7d48ed": 0.28978165041157844,
+        "ibm-granite-99ed3dfe": 0.26779844008083287,
+        "unsloth-9a5a78f4": 0.13588662871778864
+      }
+    }
+  },
+  "common_metadata_bytes": 18260,
+  "family": "granite-4.0-350m",
+  "manifest_bytes": 19571,
+  "meta_sha256": "083d67385a3d56c7fd06b7672407ed1d3aa15c69b9599a64e413266e034d7f9f",
+  "mode": "prefix",
+  "vocab": 100352
+}

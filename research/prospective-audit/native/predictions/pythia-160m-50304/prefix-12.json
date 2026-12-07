@@ -1,0 +1,147 @@
+{
+  "budget_bits": 12,
+  "candidate_sha256": {
+    "amai-gsu-15e6f23f": "6e7e988e8f49adc446f60a5a9a7e1e45f0d641f949ea84e5525b07d42a1927eb",
+    "mradermacher-165563a1": "664993495e8a11a9f13724f53efa1d3dc612eabe532460a81c218d5bc9e98c41",
+    "mradermacher-748ff7f8": "633b0b87a6dc0c4e35b38bae78f53059ac8238be1345d0575facfd5ff714d68d",
+    "quantfactory-f7dde46f": "cc3c38ec17bdf4469c03735d402cd44d3683e24f5fb01a96516f54008b663211"
+  },
+  "cells": {
+    "gum-dev": {
+      "all_rows": 96,
+      "b13032_point_choice": null,
+      "b13032_truncated_point_kl": {},
+      "bin_center_choice": "mradermacher-165563a1",
+      "bin_center_cross_entropy": {
+        "amai-gsu-15e6f23f": 3.8389369310979227,
+        "mradermacher-165563a1": 3.8294427430360365,
+        "mradermacher-748ff7f8": 3.840530535519534,
+        "quantfactory-f7dde46f": 3.8409655371999114
+      },
+      "byte_cap": 7244588,
+      "bytes_read": 7244588,
+      "candidate_rows_evaluated": 384,
+      "certified_gamma_actions": [
+        "mradermacher-165563a1"
+      ],
+      "certified_strict_winners": [
+        "mradermacher-165563a1"
+      ],
+      "interval_midpoint_choice": "mradermacher-165563a1",
+      "logical_ranges": 1,
+      "native_full_bytes": 9659180,
+      "opened_rows": 96,
+      "pair_intervals": {
+        "amai-gsu-15e6f23f/mradermacher-165563a1": [
+          0.008560977057667021,
+          0.010427578839139157
+        ],
+        "amai-gsu-15e6f23f/mradermacher-748ff7f8": [
+          -0.0021270626835876794,
+          -0.0010599361678748634
+        ],
+        "amai-gsu-15e6f23f/quantfactory-f7dde46f": [
+          -0.0025359884255644403,
+          -0.001521050669923214
+        ],
+        "mradermacher-165563a1/mradermacher-748ff7f8": [
+          -0.012004668096863326,
+          -0.010171014151552162
+        ],
+        "mradermacher-165563a1/quantfactory-f7dde46f": [
+          -0.012436418307983048,
+          -0.010609287898351732
+        ],
+        "mradermacher-748ff7f8/quantfactory-f7dde46f": [
+          -0.0008639062735146946,
+          -6.1111829875630044e-06
+        ]
+      },
+      "projected_interval_midpoint": {
+        "amai-gsu-15e6f23f": 0.0019574196583093304,
+        "mradermacher-165563a1": -0.010701657391926073,
+        "mradermacher-748ff7f8": 0.004082110607229295,
+        "quantfactory-f7dde46f": 0.0046621271263874485
+      },
+      "strict_decided_pairs": 6,
+      "tolerance": 0.0001,
+      "upper_regret": {
+        "amai-gsu-15e6f23f": 0.010427578839139157,
+        "mradermacher-165563a1": 0.0,
+        "mradermacher-748ff7f8": 0.012004668096863326,
+        "quantfactory-f7dde46f": 0.012436418307983048
+      }
+    },
+    "simplewiki": {
+      "all_rows": 96,
+      "b13032_point_choice": null,
+      "b13032_truncated_point_kl": {},
+      "bin_center_choice": "mradermacher-165563a1",
+      "bin_center_cross_entropy": {
+        "amai-gsu-15e6f23f": 3.374219411450626,
+        "mradermacher-165563a1": 3.3358025195878036,
+        "mradermacher-748ff7f8": 3.366402087359969,
+        "quantfactory-f7dde46f": 3.3569371458172697
+      },
+      "byte_cap": 7244588,
+      "bytes_read": 7244588,
+      "candidate_rows_evaluated": 384,
+      "certified_gamma_actions": [
+        "mradermacher-165563a1"
+      ],
+      "certified_strict_winners": [
+        "mradermacher-165563a1"
+      ],
+      "interval_midpoint_choice": "mradermacher-165563a1",
+      "logical_ranges": 1,
+      "native_full_bytes": 9659180,
+      "opened_rows": 96,
+      "pair_intervals": {
+        "amai-gsu-15e6f23f/mradermacher-165563a1": [
+          0.03704064921439454,
+          0.03979382262245994
+        ],
+        "amai-gsu-15e6f23f/mradermacher-748ff7f8": [
+          0.006892976203899124,
+          0.008741494302292815
+        ],
+        "amai-gsu-15e6f23f/quantfactory-f7dde46f": [
+          0.01653560382963273,
+          0.01802894547221681
+        ],
+        "mradermacher-165563a1/mradermacher-748ff7f8": [
+          -0.03208310782861242,
+          -0.02911668187127643
+        ],
+        "mradermacher-165563a1/quantfactory-f7dde46f": [
+          -0.022468690702153047,
+          -0.019801106663476273
+        ],
+        "mradermacher-748ff7f8/quantfactory-f7dde46f": [
+          0.008797241501727376,
+          0.010132819840561396
+        ]
+      },
+      "projected_interval_midpoint": {
+        "amai-gsu-15e6f23f": 0.021172248607482663,
+        "mradermacher-165563a1": -0.030050676483728774,
+        "mradermacher-748ff7f8": 0.010749230089330949,
+        "quantfactory-f7dde46f": -0.0018708022130848323
+      },
+      "strict_decided_pairs": 6,
+      "tolerance": 0.0001,
+      "upper_regret": {
+        "amai-gsu-15e6f23f": 0.03979382262245994,
+        "mradermacher-165563a1": 0.0,
+        "mradermacher-748ff7f8": 0.03208310782861242,
+        "quantfactory-f7dde46f": 0.022468690702153047
+      }
+    }
+  },
+  "common_metadata_bytes": 18390,
+  "family": "pythia-160m",
+  "manifest_bytes": 19557,
+  "meta_sha256": "7f5258ebaf404e6af5d12371fae5770f6580f426889419fb6df62682543e9d04",
+  "mode": "prefix",
+  "vocab": 50304
+}

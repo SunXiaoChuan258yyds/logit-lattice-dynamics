@@ -1,0 +1,144 @@
+{
+  "budget_bits": 8,
+  "candidate_sha256": {
+    "devquasar-1d7d48ed": "59a8c0ba9f4e8c5dceb9d7ac4d472d3cb980fa6d88c731840387ef154a1c4027",
+    "ibm-granite-99ed3dfe": "d25188b1c37318ed6f33aa4056018190351fb1a4d0fea04446e86721dd02387a",
+    "unsloth-9a5a78f4": "57628f8fecaa0e4969450c6924dd05e2adcd1a4a999a0aeff52ac33d3ab11360"
+  },
+  "cells": {
+    "gum-dev": {
+      "all_rows": 96,
+      "b13032_point_choice": "unsloth-9a5a78f4",
+      "b13032_truncated_point_kl": {
+        "devquasar-1d7d48ed": 0.13730172987443173,
+        "ibm-granite-99ed3dfe": 0.12569004551728147,
+        "unsloth-9a5a78f4": 0.05410520511633026
+      },
+      "bin_center_choice": "unsloth-9a5a78f4",
+      "bin_center_cross_entropy": {
+        "devquasar-1d7d48ed": 2.6859070400763314,
+        "ibm-granite-99ed3dfe": 2.6744419592016997,
+        "unsloth-9a5a78f4": 2.6027892888632076
+      },
+      "byte_cap": 9634604,
+      "bytes_read": 9634220,
+      "candidate_rows_evaluated": 288,
+      "certified_gamma_actions": [],
+      "certified_strict_winners": [],
+      "interval_midpoint_choice": "ibm-granite-99ed3dfe",
+      "logical_row_reads_plus_header": 49,
+      "native_full_bytes": 19268396,
+      "opened_rows": 48,
+      "pair_intervals": {
+        "devquasar-1d7d48ed/ibm-granite-99ed3dfe": [
+          -0.5959828988595574,
+          0.6162648186505522
+        ],
+        "devquasar-1d7d48ed/unsloth-9a5a78f4": [
+          -1.7197303335619907,
+          1.7124278176790302
+        ],
+        "ibm-granite-99ed3dfe/unsloth-9a5a78f4": [
+          -1.7141502035958096,
+          1.6709515814670608
+        ]
+      },
+      "projected_interval_midpoint": {
+        "devquasar-1d7d48ed": 0.0032448509770085787,
+        "ibm-granite-99ed3dfe": -0.015870135479935904,
+        "unsloth-9a5a78f4": 0.012625284502927325
+      },
+      "read_documents": [
+        "GUM_speech_impeachment",
+        "GUM_bio_emperor",
+        "GUM_speech_inauguration",
+        "GUM_voyage_coron",
+        "GUM_podcast_wrestling",
+        "GUM_textbook_labor",
+        "GUM_interview_cyclone",
+        "GUM_vlog_portland",
+        "GUM_textbook_governments",
+        "GUM_fiction_lunre",
+        "GUM_conversation_grounded",
+        "GUM_interview_gaming"
+      ],
+      "strict_decided_pairs": 0,
+      "tolerance": 0.0001,
+      "upper_regret": {
+        "devquasar-1d7d48ed": 1.7124278176790302,
+        "ibm-granite-99ed3dfe": 1.6709515814670608,
+        "unsloth-9a5a78f4": 1.7197303335619907
+      }
+    },
+    "simplewiki": {
+      "all_rows": 96,
+      "b13032_point_choice": "unsloth-9a5a78f4",
+      "b13032_truncated_point_kl": {
+        "devquasar-1d7d48ed": 0.17075691991667763,
+        "ibm-granite-99ed3dfe": 0.13822990329783802,
+        "unsloth-9a5a78f4": 0.0840413356888745
+      },
+      "bin_center_choice": "unsloth-9a5a78f4",
+      "bin_center_cross_entropy": {
+        "devquasar-1d7d48ed": 2.714475151788221,
+        "ibm-granite-99ed3dfe": 2.6820516926247344,
+        "unsloth-9a5a78f4": 2.6284519549218017
+      },
+      "byte_cap": 9634604,
+      "bytes_read": 9634220,
+      "candidate_rows_evaluated": 288,
+      "certified_gamma_actions": [],
+      "certified_strict_winners": [],
+      "interval_midpoint_choice": "ibm-granite-99ed3dfe",
+      "logical_row_reads_plus_header": 49,
+      "native_full_bytes": 19268396,
+      "opened_rows": 48,
+      "pair_intervals": {
+        "devquasar-1d7d48ed/ibm-granite-99ed3dfe": [
+          -0.6394682738522692,
+          0.6976468674847519
+        ],
+        "devquasar-1d7d48ed/unsloth-9a5a78f4": [
+          -1.856970412902392,
+          1.838631180880331
+        ],
+        "ibm-granite-99ed3dfe/unsloth-9a5a78f4": [
+          -1.8935017271226031,
+          1.776141882130137
+        ]
+      },
+      "projected_interval_midpoint": {
+        "devquasar-1d7d48ed": 0.009959840402605419,
+        "ibm-granite-99ed3dfe": -0.04388460965623722,
+        "unsloth-9a5a78f4": 0.033924769253631804
+      },
+      "read_documents": [
+        "636802",
+        "99736",
+        "530212",
+        "349478",
+        "126436",
+        "730042",
+        "654119",
+        "205703",
+        "124315",
+        "282691",
+        "103304",
+        "133"
+      ],
+      "strict_decided_pairs": 0,
+      "tolerance": 0.0001,
+      "upper_regret": {
+        "devquasar-1d7d48ed": 1.838631180880331,
+        "ibm-granite-99ed3dfe": 1.776141882130137,
+        "unsloth-9a5a78f4": 1.8935017271226031
+      }
+    }
+  },
+  "common_metadata_bytes": 18260,
+  "family": "granite-4.0-350m",
+  "manifest_bytes": 19571,
+  "meta_sha256": "083d67385a3d56c7fd06b7672407ed1d3aa15c69b9599a64e413266e034d7f9f",
+  "mode": "matched-rows",
+  "vocab": 100352
+}
