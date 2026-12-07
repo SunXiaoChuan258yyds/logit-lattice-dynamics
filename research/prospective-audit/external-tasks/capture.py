@@ -1,6 +1,7 @@
 """Whole-GGUF and native-token audits, capped model capture, and teacher-only emission."""
 import argparse
 from collections import Counter
+import ctypes
 import hashlib
 import math
 import os
@@ -150,13 +151,22 @@ def emit_scope(dest,names,docs,rows,qsrc):
 
 
 def pack(args):
+    import ucrt_log
     pre=read(HERE/"preflight.json");cap=read(args.work/"capture.json");docs=read(HERE/"inputs.json")["dataset"]["documents"];receipt={}
+    audit=read(AUDIT/"native/fullword/normalizer/evidence/ucrt-expf.json")
+    crt=ctypes.CDLL("ucrtbase.dll")
+    crt._controlfp.argtypes=[ctypes.c_uint,ctypes.c_uint];crt._controlfp.restype=ctypes.c_uint
+    log_machine=ucrt_log.capture()
+    if log_machine!=read(AUDIT/"native/fullword/normalizer/ucrt-log-tables.json"):raise ValueError("Changed UCRT logarithm dispatch or tables")
     with compiled_writer(args.source,args.zig) as (cpp,build):
+        if build["ucrtbase_sha256"]!=audit["ucrt_sha256"]:raise ValueError("UCRT differs from the audited elementary functions")
         for fam in ("danube","olmo"):
             name=fam+"-teacher"
             if name not in cap["models"] or name in cap["failures"]:continue
             names=sorted({n for k,t in pre["tasks"].items() if k.startswith(fam+"/") and not t["reasons"] for n in t["files"] if n not in cap["failures"]})
             begin=time.perf_counter();m=cap["models"][name];folder=args.work/fam/"capture"/(m["alias_of"] or name);rows=[]
+            control=int(crt._controlfp(0,0));rounding=int(crt.fegetround())
+            if control!=0x8001f or rounding!=0:raise ValueError("Producer floating environment differs from UCRT audit")
             for doc,h in zip(docs,m["array_sha256"]):
                 f=folder/(str(doc["index"])+".npy");assert sha(f)==h
                 z=np.load(f,allow_pickle=False)[0].copy();rows.append((cpp(z).tobytes(),z))
@@ -167,8 +177,9 @@ def pack(args):
                 scopes[sid]=emit_scope(args.work/fam/"packets"/sid,names,docs[i:j],rows[i:j],args.qeval_source)
                 dense=escrow/(sid+".npy");np.save(dense,np.stack([z for raw,z in rows[i:j]]))
                 scopes[sid]["escrow_sha256"]=sha(dense)
-            receipt[fam]={"cpp_rows_seconds":sec,"scopes":scopes}
-    save(args.work/"production.json",{"writer":build,"families":receipt})
+            if int(crt._controlfp(0,0))!=control or int(crt.fegetround())!=rounding:raise ValueError("Changed producer floating environment")
+            receipt[fam]={"cpp_rows_seconds":sec,"controlfp":hex(control),"fegetround":rounding,"scopes":scopes}
+    save(args.work/"production.json",{"writer":dict(build,log_dispatch=log_machine["dispatch"]),"families":receipt})
 
 
 if __name__=="__main__":

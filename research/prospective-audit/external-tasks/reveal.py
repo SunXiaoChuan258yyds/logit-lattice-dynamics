@@ -29,7 +29,7 @@ def dense(path,expected,arr,names):
     limits=mean_bounds(bounds);truth=choose(limits,names,pick)
     return {"means":means,"interval":limits,"point_winner":pick,"adequate":truth["adequate"],
             "regrets":{n:v-means[pick] for n,v in means.items()},"fallback_pick":pick if pick in truth["adequate"] else None,
-            "row_kl":vals,"seconds":time.perf_counter()-begin,"teacher_bytes":len(payload)}
+            "row_kl":vals,"row_intervals":bounds,"seconds":time.perf_counter()-begin,"teacher_bytes":len(payload)}
 
 
 def labels(work,fam,name,tokens,model,sl):

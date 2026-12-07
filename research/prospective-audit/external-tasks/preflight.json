@@ -1,0 +1,417 @@
+{
+  "manifest_sha256": "75bf91c764d92de4e1d1e8fe5566e3929d2861d59ac1a56f8571318985ab457e",
+  "dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+  "files": {
+    "danube-teacher": {
+      "status": "ok",
+      "gguf": "4c429fcbbe0a2b11792c41695a10831ec56ac07d1d038785c36a5d830fc092f2",
+      "signature": "ea619e346a49fc2b07448b3ed7d2d185bb22635de2ec5dc54595fc828c5e8ca2",
+      "tensors": 147,
+      "tensor_types": {
+        "1": 114,
+        "0": 33
+      },
+      "file_type": 1,
+      "architecture": "llama",
+      "geometry": {
+        "llama.block_count": 16,
+        "llama.context_length": 8192,
+        "llama.embedding_length": 1536,
+        "llama.feed_forward_length": 4096,
+        "llama.attention.head_count": 16,
+        "llama.attention.head_count_kv": 8,
+        "llama.rope.freq_base": 100000.0,
+        "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "llama.vocab_size": 32000,
+        "llama.rope.dimension_count": 96
+      },
+      "vocab": 32000,
+      "output_id_sha256": "e0c2c938d01370d8f1639541d3012d4f083498ac6628de58c1c2c4e839962694",
+      "tokenizer_types": {
+        "3": 3,
+        "6": 256,
+        "1": 31741
+      },
+      "declared_padding_ids": [
+        12342,
+        13712,
+        18273
+      ],
+      "observed_input_sha256": "f28bbaee84782b6ba05e5676acf47f57d5725689498a2cd3dd87dc457e052222"
+    },
+    "olmo-teacher": {
+      "status": "ok",
+      "gguf": "15675ee1aeeeb0670264367832c4c77f73cbadd41e7dd13ea8e4358ab3494d7e",
+      "signature": "0379e42f00202376c283ff374e13d248dc5552c2bc2e1c9c7fe94a3c573f03a1",
+      "tensors": 113,
+      "tensor_types": {
+        "1": 113
+      },
+      "file_type": 1,
+      "architecture": "olmo",
+      "geometry": {
+        "olmo.block_count": 16,
+        "olmo.context_length": 2048,
+        "olmo.embedding_length": 2048,
+        "olmo.feed_forward_length": 8192,
+        "olmo.attention.head_count": 16,
+        "olmo.attention.head_count_kv": 16,
+        "olmo.rope.freq_base": 10000.0,
+        "olmo.attention.layer_norm_epsilon": 9.999999747378752e-06
+      },
+      "vocab": 50304,
+      "output_id_sha256": "71ddf5437aea0a0859cbffdb1b56fd3640d60956aebbb205d13e129485169de1",
+      "tokenizer_types": {
+        "4": 26,
+        "3": 2,
+        "1": 50252,
+        "5": 24
+      },
+      "declared_padding_ids": [
+        1,
+        13294,
+        17333,
+        45565
+      ],
+      "observed_input_sha256": "01048ccda5ed9bc68422857d246ed9e589f760b2f42127e611b1485cd468ba08"
+    },
+    "danube-i1-q4-k-m": {
+      "status": "ok",
+      "gguf": "52ed54a787b4462a3f83e278adeee439f068575ae9f81d472037cc2b34c08660",
+      "signature": "1a22f601db1d5d8925ef6126c8569b77490b5f86affae7c58d2102a1ae7fa3b1",
+      "tensors": 147,
+      "tensor_types": {
+        "14": 17,
+        "12": 97,
+        "0": 33
+      },
+      "file_type": 15,
+      "architecture": "llama",
+      "geometry": {
+        "llama.block_count": 16,
+        "llama.context_length": 8192,
+        "llama.embedding_length": 1536,
+        "llama.feed_forward_length": 4096,
+        "llama.attention.head_count": 16,
+        "llama.attention.head_count_kv": 8,
+        "llama.rope.freq_base": 100000.0,
+        "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "llama.vocab_size": 32000,
+        "llama.rope.dimension_count": 96
+      },
+      "vocab": 32000,
+      "output_id_sha256": "e0c2c938d01370d8f1639541d3012d4f083498ac6628de58c1c2c4e839962694",
+      "tokenizer_types": {
+        "3": 3,
+        "6": 256,
+        "1": 31741
+      },
+      "declared_padding_ids": [
+        12342,
+        13712,
+        18273
+      ],
+      "observed_input_sha256": "f28bbaee84782b6ba05e5676acf47f57d5725689498a2cd3dd87dc457e052222"
+    },
+    "danube-i1-q4-k-s": {
+      "status": "ok",
+      "gguf": "eec8800f5888f321e077479b3867fefaec702e7d5ae5b988c946dafad8fc5e76",
+      "signature": "d68ceffbbca3222b28c51df834756fcd3be7f66d6a4cc74dce70a7925697cc3e",
+      "tensors": 147,
+      "tensor_types": {
+        "14": 1,
+        "12": 107,
+        "0": 33,
+        "13": 6
+      },
+      "file_type": 14,
+      "architecture": "llama",
+      "geometry": {
+        "llama.block_count": 16,
+        "llama.context_length": 8192,
+        "llama.embedding_length": 1536,
+        "llama.feed_forward_length": 4096,
+        "llama.attention.head_count": 16,
+        "llama.attention.head_count_kv": 8,
+        "llama.rope.freq_base": 100000.0,
+        "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "llama.vocab_size": 32000,
+        "llama.rope.dimension_count": 96
+      },
+      "vocab": 32000,
+      "output_id_sha256": "e0c2c938d01370d8f1639541d3012d4f083498ac6628de58c1c2c4e839962694",
+      "tokenizer_types": {
+        "3": 3,
+        "6": 256,
+        "1": 31741
+      },
+      "declared_padding_ids": [
+        12342,
+        13712,
+        18273
+      ],
+      "observed_input_sha256": "f28bbaee84782b6ba05e5676acf47f57d5725689498a2cd3dd87dc457e052222"
+    },
+    "danube-static-q4-k-m": {
+      "status": "ok",
+      "gguf": "0fbe6da64edea0423f9a0c23c6e9849ea07efaff4caafb51ec012002248b1376",
+      "signature": "4d1c25810143a0a9d3e4f9104692d9466775f5060a298ad116a87502fb3e89f4",
+      "tensors": 147,
+      "tensor_types": {
+        "14": 17,
+        "12": 97,
+        "0": 33
+      },
+      "file_type": 15,
+      "architecture": "llama",
+      "geometry": {
+        "llama.block_count": 16,
+        "llama.context_length": 8192,
+        "llama.embedding_length": 1536,
+        "llama.feed_forward_length": 4096,
+        "llama.attention.head_count": 16,
+        "llama.attention.head_count_kv": 8,
+        "llama.rope.freq_base": 100000.0,
+        "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "llama.vocab_size": 32000,
+        "llama.rope.dimension_count": 96
+      },
+      "vocab": 32000,
+      "output_id_sha256": "e0c2c938d01370d8f1639541d3012d4f083498ac6628de58c1c2c4e839962694",
+      "tokenizer_types": {
+        "3": 3,
+        "6": 256,
+        "1": 31741
+      },
+      "declared_padding_ids": [
+        12342,
+        13712,
+        18273
+      ],
+      "observed_input_sha256": "f28bbaee84782b6ba05e5676acf47f57d5725689498a2cd3dd87dc457e052222"
+    },
+    "danube-static-q4-k-s": {
+      "status": "ok",
+      "gguf": "9757a41cf1beb92cd7a9fe3fac77b9850b992507bb0f1ae475d54436a9d3723a",
+      "signature": "92b39f49bf93183e6cbddf257bcb7b9836f0b0ab0ce4bb5073620668a842c0b0",
+      "tensors": 147,
+      "tensor_types": {
+        "14": 1,
+        "12": 107,
+        "0": 33,
+        "13": 6
+      },
+      "file_type": 14,
+      "architecture": "llama",
+      "geometry": {
+        "llama.block_count": 16,
+        "llama.context_length": 8192,
+        "llama.embedding_length": 1536,
+        "llama.feed_forward_length": 4096,
+        "llama.attention.head_count": 16,
+        "llama.attention.head_count_kv": 8,
+        "llama.rope.freq_base": 100000.0,
+        "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "llama.vocab_size": 32000,
+        "llama.rope.dimension_count": 96
+      },
+      "vocab": 32000,
+      "output_id_sha256": "e0c2c938d01370d8f1639541d3012d4f083498ac6628de58c1c2c4e839962694",
+      "tokenizer_types": {
+        "3": 3,
+        "6": 256,
+        "1": 31741
+      },
+      "declared_padding_ids": [
+        12342,
+        13712,
+        18273
+      ],
+      "observed_input_sha256": "f28bbaee84782b6ba05e5676acf47f57d5725689498a2cd3dd87dc457e052222"
+    },
+    "olmo-i1-q4-k-m": {
+      "status": "ok",
+      "gguf": "80a5e795ef7a5042d28d3b4b048ed3167b9dad7d1dcfb4c41d73f8fb2f1de721",
+      "signature": "083e8b63bdc4fd6a6799da5668cb109a37327b811fefd8ce4cc0d157b89f8053",
+      "tensors": 113,
+      "tensor_types": {
+        "14": 17,
+        "12": 96
+      },
+      "file_type": 15,
+      "architecture": "olmo",
+      "geometry": {
+        "olmo.block_count": 16,
+        "olmo.context_length": 2048,
+        "olmo.embedding_length": 2048,
+        "olmo.feed_forward_length": 8192,
+        "olmo.attention.head_count": 16,
+        "olmo.attention.head_count_kv": 16,
+        "olmo.rope.freq_base": 10000.0,
+        "olmo.attention.layer_norm_epsilon": 9.999999747378752e-06
+      },
+      "vocab": 50304,
+      "output_id_sha256": "71ddf5437aea0a0859cbffdb1b56fd3640d60956aebbb205d13e129485169de1",
+      "tokenizer_types": {
+        "4": 26,
+        "3": 2,
+        "1": 50252,
+        "5": 24
+      },
+      "declared_padding_ids": [
+        1,
+        13294,
+        17333,
+        45565
+      ],
+      "observed_input_sha256": "01048ccda5ed9bc68422857d246ed9e589f760b2f42127e611b1485cd468ba08"
+    },
+    "olmo-i1-q4-k-s": {
+      "status": "ok",
+      "gguf": "c480081dc4edbaea0f8e70a523a2e7b40491559de7b97da1dcc2d7543fc9cd95",
+      "signature": "e16f4b314414bd8bf29db71432767d5e7f707028de5d283fec598962fedac762",
+      "tensors": 113,
+      "tensor_types": {
+        "14": 1,
+        "12": 106,
+        "13": 6
+      },
+      "file_type": 14,
+      "architecture": "olmo",
+      "geometry": {
+        "olmo.block_count": 16,
+        "olmo.context_length": 2048,
+        "olmo.embedding_length": 2048,
+        "olmo.feed_forward_length": 8192,
+        "olmo.attention.head_count": 16,
+        "olmo.attention.head_count_kv": 16,
+        "olmo.rope.freq_base": 10000.0,
+        "olmo.attention.layer_norm_epsilon": 9.999999747378752e-06
+      },
+      "vocab": 50304,
+      "output_id_sha256": "71ddf5437aea0a0859cbffdb1b56fd3640d60956aebbb205d13e129485169de1",
+      "tokenizer_types": {
+        "4": 26,
+        "3": 2,
+        "1": 50252,
+        "5": 24
+      },
+      "declared_padding_ids": [
+        1,
+        13294,
+        17333,
+        45565
+      ],
+      "observed_input_sha256": "01048ccda5ed9bc68422857d246ed9e589f760b2f42127e611b1485cd468ba08"
+    },
+    "olmo-static-q4-k-m": {
+      "status": "ok",
+      "gguf": "5a703d3bc8f864fe027aed97109f1efbfb7a48538db56dc6c0666372c3247a7c",
+      "signature": "d38c6cdd308ce02a0eff66dc17cd8cabcfd0f5635551b417f55ca532413c0910",
+      "tensors": 113,
+      "tensor_types": {
+        "14": 17,
+        "12": 96
+      },
+      "file_type": 15,
+      "architecture": "olmo",
+      "geometry": {
+        "olmo.block_count": 16,
+        "olmo.context_length": 2048,
+        "olmo.embedding_length": 2048,
+        "olmo.feed_forward_length": 8192,
+        "olmo.attention.head_count": 16,
+        "olmo.attention.head_count_kv": 16,
+        "olmo.rope.freq_base": 10000.0,
+        "olmo.attention.layer_norm_epsilon": 9.999999747378752e-06
+      },
+      "vocab": 50304,
+      "output_id_sha256": "71ddf5437aea0a0859cbffdb1b56fd3640d60956aebbb205d13e129485169de1",
+      "tokenizer_types": {
+        "4": 26,
+        "3": 2,
+        "1": 50252,
+        "5": 24
+      },
+      "declared_padding_ids": [
+        1,
+        13294,
+        17333,
+        45565
+      ],
+      "observed_input_sha256": "01048ccda5ed9bc68422857d246ed9e589f760b2f42127e611b1485cd468ba08"
+    },
+    "olmo-static-q4-k-s": {
+      "status": "ok",
+      "gguf": "bfe118d91568740e35c2e734029802fb6edb9813c1fd1f653fbf55662fbed910",
+      "signature": "d8501b1cb9d06187f39de5153a7cfc5c18451ff44aa60a59b2ac9d19d2daf706",
+      "tensors": 113,
+      "tensor_types": {
+        "14": 1,
+        "12": 106,
+        "13": 6
+      },
+      "file_type": 14,
+      "architecture": "olmo",
+      "geometry": {
+        "olmo.block_count": 16,
+        "olmo.context_length": 2048,
+        "olmo.embedding_length": 2048,
+        "olmo.feed_forward_length": 8192,
+        "olmo.attention.head_count": 16,
+        "olmo.attention.head_count_kv": 16,
+        "olmo.rope.freq_base": 10000.0,
+        "olmo.attention.layer_norm_epsilon": 9.999999747378752e-06
+      },
+      "vocab": 50304,
+      "output_id_sha256": "71ddf5437aea0a0859cbffdb1b56fd3640d60956aebbb205d13e129485169de1",
+      "tokenizer_types": {
+        "4": 26,
+        "3": 2,
+        "1": 50252,
+        "5": 24
+      },
+      "declared_padding_ids": [
+        1,
+        13294,
+        17333,
+        45565
+      ],
+      "observed_input_sha256": "01048ccda5ed9bc68422857d246ed9e589f760b2f42127e611b1485cd468ba08"
+    }
+  },
+  "tasks": {
+    "danube/Q4_K_S": {
+      "files": [
+        "danube-i1-q4-k-s",
+        "danube-static-q4-k-s"
+      ],
+      "reasons": [],
+      "equal_named_tensors": false
+    },
+    "danube/Q4_K_M": {
+      "files": [
+        "danube-i1-q4-k-m",
+        "danube-static-q4-k-m"
+      ],
+      "reasons": [],
+      "equal_named_tensors": false
+    },
+    "olmo/Q4_K_S": {
+      "files": [
+        "olmo-i1-q4-k-s",
+        "olmo-static-q4-k-s"
+      ],
+      "reasons": [],
+      "equal_named_tensors": false
+    },
+    "olmo/Q4_K_M": {
+      "files": [
+        "olmo-i1-q4-k-m",
+        "olmo-static-q4-k-m"
+      ],
+      "reasons": [],
+      "equal_named_tensors": false
+    }
+  }
+}

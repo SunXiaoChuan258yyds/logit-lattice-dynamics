@@ -52,7 +52,8 @@ def fetch(work,proxy,workers):
                 if len(raw)!=stop-i+1:raise ValueError("Short response")
                 with lock:
                     with (w/(k+".part")).open("r+b") as f:f.seek(i);f.write(raw)
-                    data["done"][k].append(i);tmp=ledger.with_suffix(".tmp");tmp.write_text(json.dumps(data));os.replace(tmp,ledger)
+                    if i not in data["done"][k]:data["done"][k].append(i)
+                    tmp=ledger.with_suffix(".tmp");tmp.write_text(json.dumps(data));os.replace(tmp,ledger)
                     if len(data["done"][k])==(size+CHUNK-1)//CHUNK:
                         part=w/(k+".part")
                         if part.stat().st_size!=size or digest(part)!=item["sha256"]:raise RuntimeError("Wrong complete SHA for "+k)
@@ -64,6 +65,12 @@ def fetch(work,proxy,workers):
     with ThreadPoolExecutor(workers) as pool:
         futures=[pool.submit(transfer,j) for j in sorted(jobs)]
         for f in as_completed(futures):f.result()
+    for k,item in items.items():
+        dest=w/(k+".gguf")
+        if dest.exists():continue
+        part=w/(k+".part")
+        if part.stat().st_size!=item["bytes"] or digest(part)!=item["sha256"]:raise ValueError("Incomplete "+k)
+        os.replace(part,dest)
 
 
 if __name__=="__main__":
