@@ -123,6 +123,13 @@ def run(out):
         from reproduce import same
         same(rebuilt,canonical,"market")
     verify(raw)
+    from market_packet_reader import replay as replay_packet_only
+    if replay_packet_only(raw)!=json.loads((raw/"packet-only.json").read_bytes()):
+        raise ArithmeticError("Physical-packet-only selection changed")
+    from market_cross_family import replay as replay_lfm
+    lfm=ROOT/"results/market_cross_family"
+    if replay_lfm(lfm)!=json.loads((lfm/"summary.json").read_bytes()):
+        raise ArithmeticError("Independent-family replay costs changed")
     from market_fixed_order import compare
     if compare(raw)!=json.loads((raw/"fixed-orders.json").read_bytes()):
         raise ArithmeticError("Fixed-order replay controls changed")
@@ -166,4 +173,4 @@ def run(out):
     for rebuilt_name,archived_name in (("market-table.csv","market-panel.csv"),("gum-table.csv","market-gum.csv")):
         if records(dest/rebuilt_name)!=records(ROOT/"tables"/archived_name):
             raise ValueError("Published CSV table differs from rebuilt records: "+archived_name)
-    print("Rebuilt five-candidate market scores, bounds, replay decisions and the byte-identical teacher comparison.")
+    print("Rebuilt five-file Qwen scores, the eight-case FP32 certificate, held-out GUM scores and the independent 16-file LFM2 replay costs.")
