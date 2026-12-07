@@ -1,0 +1,3102 @@
+{
+  "inputs_sha256": "a57aee05b1adc5e6169db3bf9ee4233dc65e586588d79a015151f3835da87d08",
+  "preflight_sha256": "4674471ad3f595fe164712219e92bc5d7390b859c661aa4da45284b54ea08ff6",
+  "reader_sha256": "0b7c6e3a7de3b66a6431f298ebef7bd9af77e83410b1061fcd638ef1c8af6da2",
+  "gamma": 0.0001,
+  "panels": {
+    "panel-01": {
+      "candidate_sha256": {
+        "imatrix-iq3-m": "b02244fd3b814a1e4199d09e811ae66ed84b314bc6f21592d3f19ea3c9900844",
+        "imatrix-iq3-s": "fc1dd8baf218bc4f4f5fc2f3fe3c3842fd9294f597f93981a236a0c2b963dace",
+        "imatrix-iq3-xs": "13f96b3b2a8fdf322e150ea1b1ac6e0eadd34980d058f82f4c6d3ad1e921ed68",
+        "imatrix-iq3-xxs": "0b0f1221aee84c66c8ac1842f10672b417667db5b78d6bd1f03577f793139e1e",
+        "imatrix-q3-k-s": "edbe5c3e2b7dbaef64e0a42864f0c43d129f8ba9a304465220d26ff53683001b"
+      },
+      "meta_sha256": "fe68b27a6c9ebfa3c8696bb5527d72e7e81aef5c5f70aac1cb9c620346c4be9a",
+      "native_manifest_sha256": "5824e3a36c4983763eac577f705b8c9318357fabb10bc453e9debecd1e45a83c",
+      "candidate_array_bytes": 30720640,
+      "common_metadata_bytes": 10036,
+      "shared_array_verification_seconds": 0.0705168999847956,
+      "certificate_preparation_seconds": 0.8523158000316471,
+      "qeval": {
+        "scores": {
+          "imatrix-iq3-m": 0.05879997563769016,
+          "imatrix-iq3-s": 0.05363886485104569,
+          "imatrix-iq3-xs": 0.13840165692986056,
+          "imatrix-iq3-xxs": 0.15006361065882887,
+          "imatrix-q3-k-s": 0.259002577469762
+        },
+        "pick": "imatrix-iq3-s",
+        "seconds": 5.340560999989975,
+        "bytes": 73920,
+        "packet_sha256": "75c9e6df509caeed0d6ace5f29b8ec77e11a5e357bc50d80dde700a32fa4f5ae",
+        "execution": "2.6.0+cpu CPU"
+      },
+      "stages": {
+        "4": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.031314032553957,
+              0.03437628274057433
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.17478653986217502,
+              -0.0015545805527888655
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.2517887584905425,
+              0.020556266205301682
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.33653381356485706,
+              -0.06231459646239525
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.1686506850220842,
+              -0.009543931832221908
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.24384635021399195,
+              0.009718046899328989
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.33625331725522806,
+              -0.0647099493071904
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.12911084737027922,
+              0.07300153807815729
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.25415799964835184,
+              0.03188585235174886
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.24889716493145286,
+              0.08120315779285442
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.03437628274057433,
+            "imatrix-iq3-s": 0.031314032553957,
+            "imatrix-iq3-xs": 0.17478653986217502,
+            "imatrix-iq3-xxs": 0.2517887584905425,
+            "imatrix-q3-k-s": 0.33653381356485706
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 768428,
+          "cumulative_seconds": 1.1316446000128053
+        },
+        "6": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.002668341588649463,
+              0.012258562004856486
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.09933476799399837,
+              -0.060895627521357985
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.12379580907570842,
+              -0.0655760631971919
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.23213925341743524,
+              -0.17051624928880835
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.10293538271196391,
+              -0.06697546265412374
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.12690404653149537,
+              -0.07200840720475601
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.237001904787824,
+              -0.1752403146729014
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.03781415861964891,
+              0.008479897624064973
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.1545023805211992,
+              -0.08876428580900561
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.14444447857707143,
+              -0.06928276636374353
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.012258562004856486,
+            "imatrix-iq3-s": 0.002668341588649463,
+            "imatrix-iq3-xs": 0.10293538271196391,
+            "imatrix-iq3-xxs": 0.12690404653149537,
+            "imatrix-q3-k-s": 0.237001904787824
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 1152428,
+          "cumulative_seconds": 2.2139753000228666
+        },
+        "8": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.0028313903725560776,
+              0.006836643037926968
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.08567457975601867,
+              -0.07494165403278352
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.10101471647544259,
+              -0.08482777481429124
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.21074828642363036,
+              -0.1939701176846041
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.0902106731909757,
+              -0.08008645591064388
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.10547571943430745,
+              -0.09005085200914935
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.21556518611583264,
+              -0.19884028254696945
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.019001587491995202,
+              -0.006226094508964399
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.13101673323837448,
+              -0.11314945806235092
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.11955277077780263,
+              -0.09943356761221095
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.006836643037926968,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.0902106731909757,
+            "imatrix-iq3-xxs": 0.10547571943430745,
+            "imatrix-q3-k-s": 0.21556518611583264
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 1536428,
+          "cumulative_seconds": 3.4862147999810986
+        },
+        "12": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.004551707631952104,
+              0.005246504290659027
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.08159805116179471,
+              -0.07935600803986921
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.09487255470746575,
+              -0.0915583833002445
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.20356023301728188,
+              -0.200184054078916
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.08646604748479632,
+              -0.08428622924525596
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.09974349232808173,
+              -0.09648563028194357
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.20843484002912727,
+              -0.20510765570540873
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.014059420515702479,
+              -0.011417465026926739
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.1231884408776264,
+              -0.11960185578912928
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.11063453791806793,
+              -0.10667880823171681
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.005246504290659027,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.08646604748479632,
+            "imatrix-iq3-xxs": 0.09974349232808173,
+            "imatrix-q3-k-s": 0.20843484002912727
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 2304428,
+          "cumulative_seconds": 4.84751980000874
+        },
+        "16": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.004661323756706604,
+              0.005150365006341655
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.08131299270375827,
+              -0.07959898785574065
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.09442116771510645,
+              -0.09190683256762515
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.20315776669591423,
+              -0.20060946814029798
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.08620519154313555,
+              -0.08451850761264124
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.09932110446858364,
+              -0.09681859663848079
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.2080391979795915,
+              -0.20553971611951946
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.01371320984825954,
+              -0.011702780041868855
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.12277758557123022,
+              -0.12007769256999615
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.11019297009608488,
+              -0.10724627425369108
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.005150365006341655,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.08620519154313555,
+            "imatrix-iq3-xxs": 0.09932110446858364,
+            "imatrix-q3-k-s": 0.2080391979795915
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 3072428,
+          "cumulative_seconds": 6.071558399999049
+        }
+      },
+      "first_certificate_bits": 8,
+      "planned_dense": false,
+      "direct": {
+        "upper_regret": {
+          "imatrix-iq3-m": 0.005150365006341655,
+          "imatrix-iq3-s": 0.0,
+          "imatrix-iq3-xs": 0.08620519154313555,
+          "imatrix-iq3-xxs": 0.09932110446858364,
+          "imatrix-q3-k-s": 0.2080391979795915
+        },
+        "adequate": [
+          "imatrix-iq3-s"
+        ],
+        "pick": "imatrix-iq3-s",
+        "pick_without_default": "imatrix-iq3-s",
+        "intervals": {
+          "imatrix-iq3-m/imatrix-iq3-s": [
+            0.004661323756706604,
+            0.005150365006341655
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xs": [
+            -0.08131299270375827,
+            -0.07959898785574065
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xxs": [
+            -0.09442116771510645,
+            -0.09190683256762515
+          ],
+          "imatrix-iq3-m/imatrix-q3-k-s": [
+            -0.20315776669591423,
+            -0.20060946814029798
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xs": [
+            -0.08620519154313555,
+            -0.08451850761264124
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xxs": [
+            -0.09932110446858364,
+            -0.09681859663848079
+          ],
+          "imatrix-iq3-s/imatrix-q3-k-s": [
+            -0.2080391979795915,
+            -0.20553971611951946
+          ],
+          "imatrix-iq3-xs/imatrix-iq3-xxs": [
+            -0.01371320984825954,
+            -0.011702780041868855
+          ],
+          "imatrix-iq3-xs/imatrix-q3-k-s": [
+            -0.12277758557123022,
+            -0.12007769256999615
+          ],
+          "imatrix-iq3-xxs/imatrix-q3-k-s": [
+            -0.11019297009608488,
+            -0.10724627425369108
+          ]
+        },
+        "native_bytes": 3072428,
+        "certificate_seconds": 1.1918640000512823,
+        "io_seconds": 0.005645900033414364,
+        "stock_seconds": 0.14202640007715672,
+        "stock": {
+          "imatrix-iq3-m": 0.0616092766804518,
+          "imatrix-iq3-s": 0.05666455930524499,
+          "imatrix-iq3-xs": 0.14213982845660184,
+          "imatrix-iq3-xxs": 0.15533430329429745,
+          "imatrix-q3-k-s": 0.26386546446366493
+        },
+        "stock_pick": "imatrix-iq3-s"
+      }
+    },
+    "panel-02": {
+      "candidate_sha256": {
+        "imatrix-iq3-m": "bb8ac635c2f9fe3f275f780ce630044676bbc26aa29aee40826185b466003382",
+        "imatrix-iq3-s": "86ee825f4925d8633c9e637edbea9af5c5e48c2808c6bdd9d637f2423870d3a0",
+        "imatrix-iq3-xs": "a07add139396cb675714fe9a2afc4518ba2b214dd5cd0c4417c1eb463c580f44",
+        "imatrix-iq3-xxs": "41ec632f4c702126c243bff9ef329c6835c9a80066d453023cc895ccf6c9f057",
+        "imatrix-q3-k-s": "606cc1192e6b8fb8220d18409cd1601bf83890c152782c7e410dea06486cc8de"
+      },
+      "meta_sha256": "5a1d17cfc2107a479c1b30e9f6c56d223502e1f10c97b04c2f4a3910e2c8c54d",
+      "native_manifest_sha256": "6a91ffc37e192f5349eced4cd9efc8f825ec1fa0e54da298023876b8129379ed",
+      "candidate_array_bytes": 30720640,
+      "common_metadata_bytes": 10020,
+      "shared_array_verification_seconds": 0.09879479999653995,
+      "certificate_preparation_seconds": 0.7473786000045948,
+      "qeval": {
+        "scores": {
+          "imatrix-iq3-m": 0.08369264254181945,
+          "imatrix-iq3-s": 0.06897871332870739,
+          "imatrix-iq3-xs": 0.13135786420458054,
+          "imatrix-iq3-xxs": 0.13472099305453725,
+          "imatrix-q3-k-s": 0.1780107441464348
+        },
+        "pick": "imatrix-iq3-s",
+        "seconds": 0.1753564000246115,
+        "bytes": 73920,
+        "packet_sha256": "ebd1a1f57b54eefd11540c6e432b53ea83e0b3b824fae2c6d338cbaf5a457dc2",
+        "execution": "2.6.0+cpu CPU"
+      },
+      "stages": {
+        "4": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.02744064772073919,
+              0.05268646002636969
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.14793091082839976,
+              0.0569592595232386
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.20060549263226213,
+              0.09378505176286757
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.2426879245113494,
+              0.04769383561431874
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.15227934226889783,
+              0.03671891154518587
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.20784988896994885,
+              0.07484466739690254
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.25817261201676983,
+              0.03550923217173957
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.12245854593471485,
+              0.10619896257735356
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.2115373544287904,
+              0.10443725310191722
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.22256576110602927,
+              0.13498722644420774
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.09378505176286757,
+            "imatrix-iq3-s": 0.07484466739690254,
+            "imatrix-iq3-xs": 0.15227934226889783,
+            "imatrix-iq3-xxs": 0.20784988896994885,
+            "imatrix-q3-k-s": 0.25817261201676983
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 768428,
+          "cumulative_seconds": 1.0363911000313237
+        },
+        "6": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.004998280940177267,
+              0.023869618473557997
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.07283619286474242,
+              -0.025297846400527523
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.08850243773115725,
+              -0.02057327979471773
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.1323239955763232,
+              -0.06428883624631994
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.08519819406276265,
+              -0.041635873620923275
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.10175193980486333,
+              -0.03624781271779009
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.14745884161442352,
+              -0.07816644954759519
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.03245908933973016,
+              0.021519582235025498
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.08664772299207103,
+              -0.0118170494519136
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.08570611995101884,
+              -0.0017658688685386126
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.023869618473557997,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.08519819406276265,
+            "imatrix-iq3-xxs": 0.10175193980486333,
+            "imatrix-q3-k-s": 0.14745884161442352
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 1152428,
+          "cumulative_seconds": 2.14150010002777
+        },
+        "8": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.01184855828596927,
+              0.016814771105107804
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.05597337509477365,
+              -0.04325706297474369
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.0652016737766137,
+              -0.046947393081428146
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.10786158820714795,
+              -0.08982383173303353
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.0697840649451564,
+              -0.05811751212281151
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.07915501895546179,
+              -0.06166834219814575
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.12232623619835176,
+              -0.1040295751835224
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.013651517092732279,
+              0.0007308065635631351
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.05912214647831307,
+              -0.03932906516509986
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.05391041662093669,
+              -0.03162296936613579
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.016814771105107804,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.0697840649451564,
+            "imatrix-iq3-xxs": 0.07915501895546179,
+            "imatrix-q3-k-s": 0.12232623619835176
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 1536428,
+          "cumulative_seconds": 3.340646900003776
+        },
+        "12": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.0139883409232191,
+              0.014727026514811776
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.05048902161093659,
+              -0.048622005512245825
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.05692395543258143,
+              -0.054065616428302
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.10026080102717663,
+              -0.09754110295117152
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.06476215793081774,
+              -0.06306425335366747
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.07119427314387418,
+              -0.06851069443907838
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.11463741641146183,
+              -0.11187986662689256
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.007016853939719216,
+              -0.004861676071740349
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.050800931012304124,
+              -0.047889792406911116
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.04506012031306668,
+              -0.04175213463275317
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.014727026514811776,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.06476215793081774,
+            "imatrix-iq3-xxs": 0.07119427314387418,
+            "imatrix-q3-k-s": 0.11463741641146183
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 2304428,
+          "cumulative_seconds": 4.559523500036448
+        },
+        "16": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.014117374486311587,
+              0.014592821437342605
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.05014068980128854,
+              -0.048946639899741365
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.056473402998409944,
+              -0.0545690417380076
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.09978413128720592,
+              -0.098003188072223
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.06443811777766725,
+              -0.06335942071887038
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.07076022155485877,
+              -0.06899241366356168
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.11415060215379015,
+              -0.11234691285663732
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.006679471922990676,
+              -0.005275630650282463
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.05028477512589115,
+              -0.04841517667442784
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.044446836573226546,
+              -0.04229801748576775
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.014592821437342605,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.06443811777766725,
+            "imatrix-iq3-xxs": 0.07076022155485877,
+            "imatrix-q3-k-s": 0.11415060215379015
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 3072428,
+          "cumulative_seconds": 5.815740799997002
+        }
+      },
+      "first_certificate_bits": 6,
+      "planned_dense": false,
+      "direct": {
+        "upper_regret": {
+          "imatrix-iq3-m": 0.014592821437342605,
+          "imatrix-iq3-s": 0.0,
+          "imatrix-iq3-xs": 0.06443811777766725,
+          "imatrix-iq3-xxs": 0.07076022155485877,
+          "imatrix-q3-k-s": 0.11415060215379015
+        },
+        "adequate": [
+          "imatrix-iq3-s"
+        ],
+        "pick": "imatrix-iq3-s",
+        "pick_without_default": "imatrix-iq3-s",
+        "intervals": {
+          "imatrix-iq3-m/imatrix-iq3-s": [
+            0.014117374486311587,
+            0.014592821437342605
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xs": [
+            -0.05014068980128854,
+            -0.048946639899741365
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xxs": [
+            -0.056473402998409944,
+            -0.0545690417380076
+          ],
+          "imatrix-iq3-m/imatrix-q3-k-s": [
+            -0.09978413128720592,
+            -0.098003188072223
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xs": [
+            -0.06443811777766725,
+            -0.06335942071887038
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xxs": [
+            -0.07076022155485877,
+            -0.06899241366356168
+          ],
+          "imatrix-iq3-s/imatrix-q3-k-s": [
+            -0.11415060215379015,
+            -0.11234691285663732
+          ],
+          "imatrix-iq3-xs/imatrix-iq3-xxs": [
+            -0.006679471922990676,
+            -0.005275630650282463
+          ],
+          "imatrix-iq3-xs/imatrix-q3-k-s": [
+            -0.05028477512589115,
+            -0.04841517667442784
+          ],
+          "imatrix-iq3-xxs/imatrix-q3-k-s": [
+            -0.044446836573226546,
+            -0.04229801748576775
+          ]
+        },
+        "native_bytes": 3072428,
+        "certificate_seconds": 1.1864832999999635,
+        "io_seconds": 0.0056995999766513705,
+        "stock_seconds": 0.13739789999090135,
+        "stock": {
+          "imatrix-iq3-m": 0.08925118817326567,
+          "imatrix-iq3-s": 0.07488299259156515,
+          "imatrix-iq3-xs": 0.13893275650681206,
+          "imatrix-iq3-xxs": 0.14510969076893393,
+          "imatrix-q3-k-s": 0.18831683542309297
+        },
+        "stock_pick": "imatrix-iq3-s"
+      }
+    },
+    "panel-03": {
+      "candidate_sha256": {
+        "imatrix-iq3-m": "85ae579c1d48a8e9db26307c816d5e523ba842ffa5ffc18f49fd6cad42a37244",
+        "imatrix-iq3-s": "dbdfb10942e07c4fb41257c3d1444aa01088e27df818e0eca495098a34370a0f",
+        "imatrix-iq3-xs": "16ab30c42b22e06fe396c567a8c772e434ab3bc8ea7cfca12daf3b0f883ff87b",
+        "imatrix-iq3-xxs": "24229d7d22c495ed6aeafaa6063db70848ed1d297c4f3bfab93303a5309a9012",
+        "imatrix-q3-k-s": "3bb3335a254e40eb301971604f53f8c31eb47f11c922305b4bb436ced6d509c0"
+      },
+      "meta_sha256": "8c5e88ddd4da07006dfcf52b8374c53da23bded9ba15c6d023675ac8f46968d2",
+      "native_manifest_sha256": "e7c712d698795613d815e95914ac1d0d8633e7cfb66e97aa02c917f135e5d762",
+      "candidate_array_bytes": 30720640,
+      "common_metadata_bytes": 10040,
+      "shared_array_verification_seconds": 0.11580189998494461,
+      "certificate_preparation_seconds": 0.7944928000215441,
+      "qeval": {
+        "scores": {
+          "imatrix-iq3-m": 0.06826806700517694,
+          "imatrix-iq3-s": 0.06281706100354413,
+          "imatrix-iq3-xs": 0.07697112884364805,
+          "imatrix-iq3-xxs": 0.08398044986438691,
+          "imatrix-q3-k-s": 0.17545560381877032
+        },
+        "pick": "imatrix-iq3-s",
+        "seconds": 0.207244899997022,
+        "bytes": 73920,
+        "packet_sha256": "2b7ba909c902fc7ab4688fe4ab437de6868697f18a9215f5facf379f66076b0b",
+        "execution": "2.6.0+cpu CPU"
+      },
+      "stages": {
+        "4": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.03613637785526112,
+              0.03983404187876581
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.09229415914873393,
+              0.07169671427894536
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.12478850487207893,
+              0.09861174324612285
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.2357887631776691,
+              0.02167510661896139
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.09112831023186171,
+              0.06805068566639619
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.12694341963030867,
+              0.09900417924844149
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.23916617304717916,
+              0.022619690656244626
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.08838921659765353,
+              0.08079496969295949
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.21434483143978922,
+              0.027222662520708006
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.22410631777268242,
+              0.03888833188986711
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.09861174324612285,
+            "imatrix-iq3-s": 0.09900417924844149,
+            "imatrix-iq3-xs": 0.09229415914873393,
+            "imatrix-iq3-xxs": 0.12694341963030867,
+            "imatrix-q3-k-s": 0.23916617304717916
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 768428,
+          "cumulative_seconds": 1.1038654000149108
+        },
+        "6": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.003283187755101735,
+              0.013827860542785697
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.027456433381261504,
+              0.008539062812607835
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.04230467229224883,
+              0.008621575709869978
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.14479263721048408,
+              -0.08471590577319565
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.03237291518657674,
+              0.0030379627521347576
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.0481922480713885,
+              0.003996713418302591
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.15021669021786616,
+              -0.08982337139640521
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.027220912130149395,
+              0.012160096156686232
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.13332249558759446,
+              -0.07647040924910269
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.12803068798124873,
+              -0.06691363212549986
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.013827860542785697,
+            "imatrix-iq3-s": 0.003996713418302591,
+            "imatrix-iq3-xs": 0.03237291518657674,
+            "imatrix-iq3-xxs": 0.0481922480713885,
+            "imatrix-q3-k-s": 0.15021669021786616
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 1152428,
+          "cumulative_seconds": 2.20370420004474
+        },
+        "8": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.0029628179902043555,
+              0.007437110026158853
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.013392129398595744,
+              -0.0038556715163349685
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.02295369224428011,
+              -0.009696038162446859
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.12172378457664165,
+              -0.10598569418989316
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.018523300939776652,
+              -0.009126129117792746
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.02834484703030567,
+              -0.014706598942755082
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.12701325780653655,
+              -0.1110962474623191
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.012932478664726486,
+              -0.002479637820220575
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.11262672366581147,
+              -0.09785526788192084
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.10554547374546691,
+              -0.0895331368030222
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.007437110026158853,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.018523300939776652,
+            "imatrix-iq3-xxs": 0.02834484703030567,
+            "imatrix-q3-k-s": 0.12701325780653655
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 1536428,
+          "cumulative_seconds": 3.45848540001316
+        },
+        "12": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.004865755704964508,
+              0.005603137997733584
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.009766366952254213,
+              -0.008141818216615016
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.017880239927043153,
+              -0.015674746131633912
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.11552006361573305,
+              -0.1127065060120791
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.014988066661494371,
+              -0.013389004395388709
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.02315641476264111,
+              -0.020867518111745347
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.12078389944024046,
+              -0.11791163774716587
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.008750477011259632,
+              -0.006896431848314864
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.10652673485163956,
+              -0.1037917288647853
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.09873472894562775,
+              -0.09593697272079321
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.005603137997733584,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.014988066661494371,
+            "imatrix-iq3-xxs": 0.02315641476264111,
+            "imatrix-q3-k-s": 0.12078389944024046
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 2304428,
+          "cumulative_seconds": 4.5768627999932505
+        },
+        "16": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.004984785296435154,
+              0.005489069396115241
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.009536711784656985,
+              -0.008405045913300692
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.01756599753273963,
+              -0.01604091550594739
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.11512546550846477,
+              -0.11311863903187538
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.014764825874252251,
+              -0.013650790332061628
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.022835749038183473,
+              -0.021245049352586278
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.12038829061788166,
+              -0.11832968927054979
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.00849517359778064,
+              -0.007170001474255008
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.10614285311592775,
+              -0.10415948810172991
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.09830924656551626,
+              -0.0963279058599972
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.005489069396115241,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.014764825874252251,
+            "imatrix-iq3-xxs": 0.022835749038183473,
+            "imatrix-q3-k-s": 0.12038829061788166
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 3072428,
+          "cumulative_seconds": 5.698453699995298
+        }
+      },
+      "first_certificate_bits": 8,
+      "planned_dense": false,
+      "direct": {
+        "upper_regret": {
+          "imatrix-iq3-m": 0.005489069396115241,
+          "imatrix-iq3-s": 0.0,
+          "imatrix-iq3-xs": 0.014764825874252251,
+          "imatrix-iq3-xxs": 0.022835749038183473,
+          "imatrix-q3-k-s": 0.12038829061788166
+        },
+        "adequate": [
+          "imatrix-iq3-s"
+        ],
+        "pick": "imatrix-iq3-s",
+        "pick_without_default": "imatrix-iq3-s",
+        "intervals": {
+          "imatrix-iq3-m/imatrix-iq3-s": [
+            0.004984785296435154,
+            0.005489069396115241
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xs": [
+            -0.009536711784656985,
+            -0.008405045913300692
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xxs": [
+            -0.01756599753273963,
+            -0.01604091550594739
+          ],
+          "imatrix-iq3-m/imatrix-q3-k-s": [
+            -0.11512546550846477,
+            -0.11311863903187538
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xs": [
+            -0.014764825874252251,
+            -0.013650790332061628
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xxs": [
+            -0.022835749038183473,
+            -0.021245049352586278
+          ],
+          "imatrix-iq3-s/imatrix-q3-k-s": [
+            -0.12038829061788166,
+            -0.11832968927054979
+          ],
+          "imatrix-iq3-xs/imatrix-iq3-xxs": [
+            -0.00849517359778064,
+            -0.007170001474255008
+          ],
+          "imatrix-iq3-xs/imatrix-q3-k-s": [
+            -0.10614285311592775,
+            -0.10415948810172991
+          ],
+          "imatrix-iq3-xxs/imatrix-q3-k-s": [
+            -0.09830924656551626,
+            -0.0963279058599972
+          ]
+        },
+        "native_bytes": 3072428,
+        "certificate_seconds": 1.0254781999974512,
+        "io_seconds": 0.004836199979763478,
+        "stock_seconds": 0.12971660000039265,
+        "stock": {
+          "imatrix-iq3-m": 0.07150149358075882,
+          "imatrix-iq3-s": 0.0661997652251661,
+          "imatrix-iq3-xs": 0.08073053211139465,
+          "imatrix-iq3-xxs": 0.08845954310806418,
+          "imatrix-q3-k-s": 0.18601583483000114
+        },
+        "stock_pick": "imatrix-iq3-s"
+      }
+    },
+    "panel-04": {
+      "candidate_sha256": {
+        "imatrix-iq3-m": "f0c610158df17a66a726772c4af512c877a26adfc787690d08c647c850f7c35b",
+        "imatrix-iq3-s": "63d5512a18b0eba8dd127f9821797954f5aa194110b68a4262ee50a72acacda3",
+        "imatrix-iq3-xs": "6435c008e71d02a3e8e63e3224557841f7f162412842fe2630fac84aaa8e9281",
+        "imatrix-iq3-xxs": "d169e2db340c5c1a93196dc3062cd057ad6728f68ba2ba7f1864399275af11e3",
+        "imatrix-q3-k-s": "6012b86876b4ad4998d27212113a9499b22e7420088c8a30cbf99b4d7a2066e6"
+      },
+      "meta_sha256": "1a1c6dbd61d30da6357473da98c1f64d28630f7ea661d41b1eccd30902c17432",
+      "native_manifest_sha256": "0843e1833abd319b2faa4938b74b88e563478118ba5d48e81c4f34baa44035b8",
+      "candidate_array_bytes": 30720640,
+      "common_metadata_bytes": 10028,
+      "shared_array_verification_seconds": 0.11078760004602373,
+      "certificate_preparation_seconds": 0.781962700013537,
+      "qeval": {
+        "scores": {
+          "imatrix-iq3-m": 0.0634587089881011,
+          "imatrix-iq3-s": 0.06253357278752054,
+          "imatrix-iq3-xs": 0.08367168740855725,
+          "imatrix-iq3-xxs": 0.17539415536345207,
+          "imatrix-q3-k-s": 0.11319098488020896
+        },
+        "pick": "imatrix-iq3-s",
+        "seconds": 0.1899966000346467,
+        "bytes": 73920,
+        "packet_sha256": "142d4c64e689e9d44a417db46ba145d34fb67963b55f359f3f7c8c18ea3d8b2e",
+        "execution": "2.6.0+cpu CPU"
+      },
+      "stages": {
+        "4": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.05845551636457719,
+              0.051152814316496334
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.13078377269961258,
+              0.08946345010049589
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.2993886137353258,
+              0.04796232576799325
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.217697642814432,
+              0.09199732092956883
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.11846769903564724,
+              0.08636120416110266
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.28800123085581286,
+              0.04676786050932395
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.2161704484294964,
+              0.09711990886991895
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.23573358824931823,
+              0.032423885871820435
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.19424482581392505,
+              0.11053164001357899
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.1117624328949163,
+              0.23385746954342326
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.09199732092956883,
+            "imatrix-iq3-s": 0.09711990886991895,
+            "imatrix-iq3-xs": 0.13078377269961258,
+            "imatrix-iq3-xxs": 0.2993886137353258,
+            "imatrix-q3-k-s": 0.217697642814432
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 768428,
+          "cumulative_seconds": 1.1891314000240527
+        },
+        "6": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.012724801659946123,
+              0.012213675262172322
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.04718619271116731,
+              0.00340613130349126
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.15851598946076556,
+              -0.07755107752117904
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.09043565282471183,
+              -0.019304532209819567
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.045243644125525985,
+              0.0021274247839908438
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.15673936522967896,
+              -0.0784610765660243
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.09055654001324298,
+              -0.018622488477361997
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.12783001779277792,
+              -0.06424001639348932
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.06809840065140757,
+              0.0020439831949294303
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              0.021395513716813058,
+              0.10460565485638591
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.012213675262172322,
+            "imatrix-iq3-s": 0.012724801659946123,
+            "imatrix-iq3-xs": 0.04718619271116731,
+            "imatrix-iq3-xxs": 0.15851598946076556,
+            "imatrix-q3-k-s": 0.09055654001324298
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 1152428,
+          "cumulative_seconds": 2.286390700028278
+        },
+        "8": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.0025511825031009853,
+              0.0037556034348276844
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.027637687941471645,
+              -0.014867332074526672
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.12506412805873748,
+              -0.10508564965639998
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.06170565719272895,
+              -0.04365127309371252
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.02787977689416738,
+              -0.015837137818233944
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.1252799949075925,
+              -0.10603895415021801
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.06235731276146425,
+              -0.04421317698396361
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.10167948807171846,
+              -0.08601113261942323
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.040491780248083045,
+              -0.02236016803642629
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              0.05169360505269995,
+              0.0731504316474647
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.0037556034348276844,
+            "imatrix-iq3-s": 0.0025511825031009853,
+            "imatrix-iq3-xs": 0.02787977689416738,
+            "imatrix-iq3-xxs": 0.1252799949075925,
+            "imatrix-q3-k-s": 0.06235731276146425
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 1536428,
+          "cumulative_seconds": 3.399552799994126
+        },
+        "12": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.0002456112656063095,
+              0.0010092667640701338
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.02192721392349175,
+              -0.020276799294136713
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.11615983104262698,
+              -0.11365144340010007
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.053859843258751386,
+              -0.05151121893946657
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.022504519272190805,
+              -0.02095434953607637
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.11674277616095059,
+              -0.11432334831369238
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.05448541550072823,
+              -0.052140545286501125
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.09477554215402959,
+              -0.09283166320158392
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.03285078369205972,
+              -0.030316300160660434
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              0.06077994682371273,
+              0.06366027036642616
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.0010092667640701338,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.022504519272190805,
+            "imatrix-iq3-xxs": 0.11674277616095059,
+            "imatrix-q3-k-s": 0.05448541550072823
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 2304428,
+          "cumulative_seconds": 4.493743200029712
+        },
+        "16": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.0004217141851712657,
+              0.0008484769560007344
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.0215843165044666,
+              -0.020611557341026224
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.11559144684848073,
+              -0.11416751408229063
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.053369267624579164,
+              -0.05197000929957181
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.022191412587569768,
+              -0.02127464608943896
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.11620603790059603,
+              -0.1148230966185697
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.05399669727539991,
+              -0.05261278420870862
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.09433043361342372,
+              -0.09323266277189068
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.03236252098657941,
+              -0.030780861458166702
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              0.061334021416246214,
+              0.0630856857390968
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.0008484769560007344,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.022191412587569768,
+            "imatrix-iq3-xxs": 0.11620603790059603,
+            "imatrix-q3-k-s": 0.05399669727539991
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 3072428,
+          "cumulative_seconds": 5.599892100028228
+        }
+      },
+      "first_certificate_bits": 12,
+      "planned_dense": false,
+      "direct": {
+        "upper_regret": {
+          "imatrix-iq3-m": 0.0008484769560007344,
+          "imatrix-iq3-s": 0.0,
+          "imatrix-iq3-xs": 0.022191412587569768,
+          "imatrix-iq3-xxs": 0.11620603790059603,
+          "imatrix-q3-k-s": 0.05399669727539991
+        },
+        "adequate": [
+          "imatrix-iq3-s"
+        ],
+        "pick": "imatrix-iq3-s",
+        "pick_without_default": "imatrix-iq3-s",
+        "intervals": {
+          "imatrix-iq3-m/imatrix-iq3-s": [
+            0.0004217141851712657,
+            0.0008484769560007344
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xs": [
+            -0.0215843165044666,
+            -0.020611557341026224
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xxs": [
+            -0.11559144684848073,
+            -0.11416751408229063
+          ],
+          "imatrix-iq3-m/imatrix-q3-k-s": [
+            -0.053369267624579164,
+            -0.05197000929957181
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xs": [
+            -0.022191412587569768,
+            -0.02127464608943896
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xxs": [
+            -0.11620603790059603,
+            -0.1148230966185697
+          ],
+          "imatrix-iq3-s/imatrix-q3-k-s": [
+            -0.05399669727539991,
+            -0.05261278420870862
+          ],
+          "imatrix-iq3-xs/imatrix-iq3-xxs": [
+            -0.09433043361342372,
+            -0.09323266277189068
+          ],
+          "imatrix-iq3-xs/imatrix-q3-k-s": [
+            -0.03236252098657941,
+            -0.030780861458166702
+          ],
+          "imatrix-iq3-xxs/imatrix-q3-k-s": [
+            0.061334021416246214,
+            0.0630856857390968
+          ]
+        },
+        "native_bytes": 3072428,
+        "certificate_seconds": 1.1049352999543771,
+        "io_seconds": 0.005860499979462475,
+        "stock_seconds": 0.15334289998281747,
+        "stock": {
+          "imatrix-iq3-m": 0.06763298333606062,
+          "imatrix-iq3-s": 0.06689175832569223,
+          "imatrix-iq3-xs": 0.08882020108259435,
+          "imatrix-iq3-xxs": 0.18255919481816196,
+          "imatrix-q3-k-s": 0.12010354823004289
+        },
+        "stock_pick": "imatrix-iq3-s"
+      }
+    },
+    "panel-05": {
+      "candidate_sha256": {
+        "imatrix-iq3-m": "c6e8fb5ad0d2571e1bcefb50b66ad299e06d7b80a396ad7d857f90bd62eb6297",
+        "imatrix-iq3-s": "3371c767e294c3cec192f9eb6c470a1c7eefb042819bdc2b124f9e9332d952cc",
+        "imatrix-iq3-xs": "20591766c4ff59d8f77eb34a6426f7a7d7322b654b7420106351c5f633f12f35",
+        "imatrix-iq3-xxs": "5b8fc2c323b9b0d78380f12ceadccb677ad6b671ab284832c81f773a4ae3b1d5",
+        "imatrix-q3-k-s": "4f56973478a0b439974bb5b706e456d86255d685a3cc46f966762999d538e670"
+      },
+      "meta_sha256": "79033f9bcbdc0b57d40067e5695456c81d5cdfba869523fa1c3b0a3c0bd46722",
+      "native_manifest_sha256": "4743892f2696454be6c39b59e6554ce243b94cf93f01a4a1def107bcc3aaba2a",
+      "candidate_array_bytes": 30720640,
+      "common_metadata_bytes": 10040,
+      "shared_array_verification_seconds": 0.11354340001707897,
+      "certificate_preparation_seconds": 0.8362107999855652,
+      "qeval": {
+        "scores": {
+          "imatrix-iq3-m": 0.05065308206964855,
+          "imatrix-iq3-s": 0.05487647802058033,
+          "imatrix-iq3-xs": 0.064744626672585,
+          "imatrix-iq3-xxs": 0.10678085368212624,
+          "imatrix-q3-k-s": 0.10938177894481442
+        },
+        "pick": "imatrix-iq3-m",
+        "seconds": 0.17376909998711199,
+        "bytes": 73920,
+        "packet_sha256": "5eebbb622ac44aca7bc1f9c702f08cb8b4c6da5d9817cf6e5d3c2cb91356541b",
+        "execution": "2.6.0+cpu CPU"
+      },
+      "stages": {
+        "4": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.041090396399187996,
+              0.026733631712581196
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.08637561313743677,
+              0.06828781359944996
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.1481395774757847,
+              0.045391259524491384
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.16643933096038455,
+              0.03239533951466915
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.0800539149182747,
+              0.07551313845318215
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.14492261176902702,
+              0.05714324164076495
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.16534840980208407,
+              0.045770227967169924
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.1208037932616971,
+              0.03592805040319365
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.15320910422797013,
+              0.038161303853225685
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.12906284417265879,
+              0.09892029605412753
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.06828781359944996,
+            "imatrix-iq3-s": 0.07551313845318215,
+            "imatrix-iq3-xs": 0.08637561313743677,
+            "imatrix-iq3-xxs": 0.1481395774757847,
+            "imatrix-q3-k-s": 0.16643933096038455
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 768428,
+          "cumulative_seconds": 1.0822475999593735
+        },
+        "6": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.013081990441496386,
+              0.002510035587962424
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.03162954481004616,
+              0.0024118750526709283
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.07873130298708897,
+              -0.03360404276614721
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.0835802792783332,
+              -0.03922206028533495
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.02605386081458956,
+              0.007376281505140737
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.0737710608261891,
+              -0.028058633541403682
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.07959075644348867,
+              -0.03266485993796882
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.059263634760679806,
+              -0.02396973388468073
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.06925353356703202,
+              -0.024242701029158993
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.03122186733084806,
+              0.020843496905786962
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.002510035587962424,
+            "imatrix-iq3-s": 0.013081990441496386,
+            "imatrix-iq3-xs": 0.03162954481004616,
+            "imatrix-iq3-xxs": 0.07873130298708897,
+            "imatrix-q3-k-s": 0.0835802792783332
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 1152428,
+          "cumulative_seconds": 2.145434200007003
+        },
+        "8": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.006649100818702206,
+              -0.0022580771657240723
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.019133321904599307,
+              -0.009784321165246166
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.06341037595979315,
+              -0.050477056772196285
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.0666516878295731,
+              -0.05412380706788256
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.014702265527924372,
+              -0.005329450692071283
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.05911256134386239,
+              -0.04586705321066786
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.06250083367632428,
+              -0.04936751659258648
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.04761433978467133,
+              -0.03735045425439639
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.052268648460083916,
+              -0.039581748833969616
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.010834368905665605,
+              0.003944558338257644
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.0,
+            "imatrix-iq3-s": 0.006649100818702206,
+            "imatrix-iq3-xs": 0.019133321904599307,
+            "imatrix-iq3-xxs": 0.06341037595979315,
+            "imatrix-q3-k-s": 0.0666516878295731
+          },
+          "adequate": [
+            "imatrix-iq3-m"
+          ],
+          "pick": "imatrix-iq3-m",
+          "pick_without_default": "imatrix-iq3-m",
+          "native_bytes": 1536428,
+          "cumulative_seconds": 3.1291941999807023
+        },
+        "12": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.004989104791925657,
+              -0.00404310260916994
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.015389340128319898,
+              -0.013654299216707893
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.05844326340623407,
+              -0.05556880591184929
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.061675578818580996,
+              -0.05887847531178628
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.010945497609788333,
+              -0.00906588711629448
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.054026859440090565,
+              -0.05095300818148646
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.057177876496139986,
+              -0.05434395359872636
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.043732609331925056,
+              -0.041235821311465484
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.04719534783191615,
+              -0.04431502993403183
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.004962881986557309,
+              -0.0015791571175603697
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.0,
+            "imatrix-iq3-s": 0.004989104791925657,
+            "imatrix-iq3-xs": 0.015389340128319898,
+            "imatrix-iq3-xxs": 0.05844326340623407,
+            "imatrix-q3-k-s": 0.061675578818580996
+          },
+          "adequate": [
+            "imatrix-iq3-m"
+          ],
+          "pick": "imatrix-iq3-m",
+          "pick_without_default": "imatrix-iq3-m",
+          "native_bytes": 2304428,
+          "cumulative_seconds": 4.152845399978105
+        },
+        "16": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.0048794607846556915,
+              -0.004143542675176974
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.015157530111856637,
+              -0.013894989806333425
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.058143102287965806,
+              -0.05588969554143699
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.06137985411671346,
+              -0.05918772008914777
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.01072206058994143,
+              -0.009307473493028047
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.05372913994140929,
+              -0.0512806744036442
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.056869285350001866,
+              -0.05467525846061574
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.04349854657811229,
+              -0.04148173352548455
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.046892910766364204,
+              -0.04462215595439708
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.0046079302890041154,
+              -0.0019268514870244302
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.0,
+            "imatrix-iq3-s": 0.0048794607846556915,
+            "imatrix-iq3-xs": 0.015157530111856637,
+            "imatrix-iq3-xxs": 0.058143102287965806,
+            "imatrix-q3-k-s": 0.06137985411671346
+          },
+          "adequate": [
+            "imatrix-iq3-m"
+          ],
+          "pick": "imatrix-iq3-m",
+          "pick_without_default": "imatrix-iq3-m",
+          "native_bytes": 3072428,
+          "cumulative_seconds": 5.1866746000014246
+        }
+      },
+      "first_certificate_bits": 8,
+      "planned_dense": false,
+      "direct": {
+        "upper_regret": {
+          "imatrix-iq3-m": 0.0,
+          "imatrix-iq3-s": 0.0048794607846556915,
+          "imatrix-iq3-xs": 0.015157530111856637,
+          "imatrix-iq3-xxs": 0.058143102287965806,
+          "imatrix-q3-k-s": 0.06137985411671346
+        },
+        "adequate": [
+          "imatrix-iq3-m"
+        ],
+        "pick": "imatrix-iq3-m",
+        "pick_without_default": "imatrix-iq3-m",
+        "intervals": {
+          "imatrix-iq3-m/imatrix-iq3-s": [
+            -0.0048794607846556915,
+            -0.004143542675176974
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xs": [
+            -0.015157530111856637,
+            -0.013894989806333425
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xxs": [
+            -0.058143102287965806,
+            -0.05588969554143699
+          ],
+          "imatrix-iq3-m/imatrix-q3-k-s": [
+            -0.06137985411671346,
+            -0.05918772008914777
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xs": [
+            -0.01072206058994143,
+            -0.009307473493028047
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xxs": [
+            -0.05372913994140929,
+            -0.0512806744036442
+          ],
+          "imatrix-iq3-s/imatrix-q3-k-s": [
+            -0.056869285350001866,
+            -0.05467525846061574
+          ],
+          "imatrix-iq3-xs/imatrix-iq3-xxs": [
+            -0.04349854657811229,
+            -0.04148173352548455
+          ],
+          "imatrix-iq3-xs/imatrix-q3-k-s": [
+            -0.046892910766364204,
+            -0.04462215595439708
+          ],
+          "imatrix-iq3-xxs/imatrix-q3-k-s": [
+            -0.0046079302890041154,
+            -0.0019268514870244302
+          ]
+        },
+        "native_bytes": 3072428,
+        "certificate_seconds": 1.0381254000240006,
+        "io_seconds": 0.005479299987200648,
+        "stock_seconds": 0.1319437999627553,
+        "stock": {
+          "imatrix-iq3-m": 0.05242829327729121,
+          "imatrix-iq3-s": 0.05682911489395954,
+          "imatrix-iq3-xs": 0.06704184460303399,
+          "imatrix-iq3-xxs": 0.10999842585359752,
+          "imatrix-q3-k-s": 0.11245748972753655
+        },
+        "stock_pick": "imatrix-iq3-m"
+      }
+    },
+    "panel-06": {
+      "candidate_sha256": {
+        "imatrix-iq3-m": "25e4307f358aa7b16766d1a72a16f8bc11b57a0f9cd7db7c75883c83f831b5f1",
+        "imatrix-iq3-s": "944b61f9678cff1771f2e7d634287516cca1c4803a8bc5d17370047f46b3edfc",
+        "imatrix-iq3-xs": "b39305dfb3b357afc06175bbcd96591cc6b4248b9c06986a51079ec3c745efaa",
+        "imatrix-iq3-xxs": "413d27ef96c8890e0238e3b345f92dfc6b81a449d4a37864ccb44ffb99d42198",
+        "imatrix-q3-k-s": "38121670f0edc2a6397fffcd3c4ce78b0cbdbc4fb70663b7ee70729b110bfa48"
+      },
+      "meta_sha256": "776302cfe51e80a456f22226061068a84565bcef835304b6bbf71db0113f869c",
+      "native_manifest_sha256": "d68307c7e8c01284284035c67a72171f0a68f659415eb23b8d236e1ba88abd48",
+      "candidate_array_bytes": 30720640,
+      "common_metadata_bytes": 10028,
+      "shared_array_verification_seconds": 0.09065799997188151,
+      "certificate_preparation_seconds": 0.8124158999999054,
+      "qeval": {
+        "scores": {
+          "imatrix-iq3-m": 0.06546157682585212,
+          "imatrix-iq3-s": 0.0642247746011083,
+          "imatrix-iq3-xs": 0.07929578195228455,
+          "imatrix-iq3-xxs": 0.09382536309496281,
+          "imatrix-q3-k-s": 0.1087826329690752
+        },
+        "pick": "imatrix-iq3-s",
+        "seconds": 0.15541459998348728,
+        "bytes": 73920,
+        "packet_sha256": "53bafcb70884e8b776676a27b5cf82002d8c5fe0b8105988d9068cbeb8d8a399",
+        "execution": "2.6.0+cpu CPU"
+      },
+      "stages": {
+        "4": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.04356496372614313,
+              0.044496186144393615
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.12060764076838695,
+              0.08668243898037838
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.17800608253932895,
+              0.10997815124183676
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.19069682374694888,
+              0.09342472610594749
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.11703358051978187,
+              0.0813184798039031
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.17662381299026458,
+              0.11001096238408933
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.19650608188326785,
+              0.0940813557974527
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.1295912543792829,
+              0.09568206045143693
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.1790122141637115,
+              0.11216292214641599
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.16644184566510078,
+              0.1308980026267192
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.10997815124183676,
+            "imatrix-iq3-s": 0.11001096238408933,
+            "imatrix-iq3-xs": 0.12060764076838695,
+            "imatrix-iq3-xxs": 0.17800608253932895,
+            "imatrix-q3-k-s": 0.19650608188326785
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 768428,
+          "cumulative_seconds": 1.1084840999683365
+        },
+        "6": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.008873506984345622,
+              0.010085333326102515
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.035805594950079685,
+              0.0087125823392128
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.061028942458609306,
+              0.002024342316808908
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.07486431690940717,
+              -0.01341850513122717
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.03553612719629827,
+              0.006784934980865491
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.061330877247080876,
+              0.001562717931505198
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.07654724435044927,
+              -0.013096787550848218
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.03920336868508503,
+              0.008596214643112473
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.06117402518259319,
+              0.0008059662371759769
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.047694662329096645,
+              0.018102112833146184
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.010085333326102515,
+            "imatrix-iq3-s": 0.008873506984345622,
+            "imatrix-iq3-xs": 0.035805594950079685,
+            "imatrix-iq3-xxs": 0.061330877247080876,
+            "imatrix-q3-k-s": 0.07654724435044927
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 1152428,
+          "cumulative_seconds": 2.2124559999792837
+        },
+        "8": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.001468978335926185,
+              0.0034715948264571403
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.020458638431082296,
+              -0.008721198548585293
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.03826598922124886,
+              -0.021971279721355548
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.053287376397910174,
+              -0.03717455094154668
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.021188723183711483,
+              -0.00998997676353025
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.03914088317524958,
+              -0.02301367568886586
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.054667239153871006,
+              -0.037819810545917626
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.021580268086804816,
+              -0.009450981900137786
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.03895539238765527,
+              -0.02235906817156946
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.023570196128157254,
+              -0.00667207754858056
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.0034715948264571403,
+            "imatrix-iq3-s": 0.001468978335926185,
+            "imatrix-iq3-xs": 0.021188723183711483,
+            "imatrix-iq3-xxs": 0.03914088317524958,
+            "imatrix-q3-k-s": 0.054667239153871006
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 1536428,
+          "cumulative_seconds": 3.2459120000130497
+        },
+        "12": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.0006619696157956822,
+              0.0014345220966919202
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.015471811915354268,
+              -0.013911435743600358
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.03155182729578343,
+              -0.02931331598618455
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.04646068124785324,
+              -0.043999735790230296
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.016468845884610665,
+              -0.015010961169140025
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.032575955307969875,
+              -0.030385523567853893
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.047573090059562076,
+              -0.04498384368164261
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.01663916560223825,
+              -0.014842568482350035
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.03182757526582873,
+              -0.029249519129160996
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.0160919785344578,
+              -0.013503429379926903
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.0014345220966919202,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.016468845884610665,
+            "imatrix-iq3-xxs": 0.032575955307969875,
+            "imatrix-q3-k-s": 0.047573090059562076
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 2304428,
+          "cumulative_seconds": 4.310690400016028
+        },
+        "16": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.000792909577131318,
+              0.0013092561433663509
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.015106885368448454,
+              -0.014182147243317452
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.031074139710812243,
+              -0.029713869306959684
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.04600088669625839,
+              -0.04438579746000254
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.016122341840710257,
+              -0.015268871881071153
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.03210494108102227,
+              -0.03078523396695602
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.047099922400519995,
+              -0.045388938554779726
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.0163252341702771,
+              -0.015173736123252441
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.03140414972197175,
+              -0.02969342057100951
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.015649666640664434,
+              -0.01394895826604312
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.0013092561433663509,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.016122341840710257,
+            "imatrix-iq3-xxs": 0.03210494108102227,
+            "imatrix-q3-k-s": 0.047099922400519995
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 3072428,
+          "cumulative_seconds": 5.41750789998332
+        }
+      },
+      "first_certificate_bits": 12,
+      "planned_dense": false,
+      "direct": {
+        "upper_regret": {
+          "imatrix-iq3-m": 0.0013092561433663509,
+          "imatrix-iq3-s": 0.0,
+          "imatrix-iq3-xs": 0.016122341840710257,
+          "imatrix-iq3-xxs": 0.03210494108102227,
+          "imatrix-q3-k-s": 0.047099922400519995
+        },
+        "adequate": [
+          "imatrix-iq3-s"
+        ],
+        "pick": "imatrix-iq3-s",
+        "pick_without_default": "imatrix-iq3-s",
+        "intervals": {
+          "imatrix-iq3-m/imatrix-iq3-s": [
+            0.000792909577131318,
+            0.0013092561433663509
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xs": [
+            -0.015106885368448454,
+            -0.014182147243317452
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xxs": [
+            -0.031074139710812243,
+            -0.029713869306959684
+          ],
+          "imatrix-iq3-m/imatrix-q3-k-s": [
+            -0.04600088669625839,
+            -0.04438579746000254
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xs": [
+            -0.016122341840710257,
+            -0.015268871881071153
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xxs": [
+            -0.03210494108102227,
+            -0.03078523396695602
+          ],
+          "imatrix-iq3-s/imatrix-q3-k-s": [
+            -0.047099922400519995,
+            -0.045388938554779726
+          ],
+          "imatrix-iq3-xs/imatrix-iq3-xxs": [
+            -0.0163252341702771,
+            -0.015173736123252441
+          ],
+          "imatrix-iq3-xs/imatrix-q3-k-s": [
+            -0.03140414972197175,
+            -0.02969342057100951
+          ],
+          "imatrix-iq3-xxs/imatrix-q3-k-s": [
+            -0.015649666640664434,
+            -0.01394895826604312
+          ]
+        },
+        "native_bytes": 3072428,
+        "certificate_seconds": 1.107080300047528,
+        "io_seconds": 0.006036800041329116,
+        "stock_seconds": 0.13015430001541972,
+        "stock": {
+          "imatrix-iq3-m": 0.06872777998710429,
+          "imatrix-iq3-s": 0.06767072515938505,
+          "imatrix-iq3-xs": 0.08351884740618315,
+          "imatrix-iq3-xxs": 0.09921122018214841,
+          "imatrix-q3-k-s": 0.11367772947383127
+        },
+        "stock_pick": "imatrix-iq3-s"
+      }
+    },
+    "panel-07": {
+      "candidate_sha256": {
+        "imatrix-iq3-m": "4c36e9719e86a29e60378bc5d810835b46a4a5b5e40794530705fab64e473e9b",
+        "imatrix-iq3-s": "11bb9fc3195de913cba1ae7c1f2421c2f2ff058b2a2e694d532ff213eff6ff49",
+        "imatrix-iq3-xs": "72eddd3447a3d0d0866d01677969a19cc023c5d7fab1d11683db310acba3bc29",
+        "imatrix-iq3-xxs": "fa6d8a65418e291c1ac857bacaf713172e7bd43c18d6a55732f79790e65214d1",
+        "imatrix-q3-k-s": "5631bf7ba1201900ba76be18f89475322b7b8d1b69f918c6dfdf45d035b5d15e"
+      },
+      "meta_sha256": "d17e1597070c701cec52fdb9524153af4c8401830880780967641752b891dcf1",
+      "native_manifest_sha256": "f0c15f6ad58142c130fe6e116984fd9ce04926dca839098d0b3392ae92d74800",
+      "candidate_array_bytes": 30720640,
+      "common_metadata_bytes": 10020,
+      "shared_array_verification_seconds": 0.08579300000565127,
+      "certificate_preparation_seconds": 0.7746170000173151,
+      "qeval": {
+        "scores": {
+          "imatrix-iq3-m": 0.05223706175851289,
+          "imatrix-iq3-s": 0.05735246502124527,
+          "imatrix-iq3-xs": 0.08583069019275885,
+          "imatrix-iq3-xxs": 0.2499978165810157,
+          "imatrix-q3-k-s": 0.17921526778903618
+        },
+        "pick": "imatrix-iq3-m",
+        "seconds": 0.16712429997278377,
+        "bytes": 73920,
+        "packet_sha256": "fcc08919acb7d1ce556c793be31dba2b9e7c98636e81b3eede108fdcdf5a103c",
+        "execution": "2.6.0+cpu CPU"
+      },
+      "stages": {
+        "4": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.047741864170039734,
+              0.036366610062545546
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.12147975513114076,
+              0.0518086840074265
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.329991700135491,
+              -0.06654716957639226
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.2575374693462218,
+              0.005330220776786542
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.11168643978994106,
+              0.05356122112281998
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.3188354682757843,
+              -0.06637814827766293
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.2574669677163833,
+              0.013891426908377899
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.2720629225223306,
+              -0.05557036448542312
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.22883865752043486,
+              0.04408141073453679
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.0751543650787724,
+              0.2177809627228994
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.0518086840074265,
+            "imatrix-iq3-s": 0.05356122112281998,
+            "imatrix-iq3-xs": 0.12147975513114076,
+            "imatrix-iq3-xxs": 0.329991700135491,
+            "imatrix-q3-k-s": 0.2575374693462218
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 768428,
+          "cumulative_seconds": 1.1856312999734655
+        },
+        "6": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.01454937179486391,
+              0.0044946509198370765
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.057747659268038855,
+              -0.01689771006003989
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.23178634116628186,
+              -0.17001966351790754
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.16156250484365756,
+              -0.09919334184280336
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.05134925933692752,
+              -0.013141098761323147
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.22496416642354922,
+              -0.16669609623308368
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.15714430343642155,
+              -0.0938773381168361
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.18900513286309928,
+              -0.13790656971646714
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.12545976558705285,
+              -0.06089369011216799
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              0.03562386253002343,
+              0.10539575965997401
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.0044946509198370765,
+            "imatrix-iq3-s": 0.01454937179486391,
+            "imatrix-iq3-xs": 0.057747659268038855,
+            "imatrix-iq3-xxs": 0.23178634116628186,
+            "imatrix-q3-k-s": 0.16156250484365756
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 1152428,
+          "cumulative_seconds": 2.2847065999521874
+        },
+        "8": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.007696764560879896,
+              -0.0026779119137714438
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.04009607436619754,
+              -0.02963618072486487
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.208883918300466,
+              -0.1923095529603845
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.1384544888214771,
+              -0.12215875514075995
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.034545224067365154,
+              -0.024817253001722658
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.2032195413923118,
+              -0.18759053364691114
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.13334086746093166,
+              -0.11695403483227361
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.17242413872132584,
+              -0.15904048708249263
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.10377405001985986,
+              -0.08715031271487761
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              0.06116829182025157,
+              0.07946193068361948
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.0,
+            "imatrix-iq3-s": 0.007696764560879896,
+            "imatrix-iq3-xs": 0.04009607436619754,
+            "imatrix-iq3-xxs": 0.208883918300466,
+            "imatrix-q3-k-s": 0.1384544888214771
+          },
+          "adequate": [
+            "imatrix-iq3-m"
+          ],
+          "pick": "imatrix-iq3-m",
+          "pick_without_default": "imatrix-iq3-m",
+          "native_bytes": 1536428,
+          "cumulative_seconds": 3.426659099990502
+        },
+        "12": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.005674316138106179,
+              -0.004850391700805112
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.03601354645578876,
+              -0.034239720179126236
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.20220791668286264,
+              -0.19905362404336419
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.1319584247141633,
+              -0.128712734408852
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.030677388762149097,
+              -0.029051194186441955
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.1968142392643071,
+              -0.19392249261120947
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.126649250954336,
+              -0.1234972107829657
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.1667593225248995,
+              -0.16424878608196147
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.09685251391870264,
+              -0.09356536492368936
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              0.0685882177078872,
+              0.07200198586959725
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.0,
+            "imatrix-iq3-s": 0.005674316138106179,
+            "imatrix-iq3-xs": 0.03601354645578876,
+            "imatrix-iq3-xxs": 0.20220791668286264,
+            "imatrix-q3-k-s": 0.1319584247141633
+          },
+          "adequate": [
+            "imatrix-iq3-m"
+          ],
+          "pick": "imatrix-iq3-m",
+          "pick_without_default": "imatrix-iq3-m",
+          "native_bytes": 2304428,
+          "cumulative_seconds": 4.5508565999916755
+        },
+        "16": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.005547091891439483,
+              -0.004979500888633794
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.03574651277135117,
+              -0.03450577919170133
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.2018208021013698,
+              -0.19949163958251898
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.13155843116312244,
+              -0.12911300614928603
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.030426837378414992,
+              -0.02929887553128959
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.19644604726671183,
+              -0.19433975913311702
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.12624398930928815,
+              -0.12390083623018397
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.1664471132056336,
+              -0.16461296871844225
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.09644138880465244,
+              -0.09397773042456972
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              0.06906927427830181,
+              0.07157168605691921
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.0,
+            "imatrix-iq3-s": 0.005547091891439483,
+            "imatrix-iq3-xs": 0.03574651277135117,
+            "imatrix-iq3-xxs": 0.2018208021013698,
+            "imatrix-q3-k-s": 0.13155843116312244
+          },
+          "adequate": [
+            "imatrix-iq3-m"
+          ],
+          "pick": "imatrix-iq3-m",
+          "pick_without_default": "imatrix-iq3-m",
+          "native_bytes": 3072428,
+          "cumulative_seconds": 5.647385099960957
+        }
+      },
+      "first_certificate_bits": 8,
+      "planned_dense": false,
+      "direct": {
+        "upper_regret": {
+          "imatrix-iq3-m": 0.0,
+          "imatrix-iq3-s": 0.005547091891439483,
+          "imatrix-iq3-xs": 0.03574651277135117,
+          "imatrix-iq3-xxs": 0.2018208021013698,
+          "imatrix-q3-k-s": 0.13155843116312244
+        },
+        "adequate": [
+          "imatrix-iq3-m"
+        ],
+        "pick": "imatrix-iq3-m",
+        "pick_without_default": "imatrix-iq3-m",
+        "intervals": {
+          "imatrix-iq3-m/imatrix-iq3-s": [
+            -0.005547091891439483,
+            -0.004979500888633794
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xs": [
+            -0.03574651277135117,
+            -0.03450577919170133
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xxs": [
+            -0.2018208021013698,
+            -0.19949163958251898
+          ],
+          "imatrix-iq3-m/imatrix-q3-k-s": [
+            -0.13155843116312244,
+            -0.12911300614928603
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xs": [
+            -0.030426837378414992,
+            -0.02929887553128959
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xxs": [
+            -0.19644604726671183,
+            -0.19433975913311702
+          ],
+          "imatrix-iq3-s/imatrix-q3-k-s": [
+            -0.12624398930928815,
+            -0.12390083623018397
+          ],
+          "imatrix-iq3-xs/imatrix-iq3-xxs": [
+            -0.1664471132056336,
+            -0.16461296871844225
+          ],
+          "imatrix-iq3-xs/imatrix-q3-k-s": [
+            -0.09644138880465244,
+            -0.09397773042456972
+          ],
+          "imatrix-iq3-xxs/imatrix-q3-k-s": [
+            0.06906927427830181,
+            0.07157168605691921
+          ]
+        },
+        "native_bytes": 3072428,
+        "certificate_seconds": 1.0483164000324905,
+        "io_seconds": 0.00553980004042387,
+        "stock_seconds": 0.13967810000758618,
+        "stock": {
+          "imatrix-iq3-m": 0.05657818895850955,
+          "imatrix-iq3-s": 0.061850902459867275,
+          "imatrix-iq3-xs": 0.09185551835001547,
+          "imatrix-iq3-xxs": 0.25786640537408306,
+          "imatrix-q3-k-s": 0.1873925543233842
+        },
+        "stock_pick": "imatrix-iq3-m"
+      }
+    },
+    "panel-08": {
+      "candidate_sha256": {
+        "imatrix-iq3-m": "53921c06fd80903783da53957a6bd8862ba6dae73c4b0fcb74093f70f73ebf52",
+        "imatrix-iq3-s": "33b2fde0b7d6f98c4d750eba13564903d1fe70136b8948d0ed7cfb6ecf152e05",
+        "imatrix-iq3-xs": "614247efab71642d91b01b8a7fe1934457a1f018c2179ae1b172d6e3b0e288d5",
+        "imatrix-iq3-xxs": "248f169a4dff7a7f336835097ccd02ce4bb45764c94f5e27bcae26adbaa2ee26",
+        "imatrix-q3-k-s": "f6d75b7cf2977bb430e0a79b74c00094623541077d52718b3566052532e7fc3f"
+      },
+      "meta_sha256": "16486a477075c1b1e9c61b4b959300f46c80d2f309ab5d6c903951b12932627a",
+      "native_manifest_sha256": "f7acd2a4427f7865839099925e724627175d77c1256552573887ec9ef213581e",
+      "candidate_array_bytes": 30720640,
+      "common_metadata_bytes": 10016,
+      "shared_array_verification_seconds": 0.10223949997453019,
+      "certificate_preparation_seconds": 0.7127602000255138,
+      "qeval": {
+        "scores": {
+          "imatrix-iq3-m": 0.07541721502189841,
+          "imatrix-iq3-s": 0.07176727268714657,
+          "imatrix-iq3-xs": 0.1454072270058167,
+          "imatrix-iq3-xxs": 0.1672523090876096,
+          "imatrix-q3-k-s": 0.10786288146901017
+        },
+        "pick": "imatrix-iq3-s",
+        "seconds": 0.16234899999108166,
+        "bytes": 73920,
+        "packet_sha256": "c84e5cce13d21088961c3d0b32996d3fb2960ebbde68664bcb7ce88517a4a68d",
+        "execution": "2.6.0+cpu CPU"
+      },
+      "stages": {
+        "4": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.04326065550156195,
+              0.04326465338403849
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.1700163334735832,
+              0.02373289189042205
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.22866023968154991,
+              0.041915436293721416
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.1814634340835506,
+              0.09615989415217487
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.1622121799412669,
+              0.015479946340560432
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.22306024534509653,
+              0.03287264532018363
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.17943373632008824,
+              0.093329139953742
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.1274830891653893,
+              0.08554689491264296
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.10973875600364755,
+              0.1686237118406242
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              -0.09982926427892709,
+              0.20537961186053114
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.09615989415217487,
+            "imatrix-iq3-s": 0.093329139953742,
+            "imatrix-iq3-xs": 0.1700163334735832,
+            "imatrix-iq3-xxs": 0.22866023968154991,
+            "imatrix-q3-k-s": 0.1814634340835506
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 768428,
+          "cumulative_seconds": 0.9878342000301927
+        },
+        "6": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              -0.006773350759442387,
+              0.013555105326398004
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.09368032448934228,
+              -0.04807799812153351
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.12583926006227703,
+              -0.06394889214907314
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.07136498668202859,
+              -0.006687740590906286
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.09535824848727875,
+              -0.053144364501661594
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.12737194981282193,
+              -0.0691715460418866
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.07450329532666353,
+              -0.01055647853734857
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.048301468875039014,
+              0.00021589150291104482
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              -0.001638009513527692,
+              0.06476562814929465
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              0.021534174239870675,
+              0.08991891085286197
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.013555105326398004,
+            "imatrix-iq3-s": 0.006773350759442387,
+            "imatrix-iq3-xs": 0.09535824848727875,
+            "imatrix-iq3-xxs": 0.12737194981282193,
+            "imatrix-q3-k-s": 0.07450329532666353
+          },
+          "adequate": [],
+          "pick": null,
+          "pick_without_default": null,
+          "native_bytes": 1152428,
+          "cumulative_seconds": 2.026636500027962
+        },
+        "8": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.0011559746861627364,
+              0.00629019828292279
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.07681854153425037,
+              -0.06503429356558685
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.10244509735270471,
+              -0.08611124721425521
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.04321320749695472,
+              -0.026209603650944567
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.08005190322499289,
+              -0.06925150644648354
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.10564250065679912,
+              -0.09031586207730212
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.04687403746671368,
+              -0.03006432802269779
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.02974747510599242,
+              -0.01697090325844608
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              0.027635159660888288,
+              0.04473133472688385
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              0.05065889516886171,
+              0.06835916579930393
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.00629019828292279,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.08005190322499289,
+            "imatrix-iq3-xxs": 0.10564250065679912,
+            "imatrix-q3-k-s": 0.04687403746671368
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 1536428,
+          "cumulative_seconds": 3.12280340003781
+        },
+        "12": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.003293240373272022,
+              0.004118157486099156
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.07184825359030997,
+              -0.06956950991543179
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.09545774798829511,
+              -0.09229160353830962
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.03610513230574018,
+              -0.03294557636770072
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.07549917267395274,
+              -0.07332936943575294
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.09910935520943744,
+              -0.0960507678484248
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.039815474073603675,
+              -0.03664680042547731
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.02450056650225638,
+              -0.021833177503142107
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              0.03446280397071792,
+              0.03790132398913215
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              0.057706782109167604,
+              0.06099024515873727
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.004118157486099156,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.07549917267395274,
+            "imatrix-iq3-xxs": 0.09910935520943744,
+            "imatrix-q3-k-s": 0.039815474073603675
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 2304428,
+          "cumulative_seconds": 4.154930000018794
+        },
+        "16": {
+          "intervals": {
+            "imatrix-iq3-m/imatrix-iq3-s": [
+              0.003418523611269462,
+              0.003979455806753372
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xs": [
+              -0.07154558608533867,
+              -0.06985931859496745
+            ],
+            "imatrix-iq3-m/imatrix-iq3-xxs": [
+              -0.09506557506990512,
+              -0.09272202823463213
+            ],
+            "imatrix-iq3-m/imatrix-q3-k-s": [
+              -0.03566549327139011,
+              -0.03336972500546557
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xs": [
+              -0.07522064624216811,
+              -0.0735822379914063
+            ],
+            "imatrix-iq3-s/imatrix-iq3-xxs": [
+              -0.09874042649879722,
+              -0.09644511300854788
+            ],
+            "imatrix-iq3-s/imatrix-q3-k-s": [
+              -0.03937981472966079,
+              -0.03705344247550996
+            ],
+            "imatrix-iq3-xs/imatrix-iq3-xxs": [
+              -0.024210088901050905,
+              -0.02217254036326051
+            ],
+            "imatrix-iq3-xs/imatrix-q3-k-s": [
+              0.03489220317939532,
+              0.037477506863630085
+            ],
+            "imatrix-iq3-xxs/imatrix-q3-k-s": [
+              0.058182142476639595,
+              0.060570325576651776
+            ]
+          },
+          "upper_regret": {
+            "imatrix-iq3-m": 0.003979455806753372,
+            "imatrix-iq3-s": 0.0,
+            "imatrix-iq3-xs": 0.07522064624216811,
+            "imatrix-iq3-xxs": 0.09874042649879722,
+            "imatrix-q3-k-s": 0.03937981472966079
+          },
+          "adequate": [
+            "imatrix-iq3-s"
+          ],
+          "pick": "imatrix-iq3-s",
+          "pick_without_default": "imatrix-iq3-s",
+          "native_bytes": 3072428,
+          "cumulative_seconds": 5.101705999986734
+        }
+      },
+      "first_certificate_bits": 8,
+      "planned_dense": false,
+      "direct": {
+        "upper_regret": {
+          "imatrix-iq3-m": 0.003979455806753372,
+          "imatrix-iq3-s": 0.0,
+          "imatrix-iq3-xs": 0.07522064624216811,
+          "imatrix-iq3-xxs": 0.09874042649879722,
+          "imatrix-q3-k-s": 0.03937981472966079
+        },
+        "adequate": [
+          "imatrix-iq3-s"
+        ],
+        "pick": "imatrix-iq3-s",
+        "pick_without_default": "imatrix-iq3-s",
+        "intervals": {
+          "imatrix-iq3-m/imatrix-iq3-s": [
+            0.003418523611269462,
+            0.003979455806753372
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xs": [
+            -0.07154558608533867,
+            -0.06985931859496745
+          ],
+          "imatrix-iq3-m/imatrix-iq3-xxs": [
+            -0.09506557506990512,
+            -0.09272202823463213
+          ],
+          "imatrix-iq3-m/imatrix-q3-k-s": [
+            -0.03566549327139011,
+            -0.03336972500546557
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xs": [
+            -0.07522064624216811,
+            -0.0735822379914063
+          ],
+          "imatrix-iq3-s/imatrix-iq3-xxs": [
+            -0.09874042649879722,
+            -0.09644511300854788
+          ],
+          "imatrix-iq3-s/imatrix-q3-k-s": [
+            -0.03937981472966079,
+            -0.03705344247550996
+          ],
+          "imatrix-iq3-xs/imatrix-iq3-xxs": [
+            -0.024210088901050905,
+            -0.02217254036326051
+          ],
+          "imatrix-iq3-xs/imatrix-q3-k-s": [
+            0.03489220317939532,
+            0.037477506863630085
+          ],
+          "imatrix-iq3-xxs/imatrix-q3-k-s": [
+            0.058182142476639595,
+            0.060570325576651776
+          ]
+        },
+        "native_bytes": 3072428,
+        "certificate_seconds": 0.9956238000304438,
+        "io_seconds": 0.005343700002413243,
+        "stock_seconds": 0.12138729996513575,
+        "stock": {
+          "imatrix-iq3-m": 0.08028846651627128,
+          "imatrix-iq3-s": 0.07647595193319488,
+          "imatrix-iq3-xs": 0.1512513194888531,
+          "imatrix-iq3-xxs": 0.17448848370681816,
+          "imatrix-q3-k-s": 0.11491737166854131
+        },
+        "stock_pick": "imatrix-iq3-s"
+      }
+    }
+  }
+}
