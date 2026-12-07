@@ -1,0 +1,68 @@
+{
+  "candidate_file_bytes": 476775040,
+  "candidate_softmax_rows": 480,
+  "candidate_weighted_sums": 480,
+  "cpu_seconds": 31.71875,
+  "decoder_candidate_bytes": 0,
+  "decoder_teacher_bytes": 0,
+  "historical_capture_seconds": {
+    "artemis": 20.9971,
+    "importance": 20.9835,
+    "rom": 21.3244,
+    "static": 20.6173,
+    "teacher": 34.179,
+    "unsloth": 21.9847
+  },
+  "historical_input_tokens_per_model": 3072,
+  "historical_queried_positions_per_model": 96,
+  "inputs": {
+    "artemis": {
+      "bytes": 95355008,
+      "sha256": "012e2f545ca01bad00f3e3d1c08e78990b8dab3e1ed01bde9ca8f5ead6e23c46"
+    },
+    "importance": {
+      "bytes": 95355008,
+      "sha256": "2e6e83bc1c39c21b56e92771b6bde604147f4f1c8dfea5d341eccc014bd09b09"
+    },
+    "rom": {
+      "bytes": 95355008,
+      "sha256": "5700a52465f4323a179c1169f64c3dc8f06d33153af3d63bb404df045a46865a"
+    },
+    "static": {
+      "bytes": 95355008,
+      "sha256": "71c878e77936fa11b79e4c86e12472a686b9b3003a440db058392dff94d40b47"
+    },
+    "teacher": {
+      "bytes": 95355008,
+      "sha256": "a33ce255bee74ad0b201b387bbbcf22953ed6b3c253c887929125e250d94d979"
+    },
+    "unsloth": {
+      "bytes": 95355008,
+      "sha256": "792aa4865017b57d05d620c62eb31ec783df2e4c653a466ad663fc8640b8b805"
+    }
+  },
+  "mean_adjacent_gaps_lower": [
+    0.01853950288434781,
+    0.008271296160176453,
+    0.017341495198972035,
+    0.0003147045461759507
+  ],
+  "menus_verified": 31,
+  "native_teacher_bytes": 0,
+  "numpy": "2.2.6",
+  "order": [
+    "artemis",
+    "unsloth",
+    "importance",
+    "static",
+    "rom"
+  ],
+  "packet_hex": "13",
+  "payload_bytes": 1,
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.10.10",
+  "teacher_file_bytes": 95355008,
+  "teacher_softmax_rows": 96,
+  "useful_bits": 7,
+  "wall_seconds": 32.83204820001265
+}
