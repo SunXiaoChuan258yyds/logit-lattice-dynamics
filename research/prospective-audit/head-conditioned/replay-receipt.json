@@ -1,0 +1,22 @@
+{
+  "prediction_sha256": "699d72d234208dbfd899e0bcfc8dabdcd0e0657fea47119989766fa98ebb5e1f",
+  "outcome_sha256": "83da140f5d0da69854761081dd5ae97d8f0d582d06eeb1004099693841259c8a",
+  "reconstructed_packets": 12,
+  "model_inputs_hashed": 4,
+  "registered_logit_rows": 16,
+  "dense_intervals_checked": 36,
+  "data_files": 28,
+  "data_bytes": 3590288,
+  "writer_branch": "physical b13032 scalar and 4 byte verified Chebyshev residual",
+  "kernel_environment": {
+    "python": "3.10.10",
+    "numpy": "2.2.6"
+  },
+  "timing_note": "wall seconds for this isolated replay; original model forward wall times were not separately instrumented",
+  "wall_seconds": {
+    "input_hashes_and_selection": 2.817002700001467,
+    "fit_plus_outward_row_writing_with_scalar_compilation": 3.005798699974548,
+    "full_reader_on_candidate_and_paid_packets": 69.97388140001567,
+    "native_fractional_and_dense_reveal": 1.7010852000094019
+  }
+}

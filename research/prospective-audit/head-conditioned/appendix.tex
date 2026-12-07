@@ -1,0 +1,32 @@
+\section{Conditioning a native comparison on shared output weights}\label{app:headcontract}
+Let \(t_i\) be the teacher logit minus a common offset, \(I_i\) its outward native bin and \(p=\operatorname{softmax}(t)\). The writer supplies one four-byte upper bound \(\epsilon\) on the maximum residual of a fit to the original row. The \(56{,}623{,}104\)-byte F16 output matrix \(W\) is shared by all queries. With \(A=[W,\mathbf1]\), consider every \(x,t\) satisfying \(t_i\in I_i\) and \(|t_i-(Ax)_i|\le\epsilon_i\), where the experiment uses \(\epsilon_i=\epsilon\). The writer's full-vocabulary check supplies a feasible fit for the observed row. Choose \(c_i\le\log(q_{b,i}/q_{a,i})-g\) for the two positive candidate distributions. For any \(A^\mathsf{T}\lambda=0\),
+\[
+ \sum_i c_i e^{t_i}\ \ge\
+ \sum_i\inf_{u\in I_i}\bigl(c_i e^u-\lambda_i u\bigr)
+ -\sum_i\epsilon_i|\lambda_i|.
+\]
+Adding and subtracting \(\langle\lambda,t\rangle\) reduces the linear remainder to \(\langle\lambda,t-Ax\rangle\). A positive right-hand side implies \(D(p\Vert q_a)-D(p\Vert q_b)>g\), since the softmax normalizer is positive. Finite-bin minima occur at endpoints or a stationary point. For a clipped interval unbounded below, the implemented multiplier is zero, and the endpoint or the limit at minus infinity suffices.
+
+For a computed multiplier with residual \(w=A^\mathsf{T}\lambda\), the implementation subtracts \(H\|w\|_1\) using a verified bound \(\|x\|_\infty\le H\) for all compatible fits. It obtains this bound from a square submatrix \(A_S\) of bounded bins. For any approximate inverse \(C\) satisfying \(\|I-CA_S\|_\infty<1\), a center \(x_0\), and \(r_i=\max_{u\in I_i}|u-(A_Sx_0)_i|+\epsilon_i\) on \(S\),
+\[
+ \|x-x_0\|_\infty\le
+ \frac{\||C|r\|_\infty}{1-\|I-CA_S\|_\infty}.
+\]
+This follows by writing \(x-x_0=(I-CA_S)(x-x_0)+C(t_S-A_Sx_0)-C(t_S-A_Sx)\). The reader proposes multipliers from candidate logits, the native packet and the four-byte scalar. The dense teacher is used only by the writer and by the post-lock evaluation.
+
+\begin{center}
+\begin{tabular}{lrrr}
+\hline
+Decisions with a certified gap above \(10^{-4}\), out of 12 & 4 bits & 6 bits & 8 bits\\
+\hline
+Independent native weight intervals & 0 & 6 & 10\\
+Native peak and both header fields & 0 & 8 & 10\\
+Shared matrix with paid residual & 0 & 7 & 10\\
+Both of the preceding two readers & 0 & 6 & 10\\
+At least one of the preceding two readers & 0 & 9 & 10\\
+\hline
+\end{tabular}
+\end{center}
+All twelve archived teacher contrasts were material. On LAMBADA row 1632 at six bits, feasible points of the independent-bin relaxation gave opposite gaps of approximately \(-0.037203\) and \(+0.002569\). The peak-and-normalizer enclosure was \([-0.032943,\allowbreak\,0.000960]\). The shared-matrix certificate for bartowski minus QuantFactory was at most \(-0.001556\). A second calculation using integer matrix residuals and 80-digit decimal exponentials independently proved an upper bound of \(-0.001528\). The paid radius is specific to the observed row. The certificate does not assume a uniform fitted residual for stock-only hidden states.
+
+A bounded search used four seeded starts, both signs of every pair and 32 iterations per start on every row and width. Each of the 9,216 hidden vectors passed through the released F16 matrix using a one-row GGML terminal projection and the upstream C++ cache writer. No full stock packet matched. Even the closest trial differed in 425 high-word coordinates. The search gives no exclusion theorem for the stock kernel, and an arbitrary terminal operand need not be emitted by natural text. The source, payloads, byte checks and controls are in \texttt{head-conditioned/}.
