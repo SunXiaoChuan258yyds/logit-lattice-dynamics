@@ -47,7 +47,7 @@ def outward_floats(run,depth):
     return run-allowance if depth=="lower" else run+allowance
 
 
-def compute():
+def compute(freeze=False):
     import hashlib
     cp=json.loads((HERE/"candidate-rows.json").read_bytes())
     tp=json.loads((HERE/"teacher-packets.json").read_bytes())
@@ -91,9 +91,18 @@ def compute():
         cs.append(np.load(io.BytesIO(data),allow_pickle=False))
     # Direct minus sign means KL(teacher || second) minus KL(teacher || first).
     data,off=candidate_contrast(*cs)
-    lm=propose(geom,-data-off[1],ll,uu,eps)
-    exponent=min(60,int(math.floor(math.log2(2**50/max(abs(lm))))))
-    im=np.rint(lm*2.**exponent).astype(np.int64)
+    artifact=HERE/"six-bit-dual.i64"
+    if freeze:
+        lm=propose(geom,-data-off[1],ll,uu,eps)
+        exponent=min(60,int(math.floor(math.log2(2**50/max(abs(lm))))))
+        im=np.rint(lm*2.**exponent).astype("<i8")
+    else:
+        raw=artifact.read_bytes()
+        if digest(raw)!="cb89834bf396d9e756ae9c0574c2dce2c1d92cec1ee0d20caa72bd3eab6f6b6f":
+            raise ValueError("Frozen dyadic multiplier digest differs")
+        n,exponent=struct.unpack("<II",raw[:8])
+        im=np.frombuffer(raw[8:],dtype="<i8")
+        if n!=len(ids) or len(im)!=n or exponent>60:raise ValueError("Invalid dual coefficients")
     residue=exact_matmul_scaled(im.reshape(1,-1),ints[ids])[0]
     residual=Q(sum(abs(x) for x in residue),2**(exponent+24))
     mass=Q(sum(abs(int(x)) for x in im),2**exponent)
@@ -136,18 +145,23 @@ def compute():
         if total<=0:
             raise ValueError(f"Independent material certificate failed: numerator={acc} penalty={float(penalty)} H={float(hbound)} residual={float(residual)} eps={eps} L1={float(mass)}")
         answer=outward_floats(Decimal("0.0001")+total/den_hi,"lower")
-        return {"document":source["document"],"bits":6,"orientation":"KL(teacher||QuantFactory)-KL(teacher||bartowski)",
+        result={"document":source["document"],"bits":6,"orientation":"KL(teacher||QuantFactory)-KL(teacher||bartowski)",
             "exact_anchor_contraction":str(rho),"hidden_maximum_upper":math.nextafter(float(hbound),math.inf),
             "dual_fraction_bits":exponent,"exact_affine_residual_l1":str(residual),"weighted_penalty_upper":math.nextafter(float(penalty),math.inf),
             "signed_numerator_lower":str(total),"KL_gap_lower":str(answer),"threshold":"0.0001",
             "candidate_partitions":"80-digit decimal; independent exact integer residual and anchored inverse"}
+        if freeze:
+            if canonical(result)!=(HERE/"six-bit-independent.json").read_bytes():
+                raise ValueError("Proposed coefficients differ from the original independent witness")
+            with artifact.open("xb") as f:f.write(struct.pack("<II",len(ids),exponent)+im.tobytes())
+        return result
 
 
 if __name__=="__main__":
     import argparse
-    p=argparse.ArgumentParser();p.add_argument("--verify",action="store_true");a=p.parse_args()
-    result=compute();data=canonical(result);out=HERE/"six-bit-independent.json"
-    if a.verify:
+    p=argparse.ArgumentParser();p.add_argument("--verify",action="store_true");p.add_argument("--freeze-dual",action="store_true");a=p.parse_args()
+    result=compute(a.freeze_dual);data=canonical(result);out=HERE/"six-bit-independent.json"
+    if a.verify or a.freeze_dual:
         if out.read_bytes()!=data:raise ValueError("Independent certificate differs")
     else:
         with out.open("xb") as f:f.write(data)
