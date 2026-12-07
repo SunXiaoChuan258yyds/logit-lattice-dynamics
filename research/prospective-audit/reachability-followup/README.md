@@ -52,3 +52,5 @@ From the archived worktree root on the registered Windows CPU installation, the 
 ~~~
 
 To regenerate the nearby inputs, run the first `last_input.py` command above without `--replay --receipt`, then run the second without those switches and with `--margin 0.0004 --start-from research/prospective-audit/reachability-followup/local`. The `weighted` directory records a separate attempt on the original archived target and is unnecessary for replaying either positive result.
+
+For the released Transformers control, the official `model.safetensors` is reconstructible byte for byte from the archived teacher GGUF and a 23,414-byte residual. In the repository root run `python -B research/prospective-audit/reachability-followup/restore_official.py PATH_TO_SMOL135_TEACHER_GGUF --restore OUTPUT.safetensors`. The command verifies both files against pinned SHA-256 digests. The output is 269,060,552 bytes. [Byte comparison](hf-lossless.json) · [Official revision](https://huggingface.co/HuggingFaceTB/SmolLM2-135M-Instruct/tree/12fd25f77366fa6b3b4b768ec3050bf629380bac)
