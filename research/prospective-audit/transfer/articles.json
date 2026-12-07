@@ -1,0 +1,1465 @@
+{
+  "corpus": "simplewiki",
+  "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+  "source_url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.simple/train-00000-of-00001.parquet",
+  "source_sha256": "31bded16768a47c286becd292079122f5d7d4397a17b87d4250a00ccd581e6f0",
+  "attribution": "Simple English Wikipedia contributors; original article links retained",
+  "eligible_frame": 58770,
+  "salt": "native-cache-transfer-128-v1|simplewiki|",
+  "positions": [
+    64,
+    80,
+    96,
+    112
+  ],
+  "context": 128,
+  "old_gum_exclusion_panel_sha256": "ee5f53ecac8170f6ec6674c1627447e0d6f04b09f6f6e9f760fd4bcf9570b9dc",
+  "prior_simple_ids_excluded": 24,
+  "old_documents_sha256": "9f9172886a88e22a147d450720f0312ebd4ad03640ce85dbf566a9f32dafd551",
+  "candidate_rejections_before_128th": {
+    "previous_id": 0,
+    "old_span": 0,
+    "full_text": 0,
+    "short": 0,
+    "token_prefix": 0
+  },
+  "locked_choices": {
+    "pythia-160m": "mradermacher-165563a1",
+    "granite-4.0-350m": "unsloth-9a5a78f4"
+  },
+  "original_captures": {
+    "pythia-160m": {
+      "token_panel_sha256": "4be2e9cc5d43da72a102f41ae74ab3386a77c4fd6e5eb48603ae3d909f007d29",
+      "meta_sha256": "7f5258ebaf404e6af5d12371fae5770f6580f426889419fb6df62682543e9d04",
+      "weight": "d1306575e79199863b98bdd4d66c8d982893d20957452eef70185cd7b1d0d8a6",
+      "names": [
+        "amai-gsu-15e6f23f",
+        "mradermacher-165563a1",
+        "mradermacher-748ff7f8",
+        "quantfactory-f7dde46f"
+      ],
+      "native_vocabulary": 50304
+    },
+    "granite-4.0-350m": {
+      "token_panel_sha256": "2838b230a682845e5abf20318855ed827f8a8a583bbde502e95da405226b0ac2",
+      "meta_sha256": "083d67385a3d56c7fd06b7672407ed1d3aa15c69b9599a64e413266e034d7f9f",
+      "weight": "431e956cac90a7e4d36a9b37bb086c413491c598bb51f90ada8e0c75d0219645",
+      "names": [
+        "devquasar-1d7d48ed",
+        "ibm-granite-99ed3dfe",
+        "unsloth-9a5a78f4"
+      ],
+      "native_vocabulary": 100352
+    }
+  },
+  "articles": [
+    {
+      "id": "479789",
+      "title": "Sakematsuri",
+      "source_url": "https://simple.wikipedia.org/wiki/Sakematsuri",
+      "selection_sha256": "00012b785f0ff9fab706c610dff22ce564c3fee1eb7c0102160383efa3ade11f",
+      "text_sha256": "43c710ecb20db486caffbf576cba93d1a1348724bfadc22327991bc98d4cc33f",
+      "token_prefix_sha256": {
+        "pythia-160m": "010e60a87a35ff98ff718a2107cea3b08f06104d85f1ae7922800a2e6f7ba594",
+        "granite-4.0-350m": "3fd604958ba3bf301d89e26948511c20934ce7401ddbb98ce4fa4409d3fa2dfe"
+      }
+    },
+    {
+      "id": "31051",
+      "title": "Shooting star",
+      "source_url": "https://simple.wikipedia.org/wiki/Shooting%20star",
+      "selection_sha256": "00033c344f1463b8ef1bcbb87dda395b9e2e815fb64a056eaf6727241a2c35fe",
+      "text_sha256": "73b9e4f9fe8804ebcf62b6adc20c3ad5094a5a83c2016759ec7d7d692d51621d",
+      "token_prefix_sha256": {
+        "pythia-160m": "c596b90f9815051f9113a59d99d00600016d91590516e57e41d2b2b632b2871a",
+        "granite-4.0-350m": "0735076ba9d780096661f5343ec2fbfa880b2cdb054b930b9cf299f14d10f685"
+      }
+    },
+    {
+      "id": "404473",
+      "title": "Rock Me (One Direction song)",
+      "source_url": "https://simple.wikipedia.org/wiki/Rock%20Me%20%28One%20Direction%20song%29",
+      "selection_sha256": "000343af5c88e99d08a0afc17c4d6b3ab8903ffae4da471c50069029ef9cab04",
+      "text_sha256": "749cd27124688ad9a0e41552300d6ecf6acec233379fe51748ad7d56ba9a171c",
+      "token_prefix_sha256": {
+        "pythia-160m": "673bdc51855167e4826da4e40fcf292df1cf32777013b1826d3e07042a1e04a9",
+        "granite-4.0-350m": "440cb899795ab1bcea95c6ef4b2d1d783be063506389d533b529db34980c40cb"
+      }
+    },
+    {
+      "id": "66373",
+      "title": "Broom (shrub)",
+      "source_url": "https://simple.wikipedia.org/wiki/Broom%20%28shrub%29",
+      "selection_sha256": "00036786ab62500edd11285d173f5f88900ea79442a40afd6919a613d4c10015",
+      "text_sha256": "4cd2766148a765f337298d57a2364f73d0bca975cc4eb4ce3651d3d41590bf6e",
+      "token_prefix_sha256": {
+        "pythia-160m": "9638ea19eca48f661f4f39bdba66840f49ffe56c126d10657c6b05b06f7eb0e9",
+        "granite-4.0-350m": "eb36094b1bea3a09fe52e1988578ba9682a22d13fab0685bcfa193439b43e8cf"
+      }
+    },
+    {
+      "id": "996974",
+      "title": "List of Israeli highways",
+      "source_url": "https://simple.wikipedia.org/wiki/List%20of%20Israeli%20highways",
+      "selection_sha256": "000416507cf4cd804c2bb988884c37f601438c41f4e2eec5e8261c1639e65344",
+      "text_sha256": "d50cde8ef073d668dea9110340fa3ed89b47137e19c0da97ba80952af90a99f9",
+      "token_prefix_sha256": {
+        "pythia-160m": "0882a1157ea55196389a4128b0dfd5435240979099a67e2bd3252fd8b98e4a63",
+        "granite-4.0-350m": "ffe5d8dc304ab30d59be94d67006514cba8eb13cb8e88db396e960dc5a3be0bf"
+      }
+    },
+    {
+      "id": "126406",
+      "title": "1979–80 NHL season",
+      "source_url": "https://simple.wikipedia.org/wiki/1979%E2%80%9380%20NHL%20season",
+      "selection_sha256": "00047ec3d95943e47cd627f72d512780c34579418fc361340b33253a258f9244",
+      "text_sha256": "258fe478022ee39ac18d010767a6e858617047c11b5d866ac638a0167e96c552",
+      "token_prefix_sha256": {
+        "pythia-160m": "ce75378fa236e3b126d003369048c7e8ab68c57215befa8cf7a5b40fe039bec1",
+        "granite-4.0-350m": "62e38eb5cfb7a08f4bce7e1725efe14351f02cba7596670b6e5ad67fa7042809"
+      }
+    },
+    {
+      "id": "845300",
+      "title": "Chuckle Time",
+      "source_url": "https://simple.wikipedia.org/wiki/Chuckle%20Time",
+      "selection_sha256": "00052e87083f8b69f5163b53ddc847eb2aa0a99b02695e8f99d04d1248ff2898",
+      "text_sha256": "310ef479eb1a50f36fcfdadee42f283e28f769450536eb198013246c16f4c172",
+      "token_prefix_sha256": {
+        "pythia-160m": "0d61d30c820c0608d48e90e48fee43be274c253437685c74ddd4ea664fb33f95",
+        "granite-4.0-350m": "483ed6dcb079cd296c8023987fc009b030e1d6f271993fec7b7cff32e2e3592c"
+      }
+    },
+    {
+      "id": "682352",
+      "title": "Work hardening",
+      "source_url": "https://simple.wikipedia.org/wiki/Work%20hardening",
+      "selection_sha256": "00057e6efc1a5fc71c9301904f7b394c68e8b563d36b612b47df8d385edc1cb5",
+      "text_sha256": "e3260d1d9883fade60202a5d2e11a48aa93be719d0142754719686e221e1e8a6",
+      "token_prefix_sha256": {
+        "pythia-160m": "66b12c7b53dc32db43186bb92e6d1ca7a97d7c09418a7fd66a2f076c9845b028",
+        "granite-4.0-350m": "c65553e3c79cb8431189c4701949fc1a85a46647b2d3265b5c65deebce1558db"
+      }
+    },
+    {
+      "id": "976986",
+      "title": "Chrysophyllum",
+      "source_url": "https://simple.wikipedia.org/wiki/Chrysophyllum",
+      "selection_sha256": "0005aaf2a522ca29a9e499192d6125d3d3b765081d369b7c48d8379c1af805ff",
+      "text_sha256": "d289c5ce352fdf6e3fdac09f823f9fa15c721539ff51499c24359c74a443f6f6",
+      "token_prefix_sha256": {
+        "pythia-160m": "fe7225bf7fd5100922959e2d5c58a9b210c52e402944e6302b3028e4ad113dc1",
+        "granite-4.0-350m": "2db1b8d70ce48c682eb362e72eb811dc3a6470537708de98a206df9b4060b65b"
+      }
+    },
+    {
+      "id": "253051",
+      "title": "José Manuel Balmaceda",
+      "source_url": "https://simple.wikipedia.org/wiki/Jos%C3%A9%20Manuel%20Balmaceda",
+      "selection_sha256": "0005c341eb87dca6b506fc2f4d6c1a891e663420a20ed159c9d55f8128c6c9f9",
+      "text_sha256": "6bbe9ddc0fb874f6fca3a546ff77d4dffba9858c9c2724c8eead80ade68e20f3",
+      "token_prefix_sha256": {
+        "pythia-160m": "5f5f714c5653f6304c7e7ec242193d609c9b62583b5afe718de7d81473eab39b",
+        "granite-4.0-350m": "0a1bf4b781b0e0488a5d793ac61bc136aea4a5bdf30e80991de1761d779e99d7"
+      }
+    },
+    {
+      "id": "163212",
+      "title": "The Aristocats",
+      "source_url": "https://simple.wikipedia.org/wiki/The%20Aristocats",
+      "selection_sha256": "00068517f4325e15b01d89c623c9c0a34f65bb1267b4c308b94ba5031f8a0ed2",
+      "text_sha256": "aa667994a3c1f31c0212e5e4841ed68d1739acc1cb1c0682d38c2d01fa7fc784",
+      "token_prefix_sha256": {
+        "pythia-160m": "0006cc8b42a949ce451bcd23286f62ad20346d32d96bb946deebf2bcaa5cb940",
+        "granite-4.0-350m": "fb50a770422f291de80cbcc53311438d9eaef20fb9f3e021f3f514bb14b9c52e"
+      }
+    },
+    {
+      "id": "113486",
+      "title": "March on Washington for Jobs and Freedom",
+      "source_url": "https://simple.wikipedia.org/wiki/March%20on%20Washington%20for%20Jobs%20and%20Freedom",
+      "selection_sha256": "00083533c6cdc70ebedbf241c09aa270d8899d9658ab046afd2fc29536f3057f",
+      "text_sha256": "b549eeac3d98bd73032569b28ccf61072eac938d44776973d702ac81de57a24f",
+      "token_prefix_sha256": {
+        "pythia-160m": "ce22a57240d95480447653ea5dee6cf9b84caaac6230a9b13c920cd1e52e10da",
+        "granite-4.0-350m": "5686fa35d7ee238f714010d00cdda505a9a32b71facd425f76f2c33803ea2df4"
+      }
+    },
+    {
+      "id": "179156",
+      "title": "Mountain Dew",
+      "source_url": "https://simple.wikipedia.org/wiki/Mountain%20Dew",
+      "selection_sha256": "0008d67aa4f605b733f0abac21a6cd76c6f3a005d4fa16d0c185656451dec185",
+      "text_sha256": "490ef40b83b7c3926a23205def0489d4d36e6392199b4693025f590dafe6fdbb",
+      "token_prefix_sha256": {
+        "pythia-160m": "626a2068b5a7cc9fe17588a873c4fd04ab49aea18e4d06b367eb0c5f9cd3f211",
+        "granite-4.0-350m": "3fb17516c8318aa2f4d6da9c906310b6416072b5eef07dd8be068caad6ae4129"
+      }
+    },
+    {
+      "id": "357748",
+      "title": "Ambergris Caye",
+      "source_url": "https://simple.wikipedia.org/wiki/Ambergris%20Caye",
+      "selection_sha256": "000b738acf249e6505d81d13df4d14a5a150554a61e8bdaffd64af96e1535a47",
+      "text_sha256": "850766393776ebf43513a5e517ed5a78d1bdd43b30f4bca79c1cd2712be980ad",
+      "token_prefix_sha256": {
+        "pythia-160m": "88aad71345d201be8347d1b356d19af4b844fdfabea202a8ab6925f40960c720",
+        "granite-4.0-350m": "64afd80e43228e7d31ba3655e21c88ee2f1f58f32b51de65d7a98c774622bb71"
+      }
+    },
+    {
+      "id": "656803",
+      "title": "Fenella Fielding",
+      "source_url": "https://simple.wikipedia.org/wiki/Fenella%20Fielding",
+      "selection_sha256": "000d444fa619800b9d4df6d2f228ff62883356bfc7a8ca4ba069f1e71e702277",
+      "text_sha256": "3bc624614cb09a5a356264e7eedad720a8ad1bf29b5e7455e19898b39f06258d",
+      "token_prefix_sha256": {
+        "pythia-160m": "9c5381ef238ef5a121d5c3c08d0ad13318f3d103da9c8e4aecda956e340a3bcb",
+        "granite-4.0-350m": "35a343d644ac3a570ac38b6b7397ba739eccb716e7666082d32989f1ed4e3267"
+      }
+    },
+    {
+      "id": "613602",
+      "title": "Robert Mundell",
+      "source_url": "https://simple.wikipedia.org/wiki/Robert%20Mundell",
+      "selection_sha256": "000e3a96388096ee0853e4c31e0d66549577eb4672c2af0c60421b62082354d4",
+      "text_sha256": "d884200b17d0f0d00458646b0f3d93a1888ca94289530b866985d1c1d752566b",
+      "token_prefix_sha256": {
+        "pythia-160m": "efa5988a7ccc81eba521158dd1854f6b306023b43c97f29011bb919da7c823d3",
+        "granite-4.0-350m": "19125dd8864de54ab415caea763cc28ecd27a679570f77f6dde845e209fc5f57"
+      }
+    },
+    {
+      "id": "398514",
+      "title": "Jeremy Shada",
+      "source_url": "https://simple.wikipedia.org/wiki/Jeremy%20Shada",
+      "selection_sha256": "000e8f685daa4e7f89ea20ae52cfab30d4f91c8213778c00e25400f5817c366f",
+      "text_sha256": "213512bfa203e28a8a1c8794fa2ff01726a1aff0a17f7701dadea77036619369",
+      "token_prefix_sha256": {
+        "pythia-160m": "431286e715d15ae03a4dcf4de5910e28422c22d12d188c463646174eeef38e48",
+        "granite-4.0-350m": "72939fa1df308a7a9df9dd7c1ccd300029dceaf5a3974ea86649ead66b81ee21"
+      }
+    },
+    {
+      "id": "205926",
+      "title": "Masanori Sanada",
+      "source_url": "https://simple.wikipedia.org/wiki/Masanori%20Sanada",
+      "selection_sha256": "000edebdcd77c18e7059afa9c6490cbf4d2aaf489a5efa197a525a7c5fc99160",
+      "text_sha256": "1bc8754a872f61c0dc6960dae30ca259379bddaeb07bc330b8c41ef3aaf09353",
+      "token_prefix_sha256": {
+        "pythia-160m": "a14ea52e7f029cb82889dec301ee4bab540f19a70fb081cafd1f25a45d33f7cb",
+        "granite-4.0-350m": "3241bbaff35dee5cc16667217ae099ab2df2b60c0341b9d7be8f0d089e14e707"
+      }
+    },
+    {
+      "id": "451986",
+      "title": "The United States in the 19th century",
+      "source_url": "https://simple.wikipedia.org/wiki/The%20United%20States%20in%20the%2019th%20century",
+      "selection_sha256": "000f927cf1112b4802696c387216eed5cff0b65c8a7939e1d0d4bf0d6ed0ba80",
+      "text_sha256": "3606ae9524e51a88c13e275ef5869fc94f3c6805f4efbd342bfeae4571474f11",
+      "token_prefix_sha256": {
+        "pythia-160m": "5ee76c51ea46c86e8fbf3e3d2f8b6d1bf563f1dda946605d7b2ae8d968a64080",
+        "granite-4.0-350m": "355de0d0bd0cc5a6164bc906076bfdc2596bcddfa167f6d145d772e4ee7910f7"
+      }
+    },
+    {
+      "id": "71123",
+      "title": "1904 Summer Olympics",
+      "source_url": "https://simple.wikipedia.org/wiki/1904%20Summer%20Olympics",
+      "selection_sha256": "000f9fe4cdea5f6b66e5a0b281e048b1f61aa831e9264a0d51ebdedc68d4878a",
+      "text_sha256": "79c886180fd6cfb386f754e9cfc3c07eec4ce39189d1394d62f4a11b6095edc9",
+      "token_prefix_sha256": {
+        "pythia-160m": "51327304da12f3c97a1bae945513b3a047ae941a020013c8f0eacfaeae5e209c",
+        "granite-4.0-350m": "a30539d7aa069151d96f8f88faf0454f3c921363d4352151e2be9cb26a9e5624"
+      }
+    },
+    {
+      "id": "675486",
+      "title": "Zenzizenzizenzic",
+      "source_url": "https://simple.wikipedia.org/wiki/Zenzizenzizenzic",
+      "selection_sha256": "0011a4decf86918e3a9bbf283aceff1f3f7cbcbdf606a23476f1380b00f2780e",
+      "text_sha256": "025a101dde80f59ae3c8e64ede28e802eafd6efbad834dc07e2ab4b9ffc4146f",
+      "token_prefix_sha256": {
+        "pythia-160m": "f59be736a4fefe909769d53e99f8343ef9c0bd797fc4fe0c2012657d3010c55f",
+        "granite-4.0-350m": "696daa8a642e5000814c349bd558bf390c8d19676c423399230718d982de7d5c"
+      }
+    },
+    {
+      "id": "1028517",
+      "title": "Bellwether",
+      "source_url": "https://simple.wikipedia.org/wiki/Bellwether",
+      "selection_sha256": "0011acddcf97bd4a9acf7397761a407a3f9a89b8f14a94acffefc9cbb8880ba7",
+      "text_sha256": "a674290be753029ba7768c8fb392f27b6b4455e51a33d3078c737879d8ea05e8",
+      "token_prefix_sha256": {
+        "pythia-160m": "9aa522a3da47f448cdfbb993306e70e83ffc1a2a2d8851e422137798e8d98f86",
+        "granite-4.0-350m": "a989ab9548915310d01260f6f3801f032eb47d60ac154304fa7f5d3b50c4ba1f"
+      }
+    },
+    {
+      "id": "45868",
+      "title": "Binomial nomenclature",
+      "source_url": "https://simple.wikipedia.org/wiki/Binomial%20nomenclature",
+      "selection_sha256": "0011d1de8abab0cb74b9efa1185705bd6047493553f9a69f217d06f3c7949c16",
+      "text_sha256": "02ede96b495190ee6745c2d92982acea4ed9629acfe86771cb4407cf487187c1",
+      "token_prefix_sha256": {
+        "pythia-160m": "9638aebac804d7d10870762054b71093573753055b1952ba2e1e985f95f0e365",
+        "granite-4.0-350m": "f8c3d4d2dd4ed4a223446a3fec567bb64750c34dbc7bd1d305308dbf32078f23"
+      }
+    },
+    {
+      "id": "198268",
+      "title": "Mountain View, California",
+      "source_url": "https://simple.wikipedia.org/wiki/Mountain%20View%2C%20California",
+      "selection_sha256": "0011f3601438f97a697c087059bbf773a4cf6da031594629c8fb2d6518e86b36",
+      "text_sha256": "efc04f2df1c59999aed54df0058a0287804a82e297b44ed07cb1d42333a947fe",
+      "token_prefix_sha256": {
+        "pythia-160m": "0d9cd79a3fa710e6bd1d5aeb9c73be108c263da265b92fae2ef713c9e56c728a",
+        "granite-4.0-350m": "0845c0f14b33cc32e4c8ecdf725a8d5494d786b485c139daa9d239da43c0ebcc"
+      }
+    },
+    {
+      "id": "353275",
+      "title": "Latin music",
+      "source_url": "https://simple.wikipedia.org/wiki/Latin%20music",
+      "selection_sha256": "001237f1562dc932d64b6cc306af5584b88c1f0431ba9bdd74a4804f2bebd256",
+      "text_sha256": "dc88bf6d2445198ab08365cb7c87dead2a494a39228d2b318611564e9336fcf8",
+      "token_prefix_sha256": {
+        "pythia-160m": "e5576820a39f82d6b076a34dd53e1ad915df52b64c605ab26b17801aeb190395",
+        "granite-4.0-350m": "807c21f6a47ccd75d41ff3610fd37f4783890b3369968a274438a1ed8274e551"
+      }
+    },
+    {
+      "id": "79110",
+      "title": "Otter",
+      "source_url": "https://simple.wikipedia.org/wiki/Otter",
+      "selection_sha256": "0012abf71ae62c6e6bb43eea341a13d15e72e23a52e2071f54ff657f6ee18d91",
+      "text_sha256": "ea40a5b859d58884033adbac0b5210de8892dcf0565533a7775cf202e5e94193",
+      "token_prefix_sha256": {
+        "pythia-160m": "cdc7551284793a40dc91ef9b8c5b6288b607792f479f4a9b052b860dc8cd7539",
+        "granite-4.0-350m": "506225ef8110b2e9db8f322ee8da5405601f1dd3581e3a65657bf475273a7beb"
+      }
+    },
+    {
+      "id": "285557",
+      "title": "Oomycete",
+      "source_url": "https://simple.wikipedia.org/wiki/Oomycete",
+      "selection_sha256": "00133e493f20022c552b6b810c5586da38eb6e54bc8eb2cf4f2d68908c35fbd5",
+      "text_sha256": "6d7a9b9dad623840bee7f08d188014668c1fd4c6b45001a890945c391b1f7c1b",
+      "token_prefix_sha256": {
+        "pythia-160m": "57689ba576eeb98fb769346eec3db41f1275c599de2903fc83930b0a93685896",
+        "granite-4.0-350m": "eec6310640c277eb95a2d97aab1dbee0f20ae465bfecab55c2ed2a7a4f73f744"
+      }
+    },
+    {
+      "id": "949482",
+      "title": "Passamaquoddy",
+      "source_url": "https://simple.wikipedia.org/wiki/Passamaquoddy",
+      "selection_sha256": "001437b26d35f0a04b1da5b652341217de7bccf61438ad347217f1c7ae5f6c4e",
+      "text_sha256": "a56aa693c43528d4b1bd91b54748d386ea715946e084997eebef947eb49e7e68",
+      "token_prefix_sha256": {
+        "pythia-160m": "46a4b6c99a23471f87c197524c952f66159aece8e71c8f4154319afebe86b07d",
+        "granite-4.0-350m": "33aa446fa0e097983e942c460f61e4f2651a536b6977f70bd221f52727f72f73"
+      }
+    },
+    {
+      "id": "940123",
+      "title": "Dwayne Hill",
+      "source_url": "https://simple.wikipedia.org/wiki/Dwayne%20Hill",
+      "selection_sha256": "00165c78898d5e1557197cbe2319a19547c94c182547e88180c1d8e7dc5e4c6b",
+      "text_sha256": "9fb56e42a8552b03022f7571cf69eb46587bee50257a53afd43aa1fa40f51912",
+      "token_prefix_sha256": {
+        "pythia-160m": "4bde7e8ad66c98a88cd37e488751aa21d3101dd0b4cf590a85ba0063af96933a",
+        "granite-4.0-350m": "ae61e3e52fdb53b0079b15e4dd0ae39cc63d8a11d89395b3cc2fdd72632e383c"
+      }
+    },
+    {
+      "id": "21560",
+      "title": "Madurai",
+      "source_url": "https://simple.wikipedia.org/wiki/Madurai",
+      "selection_sha256": "0017042f7c5674a05050a8f2a2560c080f2c42521920af30b4355d281576584a",
+      "text_sha256": "cf3f744810be3a3cf46c88c3831f6d9a3eba8ff79f10634e8a127021f36d3941",
+      "token_prefix_sha256": {
+        "pythia-160m": "70872f984cb07ba35c14c08455eede841252d5d066e44c4545767b40aa471124",
+        "granite-4.0-350m": "ba4065603ac97d73dd71dc28193f92705c4ba7e87305958587425deb660b5aa4"
+      }
+    },
+    {
+      "id": "933937",
+      "title": "Sonic X",
+      "source_url": "https://simple.wikipedia.org/wiki/Sonic%20X",
+      "selection_sha256": "0018122cc9f7e8d42dddf9dd591077956f8538ba8ea2dba835aa38a398b8f08c",
+      "text_sha256": "fd08f63abd72badeaeda2cf4a9289a1887512f6d7806f18e9e2cc6bd0ee17739",
+      "token_prefix_sha256": {
+        "pythia-160m": "80e92b660a59fd3d7686e6187f8155f459a9007c134a6c31e5b7a16d93cba094",
+        "granite-4.0-350m": "bb56b6f0ca64c64ba1e62fda62a308a3a642314b779ff101da7e77b7c964bb69"
+      }
+    },
+    {
+      "id": "529865",
+      "title": "Sick leave",
+      "source_url": "https://simple.wikipedia.org/wiki/Sick%20leave",
+      "selection_sha256": "00186c4bcc5086292803a6c21046645ef9ca161af95f126f02a52fe05c9019a9",
+      "text_sha256": "28744dd8f14870e08608a8988570eb496ba9ef2f34f0e0c372e85238ba65cfc4",
+      "token_prefix_sha256": {
+        "pythia-160m": "79d944a306dcf1cd3bf8ce6cf47fc0e6e04dfb3efe259f8c23dc510efb317391",
+        "granite-4.0-350m": "92c58e123961467a0e9b62f6a38e5936a80d59e75cb650290ddd5d324a1ddaef"
+      }
+    },
+    {
+      "id": "450827",
+      "title": "Bergmann's rule",
+      "source_url": "https://simple.wikipedia.org/wiki/Bergmann%27s%20rule",
+      "selection_sha256": "00186ea8baf4bdfd12b1ddb9759c3d0b851a8386d191a2eb5fd409bd01403dd8",
+      "text_sha256": "8f27470566729787d0d1266c2b2e38b0ef1c60dc5a411dc01136c6e39bd7149a",
+      "token_prefix_sha256": {
+        "pythia-160m": "baec6ff8314fc14fd3d8725af7dd57f04eb3b8852d276119e04704ed030f752d",
+        "granite-4.0-350m": "7164b9c1e5c26669936d7e64003f74e6ebcc72f010e7cb6eff7e72de1ee66ab0"
+      }
+    },
+    {
+      "id": "9740",
+      "title": "Bali",
+      "source_url": "https://simple.wikipedia.org/wiki/Bali",
+      "selection_sha256": "0018e21ac23813be31ec7a889375cf374c9266c9f4809b952c84f7f6687c16c0",
+      "text_sha256": "b98ef3ac802f42259ab40560c2450666a3eb78396a489dc16340a70d4946cfd5",
+      "token_prefix_sha256": {
+        "pythia-160m": "8a303e531ca4ff7e7ecdabe21ba86f9957af0f5d9d17a2d3b9207cc40d3f8606",
+        "granite-4.0-350m": "e8ec2c4e3286489b871b3fd5f292e0de9187fe595042f18e5c3a59cf0bd6afcb"
+      }
+    },
+    {
+      "id": "287740",
+      "title": "Buff Bagwell",
+      "source_url": "https://simple.wikipedia.org/wiki/Buff%20Bagwell",
+      "selection_sha256": "00197030e4180580c9fdbf9e87e02ddd141b4a47b98bb18499a1e87295ff910b",
+      "text_sha256": "33979e46b9663fa24ee12c7d3f6f045119cab925882e4bc562fbadf1add3898a",
+      "token_prefix_sha256": {
+        "pythia-160m": "b5fb08e4e478e77a52a0ec983ce7acb5a42a51436d6dc5dac5dbfb22dfdb5379",
+        "granite-4.0-350m": "190586b0e8739752d068b93bbba6170b81b410e2b7042c5e492feb957afc1278"
+      }
+    },
+    {
+      "id": "122801",
+      "title": "Propædia",
+      "source_url": "https://simple.wikipedia.org/wiki/Prop%C3%A6dia",
+      "selection_sha256": "0019878c6d57de38b60aa3ce3dd3319eb3a315abb5a3e1faadc7f066af744b31",
+      "text_sha256": "4d03f23ebe0e2b06184c08725c97c941756359565cbe1e7f639dbef2fd008684",
+      "token_prefix_sha256": {
+        "pythia-160m": "329cb0b302dc08880608debe8b8d6debb1595937e4400dd48b462c238ab6bbb9",
+        "granite-4.0-350m": "e15d182ca387fcae3053bf2f00f7d7e4012513b9017ed8e8598c49af578448c5"
+      }
+    },
+    {
+      "id": "19830",
+      "title": "Oak",
+      "source_url": "https://simple.wikipedia.org/wiki/Oak",
+      "selection_sha256": "001a055756b4ef60c5bc89e62964c2c39d1848bb6c302ac6843465529ca97a95",
+      "text_sha256": "5a8071f3c2295273bae6a0b188ad04b05a89ee8008823439cc27f5fd985c2803",
+      "token_prefix_sha256": {
+        "pythia-160m": "142678da35a0a3151b9e55744e700b7b781c058ac2b887d387b91c78bce35c43",
+        "granite-4.0-350m": "3b9c3a25a729ed28da4db1e0b923ef84f2194ee202571174209d99877b5ed127"
+      }
+    },
+    {
+      "id": "21979",
+      "title": "Ethanol",
+      "source_url": "https://simple.wikipedia.org/wiki/Ethanol",
+      "selection_sha256": "001e4bacbf65a8a3270f05ab6a280c94ade2d81fce26e9b5c6db784e78fb7a76",
+      "text_sha256": "898afd69d735c68ddbbb560adb5bab13d7a78b3ab0c47134d3c03c14888352e3",
+      "token_prefix_sha256": {
+        "pythia-160m": "86e812aea0c801ca4c71dc8dae2f4740f3fa425f988cbae5d3ca91de0fdf0869",
+        "granite-4.0-350m": "1092fd3ce2e692f5228be0797d4105619417163d6c9f05f7d2b1df7191711de7"
+      }
+    },
+    {
+      "id": "65789",
+      "title": "House of Habsburg",
+      "source_url": "https://simple.wikipedia.org/wiki/House%20of%20Habsburg",
+      "selection_sha256": "00200a5d0d4e227cf289ac42b4e469595df18aa643823f90e3283c09e7b7f982",
+      "text_sha256": "b8a07f63f164e9fde696cef60652b115535fc14a567698b8e79871d8c9ef3087",
+      "token_prefix_sha256": {
+        "pythia-160m": "c1311ae7a9994cb74cbe222c922c4e021e2eba30223b4b40452113368835ec72",
+        "granite-4.0-350m": "b9be286454f1344150d3b97a03e245e777848b65711196e53422f398e8867075"
+      }
+    },
+    {
+      "id": "300640",
+      "title": "All Shall Perish",
+      "source_url": "https://simple.wikipedia.org/wiki/All%20Shall%20Perish",
+      "selection_sha256": "002018803c199bfbfdec83d734b25819f0a052ac2167a4e60f77bae8f9241f6f",
+      "text_sha256": "b240e42330d1e639a830a6be1a399041c005400d91dacebd1e0ee73b050f9813",
+      "token_prefix_sha256": {
+        "pythia-160m": "435bf474ed053f5a8912a823b408dbba4b70ac0263a33ccf13cca5956a6b347b",
+        "granite-4.0-350m": "19d8cf053a4c815ad0f645b17f636eb600a02d2341e671d9b3543eed307b27bf"
+      }
+    },
+    {
+      "id": "196829",
+      "title": "Dâmbovița (river)",
+      "source_url": "https://simple.wikipedia.org/wiki/D%C3%A2mbovi%C8%9Ba%20%28river%29",
+      "selection_sha256": "00208130b29ccfdc478e1873d6f5192656d7a645a686631e66743b063b25e85a",
+      "text_sha256": "1302ab1b906fccaf4747df4e0666e5b65865548b75d27037aec9a73335952b3d",
+      "token_prefix_sha256": {
+        "pythia-160m": "b9fc7d8fb1818b0e0e41f1d029871eeeecf26cd7585359434f624b34b90d85ca",
+        "granite-4.0-350m": "2bedba9b1675d32be3910f863cda551628a2f018afeb254d941152f1bbe7acc2"
+      }
+    },
+    {
+      "id": "848340",
+      "title": "Queen of Hearts (2019 movie)",
+      "source_url": "https://simple.wikipedia.org/wiki/Queen%20of%20Hearts%20%282019%20movie%29",
+      "selection_sha256": "00213735e0193be8ece86ca6fe4448d47f0389d35309bbc84dc35e57ae938894",
+      "text_sha256": "15ff0b2672fe5e10bfd532cfb15f62128285b5299b91369108e7cf45c2d719f4",
+      "token_prefix_sha256": {
+        "pythia-160m": "5dbbc6ab7d230bf5f08e09d7edbc7855d5e6394629f130a0cca120e39651d6d7",
+        "granite-4.0-350m": "495ad59a29d7efe4ba7600627f78002db022279e646b407a279289b2f0652700"
+      }
+    },
+    {
+      "id": "9819",
+      "title": "Pope John Paul I",
+      "source_url": "https://simple.wikipedia.org/wiki/Pope%20John%20Paul%20I",
+      "selection_sha256": "0023be8984abfa03516a3e84864b6de3d34398c7bea8bba72a1628d1b468c649",
+      "text_sha256": "8cd9f937c17696211f1c3099004aa77a83eefc53a9ef8fe1cd8bd481edc6ac4a",
+      "token_prefix_sha256": {
+        "pythia-160m": "37c0c40a0f9ab968b27cfaea3b629dcffad97a3ec6f121f138a95b2ecd483e96",
+        "granite-4.0-350m": "d3ab789713882be1c226b93d57f285bce32db084a01bb0b286c4679d033a18ef"
+      }
+    },
+    {
+      "id": "1024836",
+      "title": "Paradoxical Sajid",
+      "source_url": "https://simple.wikipedia.org/wiki/Paradoxical%20Sajid",
+      "selection_sha256": "002489bacba916c4026eca6ccc7bed332283e4466eaa6f37e6b3a1c54353c712",
+      "text_sha256": "2052b8a8142f1aa28f31ceaaf29abcb0a510d97c600538b6defe8e13a7b01018",
+      "token_prefix_sha256": {
+        "pythia-160m": "854c629356c420af65e9dbccd60a8380187e38191ab77f2920f2deae77d4d144",
+        "granite-4.0-350m": "4ce1023cc2569163fbb624e67ddbf845f1ba7c0c89502293b7c13d304b230465"
+      }
+    },
+    {
+      "id": "123168",
+      "title": "Phallus",
+      "source_url": "https://simple.wikipedia.org/wiki/Phallus",
+      "selection_sha256": "00279492e7df90438fe75e55ad35ac0ef097b99cbec7e3807e06051afa5d38b5",
+      "text_sha256": "6cd0eb829c22d4e943b260db46625dedbd02bc57767d3f4d87c685ba7696cbab",
+      "token_prefix_sha256": {
+        "pythia-160m": "4501d70e33e2d15d9b6633b8bc55c38ed3914bdf42ea71d650c21874a8e3db47",
+        "granite-4.0-350m": "495ad19b72c51a8ddb7340c1960ae387bbad086300d7a0667deeb8d19c7f882f"
+      }
+    },
+    {
+      "id": "503044",
+      "title": "Markiplier",
+      "source_url": "https://simple.wikipedia.org/wiki/Markiplier",
+      "selection_sha256": "00284c574a338e559de384c63cf026dcfd920b3a748093ac53b8647b5a7bcb25",
+      "text_sha256": "8d5ac7d530b3fe7a77fe4a65d9e95ec6427b603856b1af9c44cb6685f0ce9ed7",
+      "token_prefix_sha256": {
+        "pythia-160m": "abd9b429024be76b53ab3f81a1719d6692ac9bb76d7ead9f69135ddb563eb8f6",
+        "granite-4.0-350m": "77509e86e073a152c8ab7fdcacadef1fabac21d04403b63bae96d3591042ada3"
+      }
+    },
+    {
+      "id": "90989",
+      "title": "Hello Kitty",
+      "source_url": "https://simple.wikipedia.org/wiki/Hello%20Kitty",
+      "selection_sha256": "0029bfd906b2bb3b33baa74f116d1f27809bf95e9664739cc0b4607e8d000fb5",
+      "text_sha256": "963f2af312ceb16bb5a984596335ca9e2f3556ef2a76f2b6d6e1454743400adc",
+      "token_prefix_sha256": {
+        "pythia-160m": "5f6ec8f883a74edc159455ea6b69c71d91db39dbb61ee86c4cfbc0989ef12ba6",
+        "granite-4.0-350m": "a2c14420834626ec6a824e5cbc56207fc65b5f9405598f6308cc6a96c5e69d76"
+      }
+    },
+    {
+      "id": "930227",
+      "title": "Hannes Winklbauer",
+      "source_url": "https://simple.wikipedia.org/wiki/Hannes%20Winklbauer",
+      "selection_sha256": "002ac6f3547aae80685c0889cc24ef5207b14765436cd3a69e0cd3433a03c6b8",
+      "text_sha256": "c9f8a1fa114f2ebaedcf25c929a2f71a7e4d44fda860a2f8534a134d64b1aabc",
+      "token_prefix_sha256": {
+        "pythia-160m": "774323d894b2c33e4cbc5333b27d5cbe82860007f045fd7c03586ff4a43477c8",
+        "granite-4.0-350m": "a71bff7f3a49ddf07beca02f44395f8775a33b8b966997dbc9c988edba8cb8c5"
+      }
+    },
+    {
+      "id": "1008832",
+      "title": "Rowing (sport)",
+      "source_url": "https://simple.wikipedia.org/wiki/Rowing%20%28sport%29",
+      "selection_sha256": "002b0f33e67fd25871e64b9cb67998dfe8f9c64ac6045fc3d822844ea3e1542c",
+      "text_sha256": "b5be6b5723cb43a4642fdb45787f22ecbc8f82cf7f4bdae519de5179e37247fe",
+      "token_prefix_sha256": {
+        "pythia-160m": "ed8db5d043797fcc5c330b9dfd4102b22c5168dfe8b98ede12ed5d65fd35a301",
+        "granite-4.0-350m": "97d33c4af0b5e02eb68793ec188568787de2c3e5e128019e4e978f10de28a32b"
+      }
+    },
+    {
+      "id": "300382",
+      "title": "Barycenter",
+      "source_url": "https://simple.wikipedia.org/wiki/Barycenter",
+      "selection_sha256": "002b81e3e7d8713c14adeac4711d1fef821828721d96cb394a661b680dd6e50a",
+      "text_sha256": "d70f9481ff43afa069c0dd729b805665899e61c1e0e1cd633cfa80fb5b95d455",
+      "token_prefix_sha256": {
+        "pythia-160m": "f7f9eed390862620a20238f7c9c27654d604a9c2f9a1e9f27baa675450cf21ab",
+        "granite-4.0-350m": "ee98d8a609effcfed0bddf55ce0cf477a3d70d9c27522132e03d963e88a90b9b"
+      }
+    },
+    {
+      "id": "870097",
+      "title": "Al Imran",
+      "source_url": "https://simple.wikipedia.org/wiki/Al%20Imran",
+      "selection_sha256": "002e1cb4f7444a7226606d596423d8e95fc6df780786cc602d10f467c2b19670",
+      "text_sha256": "daa41f5699ffefc9ebf8c70d37d3f95e21ba4a50ca2f8f386849c5dee3d5942b",
+      "token_prefix_sha256": {
+        "pythia-160m": "d85ff5844bdfdf4d817b87af2f6ed42bb3fe713c469dabd02b929e034d56bda4",
+        "granite-4.0-350m": "4588f5274de57dc820fc850691500e31404d3c2f533a239226993c9589b3be6f"
+      }
+    },
+    {
+      "id": "621847",
+      "title": "Para-Nordic skiing",
+      "source_url": "https://simple.wikipedia.org/wiki/Para-Nordic%20skiing",
+      "selection_sha256": "002e49eecc3497cef00a692d0d238d14378143c6612b583d450d6384c31dcbf1",
+      "text_sha256": "659588950f99c0fb73ed8587d5ff89b7d46d56534e0a91f68dd6298504b5d517",
+      "token_prefix_sha256": {
+        "pythia-160m": "4e91e329cb11779176fd549182e9071191719168987c1713dfdd64248907045d",
+        "granite-4.0-350m": "25539fd0a8bf7221745f96678d9caa0312541b1bf639e2984afb7bc936c00ff2"
+      }
+    },
+    {
+      "id": "5714",
+      "title": "Lion",
+      "source_url": "https://simple.wikipedia.org/wiki/Lion",
+      "selection_sha256": "002ed301fea51ee74a75be1885a740534d309745296554eebe1f46da4f705bf5",
+      "text_sha256": "5f694554eee8236816c55e8c8b291ed605c6c3cebaf44ac38fb6977549114daf",
+      "token_prefix_sha256": {
+        "pythia-160m": "85e6eb41319dd43cc3d6a154b3ebf46983f628e6b45bed9c141c9975f05e7b05",
+        "granite-4.0-350m": "8571f2c33cf5d7d133a7860ba1c1b4522168f4009d78bce8494fe2ac0381c285"
+      }
+    },
+    {
+      "id": "34069",
+      "title": "Dozen",
+      "source_url": "https://simple.wikipedia.org/wiki/Dozen",
+      "selection_sha256": "002eeb18ae2060c705726d570ec31c2893badcf4560a9a7ceff8f2c470ae5b4c",
+      "text_sha256": "074cf83558f402184b8ae82f373e5bd451334b1b90fb5d59e2474120cd4b967a",
+      "token_prefix_sha256": {
+        "pythia-160m": "2143fc140f95fafb305c230f7fa01b8ff3351cddd6b02d16d3159dff4ecb706b",
+        "granite-4.0-350m": "963632c5f0ba7c08a07b8b19e8dc7f01310abce90b8c333f38b612e6c6c12aa4"
+      }
+    },
+    {
+      "id": "126332",
+      "title": "Jammu and Kashmir (princely state)",
+      "source_url": "https://simple.wikipedia.org/wiki/Jammu%20and%20Kashmir%20%28princely%20state%29",
+      "selection_sha256": "003144ea751e097b35698ebcbbf4e659e4b3a5c5c1e2db6723e8f064879d4ab5",
+      "text_sha256": "74dec4b3f5a9c77d6eb8acddab7f53fa1002d67a3e814216d9b6d780adb5d4bd",
+      "token_prefix_sha256": {
+        "pythia-160m": "fe21667ad2f048d9362b71375f43696c5d7dee31329e8bf5e7d8d2f8282d4fe5",
+        "granite-4.0-350m": "2424ce4ed8d526c000139f2f212200f379d4ae0c9fad1fd46745f657446b3032"
+      }
+    },
+    {
+      "id": "257335",
+      "title": "Hispania Racing",
+      "source_url": "https://simple.wikipedia.org/wiki/Hispania%20Racing",
+      "selection_sha256": "0031fa18e6fb9257ac53e9af14cf29afe2618b9cf10b0347206d7919fbfe59a3",
+      "text_sha256": "7d8c173eda1c1c859bff25a93165f4c028f7068d576754ec1c64a3d82813d5ee",
+      "token_prefix_sha256": {
+        "pythia-160m": "3074547360283f229ddc7bdf2213bcd778746c0fa4bf82c178dc427781276827",
+        "granite-4.0-350m": "4642a9de03780a5f19faf3ab9db144e0baad4c85b93ffac3ead6e44f624b14f2"
+      }
+    },
+    {
+      "id": "669048",
+      "title": "Magadan Oblast",
+      "source_url": "https://simple.wikipedia.org/wiki/Magadan%20Oblast",
+      "selection_sha256": "003207374069c473f08264e2e843c2a20821cfdc867379773e8988f7f59b0d51",
+      "text_sha256": "cb12d080bfb7811a432774aff59d41fb5439da03d23409ca95ebe053c78bb2f1",
+      "token_prefix_sha256": {
+        "pythia-160m": "28799652384f216aab9117ca0597bcab5ab4436d5d89f6958ac17ae31b098146",
+        "granite-4.0-350m": "9dc240f6436fd261e5a9ea992c9520b955e9a2e944de1c5f469c6417403d9935"
+      }
+    },
+    {
+      "id": "238728",
+      "title": "Linking verb",
+      "source_url": "https://simple.wikipedia.org/wiki/Linking%20verb",
+      "selection_sha256": "00355d625324198cc8ea2bc5f80c2cf2e734a12f5ded01f6c4ff36c7956cd30f",
+      "text_sha256": "c2842483efc576aa528ba5bd34f5fbd40f78b3bcb34ad4ede2eaafdc69f21c69",
+      "token_prefix_sha256": {
+        "pythia-160m": "fd02dcca728e2c2e63951d4bc5ea64a2ba3135b6f6964b6726b41209827e3f20",
+        "granite-4.0-350m": "f467984c2d3d235325160efb9885a0ed77fccd519616df3c71a245b917d76403"
+      }
+    },
+    {
+      "id": "297949",
+      "title": "Day of judgment",
+      "source_url": "https://simple.wikipedia.org/wiki/Day%20of%20judgment",
+      "selection_sha256": "003628eba3573ebefd08051851dd3290d12f9b94d55f0e58b49a8a811f2c4738",
+      "text_sha256": "efd918079ee55c65b80953820dffaa6f6f3ccddafdc684317f5e04ad536ad8f2",
+      "token_prefix_sha256": {
+        "pythia-160m": "7a4fb57afe411e02c630ca0d672c0f121023ca6d6a8e84da5d1bd45d9b92ffb8",
+        "granite-4.0-350m": "56a4aef170e938c1bd73fe4ce652a0e95255691fdc80b0b2c378f9c34684c7e6"
+      }
+    },
+    {
+      "id": "440848",
+      "title": "Maria Carta",
+      "source_url": "https://simple.wikipedia.org/wiki/Maria%20Carta",
+      "selection_sha256": "003655c3b1331726d6fb4504ba5969a3b60bbf14ba1d77977137763d388c125d",
+      "text_sha256": "12f5bcb0076d78dd24aef9979d87342626ec78e6460de9cc746185d1de6cbfc7",
+      "token_prefix_sha256": {
+        "pythia-160m": "9e2ef04a491aac3092c816ed423b622a2058120c29f39fdb55bdcbb54df6aff4",
+        "granite-4.0-350m": "ff407e0cf64abaa171ab72c2cdbbcf5ef524788bc6be0bef9b20e3d43cbf2064"
+      }
+    },
+    {
+      "id": "322144",
+      "title": "Dave Garroway",
+      "source_url": "https://simple.wikipedia.org/wiki/Dave%20Garroway",
+      "selection_sha256": "0036a63d05356be613bb8db163574bbd9b8015bc95b55070c2c927711d8be88d",
+      "text_sha256": "2380fc2040068dc4c75db7771ff7f4ad63d0072bce6d89488deed0f906a8de1d",
+      "token_prefix_sha256": {
+        "pythia-160m": "a56f5497f62f467ef3dee9f55e468c5138fb0b3862bdb5bcab4b3a344f838740",
+        "granite-4.0-350m": "3d4ef8fb7c2166ee91abe2da9fc949916c39ef6c7a28442686fe91c5f2b2be1f"
+      }
+    },
+    {
+      "id": "76611",
+      "title": "Sri Maha Bodhi",
+      "source_url": "https://simple.wikipedia.org/wiki/Sri%20Maha%20Bodhi",
+      "selection_sha256": "003853df3010b6ace6e82720307e6a207abdef36ad03df70b665a746678a275c",
+      "text_sha256": "9d85a4cb3216bc0ffb9cafc33f504f8470a6d648d7994b10e1d40e3434ac7abf",
+      "token_prefix_sha256": {
+        "pythia-160m": "974949bf6178689501186e5e5246c9b0fa01e5cf1ff64d2e6a88f7b1cc71539e",
+        "granite-4.0-350m": "27bc52bcbd5fde3f7f646780b84889879a36c8b1ba48ffe5a4b05d3d777f36bd"
+      }
+    },
+    {
+      "id": "518148",
+      "title": "Living My Life (Grace Jones album)",
+      "source_url": "https://simple.wikipedia.org/wiki/Living%20My%20Life%20%28Grace%20Jones%20album%29",
+      "selection_sha256": "00392b724e41dcb0e03242b3d0a63d132041e72db4b133fba386a19bef18a570",
+      "text_sha256": "76b358ea215b4be37ec87153cab46d28dd1e7f3e38190fa8b4268a194731d65b",
+      "token_prefix_sha256": {
+        "pythia-160m": "e4d43e120df1fb1310929c746256f746a0269b26dc54d2eec2a2c0e42bec942e",
+        "granite-4.0-350m": "d9a77726e63dd7015606b4234efde2a2906464ebf366537fd3b39f9c95533bdb"
+      }
+    },
+    {
+      "id": "392885",
+      "title": "Aboriginal Land Trust",
+      "source_url": "https://simple.wikipedia.org/wiki/Aboriginal%20Land%20Trust",
+      "selection_sha256": "003b890c943969d85408afc348a2c952e70cc17b375f561b5da4a5890e0b9b1c",
+      "text_sha256": "8678df5b066d394568891294683cccb152c454cc1dacd701c7bb6050f5df7ff9",
+      "token_prefix_sha256": {
+        "pythia-160m": "3a5f4e1ceff3d45cf7fd5d087081ff45ee83097b9b96f438c5dc83eae641cfc9",
+        "granite-4.0-350m": "038c3e6dda0cf718f41d3416cda2b17a44c8b85c850731a3df56d1e48eca8d66"
+      }
+    },
+    {
+      "id": "722505",
+      "title": "Yio Chu Kang MRT station",
+      "source_url": "https://simple.wikipedia.org/wiki/Yio%20Chu%20Kang%20MRT%20station",
+      "selection_sha256": "003e189cf851c0e668f05ff05cc5c6fe98e3c0798ffa99f9234902cb13fd974a",
+      "text_sha256": "a52b4a60a32afd4d776a1c76e180c43f15500dc19b5e2804ef53a866dd2d3778",
+      "token_prefix_sha256": {
+        "pythia-160m": "1906e594448abd42f22b597194b2e13f7d8f9879dfdf2c2166729d233d839ae0",
+        "granite-4.0-350m": "1fc8536786c87556d699f851eda8ea23103d2e33f82bd760ebf78bb636866e4a"
+      }
+    },
+    {
+      "id": "915004",
+      "title": "Battle of Brovary",
+      "source_url": "https://simple.wikipedia.org/wiki/Battle%20of%20Brovary",
+      "selection_sha256": "003e4c73be049060f0fb99edc97214ff79b69d7f761efeea021b5c3b88c2fcd4",
+      "text_sha256": "ad4c26d1a2fbc82f4f6800f82e723aaaae1afb6717b0e38c01d969a4f367bb2e",
+      "token_prefix_sha256": {
+        "pythia-160m": "a5582a7d1a65faf8e6e9e00039c7d511065b2394dce82ac0fa7bd7d353be2e18",
+        "granite-4.0-350m": "8469bad23e3f858b3393844d414a613d34588b821cdf40e30fbf74dea9b84b41"
+      }
+    },
+    {
+      "id": "401194",
+      "title": "Abdalá Bucaram",
+      "source_url": "https://simple.wikipedia.org/wiki/Abdal%C3%A1%20Bucaram",
+      "selection_sha256": "003e8c606fd34e6868f536d91dd68a0694adc0550be8eb3b99d377ec65bcc263",
+      "text_sha256": "a67ba7a4d104b02ff13d4738eb6a046ceabab13a5e7bba5b1da8283f50e58188",
+      "token_prefix_sha256": {
+        "pythia-160m": "cb1698212e103c60f1edd3a139fd8c58b2d739ea3575ed97ae995fb0092f1ea6",
+        "granite-4.0-350m": "f20db0fdae29fb8018c4ccf1ef58dfb5c4d01146d31e570977037e82beb1e341"
+      }
+    },
+    {
+      "id": "691090",
+      "title": "Orion Pictures",
+      "source_url": "https://simple.wikipedia.org/wiki/Orion%20Pictures",
+      "selection_sha256": "00400749932659b5dc374bbc2748306dfe693a1d76b903a81ba3b8fbb1c013d5",
+      "text_sha256": "e5d4f660c7645ef8f3f388fa49ede297e1371c2c670c95e907bf1f14d19131f2",
+      "token_prefix_sha256": {
+        "pythia-160m": "e8cc9fd04a03cc0ebd9f9d8b2a7d95a5f27c36ef93a2a20eedc79e746ec2415f",
+        "granite-4.0-350m": "93f7af4579604dd6ee462a0beaef3f59530302b16e9d61813bef7605f8c9cad4"
+      }
+    },
+    {
+      "id": "55419",
+      "title": "Kurdistan",
+      "source_url": "https://simple.wikipedia.org/wiki/Kurdistan",
+      "selection_sha256": "00401fcbb176a37fb35930ad582382cdc13e40fdb57698b9780c77c86acda5a5",
+      "text_sha256": "b8046c04b19483f836cdc39a0906cca592112326e5b430b7c11fd9bb35d70bfb",
+      "token_prefix_sha256": {
+        "pythia-160m": "452ba3e370e9735922bceafc38dbd9e45cbb5f4d0f52e97e46afc168caa71342",
+        "granite-4.0-350m": "ab699eaa0e26e1cdacc7ad924e17da70a9e41f71b23d51f39db6afbf6bfd9272"
+      }
+    },
+    {
+      "id": "305256",
+      "title": "Cosmic dust",
+      "source_url": "https://simple.wikipedia.org/wiki/Cosmic%20dust",
+      "selection_sha256": "0040e56161969d0e3b9353f53d8c72341fe61d975453800df90b1a53fe70ce2a",
+      "text_sha256": "c969939acdf4b355a0ed5912f8f5230c7a77da61541810a0a051697d0b07be07",
+      "token_prefix_sha256": {
+        "pythia-160m": "38442171b822f22959cea5329184e97a7960073499e0f5f2645d8893202655e1",
+        "granite-4.0-350m": "412d3d62e29c902bdf91b65f3c40e58fb22409774ae9deb9e64d1f14ddc86efd"
+      }
+    },
+    {
+      "id": "465619",
+      "title": "Mona G:s orkester",
+      "source_url": "https://simple.wikipedia.org/wiki/Mona%20G%3As%20orkester",
+      "selection_sha256": "00419373f2b617d996d6431e9c1de2ddd2dc9b6e4f2c6e9268dd788a0cb89fdb",
+      "text_sha256": "06ca2bd3bbf620a48fd3f89f652bb91198104e4d634c568daaa7865488b7cd3b",
+      "token_prefix_sha256": {
+        "pythia-160m": "14decefe7304ac2c53f9fd6c107093ff7afc617eb9a0a44e7a734f3f5fe010cb",
+        "granite-4.0-350m": "cdc8ed912a29af81c1cf2eb6798f5628d17fd6edb2be0321eaf1bacec01c1edd"
+      }
+    },
+    {
+      "id": "294978",
+      "title": "Robert Sara",
+      "source_url": "https://simple.wikipedia.org/wiki/Robert%20Sara",
+      "selection_sha256": "0044a678c889cf6a6e099916920f18b57df77c29305b976f1208ff9286950295",
+      "text_sha256": "d804beb04bd56151869dd7bbea091695721139661244e402dfc1412487cfba5a",
+      "token_prefix_sha256": {
+        "pythia-160m": "d5302f14a67285e16552da469739bae09608f7945dd32a0844af18b2b3df3f3c",
+        "granite-4.0-350m": "f882d6d312db97e66fa77345605d97683b5168e0264823aebbead3a4f28765c3"
+      }
+    },
+    {
+      "id": "132589",
+      "title": "Fire triangle",
+      "source_url": "https://simple.wikipedia.org/wiki/Fire%20triangle",
+      "selection_sha256": "004760b986620b408bc5d1bb34cccfab36cab7c58e9c4d972411ccf6f32d9381",
+      "text_sha256": "d00061a3394711268fd60ec2e2a28ddcae87ef84738ac83e2c7b1e4cb0d584eb",
+      "token_prefix_sha256": {
+        "pythia-160m": "7bbcc542cf98a05d1c519801f3b57ea01a8f7528fa28e662bb64625150e7a079",
+        "granite-4.0-350m": "7fb936b8e8b0c01826c121b8e5ff941251ff0f14050a54d83d346a52f4a56ce7"
+      }
+    },
+    {
+      "id": "885866",
+      "title": "Tokyo Metro Museum",
+      "source_url": "https://simple.wikipedia.org/wiki/Tokyo%20Metro%20Museum",
+      "selection_sha256": "004a7b6d37ff98ec066038dddad7922cf594dca3af692a716b29db765e1b1f2b",
+      "text_sha256": "af5d3a0607e2df832d9e7615359ebb00dcca5462c4f428b00e019a01ff45bb69",
+      "token_prefix_sha256": {
+        "pythia-160m": "3dad7ced473ae0f5391ceea116e6f59bcc65239e18316bf9ad37522dd42163a2",
+        "granite-4.0-350m": "ab8e652bb871298dd18cac404421a806d433cb8e65e36f0aeafcd901b2a01d75"
+      }
+    },
+    {
+      "id": "524513",
+      "title": "Meadowlark Lemon",
+      "source_url": "https://simple.wikipedia.org/wiki/Meadowlark%20Lemon",
+      "selection_sha256": "004af94c1607ce4233f0fb06d141d80249e8d155a3f5ebb14b3096315bb74e4d",
+      "text_sha256": "c7789ef92aec18cd0267b9a21567471d0880327665d09aa21cdf010bd8c7dffe",
+      "token_prefix_sha256": {
+        "pythia-160m": "9d84b5413b6bcb1543c20d59a734dcd1c00147613765625533a5f5904e67932f",
+        "granite-4.0-350m": "3eeed61e09e46f6355d5aec811223b093e25161ff6a1b6e7d4fb31618616d15e"
+      }
+    },
+    {
+      "id": "372433",
+      "title": "Abraham Cohn",
+      "source_url": "https://simple.wikipedia.org/wiki/Abraham%20Cohn",
+      "selection_sha256": "004b0a011e7ef0cae50c61e63dd24b1b06320432839b4870da7738844b92a60f",
+      "text_sha256": "353338bfe3048b98b273c4a373ae83e9a8e9073d67e1731719520da3804deadf",
+      "token_prefix_sha256": {
+        "pythia-160m": "e527c4c5246bdbd92863498d847d202ae1891d73c4e4363b0b56637a4cdfd276",
+        "granite-4.0-350m": "7631c4f4af0831d760f246bc217ed0cd63f85d3ba6b746af2896bca3c7752397"
+      }
+    },
+    {
+      "id": "566961",
+      "title": "Gardon",
+      "source_url": "https://simple.wikipedia.org/wiki/Gardon",
+      "selection_sha256": "004b5b1be52588db6ab41650ea7b474bd8b3a98d7d3d2f89a97ef109209e3ceb",
+      "text_sha256": "d1c1ba981a1f17c7251c3ba0069ca7690455af695a02349fa6a30d08bbe4dc1d",
+      "token_prefix_sha256": {
+        "pythia-160m": "d04ee17b0707b492cb784591f14a4301aa20a5190252836bf8881deceda4f417",
+        "granite-4.0-350m": "9df8c13d46f03ab4e5fa831257d791e030d1d2914d00672f97d947a671aa1440"
+      }
+    },
+    {
+      "id": "348740",
+      "title": "San Cristóbal",
+      "source_url": "https://simple.wikipedia.org/wiki/San%20Crist%C3%B3bal",
+      "selection_sha256": "004bc5c2ab7b75598d75bf31562068b1bb1fc08b3687d5f147eaf3741181f6f6",
+      "text_sha256": "945b9fac61f7942ed358c29167b4d378e2c1f76e722486ba2d82479702ea9197",
+      "token_prefix_sha256": {
+        "pythia-160m": "ae3507184469754ab12f598f1c7966880d96b78f68e7c1f89830879bba455b1a",
+        "granite-4.0-350m": "1c85b41932e1c1d5c568e4f40c560e18e574df1a02e133f1d4be7b22ef35e8d1"
+      }
+    },
+    {
+      "id": "644629",
+      "title": "Kiminori Matsuyama",
+      "source_url": "https://simple.wikipedia.org/wiki/Kiminori%20Matsuyama",
+      "selection_sha256": "004ee5f0c16068979329bbf6f495a076a30247134acaf7361173dc6c55d4d08c",
+      "text_sha256": "f8292c95b27eecb910bd86dd90a7005848de9a5a7429f537f2f1731ecb18e1aa",
+      "token_prefix_sha256": {
+        "pythia-160m": "c539b693b73eddd2805bf8240b7bfe68c0acaf89a7bee27db7de633454cff4c1",
+        "granite-4.0-350m": "7c8ae076532249e33178dd7b155113dfebcbbec6f7b00cebdb489c1b001b53de"
+      }
+    },
+    {
+      "id": "44299",
+      "title": "AFC Ajax",
+      "source_url": "https://simple.wikipedia.org/wiki/AFC%20Ajax",
+      "selection_sha256": "004fa569406f512d787efd0cdfbe13aca4806d29d6dd72c0efc57725583d4a0a",
+      "text_sha256": "501f3f87aaed5a6cd722e57bc36b455b6893b9f73fa4c02b5839c25f568d2d8f",
+      "token_prefix_sha256": {
+        "pythia-160m": "7ef37f72ee841b124bb21b550f51bc143a76990aaa0db4709200ed9de365007d",
+        "granite-4.0-350m": "45426d3daa2d29804476dcef49f161eb920ec15edf164ce6a4d292eb766d9c6c"
+      }
+    },
+    {
+      "id": "129827",
+      "title": "IWork",
+      "source_url": "https://simple.wikipedia.org/wiki/IWork",
+      "selection_sha256": "005083ec04e8193834dd2f10b8eda3009d55c3c8919ca4722c6516682473d6b0",
+      "text_sha256": "19638ff856fe0eaccfb7e50722d912ffb8acddad400f8dcf30e127652d1c54b7",
+      "token_prefix_sha256": {
+        "pythia-160m": "1d3b4eeddcd6b2b56e83b63bcac3ad6cd00792004b6e455cc523cbfef6d346b9",
+        "granite-4.0-350m": "2b0fbd3f87b7a0fb58ede8b0b8b9cd42282fbe3c51ce003d4115ddaedb9e81e4"
+      }
+    },
+    {
+      "id": "321024",
+      "title": "Teapot Rock",
+      "source_url": "https://simple.wikipedia.org/wiki/Teapot%20Rock",
+      "selection_sha256": "005199d5f92a429d75010461acf65b39ed8a5f2e76d2060c0878a46603d2bcb1",
+      "text_sha256": "63cabe9dfee3c95105b6afddf16693cfe846971744a2a3fb52bf15f9479039a7",
+      "token_prefix_sha256": {
+        "pythia-160m": "0ce1250e7357bc7dc5c9096b43a1fed87233f2b257067bc32241c91fba42c93d",
+        "granite-4.0-350m": "a39703a8bac357ea850979650166e71c221b4653e5575db19ed1ffbac1e21ad7"
+      }
+    },
+    {
+      "id": "240257",
+      "title": "VHS",
+      "source_url": "https://simple.wikipedia.org/wiki/VHS",
+      "selection_sha256": "005228d158b1fc0d25f64da4fd0f028de8f45cc98b90867b37a5a95e1c5a0c58",
+      "text_sha256": "9831e165578e1b7b5348d4fb7dc77dfb9d547690c930e1feac259c6b3c86e95d",
+      "token_prefix_sha256": {
+        "pythia-160m": "ef27ed79dd11bdd4318c221f361e59f7620db3b6bf1e025c0c2bfab1a16fc5c4",
+        "granite-4.0-350m": "3d905647bdb4f24b63f3b722c12b0c2b6388784807c72ed14476b2ff2480d5f6"
+      }
+    },
+    {
+      "id": "5324",
+      "title": "Texas",
+      "source_url": "https://simple.wikipedia.org/wiki/Texas",
+      "selection_sha256": "0054d90032643ca5b8849f8a24a0655473b1aa12e3a25a5c3e02c945eb88fdb9",
+      "text_sha256": "a6c843d3a940e9cfcc86d4f932369d614183f946ac6acda5f2a8ab3b07815cc1",
+      "token_prefix_sha256": {
+        "pythia-160m": "ae96effec40b3bbcfdf705a1eae45e969a5fb948b7290c71513a01b8a897943b",
+        "granite-4.0-350m": "fb4b27c9dd68166b41991aa96722ee06c847a30291a170aa619e39c8d928e207"
+      }
+    },
+    {
+      "id": "347376",
+      "title": "Los Temerarios",
+      "source_url": "https://simple.wikipedia.org/wiki/Los%20Temerarios",
+      "selection_sha256": "0054f8afe2eff0c4483d75399bbc52d9a4286bad74b0b5bf6db4cc309cbf3aac",
+      "text_sha256": "79c7dcfc43f045be9631ee990bcf285bf263ce9a77d50cd97e9b7f3c09a14344",
+      "token_prefix_sha256": {
+        "pythia-160m": "9b1c51a24837c0f2770351ee10ad20265b792fe041581d1c0bec049f3cd49364",
+        "granite-4.0-350m": "09b3169a27c104c64a6dd945a336ee2089c0394d7acb6db2a8ac1feb3df1a05b"
+      }
+    },
+    {
+      "id": "69197",
+      "title": "Boeing B-29 Superfortress",
+      "source_url": "https://simple.wikipedia.org/wiki/Boeing%20B-29%20Superfortress",
+      "selection_sha256": "0055470dfb96ae316fee409bb0964f17555fb7d7982fe75ad94520d8deb46753",
+      "text_sha256": "97a1246c7d26d22197609191dd954449142d340ef0b1650c6521ef0bfeb10521",
+      "token_prefix_sha256": {
+        "pythia-160m": "4014c8b141a9382fb95a0b4cfde1cbb8137b368cc61c903be799942a37184538",
+        "granite-4.0-350m": "317de80f30e8606cb6d135bc8de2dda0e883d86686cc5a07bebc5b468c0bde8c"
+      }
+    },
+    {
+      "id": "465118",
+      "title": "Santa María del Naranco",
+      "source_url": "https://simple.wikipedia.org/wiki/Santa%20Mar%C3%ADa%20del%20Naranco",
+      "selection_sha256": "0057d75b636af318e01f232a95dfa2bcd71fed813e41df19ed60aab383433b1c",
+      "text_sha256": "9d96568b9300dbda03e614dab647a0f7af2f08224f09c698bb98836826507674",
+      "token_prefix_sha256": {
+        "pythia-160m": "22b2437c80caeb8894252abd7048b5c1d0fd43c4b50aee79c089489139ec93b7",
+        "granite-4.0-350m": "13a5ec2373eb24c0f3754e82970cbd8956c6d300d9d2ba5f3ab2201d59cd0750"
+      }
+    },
+    {
+      "id": "130731",
+      "title": "Jirga",
+      "source_url": "https://simple.wikipedia.org/wiki/Jirga",
+      "selection_sha256": "0058677ae3eebaf605469d3d542a1e62edd0c35617b27dc5cb6981f00a190b22",
+      "text_sha256": "908251963733e4d05f387501955089ff371fa82d14cbd8b71381e8f73a690bfe",
+      "token_prefix_sha256": {
+        "pythia-160m": "45d029348dbbce96e7addf7bce406275e21ea70cd5300d7c3dd6599916af2f0b",
+        "granite-4.0-350m": "83f1c246c87a63f08fb9b2258a71d872ea239516b161439bf32bd252fd55a44b"
+      }
+    },
+    {
+      "id": "258462",
+      "title": "Avatar: The Last Airbender - The Burning Earth",
+      "source_url": "https://simple.wikipedia.org/wiki/Avatar%3A%20The%20Last%20Airbender%20-%20The%20Burning%20Earth",
+      "selection_sha256": "005c1d5a966a7238f226cf582e271b930defddc35f7d5fe3daeb4dbb64db28a7",
+      "text_sha256": "ec887cc5f86a14e07d74499d0710091dafa7a507c6b0afec316eb8cfa3147b27",
+      "token_prefix_sha256": {
+        "pythia-160m": "e32161d7838ad296346225a8f6d36bb06d01a5b8060cb86b8b7682ac5a433c6b",
+        "granite-4.0-350m": "7abe7fe8f1f4621590304d6711a8a39f19fbbe5b8c4e2ae02b9a1e8f933c3b8b"
+      }
+    },
+    {
+      "id": "717846",
+      "title": "Serbo-Croatian",
+      "source_url": "https://simple.wikipedia.org/wiki/Serbo-Croatian",
+      "selection_sha256": "005cc493d9acbc53773db4f7441b5efa242ffe62ca1845f72d0ae37af490de9e",
+      "text_sha256": "d0f5d1383eff25cc1fc97ae99309cfb7c5b04f124671c110771a083362f5a896",
+      "token_prefix_sha256": {
+        "pythia-160m": "3719cb8d3265782e906a445a54c55db39e06157024ffc7f8331028e86352bb1e",
+        "granite-4.0-350m": "f9a80153e2c7607f17c92bef81280143d5ad2c9514744f6cff3383a1bd547744"
+      }
+    },
+    {
+      "id": "13814",
+      "title": "Cream (band)",
+      "source_url": "https://simple.wikipedia.org/wiki/Cream%20%28band%29",
+      "selection_sha256": "00620803e48c0748e3636e8aa590f17681ef318763fc2a200607d1fe8140240a",
+      "text_sha256": "af89f55da5603d0966edbbcda8149edffe487cf5e1b291eee056b20d3612a8c7",
+      "token_prefix_sha256": {
+        "pythia-160m": "2ab5a4ad4783605c541232e32cc938afdef11f701a581d0713cf36e997c57b6c",
+        "granite-4.0-350m": "082bde40c6dde1559582e8b35e72b6f46cba3943102040d92d836df213de58c7"
+      }
+    },
+    {
+      "id": "646941",
+      "title": "Logan Paul",
+      "source_url": "https://simple.wikipedia.org/wiki/Logan%20Paul",
+      "selection_sha256": "0063d9d99a7ad273319ec9af2380956e0f29f59297cf43801bf12e3f74f57c15",
+      "text_sha256": "ef3424f61759f8f1547eb05085523799eef2bca2d3ffe3ad71d01bb1a185f4c0",
+      "token_prefix_sha256": {
+        "pythia-160m": "303098828cd0844656c6e7482c447123ccd6b41d3e977215b79d96d7c232fb47",
+        "granite-4.0-350m": "4ebffd800a3e9f6cb7e8a7cd5dd7f012118f740a2279c00528788f775685de32"
+      }
+    },
+    {
+      "id": "42979",
+      "title": "Tyr",
+      "source_url": "https://simple.wikipedia.org/wiki/Tyr",
+      "selection_sha256": "00640a5aabd1705defa97e48ef93c3b7eef932d763e5f12c259abd2d0b495ab7",
+      "text_sha256": "4ee9f28fed6abac694787bff099ba4ba0eb2cf5cd21c72308223257cb111e351",
+      "token_prefix_sha256": {
+        "pythia-160m": "3db3136d9d4b6009e6d57aecd78ba13df7a14d77c7792b5cfa312d2edfb862c0",
+        "granite-4.0-350m": "0b1ad54205e483cdd074b766b902a1be07ce098b33ba40bedacb1a3bd5b3cd87"
+      }
+    },
+    {
+      "id": "979502",
+      "title": "Wim Cornelis",
+      "source_url": "https://simple.wikipedia.org/wiki/Wim%20Cornelis",
+      "selection_sha256": "00653b2341049b1e895476d8aa33b098f8471bc56d1ad0e9d2a87266af845efb",
+      "text_sha256": "8a1252104fbd150a3e78931d158a93026dd8798834138f1880e35c92792d4ad6",
+      "token_prefix_sha256": {
+        "pythia-160m": "37ca8086292bd1731a2ed9a51eda538eac9965b9a350e6ee3b92d0c6eca7c801",
+        "granite-4.0-350m": "2adfd141c5191b3185957b1712cc72e581e8868709a571273a440f1cf84bad66"
+      }
+    },
+    {
+      "id": "82817",
+      "title": "Boeing 787 Dreamliner",
+      "source_url": "https://simple.wikipedia.org/wiki/Boeing%20787%20Dreamliner",
+      "selection_sha256": "00656eaf83d8267853e2e7a551c8eeca73d64ca39a78ce52f1dc9b4497a1d03e",
+      "text_sha256": "e91e75f0ecc068649da4f2bbd5b1b5b7644fdde4cdbc9eb8575470e089b35b8a",
+      "token_prefix_sha256": {
+        "pythia-160m": "f38b84362bb595bf32a5b57c50dc5502523aed72e94aa0b3b96d12f0b4788c26",
+        "granite-4.0-350m": "4a2d341d4206cc8af7c0f6c481c87f71efb196700d22f4cc83dcc52ad4aba01f"
+      }
+    },
+    {
+      "id": "53915",
+      "title": "Kendo",
+      "source_url": "https://simple.wikipedia.org/wiki/Kendo",
+      "selection_sha256": "006663e94f41ef1f64a6723fef4a36ecb4ed3b5b335e1f525d6644ce27e43fff",
+      "text_sha256": "f89f919e2c138d6fa74783250faeb042b037eb010b64917b368176994f7d03e0",
+      "token_prefix_sha256": {
+        "pythia-160m": "e8a49dcaf8d32663541feea87fbe2866516785c518c664badd3b495ca993254a",
+        "granite-4.0-350m": "7325362f9186477a20e1b8a33d4b89b9ca0b70910c5d989082ec157b8958956b"
+      }
+    },
+    {
+      "id": "102215",
+      "title": "Jacó, Costa Rica",
+      "source_url": "https://simple.wikipedia.org/wiki/Jac%C3%B3%2C%20Costa%20Rica",
+      "selection_sha256": "00666612b9c67da268eebae54842366e8222fcd8dcf3fb73df7224f5938f9241",
+      "text_sha256": "0c7ee60facea6ed0c9a8aaa2191f7b332f74f4149f02ab41003687f07e8aa3ea",
+      "token_prefix_sha256": {
+        "pythia-160m": "05b36b1144b40a5bb31546452fddfaa53b9a68b9d7b00ee2e815d03d51437605",
+        "granite-4.0-350m": "5d401f79253cad0753858d105288b5ac19a0233d530be485f98ba5bc830b0179"
+      }
+    },
+    {
+      "id": "62390",
+      "title": "Björk",
+      "source_url": "https://simple.wikipedia.org/wiki/Bj%C3%B6rk",
+      "selection_sha256": "0068d3c74f45b0755d74222f583b7c7ba0f1770c548bec44c6d3badb8da5eb30",
+      "text_sha256": "9c01c448dd9699629d213565abcc9984fa653794032647cf63df61dd55abb163",
+      "token_prefix_sha256": {
+        "pythia-160m": "3b6b05362fde6da43591e7eb63fcdd67ab9d17d67dee5e65097430e977518210",
+        "granite-4.0-350m": "f0f43ab07a087235ded4a1df4a4b3ec1f8f9d3fca679fa8d932e6074d1e25340"
+      }
+    },
+    {
+      "id": "134240",
+      "title": "Rick Astley",
+      "source_url": "https://simple.wikipedia.org/wiki/Rick%20Astley",
+      "selection_sha256": "0068deba21341bb2e1d35b942d0d53f528a5462839208a94457966b116274aa8",
+      "text_sha256": "54a06b0e6b691e1f6b35356696a5fdd0c6783d058d2639e1803fc79085880000",
+      "token_prefix_sha256": {
+        "pythia-160m": "76f4429a1468efd4c95c0afaa1c660dd495842570f6cc4ac5eaa282973df532a",
+        "granite-4.0-350m": "16159bc323a5472413bb2e1103b4b15ea54d3fd9d91b8b54e44792e42a6b145d"
+      }
+    },
+    {
+      "id": "55070",
+      "title": "Global 200",
+      "source_url": "https://simple.wikipedia.org/wiki/Global%20200",
+      "selection_sha256": "0068e7a4e3b3a340e6278b78b0998234060e7b9edee032b69707ab94799d161f",
+      "text_sha256": "5c3268be10cb58df7283c664ba6d8dc7c605121a0a4628844f8250fd11320579",
+      "token_prefix_sha256": {
+        "pythia-160m": "c2f36320f291f41aa21882c49b9208e60367e6efdba24f640a003f2de805412e",
+        "granite-4.0-350m": "bb2762136a572657fd281e2885f874d802b41a3d36da35f5bff9670722b1fe3e"
+      }
+    },
+    {
+      "id": "56427",
+      "title": "Quotient",
+      "source_url": "https://simple.wikipedia.org/wiki/Quotient",
+      "selection_sha256": "006a8c26de3e59df1a58d65b46e80589227ffec0351647e5eabd47f8cdb3ea57",
+      "text_sha256": "62f5945d5f1864b3190a1acea8904dceb2eee590a29140537a140f0f46266db6",
+      "token_prefix_sha256": {
+        "pythia-160m": "d1eb4287413aaa89126d14418f18f4c471d923028a71a64e508030c179bb888c",
+        "granite-4.0-350m": "846421d5fd5e6e5dbd69ab4d4cea4698143b57c284f95596880770201bc27419"
+      }
+    },
+    {
+      "id": "859224",
+      "title": "Dialects in Tyrol",
+      "source_url": "https://simple.wikipedia.org/wiki/Dialects%20in%20Tyrol",
+      "selection_sha256": "006c02e22a529728f6628e63871d5f033223a7455f5397ddfe9f521e5da1f6de",
+      "text_sha256": "3e48ae9e77673a31da9d5473630a05f19bd31e60b33d643303938f8213817c60",
+      "token_prefix_sha256": {
+        "pythia-160m": "79ad8b227dff4c55562ca47547ceeed6cc53cdf2bfa8a4f1f2a5f284b582e397",
+        "granite-4.0-350m": "499a3260b5367226ec91dde4bef6448278a4d6de2bbaf67d40f8065c59e2eb0e"
+      }
+    },
+    {
+      "id": "251592",
+      "title": "Merv Griffin",
+      "source_url": "https://simple.wikipedia.org/wiki/Merv%20Griffin",
+      "selection_sha256": "006ee70ed43563873197ec6270ac0015dd643ac24b1d8efb42825d1c8276bdcc",
+      "text_sha256": "17e389b142344f7e68300d02ffe902325b725ee0977b5531b1a5eb97e494ed66",
+      "token_prefix_sha256": {
+        "pythia-160m": "effa493c91f19900913697949ae5c0347f604f4ac29996ec72563f3e3662c1ca",
+        "granite-4.0-350m": "c9636e034d15a2361719efeebe542b7d65c531ca99134b0da210151e7a5cd01c"
+      }
+    },
+    {
+      "id": "4493",
+      "title": "Foolishness",
+      "source_url": "https://simple.wikipedia.org/wiki/Foolishness",
+      "selection_sha256": "006f4110a8e618fc16f6012e022eecc144705e85195b3529e6393e050892200d",
+      "text_sha256": "f5912f998948598e6b9a744dca5bc8154fc62d020629cb8e3c0e244e12270478",
+      "token_prefix_sha256": {
+        "pythia-160m": "edbbcd057e300f3a92fd319267301271abd072e21c58b339b4b9e662d7da06b5",
+        "granite-4.0-350m": "8c72beceb5fbb8adbdf51a81244416c76a523b2c9636734f3189bdd9220c563d"
+      }
+    },
+    {
+      "id": "72343",
+      "title": "Personal union",
+      "source_url": "https://simple.wikipedia.org/wiki/Personal%20union",
+      "selection_sha256": "006f7d252b758e3c34906a5c0e853f533abe99afd96d94e06f56083b265be155",
+      "text_sha256": "41243eca9cebb36d1e4669384f9b50fd175e845e05100c1eeefa7ae07309969b",
+      "token_prefix_sha256": {
+        "pythia-160m": "77b0a0bc477affc7b8d574cf7fa61098c3d9ebb8b2b4ba705d69e2b6d6906da8",
+        "granite-4.0-350m": "540c220a8052cbfaa4227b4ebddcf88ee0e10bb820499b911adde0a11789f86f"
+      }
+    },
+    {
+      "id": "258",
+      "title": "Flesch Reading Ease",
+      "source_url": "https://simple.wikipedia.org/wiki/Flesch%20Reading%20Ease",
+      "selection_sha256": "006ffd3ce429b43cff6a6b479e818cbeec7f950d44ca63e0bc7b4455a6f36d35",
+      "text_sha256": "b696e972dc479d72805407a763f832524a34d62b0713bc225eb7981dfec39578",
+      "token_prefix_sha256": {
+        "pythia-160m": "a108efd83649f087bdc697c41d40c381e1baf654a7d2a7b954a6dcf6dcd35922",
+        "granite-4.0-350m": "23ff34168e00a33e906934cd975a9bcf894eb6aa1f94ecc47964e2dab4fbdf29"
+      }
+    },
+    {
+      "id": "363234",
+      "title": "Phir Bhi Dil Hai Hindustani",
+      "source_url": "https://simple.wikipedia.org/wiki/Phir%20Bhi%20Dil%20Hai%20Hindustani",
+      "selection_sha256": "00701664b8ec58f0d1cebe64adbcf53a783838ce1ac5cd95eec9b2eb78974426",
+      "text_sha256": "acfea935962bf20f6486c0b273308a316054b68e0abb0e07cfaed769264261f4",
+      "token_prefix_sha256": {
+        "pythia-160m": "267a2bfae3574481891366769bae7e49d7725e84a92f4dcf1246ee37671f721e",
+        "granite-4.0-350m": "2eb3f34dbd70c60823219570c88fa9e57a6baf18a372b5c35312d6073a324534"
+      }
+    },
+    {
+      "id": "290889",
+      "title": "The Jayhawks",
+      "source_url": "https://simple.wikipedia.org/wiki/The%20Jayhawks",
+      "selection_sha256": "00714dc240804eaba653a74729d7567e8fa354575f2105945658077500f6d39f",
+      "text_sha256": "70f3c0c0ba94343fefc1301a8670657f82873a7fac786b81a3c26b31525322c2",
+      "token_prefix_sha256": {
+        "pythia-160m": "4c87ed07426bb2822d74d99df5ad07c0e2ac81db734be106730fed213a1ee62d",
+        "granite-4.0-350m": "1abf65bc6422ae67b04487ca5a615f5b2ae632a464f90282a9a0dec73215a201"
+      }
+    },
+    {
+      "id": "276430",
+      "title": "Far East Movement",
+      "source_url": "https://simple.wikipedia.org/wiki/Far%20East%20Movement",
+      "selection_sha256": "0071b32ac53bae97b22e995c03ff534626c1b800a6d0e3fac9b11379745387e2",
+      "text_sha256": "2a9e17b380e94c93609012a3e544750046a5afa25e88e2ecfd51d2b13285bfa9",
+      "token_prefix_sha256": {
+        "pythia-160m": "3854a8d8dcae4848637ef829dc461de6d26757caac53398833b92ba9ed8e8d4b",
+        "granite-4.0-350m": "e4c2ec3c224580f602d574e3d295a7d7f2dd1b9ebdd9b22f078910796a138d10"
+      }
+    },
+    {
+      "id": "328828",
+      "title": "Lucille Ball",
+      "source_url": "https://simple.wikipedia.org/wiki/Lucille%20Ball",
+      "selection_sha256": "00779c6ca6539b7fccded6fab14d2e7f788426fddf2a95d6a722f8c79acd4c54",
+      "text_sha256": "a44d7ea7ea2893104af3268dd6a1ca902b7ad247af6263e63f200233c16cd718",
+      "token_prefix_sha256": {
+        "pythia-160m": "53fe093176efefb6c0d602372f43ce07fa3fb1b3fbef9ebb07ddb6da8bf31008",
+        "granite-4.0-350m": "6fe3df84a58d67a7e885099ac2ecc42151ab3bb9918889371022c505011072a3"
+      }
+    },
+    {
+      "id": "64665",
+      "title": "Home Alone",
+      "source_url": "https://simple.wikipedia.org/wiki/Home%20Alone",
+      "selection_sha256": "007829b7a8a61f64a1a9cfe968622312cdf9f401383b6216323d524eccb1e3f8",
+      "text_sha256": "dde5646ab3c50d0de791264c27a9ad16e0f149e9af39b3f2e6be12b8db922392",
+      "token_prefix_sha256": {
+        "pythia-160m": "75ac11bc2a7745acccef3e2a8e32e76a22b04cf1a3049695883b1c128578b5b6",
+        "granite-4.0-350m": "4a6b158c6876320e217bb8fa15091d42b4587bdb82415b07297a9f47a23fa989"
+      }
+    },
+    {
+      "id": "1004528",
+      "title": "Duncan Penn",
+      "source_url": "https://simple.wikipedia.org/wiki/Duncan%20Penn",
+      "selection_sha256": "00784ebc9cb924ae516cdb5c9cbc18a57871496d31fe52d61d3f87e77158b2f5",
+      "text_sha256": "f75f601113336b49f86438450a6ded794b68c208e5a7fba3763fe17e39c21ec7",
+      "token_prefix_sha256": {
+        "pythia-160m": "74510cf6ba0d3f95019ee5ade8d573ef3e02e8e697675f9a4b3949590d6075e1",
+        "granite-4.0-350m": "8ca6bf88c8dcd1543c5a7b00c17c24b24a5ddeb140f50a625db0dcb9fc4682f0"
+      }
+    },
+    {
+      "id": "93280",
+      "title": "Lippe (district)",
+      "source_url": "https://simple.wikipedia.org/wiki/Lippe%20%28district%29",
+      "selection_sha256": "007951f30f232c136904740fa0d4f1b6917016383dfed4533ceccb0805819a86",
+      "text_sha256": "fdb7d0d009a8923d531969941e54d147ee10bf947ab8984354776aef52587a39",
+      "token_prefix_sha256": {
+        "pythia-160m": "eb2ad44a1665a1684fa0a18b6dacaa3747016dc81122e6f4563dc19e0e392c14",
+        "granite-4.0-350m": "6cfdb93b2c064b541266ad6698ae59e497a913f5d8b64e7a35e9e08949900442"
+      }
+    },
+    {
+      "id": "367063",
+      "title": "Theodore Roethke",
+      "source_url": "https://simple.wikipedia.org/wiki/Theodore%20Roethke",
+      "selection_sha256": "007b21a5ccab2b9021d305eeadc3990c71c5681ffb4a74d0af7657983ee968e8",
+      "text_sha256": "dc5685ba9506a64c23a3ffa6a763a0dbc9533d2b3c3ee5319b6cad967f33656f",
+      "token_prefix_sha256": {
+        "pythia-160m": "8cd7d55f71f9e630394a5c40116de5450feb1714e7f4d22009dbc3eefef1ac25",
+        "granite-4.0-350m": "26c2eaa51f48df8c06fd0f631785385d17474ca5e9540acfe3e0603e60c6eb70"
+      }
+    },
+    {
+      "id": "88901",
+      "title": "Pop art",
+      "source_url": "https://simple.wikipedia.org/wiki/Pop%20art",
+      "selection_sha256": "007c7dad322f2360a451b664944c67ac2a9bf4670459722893d3208161807337",
+      "text_sha256": "66bbb4976abe6d15cdd31ca2053fa9d8b37f0118c9ece40d8b8e773c2c234d63",
+      "token_prefix_sha256": {
+        "pythia-160m": "1f3878fee177e83fd46d96f96c9c8c0e27fdf61bc872484ad877ce4446bd795c",
+        "granite-4.0-350m": "5748bd418ef15c18581ccc85eb59df5aa67daade564fc45b3e0a741a3a0982b9"
+      }
+    },
+    {
+      "id": "238873",
+      "title": "Opium Wars",
+      "source_url": "https://simple.wikipedia.org/wiki/Opium%20Wars",
+      "selection_sha256": "007cafbc860c8be6a40aadf1419a06918a8bbfab73f6ba597d62fe13f5860470",
+      "text_sha256": "a07e139d274d004198783a6fe881eb6f7dcaaf6b8aad7fac60e76223ac2c7751",
+      "token_prefix_sha256": {
+        "pythia-160m": "ee0a518225becd5f77d9f3dd3625a62ca26469d40923d3dc3d43fa0b7d108ccc",
+        "granite-4.0-350m": "72b4f0beb00bdc68fa9e71e9d5195e99cce130e9e8efe7975c6d027894cd8d2a"
+      }
+    },
+    {
+      "id": "63322",
+      "title": "Drum kit",
+      "source_url": "https://simple.wikipedia.org/wiki/Drum%20kit",
+      "selection_sha256": "007e7eb97d2cbffe662116d2024f300b2d20887364b3b5e680bc66e7ce4be475",
+      "text_sha256": "5602b8965b279fd4451a96fe2255d447151371d9bf7d3c580b4ad6d6680ffc5a",
+      "token_prefix_sha256": {
+        "pythia-160m": "0c84a35c28cfb23c757e9dca0428a6e035d2ef55e0795d62855c07c7cd219f66",
+        "granite-4.0-350m": "4040425d0c9ec4afde501a6d94eea6a423c3c6718f58b4c4722e25f01ac55e7d"
+      }
+    },
+    {
+      "id": "121203",
+      "title": "Soan River",
+      "source_url": "https://simple.wikipedia.org/wiki/Soan%20River",
+      "selection_sha256": "007f851ceff2c076f841c6bb356d40cf13faeb1bbea4b83fd6951738bdcf4525",
+      "text_sha256": "ed0cb4ea31aa88181e913bedce7b87a185cfdfdbae429e4a227262fb8287aeeb",
+      "token_prefix_sha256": {
+        "pythia-160m": "cdefc3bf841c71d471242105c30a6fd6193135d584291b3d4c02669ed275f47b",
+        "granite-4.0-350m": "779215f2764d3723a5e5eae53a601d1bf5e57cc1087d8ad31e09d158a1d82ac7"
+      }
+    },
+    {
+      "id": "419209",
+      "title": "Ocean gyre",
+      "source_url": "https://simple.wikipedia.org/wiki/Ocean%20gyre",
+      "selection_sha256": "00816052f9c86371b282d29167e53ed0a9f1436473560d7c114859f2e075db37",
+      "text_sha256": "a6523a70e5dbed9384026c8ab6a4a89e3e49306adebe970b2c6672aa57cd4e84",
+      "token_prefix_sha256": {
+        "pythia-160m": "94969c759633e195e2d945af3bab5755b2e71a00dc6a9aa04fecb6fbbb30b445",
+        "granite-4.0-350m": "96fd7ffdce9282160e341bfdf4d597b348c24095e177f06046172bdd7921a2ed"
+      }
+    },
+    {
+      "id": "61513",
+      "title": "Cascade Volcanic Arc",
+      "source_url": "https://simple.wikipedia.org/wiki/Cascade%20Volcanic%20Arc",
+      "selection_sha256": "0082379e3c4732fe69dd8c42b61fc42f37db4f0811251347670769673c3d4dfd",
+      "text_sha256": "542b6dd9ebbadf9a1495231abe8945c4414fab119a1c15a9564f1b6ff1a65fac",
+      "token_prefix_sha256": {
+        "pythia-160m": "db57417d8f5097a864967d8673f5ca65683cf3c46d11de0231d35b73c435f456",
+        "granite-4.0-350m": "aa574ad6ca0e9a53319fdec927bfa913a513fd19ed97041fcd463c78d9958ba0"
+      }
+    },
+    {
+      "id": "507101",
+      "title": "Azerbaijan Carpet Museum",
+      "source_url": "https://simple.wikipedia.org/wiki/Azerbaijan%20Carpet%20Museum",
+      "selection_sha256": "00838edda0f86b5321ca4d5992050f7b85984bcf9880ed27fe343a93cbc1c899",
+      "text_sha256": "03c25fedfcca711d071a741ae66f91c52c9777d3649adde34d16aac27c844421",
+      "token_prefix_sha256": {
+        "pythia-160m": "f987b0a0ca574f559c26209fa911e52e2d75d008e7af56d8f3a860be4a814682",
+        "granite-4.0-350m": "7e2576ef787b9e42b36caf373ba4d70c4b81e650d98aef99d74b0d7d3b9a10d0"
+      }
+    },
+    {
+      "id": "333625",
+      "title": "Sodom and Gomorrah",
+      "source_url": "https://simple.wikipedia.org/wiki/Sodom%20and%20Gomorrah",
+      "selection_sha256": "0083bb76aff555f69c2f1c1071eee0ea6e6433577f6ace483ae7a9dfe150c1e5",
+      "text_sha256": "0d0e41e89d617a663f3d6960e2efcb10808c2e04e616f31b17a560905fffd5e1",
+      "token_prefix_sha256": {
+        "pythia-160m": "597c14a46bda407a3501d5c64df624114e0f79fa7afb8f648d3895731dc9b1b7",
+        "granite-4.0-350m": "76847b700dc8c6d84933917cf3c3493f39e875642b79fd1076668ace072a877f"
+      }
+    },
+    {
+      "id": "26260",
+      "title": "Charlotte, North Carolina",
+      "source_url": "https://simple.wikipedia.org/wiki/Charlotte%2C%20North%20Carolina",
+      "selection_sha256": "0083fca8f24116d17f8923a5896543220d0d5bb624a85c2e6c4afe3770a1bf9f",
+      "text_sha256": "168f954b4734d9d833ca7051509f7cc516cfba9b271c0b1a0fec966e364fad9e",
+      "token_prefix_sha256": {
+        "pythia-160m": "5a6c794f1e79220743c0379bf24d7f3318f614a43245f99870aafe5144efbfe0",
+        "granite-4.0-350m": "d226fdfcb94c1b8b8447b00463ee0c3160986691072bf5ca65af6e952686ab4f"
+      }
+    },
+    {
+      "id": "67684",
+      "title": "Massachusetts Institute of Technology",
+      "source_url": "https://simple.wikipedia.org/wiki/Massachusetts%20Institute%20of%20Technology",
+      "selection_sha256": "00840487f5a6f96b504241272c974dd1916b718048246dc22667dd93055555ea",
+      "text_sha256": "ac7197f01bb167fc3209328007cfd411c550eb4a6759552027ab7d6248578146",
+      "token_prefix_sha256": {
+        "pythia-160m": "09ef6907516e98dc5bdd8cbeb546409b3db3dbe6630b27376d63812f3aa8e256",
+        "granite-4.0-350m": "b95b1ce0901f4a89f829f1b9bebec8b36c8bdcac756e7462be1cb60719854a1f"
+      }
+    },
+    {
+      "id": "116621",
+      "title": "Wikiversity",
+      "source_url": "https://simple.wikipedia.org/wiki/Wikiversity",
+      "selection_sha256": "008525ee3d0ef6172abb41732d88d981a23f9ed3551cc82dc8bf85350a94ae38",
+      "text_sha256": "87e5a618fb7eea263b9e4bf366090ee7256eca63bd33c9d0b9dde096c2327076",
+      "token_prefix_sha256": {
+        "pythia-160m": "2e6a2bec8b5cd024679d2011a87626a15ea3d93af064517819b5e212dacf2a93",
+        "granite-4.0-350m": "25fdca43e0252d785da6ec40d521768947c330a80e9734179a431e69220e5f57"
+      }
+    },
+    {
+      "id": "529808",
+      "title": "Zika fever",
+      "source_url": "https://simple.wikipedia.org/wiki/Zika%20fever",
+      "selection_sha256": "00855dcee38761ba81ce100d3d79814710c436bacc6ba15c8ee7982b245b76f3",
+      "text_sha256": "7bfa5910cfcc4354d583d43fcd9a576888d8460196eda5bb279699f8866ecace",
+      "token_prefix_sha256": {
+        "pythia-160m": "92683cb17f7a02481d1d26728abe15f93d6a989afbf157be5309dac66ed92952",
+        "granite-4.0-350m": "60c5ed0b1fb0804105c5bde5bb91f173e4bc290308952021364cb2efc96f1f4d"
+      }
+    },
+    {
+      "id": "852016",
+      "title": "Tana",
+      "source_url": "https://simple.wikipedia.org/wiki/Tana",
+      "selection_sha256": "0085bd9adf87e042234e0ecfa2c4437de66e9b10efca3f90ca5b5772e9733c3b",
+      "text_sha256": "1d279eb6991a15fb7d159b1db7591f2cab52f3520a08d4f933528575a8f6d251",
+      "token_prefix_sha256": {
+        "pythia-160m": "0b6fad493ae77b9b656d168493e4e15690954d2c6506cf00b17c0a332ca70189",
+        "granite-4.0-350m": "5bf7c470e46fb00a13ad3e9427f9b691eb335978b613030a34dec184a43fe69a"
+      }
+    },
+    {
+      "id": "16971",
+      "title": "Personal computer",
+      "source_url": "https://simple.wikipedia.org/wiki/Personal%20computer",
+      "selection_sha256": "0086b85d419b73e0b077c90efff4bef200bc20ad7cf9878a54439526fc0f3535",
+      "text_sha256": "58a3e2460bd2bbb26e9f8e16fdc4c13cdba8a39af0fcbb9b8feab3f32a6b3825",
+      "token_prefix_sha256": {
+        "pythia-160m": "0a90b8b1c9be87feff9d05e2d7380d53f31607f217c161d11bc28817f27dbe23",
+        "granite-4.0-350m": "ffada59bbcc81fadfb27102e383780c6d36a565991ba05ed78520474e11af455"
+      }
+    }
+  ]
+}
