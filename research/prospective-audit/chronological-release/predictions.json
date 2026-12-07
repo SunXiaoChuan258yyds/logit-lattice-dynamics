@@ -1,0 +1,5340 @@
+{
+  "protocol_git": "3f11073f61f1dd866b54902da4593f1d3fc828f3",
+  "protocol_sha256": "9a6bf614a27cbe9a1c308f9ae19e35bec37ddf32bf885565fa2c54074e577fc5",
+  "rows_sha256": "b8ce8d4ada6b70d637ad0db93625e7e5861783be74566bc8fedf37ad8b45e53d",
+  "source_sha256": "bd9e88bb36d0a9c99ed530e0b358e4369ed22d560ed9de847b110cbea7fee5bf",
+  "code_sha256": {
+    "predict_late.py": "c536f037b6772365d0dd34d82baf205915e7be64fd7a2dc82b28abb8ab9f538f",
+    "teacher.py": "9144d622bbe3e929bace6d09ae1f760a4c7da1ae60cca0e1d4c010bd0a2f36fa",
+    "capture_late.py": "5d46559812be851698da2bb2b3c899d07e0be92f93d60ede2452ae62b6768c05",
+    "replay_writer.py": "818b5c0b9e1b237dd281ce9457d6ce0cdbce2879f7351c94908043600ff88867",
+    "earlier_weights.py": "3b2e8bc866e2e201720fa11ae74f6ee46bcb0e25d257aec1c4d35b3ac56455ab",
+    "secondary_worker.py": "5c90bf6aed3c570e2107ba89153d870902439192d97da362909c727b4e92c335",
+    "lock_predictions.py": "d44e0e2b991747dc10f6be5ab521bb9652fb85c6b72388c63a4380153c2a393f"
+  },
+  "first_writer_sha256": "416dab18fb125203a887e90d253235c388400c891491d4813953ed8e9140560f",
+  "independent_writer_receipt": {
+    "denied_probe": true,
+    "denied_python_events": [
+      [
+        "open",
+        "raw-directory",
+        "inputs.json"
+      ],
+      [
+        "os.listdir",
+        "local-source",
+        "chronological-release"
+      ],
+      [
+        "open",
+        "local-source",
+        "chronological-release"
+      ]
+    ],
+    "packet_hashes": {
+      "packets/gpt2/all/manifest.json": "972f0028df670cd0faefc37cfc72a04c2c2d1376d03596285db3c139713e6a84",
+      "packets/gpt2/all/meta.json": "87cd0925d3bda28b2b31f5e02041e0111d5c7e1b74b7a3e48e6d1607ffea9ebd",
+      "packets/gpt2/all/native.bin": "401ad18664578a656feb7948ed5b156fa72f06bbea95c899bb022c7af3ad4233",
+      "packets/gpt2/all/prefix.bin": "7372c445945a1661bba0e20f7f6e29a49bbd27303d241f3bf9bb658cfb4275ad",
+      "packets/gpt2/all/qeval.bin": "b88d2032c5f6a271ef0935d473909e859d205d7a738febdfb490d57be045e585",
+      "packets/qwen/all/manifest.json": "f8eaa059d7b5603a46da4224368584ec873eb477eb8a4a209484652044fe0d4b",
+      "packets/qwen/all/meta.json": "90bd3a4e00d8b73618b341008358827f4fa3c236f656d4ad7951bb1bcbd36b75",
+      "packets/qwen/all/native.bin": "4a2d3faa0517b51b01850ca27e380c8d04663e0b268fcdf101cf53a4aaecebd3",
+      "packets/qwen/all/prefix.bin": "06973ebefa728087c823775c25e43ae3446caa7d466c92ca3dfde17a2c1d26cc",
+      "packets/qwen/all/qeval.bin": "2f57f9a3707d1f4129181b9f21cd2ea29d1fd3a458c5d0ad98a3ea3c0e94d976",
+      "packets/qwen/other/manifest.json": "3caba5f81b51ea6b6214dbde903f0097eb49b26088fbce498291547a38e1b490",
+      "packets/qwen/other/meta.json": "e8c2f3138e5174438e5259beabf73c5a8a5b2e3f9c955656c83ada6cc11d7543",
+      "packets/qwen/other/native.bin": "baba43a1c28d5c445c1f8ed68926a9dee3dfe46bf608269ec4a05db9e57ae541",
+      "packets/qwen/other/prefix.bin": "8cc7a7ec9f5fc4e921e5da122111d7380bcdefc6ff97f696e067e698fece0a6c",
+      "packets/qwen/other/qeval.bin": "f7b51b05ce205f7b2578dfd0345eb4768c726876cccdbb536b47d773fe0db2f8",
+      "packets/qwen/wiki/manifest.json": "5fa24e1869e26a11c144998af8ed2f456fc28dcc8000e5c93e75823f42611471",
+      "packets/qwen/wiki/meta.json": "2f515d7bfa642b031c6f256a258e0f95ec829cf7043f1a172b4364271f0293a1",
+      "packets/qwen/wiki/native.bin": "020c8007a90f210d559cb1306508afa7f65a398ddc86ea337a7d9b88042d2c99",
+      "packets/qwen/wiki/prefix.bin": "9ac7a26b66f238c31d2d4b2ae519d1ce3bba3e2cd8a5d59c4bc67800191db62f",
+      "packets/qwen/wiki/qeval.bin": "0cbe0dcd75881ea6e4429e9b61f67589651a4528f2ff294e9050ff9269dbd71a"
+    },
+    "successful_candidate_file_or_directory_reads": 0
+  },
+  "capture": {
+    "qwen-ax": {
+      "status": "ok",
+      "first_attempt": {
+        "status": "ok",
+        "returncode": 0
+      },
+      "public_sha256": "b4e71cb32694733ba40c69e595a0524dfbc2cabe3c28fb7fef99eed4cf8730bf",
+      "file_bytes": 541903360,
+      "native_seconds": 254.7347493999987,
+      "sum_forward_seconds": 252.596834499971,
+      "positions": 168,
+      "input_tokens": 32359,
+      "preflight_seconds": 4.644010799995158,
+      "vocab": 248070,
+      "vocabulary_order_sha256": "bf732aa2fe126e3b9ff7782ece9f7d1320fdf58c6f50e928cece96953b0e188a",
+      "named_tensors_sha256": "7b66ab6aebd10b3e883f8605616c9897c4dc7a4a6c01ec5582fe4350b659ce30",
+      "tensor_count": 335,
+      "checkpoint_anchors": {
+        "output_norm.weight": {
+          "expected": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "observed": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "same_source_conversion": "exact"
+        },
+        "blk.0.attn_norm.weight": {
+          "expected": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "observed": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "same_source_conversion": "exact"
+        },
+        "blk.3.post_attention_norm.weight": {
+          "expected": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "observed": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "same_source_conversion": "exact"
+        },
+        "blk.23.attn_norm.weight": {
+          "expected": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "observed": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "same_source_conversion": "exact"
+        }
+      },
+      "capture_sha256": "7df02bbadd387c55203d69c25ff8c38add683453df2b69804c245531ef4dfd72",
+      "output_bytes": 166705728
+    },
+    "qwen-bug": {
+      "status": "ok",
+      "first_attempt": {
+        "status": "ok",
+        "returncode": 0
+      },
+      "public_sha256": "cea41ad1eaabc347b806121ca9661e13559a307c1ad1bca62246851aa661264f",
+      "file_bytes": 541903680,
+      "native_seconds": 243.90198810002767,
+      "sum_forward_seconds": 242.16729299997678,
+      "positions": 168,
+      "input_tokens": 32359,
+      "preflight_seconds": 3.3974308000179008,
+      "vocab": 248070,
+      "vocabulary_order_sha256": "bf732aa2fe126e3b9ff7782ece9f7d1320fdf58c6f50e928cece96953b0e188a",
+      "named_tensors_sha256": "30fcdf2cfe8d78a909645592808fe40e967046c53d024c01ce7a06bf87149ac5",
+      "tensor_count": 335,
+      "checkpoint_anchors": {
+        "output_norm.weight": {
+          "expected": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "observed": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "same_source_conversion": "exact"
+        },
+        "blk.0.attn_norm.weight": {
+          "expected": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "observed": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "same_source_conversion": "exact"
+        },
+        "blk.3.post_attention_norm.weight": {
+          "expected": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "observed": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "same_source_conversion": "exact"
+        },
+        "blk.23.attn_norm.weight": {
+          "expected": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "observed": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "same_source_conversion": "exact"
+        }
+      },
+      "capture_sha256": "be3bb96668184b6aef32bb8ba1a2e55443e98f4049ba7923232def3931df5082",
+      "output_bytes": 166705728
+    },
+    "qwen-oldcard": {
+      "status": "ok",
+      "first_attempt": {
+        "status": "ok",
+        "returncode": 0
+      },
+      "public_sha256": "de98950ab4327338d3026fa0b9de0a218ddcb3869b8aed1091e8ba730c9ab659",
+      "file_bytes": 529297664,
+      "native_seconds": 225.8294069999829,
+      "sum_forward_seconds": 224.30065390013624,
+      "positions": 168,
+      "input_tokens": 32359,
+      "preflight_seconds": 2.4778125999728218,
+      "vocab": 248070,
+      "vocabulary_order_sha256": "bf732aa2fe126e3b9ff7782ece9f7d1320fdf58c6f50e928cece96953b0e188a",
+      "named_tensors_sha256": "de75f34302eeed587360ccb3746f46ae4d58160c7da30c99367bfd7e12e9dfca",
+      "tensor_count": 320,
+      "checkpoint_anchors": {
+        "output_norm.weight": {
+          "expected": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "observed": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "same_source_conversion": "exact"
+        },
+        "blk.0.attn_norm.weight": {
+          "expected": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "observed": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "same_source_conversion": "exact"
+        },
+        "blk.3.post_attention_norm.weight": {
+          "expected": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "observed": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "same_source_conversion": "exact"
+        },
+        "blk.23.attn_norm.weight": {
+          "expected": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "observed": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "same_source_conversion": "exact"
+        }
+      },
+      "capture_sha256": "a16a3d65fe0a729bcc8d3bbcaef88fc63a6ab2e29766e9da6875eefe5678d005",
+      "output_bytes": 166705728
+    },
+    "qwen-vultr": {
+      "status": "ok",
+      "first_attempt": {
+        "status": "ok",
+        "returncode": 0
+      },
+      "public_sha256": "ca176cffa36a0fcaeeff8e437c68761a67de40cbc0b2aa5c502a3158f4d4de94",
+      "file_bytes": 572722848,
+      "native_seconds": 235.80506640003296,
+      "sum_forward_seconds": 234.3814785000868,
+      "positions": 168,
+      "input_tokens": 32359,
+      "preflight_seconds": 2.735351899988018,
+      "vocab": 248070,
+      "vocabulary_order_sha256": "bf732aa2fe126e3b9ff7782ece9f7d1320fdf58c6f50e928cece96953b0e188a",
+      "named_tensors_sha256": "d841e45bbdb13da68e18abef59749954973cf6569115fc57e91d85b089829b68",
+      "tensor_count": 320,
+      "checkpoint_anchors": {
+        "output_norm.weight": {
+          "expected": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "observed": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "same_source_conversion": "exact"
+        },
+        "blk.0.attn_norm.weight": {
+          "expected": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "observed": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "same_source_conversion": "exact"
+        },
+        "blk.3.post_attention_norm.weight": {
+          "expected": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "observed": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "same_source_conversion": "exact"
+        },
+        "blk.23.attn_norm.weight": {
+          "expected": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "observed": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "same_source_conversion": "exact"
+        }
+      },
+      "capture_sha256": "d211606dae3a8e160c61ca0ea5c649a46647f4ecb2c7db1107b6a5f9dabc964f",
+      "output_bytes": 166705728
+    },
+    "qwen-andy": {
+      "status": "ok",
+      "first_attempt": {
+        "status": "ok",
+        "returncode": 0
+      },
+      "public_sha256": "ac055d1d30442ade433268abb8f4ab2770150b9062b63ce173b5a67ed73f4db5",
+      "file_bytes": 498454560,
+      "native_seconds": 246.58564090001164,
+      "sum_forward_seconds": 245.22551100008423,
+      "positions": 168,
+      "input_tokens": 32359,
+      "preflight_seconds": 3.2773380000144243,
+      "vocab": 248070,
+      "vocabulary_order_sha256": "bf732aa2fe126e3b9ff7782ece9f7d1320fdf58c6f50e928cece96953b0e188a",
+      "named_tensors_sha256": "aeddd0c166b2bf4e834ead68d92c7c8f4c0d93ad604eb7a5e908fce9823f5698",
+      "tensor_count": 320,
+      "checkpoint_anchors": {
+        "output_norm.weight": {
+          "expected": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "observed": "cb51ff71ae81b226b4ffa7997dac15ec811ae57c423d20fbe715bdf3f74c74b4",
+          "same_source_conversion": "exact"
+        },
+        "blk.0.attn_norm.weight": {
+          "expected": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "observed": "f96d2750e4c18ba21ec53f6010a9a79831d1936dfb4516431a87273ec9f401df",
+          "same_source_conversion": "exact"
+        },
+        "blk.3.post_attention_norm.weight": {
+          "expected": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "observed": "469bf754b0fd86e2417fd0a2565987e5f4e201394356b88fbcd28061f97aa735",
+          "same_source_conversion": "exact"
+        },
+        "blk.23.attn_norm.weight": {
+          "expected": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "observed": "2329733c399b7db6214bf271b2d504166d0f4d6199701ceaab91dae0e65ef15b",
+          "same_source_conversion": "exact"
+        }
+      },
+      "capture_sha256": "4e9ecae10e7730e12cf4a69ef0a2d56f7cd47ca2a6f13e5714580594246111a6",
+      "output_bytes": 166705728
+    },
+    "gpt2-al": {
+      "status": "ok",
+      "first_attempt": {
+        "status": "ok",
+        "returncode": 0
+      },
+      "public_sha256": "59b8577b502fd90a7d86869d96333460d8a2e89761525d0d92960f19654a7853",
+      "file_bytes": 112858752,
+      "native_seconds": 0.38965580001240596,
+      "sum_forward_seconds": 0.11828320001950487,
+      "positions": 8,
+      "input_tokens": 8,
+      "preflight_seconds": 1.1160869000013918,
+      "vocab": 50257,
+      "vocabulary_order_sha256": "2d4e96560e324abcfaeaac6d24016c22f354ef9da213432b451e9a860b21d508",
+      "named_tensors_sha256": "3634065b5316383d2a172986d0c5b1dd864c123fcc00e5888ce62ef72a2f9003",
+      "tensor_count": 149,
+      "checkpoint_anchors": {
+        "output_norm.weight": {
+          "expected": "0179316b9de281fc74b7a4edcec4370af4e5831242a2200daa7ce7c0c6546e8c",
+          "observed": "0179316b9de281fc74b7a4edcec4370af4e5831242a2200daa7ce7c0c6546e8c"
+        },
+        "blk.0.attn_norm.weight": {
+          "expected": "87c92a5f0409ab2a8f2b92a9ebbb62ab9215590402d38929402c84357d53e4ae",
+          "observed": "87c92a5f0409ab2a8f2b92a9ebbb62ab9215590402d38929402c84357d53e4ae"
+        },
+        "blk.3.ffn_norm.weight": {
+          "expected": "b75ae3bd11256b16bb8dd112d94d7bb5290b5d7188795098f1ad661d5131078b",
+          "observed": "b75ae3bd11256b16bb8dd112d94d7bb5290b5d7188795098f1ad661d5131078b"
+        },
+        "blk.11.attn_norm.weight": {
+          "expected": "829592908c2c2d4fce699c300c01aac3b185777ef231a29d91f880c21997f5e6",
+          "observed": "829592908c2c2d4fce699c300c01aac3b185777ef231a29d91f880c21997f5e6"
+        }
+      },
+      "capture_sha256": "41d365ec023de9e50b7cb4284503e291f076ae74c0842e4ca35860f5e5b57b79",
+      "output_bytes": 1608352
+    },
+    "gpt2-bat": {
+      "status": "ok",
+      "first_attempt": {
+        "status": "ok",
+        "returncode": 0
+      },
+      "public_sha256": "096555c1af636acbb1ce7576bbf8b12bc683cc0e29f15c9c3d97f68c97020d1a",
+      "file_bytes": 112858624,
+      "native_seconds": 0.3762694000033662,
+      "sum_forward_seconds": 0.11966790002770722,
+      "positions": 8,
+      "input_tokens": 8,
+      "preflight_seconds": 1.688324399990961,
+      "vocab": 50257,
+      "vocabulary_order_sha256": "2d4e96560e324abcfaeaac6d24016c22f354ef9da213432b451e9a860b21d508",
+      "named_tensors_sha256": "2c8501f554bc89f4b1cf76dd8e3a1ce4363d407d678ec2344f8bf4b1165502aa",
+      "tensor_count": 149,
+      "checkpoint_anchors": {
+        "output_norm.weight": {
+          "expected": "0179316b9de281fc74b7a4edcec4370af4e5831242a2200daa7ce7c0c6546e8c",
+          "observed": "0179316b9de281fc74b7a4edcec4370af4e5831242a2200daa7ce7c0c6546e8c"
+        },
+        "blk.0.attn_norm.weight": {
+          "expected": "87c92a5f0409ab2a8f2b92a9ebbb62ab9215590402d38929402c84357d53e4ae",
+          "observed": "87c92a5f0409ab2a8f2b92a9ebbb62ab9215590402d38929402c84357d53e4ae"
+        },
+        "blk.3.ffn_norm.weight": {
+          "expected": "b75ae3bd11256b16bb8dd112d94d7bb5290b5d7188795098f1ad661d5131078b",
+          "observed": "b75ae3bd11256b16bb8dd112d94d7bb5290b5d7188795098f1ad661d5131078b"
+        },
+        "blk.11.attn_norm.weight": {
+          "expected": "829592908c2c2d4fce699c300c01aac3b185777ef231a29d91f880c21997f5e6",
+          "observed": "829592908c2c2d4fce699c300c01aac3b185777ef231a29d91f880c21997f5e6"
+        }
+      },
+      "capture_sha256": "4000d2580f7ab0051d52080822521054b7fef182c3d09012d2bc10c265a88cdc",
+      "output_bytes": 1608352
+    },
+    "gpt2-mr": {
+      "status": "ok",
+      "first_attempt": {
+        "status": "ok",
+        "returncode": 0
+      },
+      "public_sha256": "60fde9d52ffc430d225592dd4f01f0705ae44a74009e99f775b8bf8613a1272c",
+      "file_bytes": 112859520,
+      "native_seconds": 0.6188695000018924,
+      "sum_forward_seconds": 0.23973989998921752,
+      "positions": 8,
+      "input_tokens": 8,
+      "preflight_seconds": 1.9793513000477105,
+      "vocab": 50257,
+      "vocabulary_order_sha256": "2d4e96560e324abcfaeaac6d24016c22f354ef9da213432b451e9a860b21d508",
+      "named_tensors_sha256": "6bc397f7c92a39160a6764223aa11680c019247e7021e103db71f577ce5a81b9",
+      "tensor_count": 149,
+      "checkpoint_anchors": {
+        "output_norm.weight": {
+          "expected": "0179316b9de281fc74b7a4edcec4370af4e5831242a2200daa7ce7c0c6546e8c",
+          "observed": "0179316b9de281fc74b7a4edcec4370af4e5831242a2200daa7ce7c0c6546e8c"
+        },
+        "blk.0.attn_norm.weight": {
+          "expected": "87c92a5f0409ab2a8f2b92a9ebbb62ab9215590402d38929402c84357d53e4ae",
+          "observed": "87c92a5f0409ab2a8f2b92a9ebbb62ab9215590402d38929402c84357d53e4ae"
+        },
+        "blk.3.ffn_norm.weight": {
+          "expected": "b75ae3bd11256b16bb8dd112d94d7bb5290b5d7188795098f1ad661d5131078b",
+          "observed": "b75ae3bd11256b16bb8dd112d94d7bb5290b5d7188795098f1ad661d5131078b"
+        },
+        "blk.11.attn_norm.weight": {
+          "expected": "829592908c2c2d4fce699c300c01aac3b185777ef231a29d91f880c21997f5e6",
+          "observed": "829592908c2c2d4fce699c300c01aac3b185777ef231a29d91f880c21997f5e6"
+        }
+      },
+      "capture_sha256": "9c67bb2dde1ec7751f902bd4d4a80c0150a37b4e2ca3a91611fb1208b48548d3",
+      "output_bytes": 1608352
+    },
+    "gpt2-mr-static": {
+      "status": "ok",
+      "first_attempt": {
+        "status": "ok",
+        "returncode": 0
+      },
+      "public_sha256": "371425b33a2f6ec683ba1746cc288703da48584641d521176f35866059f13946",
+      "file_bytes": 112859296,
+      "native_seconds": 0.971099799964577,
+      "sum_forward_seconds": 0.5774389000143856,
+      "positions": 8,
+      "input_tokens": 8,
+      "preflight_seconds": 3.3876067000092007,
+      "vocab": 50257,
+      "vocabulary_order_sha256": "2d4e96560e324abcfaeaac6d24016c22f354ef9da213432b451e9a860b21d508",
+      "named_tensors_sha256": "72fff18490be21736f8501e17ca7b66835108688102e5388d4428540ff762c53",
+      "tensor_count": 149,
+      "checkpoint_anchors": {
+        "output_norm.weight": {
+          "expected": "0179316b9de281fc74b7a4edcec4370af4e5831242a2200daa7ce7c0c6546e8c",
+          "observed": "0179316b9de281fc74b7a4edcec4370af4e5831242a2200daa7ce7c0c6546e8c"
+        },
+        "blk.0.attn_norm.weight": {
+          "expected": "87c92a5f0409ab2a8f2b92a9ebbb62ab9215590402d38929402c84357d53e4ae",
+          "observed": "87c92a5f0409ab2a8f2b92a9ebbb62ab9215590402d38929402c84357d53e4ae"
+        },
+        "blk.3.ffn_norm.weight": {
+          "expected": "b75ae3bd11256b16bb8dd112d94d7bb5290b5d7188795098f1ad661d5131078b",
+          "observed": "b75ae3bd11256b16bb8dd112d94d7bb5290b5d7188795098f1ad661d5131078b"
+        },
+        "blk.11.attn_norm.weight": {
+          "expected": "829592908c2c2d4fce699c300c01aac3b185777ef231a29d91f880c21997f5e6",
+          "observed": "829592908c2c2d4fce699c300c01aac3b185777ef231a29d91f880c21997f5e6"
+        }
+      },
+      "capture_sha256": "d44af3acd81620ac80fe41d66457aa25afbb8b0b79136b06737a7bfbce4c9ca9",
+      "output_bytes": 1608352
+    },
+    "gpt2-qf": {
+      "status": "ok",
+      "first_attempt": {
+        "status": "failed",
+        "returncode": 1
+      },
+      "public_sha256": "55610166020310ac2096269e890fcd067d3660886af399b0bdfa9c84204cd459",
+      "file_bytes": 112858624,
+      "native_seconds": 0.3663673999835737,
+      "sum_forward_seconds": 0.09849449998000637,
+      "positions": 8,
+      "input_tokens": 8,
+      "preflight_seconds": 1.0832949000177905,
+      "vocab": 50257,
+      "vocabulary_order_sha256": "2d4e96560e324abcfaeaac6d24016c22f354ef9da213432b451e9a860b21d508",
+      "named_tensors_sha256": "2f428908f321c535812e4604dfb5ec5a27f7c51dcab8b9134f54d9331350c2c7",
+      "tensor_count": 149,
+      "checkpoint_anchors": {
+        "output_norm.weight": {
+          "expected": "0179316b9de281fc74b7a4edcec4370af4e5831242a2200daa7ce7c0c6546e8c",
+          "observed": "334bef77e89ed7bdccfbb31ea4dc1e9b456da9914d024f34c0624db560815bfb",
+          "same_source_conversion": "FP32 rounded to IEEE FP16 then written as FP32",
+          "f32_via_f16_sha256": "334bef77e89ed7bdccfbb31ea4dc1e9b456da9914d024f34c0624db560815bfb"
+        },
+        "blk.0.attn_norm.weight": {
+          "expected": "87c92a5f0409ab2a8f2b92a9ebbb62ab9215590402d38929402c84357d53e4ae",
+          "observed": "3e7bdf32cb8db22934af41e92ca576103abb6b73ee43de634586e1f0e4242e8c",
+          "same_source_conversion": "FP32 rounded to IEEE FP16 then written as FP32",
+          "f32_via_f16_sha256": "3e7bdf32cb8db22934af41e92ca576103abb6b73ee43de634586e1f0e4242e8c"
+        },
+        "blk.3.ffn_norm.weight": {
+          "expected": "b75ae3bd11256b16bb8dd112d94d7bb5290b5d7188795098f1ad661d5131078b",
+          "observed": "f01ff6195e620335bc26fa5ca6c300e083c8e327401811b7e96ac93cc570ab63",
+          "same_source_conversion": "FP32 rounded to IEEE FP16 then written as FP32",
+          "f32_via_f16_sha256": "f01ff6195e620335bc26fa5ca6c300e083c8e327401811b7e96ac93cc570ab63"
+        },
+        "blk.11.attn_norm.weight": {
+          "expected": "829592908c2c2d4fce699c300c01aac3b185777ef231a29d91f880c21997f5e6",
+          "observed": "e73e1a092863e199b1166abfe82d8fdf244bba67ca1d2da49a1335b0873a50e5",
+          "same_source_conversion": "FP32 rounded to IEEE FP16 then written as FP32",
+          "f32_via_f16_sha256": "e73e1a092863e199b1166abfe82d8fdf244bba67ca1d2da49a1335b0873a50e5"
+        }
+      },
+      "capture_sha256": "29682173dad5246930e5ae0523ccd5aded2329e989bb93c5e248ceff4960fff4",
+      "output_bytes": 1608352
+    }
+  },
+  "earlier_Qwen_payloads": {
+    "ax": {
+      "artemis": {
+        "first_count": 335,
+        "second_count": 320,
+        "common": 320,
+        "identical": 133,
+        "identical_named_payloads": false
+      },
+      "importance": {
+        "first_count": 335,
+        "second_count": 320,
+        "common": 320,
+        "identical": 134,
+        "identical_named_payloads": false
+      },
+      "rom": {
+        "first_count": 335,
+        "second_count": 320,
+        "common": 320,
+        "identical": 133,
+        "identical_named_payloads": false
+      },
+      "static": {
+        "first_count": 335,
+        "second_count": 320,
+        "common": 320,
+        "identical": 300,
+        "identical_named_payloads": false
+      },
+      "unsloth": {
+        "first_count": 335,
+        "second_count": 320,
+        "common": 320,
+        "identical": 127,
+        "identical_named_payloads": false
+      }
+    },
+    "bug": {
+      "artemis": {
+        "first_count": 335,
+        "second_count": 320,
+        "common": 320,
+        "identical": 133,
+        "identical_named_payloads": false
+      },
+      "importance": {
+        "first_count": 335,
+        "second_count": 320,
+        "common": 320,
+        "identical": 134,
+        "identical_named_payloads": false
+      },
+      "rom": {
+        "first_count": 335,
+        "second_count": 320,
+        "common": 320,
+        "identical": 133,
+        "identical_named_payloads": false
+      },
+      "static": {
+        "first_count": 335,
+        "second_count": 320,
+        "common": 320,
+        "identical": 211,
+        "identical_named_payloads": false
+      },
+      "unsloth": {
+        "first_count": 335,
+        "second_count": 320,
+        "common": 320,
+        "identical": 127,
+        "identical_named_payloads": false
+      }
+    },
+    "oldcard": {
+      "artemis": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 126,
+        "identical_named_payloads": false
+      },
+      "importance": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 126,
+        "identical_named_payloads": false
+      },
+      "rom": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 293,
+        "identical_named_payloads": false
+      },
+      "static": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 126,
+        "identical_named_payloads": false
+      },
+      "unsloth": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 133,
+        "identical_named_payloads": false
+      }
+    },
+    "vultr": {
+      "artemis": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 133,
+        "identical_named_payloads": false
+      },
+      "importance": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 134,
+        "identical_named_payloads": false
+      },
+      "rom": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 133,
+        "identical_named_payloads": false
+      },
+      "static": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 134,
+        "identical_named_payloads": false
+      },
+      "unsloth": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 127,
+        "identical_named_payloads": false
+      }
+    },
+    "andy": {
+      "artemis": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 126,
+        "identical_named_payloads": false
+      },
+      "importance": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 126,
+        "identical_named_payloads": false
+      },
+      "rom": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 126,
+        "identical_named_payloads": false
+      },
+      "static": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 126,
+        "identical_named_payloads": false
+      },
+      "unsloth": {
+        "first_count": 320,
+        "second_count": 320,
+        "common": 320,
+        "identical": 133,
+        "identical_named_payloads": false
+      }
+    }
+  },
+  "within_study_payloads": {
+    "qwen-ax/qwen-bug": {
+      "first_count": 335,
+      "second_count": 335,
+      "common": 335,
+      "identical": 234,
+      "identical_named_payloads": false
+    },
+    "qwen-ax/qwen-oldcard": {
+      "first_count": 335,
+      "second_count": 320,
+      "common": 320,
+      "identical": 126,
+      "identical_named_payloads": false
+    },
+    "qwen-ax/qwen-vultr": {
+      "first_count": 335,
+      "second_count": 320,
+      "common": 320,
+      "identical": 134,
+      "identical_named_payloads": false
+    },
+    "qwen-ax/qwen-andy": {
+      "first_count": 335,
+      "second_count": 320,
+      "common": 320,
+      "identical": 126,
+      "identical_named_payloads": false
+    },
+    "qwen-bug/qwen-oldcard": {
+      "first_count": 335,
+      "second_count": 320,
+      "common": 320,
+      "identical": 126,
+      "identical_named_payloads": false
+    },
+    "qwen-bug/qwen-vultr": {
+      "first_count": 335,
+      "second_count": 320,
+      "common": 320,
+      "identical": 134,
+      "identical_named_payloads": false
+    },
+    "qwen-bug/qwen-andy": {
+      "first_count": 335,
+      "second_count": 320,
+      "common": 320,
+      "identical": 126,
+      "identical_named_payloads": false
+    },
+    "qwen-oldcard/qwen-vultr": {
+      "first_count": 320,
+      "second_count": 320,
+      "common": 320,
+      "identical": 126,
+      "identical_named_payloads": false
+    },
+    "qwen-oldcard/qwen-andy": {
+      "first_count": 320,
+      "second_count": 320,
+      "common": 320,
+      "identical": 133,
+      "identical_named_payloads": false
+    },
+    "qwen-vultr/qwen-andy": {
+      "first_count": 320,
+      "second_count": 320,
+      "common": 320,
+      "identical": 126,
+      "identical_named_payloads": false
+    },
+    "gpt2-al/gpt2-bat": {
+      "first_count": 149,
+      "second_count": 149,
+      "common": 149,
+      "identical": 99,
+      "identical_named_payloads": false
+    },
+    "gpt2-al/gpt2-mr": {
+      "first_count": 149,
+      "second_count": 149,
+      "common": 149,
+      "identical": 99,
+      "identical_named_payloads": false
+    },
+    "gpt2-al/gpt2-mr-static": {
+      "first_count": 149,
+      "second_count": 149,
+      "common": 149,
+      "identical": 99,
+      "identical_named_payloads": false
+    },
+    "gpt2-al/gpt2-qf": {
+      "first_count": 149,
+      "second_count": 149,
+      "common": 149,
+      "identical": 0,
+      "identical_named_payloads": false
+    },
+    "gpt2-bat/gpt2-mr": {
+      "first_count": 149,
+      "second_count": 149,
+      "common": 149,
+      "identical": 99,
+      "identical_named_payloads": false
+    },
+    "gpt2-bat/gpt2-mr-static": {
+      "first_count": 149,
+      "second_count": 149,
+      "common": 149,
+      "identical": 99,
+      "identical_named_payloads": false
+    },
+    "gpt2-bat/gpt2-qf": {
+      "first_count": 149,
+      "second_count": 149,
+      "common": 149,
+      "identical": 0,
+      "identical_named_payloads": false
+    },
+    "gpt2-mr/gpt2-mr-static": {
+      "first_count": 149,
+      "second_count": 149,
+      "common": 149,
+      "identical": 101,
+      "identical_named_payloads": false
+    },
+    "gpt2-mr/gpt2-qf": {
+      "first_count": 149,
+      "second_count": 149,
+      "common": 149,
+      "identical": 0,
+      "identical_named_payloads": false
+    },
+    "gpt2-mr-static/gpt2-qf": {
+      "first_count": 149,
+      "second_count": 149,
+      "common": 149,
+      "identical": 0,
+      "identical_named_payloads": false
+    }
+  },
+  "costs_interpretation": "The reader shared candidate partitions and pair curves across menus. A temporary second worker finished six WikiText curves concurrently with the full panel and stopped on low available RAM. The main worker completed the other scope and reused finished WikiText curves. Times are actual implementation measurements. Progressive teacher bytes include the selected stage and qeval; direct is the full-word comparator.",
+  "scopes": {
+    "qwen/all": {
+      "family": "qwen",
+      "scope": "all",
+      "manifest": "f8eaa059d7b5603a46da4224368584ec873eb477eb8a4a209484652044fe0d4b",
+      "models": {
+        "ax": {
+          "candidate_input_bytes": 166705728,
+          "documents_sha256": "99f4640e99e3e1cf52a1e8f44c29488abc29f7a1002b415c9da477a1c617ea36",
+          "signature": "7b66ab6aebd10b3e883f8605616c9897c4dc7a4a6c01ec5582fe4350b659ce30"
+        },
+        "bug": {
+          "candidate_input_bytes": 166705728,
+          "documents_sha256": "7ba64bc0179091eb7c75a11233c78f72a09e7dbd06a74fdefd5df1408dbed20e",
+          "signature": "30fcdf2cfe8d78a909645592808fe40e967046c53d024c01ce7a06bf87149ac5"
+        },
+        "oldcard": {
+          "candidate_input_bytes": 166705728,
+          "documents_sha256": "ca2079662eeb5c5c37b29fe9a62fa35fddd111ed6aa0e88eeacf499ccf6d7f5a",
+          "signature": "de75f34302eeed587360ccb3746f46ae4d58160c7da30c99367bfd7e12e9dfca"
+        },
+        "vultr": {
+          "candidate_input_bytes": 166705728,
+          "documents_sha256": "6a2a928394f35aa6639479bcde561d6374cdbdd75c68075e90a98fef0ec97b5a",
+          "signature": "d841e45bbdb13da68e18abef59749954973cf6569115fc57e91d85b089829b68"
+        },
+        "andy": {
+          "candidate_input_bytes": 166705728,
+          "documents_sha256": "0639108ac3f205544483b8ad0ebdfabea3c71d1a8f860de550c6a026a7fea15c",
+          "signature": "aeddd0c166b2bf4e834ead68d92c7c8f4c0d93ad604eb7a5e908fce9823f5698"
+        }
+      },
+      "failed": {},
+      "qeval": {
+        "means": {
+          "ax": 0.05670330681147242,
+          "bug": 0.05608044356746509,
+          "oldcard": 0.055554947190150715,
+          "vultr": 0.016836680997408676,
+          "andy": 0.01566764679820735
+        },
+        "pick": "andy",
+        "seconds": 9.486869400017895,
+        "bytes": 258720
+      },
+      "native_point": {
+        "ax": 0.06546167514077426,
+        "bug": 0.06461880603887146,
+        "oldcard": 0.06556088582432007,
+        "vultr": 0.019391825935852747,
+        "andy": 0.017905083315850574
+      },
+      "native_point_seconds": 2.4560872999718413,
+      "candidate_load_seconds": 2.9242583999875933,
+      "partition_seconds": 62.1258467999869,
+      "pairs": {
+        "andy/ax": {
+          "preparation_seconds": 0.8481938000186346,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.15896433773252736,
+                0.06860061383624025
+              ],
+              "bytes": 20839268,
+              "seconds": 12.610743199998979,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.07743922973865795,
+                -0.0174671674380131
+              ],
+              "bytes": 31258292,
+              "seconds": 12.988874599977862,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.058076506161410586,
+                -0.03578349989396472
+              ],
+              "bytes": 41677316,
+              "seconds": 12.937842999992426,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.05242501100818922,
+                -0.041203461554635605
+              ],
+              "bytes": 62515196,
+              "seconds": 12.548529500025325,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.05208105482394739,
+                -0.04154458924902848
+              ],
+              "bytes": 83353076,
+              "seconds": 12.408229499997105,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.05208105482394739,
+              -0.04154458924902848
+            ],
+            "bytes": 83352908,
+            "seconds": 13.172053699963726
+          },
+          "actual_elapsed_seconds": 78.70650700002443
+        },
+        "andy/bug": {
+          "preparation_seconds": 0.7521691000438295,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.1596504507551509,
+                0.07010892885686323
+              ],
+              "bytes": 20839268,
+              "seconds": 12.632134299958125,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.07686076791277667,
+                -0.016575370501484357
+              ],
+              "bytes": 31258292,
+              "seconds": 13.375894700002391,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.0573689898403976,
+                -0.03493020834534726
+              ],
+              "bytes": 41677316,
+              "seconds": 13.662276799965184,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.051677462840074594,
+                -0.04036614326758149
+              ],
+              "bytes": 62515196,
+              "seconds": 13.479470000020228,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.05132863187108433,
+                -0.040705739038189186
+              ],
+              "bytes": 83353076,
+              "seconds": 13.190755099989474,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.05132863187108433,
+              -0.040705739038189186
+            ],
+            "bytes": 83352908,
+            "seconds": 12.5628735999926
+          },
+          "actual_elapsed_seconds": 80.99377390003065
+        },
+        "andy/oldcard": {
+          "preparation_seconds": 0.5881737000308931,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.1543350191860727,
+                0.07259342190608278
+              ],
+              "bytes": 20839268,
+              "seconds": 14.073154800047632,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.07571137134306491,
+                -0.015849666693812776
+              ],
+              "bytes": 31258292,
+              "seconds": 13.181019700015895,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.05659961955065822,
+                -0.03422507148740846
+              ],
+              "bytes": 41677316,
+              "seconds": 13.130891299981158,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.05112159505253622,
+                -0.039771699016284884
+              ],
+              "bytes": 62515196,
+              "seconds": 13.167007000010926,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.050781478094729215,
+                -0.04011358228238738
+              ],
+              "bytes": 83353076,
+              "seconds": 13.653233300021384,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.050781478094729215,
+              -0.04011358228238738
+            ],
+            "bytes": 83352908,
+            "seconds": 14.237495800014585
+          },
+          "actual_elapsed_seconds": 83.31359670002712
+        },
+        "andy/vultr": {
+          "preparation_seconds": 0.8176858999649994,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.07809068358695949,
+                0.07952931147167402
+              ],
+              "bytes": 20839268,
+              "seconds": 13.258968999958597,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.022310280094075523,
+                0.018317276285947755
+              ],
+              "bytes": 31258292,
+              "seconds": 12.099059299973305,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.009518057048697261,
+                0.005553375361831636
+              ],
+              "bytes": 41677316,
+              "seconds": 14.00946249999106,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.0023690013247061395,
+                -0.0008474815500373042
+              ],
+              "bytes": 62515196,
+              "seconds": 61.797626700019464,
+              "used_normalizer": true,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.0023690013247061395,
+                -0.0008474815500373042
+              ],
+              "bytes": 83353076,
+              "seconds": 13.56042160000652,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.001978172000910778,
+              -0.001197481220734235
+            ],
+            "bytes": 83352908,
+            "seconds": 75.31229750002967
+          },
+          "actual_elapsed_seconds": 192.090962999966
+        },
+        "ax/bug": {
+          "preparation_seconds": 0.7932038000435568,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.024505853595403464,
+                0.02624500284127497
+              ],
+              "bytes": 20839268,
+              "seconds": 15.024247900000773,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.005725968517393827,
+                0.007162745910074835
+              ],
+              "bytes": 31258292,
+              "seconds": 16.478740099992137,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.0015734046046682213,
+                0.00313727475919508
+              ],
+              "bytes": 41677316,
+              "seconds": 16.073354899999686,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.0005829229709943818,
+                0.0010578130397915708
+              ],
+              "bytes": 62515196,
+              "seconds": 71.18657949997578,
+              "used_normalizer": true,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.0005829229709943818,
+                0.0010578130397915708
+              ],
+              "bytes": 83353076,
+              "seconds": 15.317414799996186,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.0007115766419442083,
+              0.0009496051923513274
+            ],
+            "bytes": 83352908,
+            "seconds": 94.89718480000738
+          },
+          "actual_elapsed_seconds": 231.1470008000033
+        },
+        "ax/oldcard": {
+          "preparation_seconds": 3.5275008999742568,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.07399352536290178,
+                0.08379742384558701
+              ],
+              "bytes": 20839268,
+              "seconds": 14.04413419996854,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.019072023047411315,
+                0.022187748055760185
+              ],
+              "bytes": 31258292,
+              "seconds": 13.84389989997726,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.0061126446352721235,
+                0.00915095049531821
+              ],
+              "bytes": 41677316,
+              "seconds": 14.573821900004987,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.0007383401261782256,
+                0.0008098535613925094
+              ],
+              "bytes": 62515196,
+              "seconds": 76.384561999992,
+              "used_normalizer": true,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.00040808204769958895,
+                0.00037929052899545487
+              ],
+              "bytes": 83353076,
+              "seconds": 85.73465999995824,
+              "used_normalizer": true,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.00040808204769958895,
+              0.00037929052899545487
+            ],
+            "bytes": 83352908,
+            "seconds": 83.54555739997886
+          },
+          "actual_elapsed_seconds": 293.0906436999794
+        },
+        "ax/vultr": {
+          "preparation_seconds": 0.9736359999515116,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.06555782364767924,
+                0.15768126280228473
+              ],
+              "bytes": 20839268,
+              "seconds": 17.353024300013203,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                0.016907419707517055,
+                0.07400409844045097
+              ],
+              "bytes": 31258292,
+              "seconds": 17.53385140001774,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                0.03454278186356034,
+                0.055349470917995774
+              ],
+              "bytes": 41677316,
+              "seconds": 15.678318799997214,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.03977502997230673,
+                0.049846281046008856
+              ],
+              "bytes": 62515196,
+              "seconds": 16.493775699986145,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.040113311431049396,
+                0.04951638458582017
+              ],
+              "bytes": 83353076,
+              "seconds": 18.264503599959426,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.040113311431049396,
+              0.04951638458582017
+            ],
+            "bytes": 83352908,
+            "seconds": 18.14305690000765
+          },
+          "actual_elapsed_seconds": 105.91943299997365
+        },
+        "bug/oldcard": {
+          "preparation_seconds": 1.0138406999758445,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.07610185313446842,
+                0.08496855329324132
+              ],
+              "bytes": 20839268,
+              "seconds": 16.699554799997713,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.020080590848862462,
+                0.02183496894848811
+              ],
+              "bytes": 31258292,
+              "seconds": 13.494810999953188,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.007009650306502282,
+                0.008483660047624185
+              ],
+              "bytes": 41677316,
+              "seconds": 14.408413199998904,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.0015599338819366104,
+                -4.231392703912934e-06
+              ],
+              "bytes": 62515196,
+              "seconds": 68.8285625000135,
+              "used_normalizer": true,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.0015599338819366104,
+                -4.231392703912934e-06
+              ],
+              "bytes": 83353076,
+              "seconds": 14.1182192999986,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.0012398092610931583,
+              -0.0004504515068791678
+            ],
+            "bytes": 83352908,
+            "seconds": 81.45060669997474
+          },
+          "actual_elapsed_seconds": 211.50182369997492
+        },
+        "bug/vultr": {
+          "preparation_seconds": 0.8489975000265986,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.06815001189602747,
+                0.1586778186978074
+              ],
+              "bytes": 20839268,
+              "seconds": 15.788722900033463,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                0.01586932083239583,
+                0.07363023001569592
+              ],
+              "bytes": 31258292,
+              "seconds": 18.434806999983266,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                0.033598667881420366,
+                0.05473058469221244
+              ],
+              "bytes": 41677316,
+              "seconds": 18.80173539998941,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.038888777743494155,
+                0.04914844012742589
+              ],
+              "bytes": 62515196,
+              "seconds": 19.564879000012297,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.03922782403708145,
+                0.04881155939393092
+              ],
+              "bytes": 83353076,
+              "seconds": 15.65589120000368,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.03922782403708145,
+              0.04881155939393092
+            ],
+            "bytes": 83352908,
+            "seconds": 16.477761499991175
+          },
+          "actual_elapsed_seconds": 107.26282280002488
+        },
+        "oldcard/vultr": {
+          "preparation_seconds": 1.0055536000290886,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.0715640538935189,
+                0.1529112873020955
+              ],
+              "bytes": 20839268,
+              "seconds": 15.770826999971177,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                0.0145927389137272,
+                0.07299479524930746
+              ],
+              "bytes": 31258292,
+              "seconds": 16.736928300000727,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                0.03260518398526091,
+                0.05425073805474158
+              ],
+              "bytes": 41677316,
+              "seconds": 16.899924600031227,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.03807185403211932,
+                0.04881475310761233
+              ],
+              "bytes": 62515196,
+              "seconds": 16.882677100016735,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.038415788524682394,
+                0.048483905404752
+              ],
+              "bytes": 83353076,
+              "seconds": 16.873947100015357,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.038415788524682394,
+              0.048483905404752
+            ],
+            "bytes": 83352908,
+            "seconds": 18.944547899998724
+          },
+          "actual_elapsed_seconds": 104.5557575999992
+        }
+      },
+      "menus": {
+        "pair-ax+bug": {
+          "status": "ok",
+          "names": [
+            "ax",
+            "bug"
+          ],
+          "qeval": "bug",
+          "native_point": "bug",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.02624500284127497,
+                "bug": 0.024505853595403464
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.007162745910074835,
+                "bug": 0.005725968517393827
+              }
+            },
+            "8": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.00313727475919508,
+                "bug": 0.0015734046046682213
+              }
+            },
+            "12": {
+              "pick": "bug",
+              "adequate": [
+                "bug"
+              ],
+              "upper_regret": {
+                "ax": 0.0010578130397915708,
+                "bug": 0.0
+              }
+            }
+          },
+          "bits": 12,
+          "progressive": {
+            "pick": "bug",
+            "adequate": [
+              "bug"
+            ],
+            "upper_regret": {
+              "ax": 0.0010578130397915708,
+              "bug": 0.0
+            }
+          },
+          "direct": {
+            "pick": "bug",
+            "adequate": [
+              "bug"
+            ],
+            "upper_regret": {
+              "ax": 0.0009496051923513274,
+              "bug": 0.0
+            }
+          },
+          "qeval_bytes": 258720,
+          "native_bytes": 83352908,
+          "total_progressive_bytes": 62773916
+        },
+        "pair-ax+oldcard": {
+          "status": "ok",
+          "names": [
+            "ax",
+            "oldcard"
+          ],
+          "qeval": "oldcard",
+          "native_point": "ax",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.08379742384558701,
+                "oldcard": 0.07399352536290178
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.022187748055760185,
+                "oldcard": 0.019072023047411315
+              }
+            },
+            "8": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.00915095049531821,
+                "oldcard": 0.0061126446352721235
+              }
+            },
+            "12": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.0008098535613925094,
+                "oldcard": 0.0007383401261782256
+              }
+            },
+            "16": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.00037929052899545487,
+                "oldcard": 0.00040808204769958895
+              }
+            }
+          },
+          "bits": 16,
+          "progressive": {
+            "pick": null,
+            "adequate": [],
+            "upper_regret": {
+              "ax": 0.00037929052899545487,
+              "oldcard": 0.00040808204769958895
+            }
+          },
+          "direct": {
+            "pick": null,
+            "adequate": [],
+            "upper_regret": {
+              "ax": 0.00037929052899545487,
+              "oldcard": 0.00040808204769958895
+            }
+          },
+          "qeval_bytes": 258720,
+          "native_bytes": 83352908,
+          "total_progressive_bytes": 83611796
+        },
+        "pair-ax+vultr": {
+          "status": "ok",
+          "names": [
+            "ax",
+            "vultr"
+          ],
+          "qeval": "vultr",
+          "native_point": "vultr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.15768126280228473,
+                "vultr": 0.06555782364767924
+              }
+            },
+            "6": {
+              "pick": "vultr",
+              "adequate": [
+                "vultr"
+              ],
+              "upper_regret": {
+                "ax": 0.07400409844045097,
+                "vultr": 0.0
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "ax": 0.07400409844045097,
+              "vultr": 0.0
+            }
+          },
+          "direct": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "ax": 0.04951638458582017,
+              "vultr": 0.0
+            }
+          },
+          "qeval_bytes": 258720,
+          "native_bytes": 83352908,
+          "total_progressive_bytes": 31517012
+        },
+        "pair-andy+ax": {
+          "status": "ok",
+          "names": [
+            "andy",
+            "ax"
+          ],
+          "qeval": "andy",
+          "native_point": "andy",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "andy": 0.06860061383624025,
+                "ax": 0.15896433773252736
+              }
+            },
+            "6": {
+              "pick": "andy",
+              "adequate": [
+                "andy"
+              ],
+              "upper_regret": {
+                "andy": 0.0,
+                "ax": 0.07743922973865795
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "andy",
+            "adequate": [
+              "andy"
+            ],
+            "upper_regret": {
+              "andy": 0.0,
+              "ax": 0.07743922973865795
+            }
+          },
+          "direct": {
+            "pick": "andy",
+            "adequate": [
+              "andy"
+            ],
+            "upper_regret": {
+              "andy": 0.0,
+              "ax": 0.05208105482394739
+            }
+          },
+          "qeval_bytes": 258720,
+          "native_bytes": 83352908,
+          "total_progressive_bytes": 31517012
+        },
+        "pair-bug+oldcard": {
+          "status": "ok",
+          "names": [
+            "bug",
+            "oldcard"
+          ],
+          "qeval": "oldcard",
+          "native_point": "bug",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bug": 0.08496855329324132,
+                "oldcard": 0.07610185313446842
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bug": 0.02183496894848811,
+                "oldcard": 0.020080590848862462
+              }
+            },
+            "8": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bug": 0.008483660047624185,
+                "oldcard": 0.007009650306502282
+              }
+            },
+            "12": {
+              "pick": "bug",
+              "adequate": [
+                "bug"
+              ],
+              "upper_regret": {
+                "bug": 0.0,
+                "oldcard": 0.0015599338819366104
+              }
+            }
+          },
+          "bits": 12,
+          "progressive": {
+            "pick": "bug",
+            "adequate": [
+              "bug"
+            ],
+            "upper_regret": {
+              "bug": 0.0,
+              "oldcard": 0.0015599338819366104
+            }
+          },
+          "direct": {
+            "pick": "bug",
+            "adequate": [
+              "bug"
+            ],
+            "upper_regret": {
+              "bug": 0.0,
+              "oldcard": 0.0012398092610931583
+            }
+          },
+          "qeval_bytes": 258720,
+          "native_bytes": 83352908,
+          "total_progressive_bytes": 62773916
+        },
+        "pair-bug+vultr": {
+          "status": "ok",
+          "names": [
+            "bug",
+            "vultr"
+          ],
+          "qeval": "vultr",
+          "native_point": "vultr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bug": 0.1586778186978074,
+                "vultr": 0.06815001189602747
+              }
+            },
+            "6": {
+              "pick": "vultr",
+              "adequate": [
+                "vultr"
+              ],
+              "upper_regret": {
+                "bug": 0.07363023001569592,
+                "vultr": 0.0
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "bug": 0.07363023001569592,
+              "vultr": 0.0
+            }
+          },
+          "direct": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "bug": 0.04881155939393092,
+              "vultr": 0.0
+            }
+          },
+          "qeval_bytes": 258720,
+          "native_bytes": 83352908,
+          "total_progressive_bytes": 31517012
+        },
+        "pair-andy+bug": {
+          "status": "ok",
+          "names": [
+            "andy",
+            "bug"
+          ],
+          "qeval": "andy",
+          "native_point": "andy",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "andy": 0.07010892885686323,
+                "bug": 0.1596504507551509
+              }
+            },
+            "6": {
+              "pick": "andy",
+              "adequate": [
+                "andy"
+              ],
+              "upper_regret": {
+                "andy": 0.0,
+                "bug": 0.07686076791277667
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "andy",
+            "adequate": [
+              "andy"
+            ],
+            "upper_regret": {
+              "andy": 0.0,
+              "bug": 0.07686076791277667
+            }
+          },
+          "direct": {
+            "pick": "andy",
+            "adequate": [
+              "andy"
+            ],
+            "upper_regret": {
+              "andy": 0.0,
+              "bug": 0.05132863187108433
+            }
+          },
+          "qeval_bytes": 258720,
+          "native_bytes": 83352908,
+          "total_progressive_bytes": 31517012
+        },
+        "pair-oldcard+vultr": {
+          "status": "ok",
+          "names": [
+            "oldcard",
+            "vultr"
+          ],
+          "qeval": "vultr",
+          "native_point": "vultr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "oldcard": 0.1529112873020955,
+                "vultr": 0.0715640538935189
+              }
+            },
+            "6": {
+              "pick": "vultr",
+              "adequate": [
+                "vultr"
+              ],
+              "upper_regret": {
+                "oldcard": 0.07299479524930746,
+                "vultr": 0.0
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "oldcard": 0.07299479524930746,
+              "vultr": 0.0
+            }
+          },
+          "direct": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "oldcard": 0.048483905404752,
+              "vultr": 0.0
+            }
+          },
+          "qeval_bytes": 258720,
+          "native_bytes": 83352908,
+          "total_progressive_bytes": 31517012
+        },
+        "pair-andy+oldcard": {
+          "status": "ok",
+          "names": [
+            "andy",
+            "oldcard"
+          ],
+          "qeval": "andy",
+          "native_point": "andy",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "andy": 0.07259342190608278,
+                "oldcard": 0.1543350191860727
+              }
+            },
+            "6": {
+              "pick": "andy",
+              "adequate": [
+                "andy"
+              ],
+              "upper_regret": {
+                "andy": 0.0,
+                "oldcard": 0.07571137134306491
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "andy",
+            "adequate": [
+              "andy"
+            ],
+            "upper_regret": {
+              "andy": 0.0,
+              "oldcard": 0.07571137134306491
+            }
+          },
+          "direct": {
+            "pick": "andy",
+            "adequate": [
+              "andy"
+            ],
+            "upper_regret": {
+              "andy": 0.0,
+              "oldcard": 0.050781478094729215
+            }
+          },
+          "qeval_bytes": 258720,
+          "native_bytes": 83352908,
+          "total_progressive_bytes": 31517012
+        },
+        "pair-andy+vultr": {
+          "status": "ok",
+          "names": [
+            "andy",
+            "vultr"
+          ],
+          "qeval": "andy",
+          "native_point": "andy",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "andy": 0.07952931147167402,
+                "vultr": 0.07809068358695949
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "andy": 0.018317276285947755,
+                "vultr": 0.022310280094075523
+              }
+            },
+            "8": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "andy": 0.005553375361831636,
+                "vultr": 0.009518057048697261
+              }
+            },
+            "12": {
+              "pick": "andy",
+              "adequate": [
+                "andy"
+              ],
+              "upper_regret": {
+                "andy": 0.0,
+                "vultr": 0.0023690013247061395
+              }
+            }
+          },
+          "bits": 12,
+          "progressive": {
+            "pick": "andy",
+            "adequate": [
+              "andy"
+            ],
+            "upper_regret": {
+              "andy": 0.0,
+              "vultr": 0.0023690013247061395
+            }
+          },
+          "direct": {
+            "pick": "andy",
+            "adequate": [
+              "andy"
+            ],
+            "upper_regret": {
+              "andy": 0.0,
+              "vultr": 0.001978172000910778
+            }
+          },
+          "qeval_bytes": 258720,
+          "native_bytes": 83352908,
+          "total_progressive_bytes": 62773916
+        },
+        "primary-ax+bug+oldcard+vultr": {
+          "status": "ok",
+          "names": [
+            "ax",
+            "bug",
+            "oldcard",
+            "vultr"
+          ],
+          "qeval": "vultr",
+          "native_point": "vultr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.15768126280228473,
+                "bug": 0.1586778186978074,
+                "oldcard": 0.1529112873020955,
+                "vultr": 0.0715640538935189
+              }
+            },
+            "6": {
+              "pick": "vultr",
+              "adequate": [
+                "vultr"
+              ],
+              "upper_regret": {
+                "ax": 0.07400409844045097,
+                "bug": 0.07363023001569592,
+                "oldcard": 0.07299479524930746,
+                "vultr": 0.0
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "ax": 0.07400409844045097,
+              "bug": 0.07363023001569592,
+              "oldcard": 0.07299479524930746,
+              "vultr": 0.0
+            }
+          },
+          "direct": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "ax": 0.04951638458582017,
+              "bug": 0.04881155939393092,
+              "oldcard": 0.048483905404752,
+              "vultr": 0.0
+            }
+          },
+          "qeval_bytes": 258720,
+          "native_bytes": 83352908,
+          "total_progressive_bytes": 31517012
+        },
+        "mixed-andy+ax+bug+oldcard+vultr": {
+          "status": "ok",
+          "names": [
+            "andy",
+            "ax",
+            "bug",
+            "oldcard",
+            "vultr"
+          ],
+          "qeval": "andy",
+          "native_point": "andy",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "andy": 0.07952931147167402,
+                "ax": 0.15896433773252736,
+                "bug": 0.1596504507551509,
+                "oldcard": 0.1543350191860727,
+                "vultr": 0.07809068358695949
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "andy": 0.018317276285947755,
+                "ax": 0.07743922973865795,
+                "bug": 0.07686076791277667,
+                "oldcard": 0.07571137134306491,
+                "vultr": 0.022310280094075523
+              }
+            },
+            "8": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "andy": 0.005553375361831636,
+                "ax": 0.058076506161410586,
+                "bug": 0.0573689898403976,
+                "oldcard": 0.05659961955065822,
+                "vultr": 0.009518057048697261
+              }
+            },
+            "12": {
+              "pick": "andy",
+              "adequate": [
+                "andy"
+              ],
+              "upper_regret": {
+                "andy": 0.0,
+                "ax": 0.05242501100818922,
+                "bug": 0.051677462840074594,
+                "oldcard": 0.05112159505253622,
+                "vultr": 0.0023690013247061395
+              }
+            }
+          },
+          "bits": 12,
+          "progressive": {
+            "pick": "andy",
+            "adequate": [
+              "andy"
+            ],
+            "upper_regret": {
+              "andy": 0.0,
+              "ax": 0.05242501100818922,
+              "bug": 0.051677462840074594,
+              "oldcard": 0.05112159505253622,
+              "vultr": 0.0023690013247061395
+            }
+          },
+          "direct": {
+            "pick": "andy",
+            "adequate": [
+              "andy"
+            ],
+            "upper_regret": {
+              "andy": 0.0,
+              "ax": 0.05208105482394739,
+              "bug": 0.05132863187108433,
+              "oldcard": 0.050781478094729215,
+              "vultr": 0.001978172000910778
+            }
+          },
+          "qeval_bytes": 258720,
+          "native_bytes": 83352908,
+          "total_progressive_bytes": 62773916
+        }
+      },
+      "indices": [
+        0,
+        168
+      ]
+    },
+    "qwen/other": {
+      "family": "qwen",
+      "scope": "other",
+      "manifest": "3caba5f81b51ea6b6214dbde903f0097eb49b26088fbce498291547a38e1b490",
+      "models": {
+        "ax": {
+          "candidate_input_bytes": 166705728,
+          "documents_sha256": "99f4640e99e3e1cf52a1e8f44c29488abc29f7a1002b415c9da477a1c617ea36",
+          "signature": "7b66ab6aebd10b3e883f8605616c9897c4dc7a4a6c01ec5582fe4350b659ce30"
+        },
+        "bug": {
+          "candidate_input_bytes": 166705728,
+          "documents_sha256": "7ba64bc0179091eb7c75a11233c78f72a09e7dbd06a74fdefd5df1408dbed20e",
+          "signature": "30fcdf2cfe8d78a909645592808fe40e967046c53d024c01ce7a06bf87149ac5"
+        },
+        "oldcard": {
+          "candidate_input_bytes": 166705728,
+          "documents_sha256": "ca2079662eeb5c5c37b29fe9a62fa35fddd111ed6aa0e88eeacf499ccf6d7f5a",
+          "signature": "de75f34302eeed587360ccb3746f46ae4d58160c7da30c99367bfd7e12e9dfca"
+        },
+        "vultr": {
+          "candidate_input_bytes": 166705728,
+          "documents_sha256": "6a2a928394f35aa6639479bcde561d6374cdbdd75c68075e90a98fef0ec97b5a",
+          "signature": "d841e45bbdb13da68e18abef59749954973cf6569115fc57e91d85b089829b68"
+        }
+      },
+      "failed": {},
+      "qeval": {
+        "means": {
+          "ax": 0.06415223330684137,
+          "bug": 0.06212400090560855,
+          "oldcard": 0.056825323778495855,
+          "vultr": 0.01661023299105244
+        },
+        "pick": "vultr",
+        "seconds": 1.377627600042615,
+        "bytes": 135520
+      },
+      "native_point": {
+        "ax": 0.07511352672998094,
+        "bug": 0.0726969245739465,
+        "oldcard": 0.06948253488234728,
+        "vultr": 0.019294237346258195
+      },
+      "native_point_seconds": 1.3785691999364644,
+      "candidate_load_seconds": 8.33987279998837,
+      "partition_seconds": 31.090105800016318,
+      "pairs": {
+        "ax/bug": {
+          "preparation_seconds": 0.4780561000225134,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.022463427658293567,
+                0.028147188607672374
+              ],
+              "bytes": 10915828,
+              "seconds": 8.40646959998412,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.004170051780961186,
+                0.0091435542480686
+              ],
+              "bytes": 16373412,
+              "seconds": 7.999588700011373,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.00011355680603332154,
+                0.004910673935447659
+              ],
+              "bytes": 21830996,
+              "seconds": 7.9839066999848,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.0010908644983118325,
+                0.003680216958556172
+              ],
+              "bytes": 32746076,
+              "seconds": 7.976568799989764,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.0011674700020167703,
+                0.0036060123461594193
+              ],
+              "bytes": 43661156,
+              "seconds": 8.569137900019996,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.0011674700020167703,
+              0.0036060123461594193
+            ],
+            "bytes": 43661068,
+            "seconds": 8.588815100025386
+          },
+          "actual_elapsed_seconds": 50.736636199988425
+        },
+        "ax/oldcard": {
+          "preparation_seconds": 0.5891293999738991,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.07293365324930892,
+                0.08652334204854926
+              ],
+              "bytes": 10915828,
+              "seconds": 8.215583099983633,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.014778853168486452,
+                0.028487122893222642
+              ],
+              "bytes": 16373412,
+              "seconds": 7.080383000022266,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.0013558939784685043,
+                0.014835504527121096
+              ],
+              "bytes": 21830996,
+              "seconds": 8.035626799974125,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.002683172775964347,
+                0.010850814824883833
+              ],
+              "bytes": 32746076,
+              "seconds": 9.684209499973804,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.0029329045051770582,
+                0.010603684435914529
+              ],
+              "bytes": 43661156,
+              "seconds": 8.285497400036547,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.0029329045051770582,
+              0.010603684435914529
+            ],
+            "bytes": 43661068,
+            "seconds": 8.04821640002774
+          },
+          "actual_elapsed_seconds": 50.781288099999074
+        },
+        "ax/vultr": {
+          "preparation_seconds": 0.5772504999767989,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.06375516468216129,
+                0.16675793981605044
+              ],
+              "bytes": 10915828,
+              "seconds": 7.857657399959862,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                0.023288498601964074,
+                0.08398542917528297
+              ],
+              "bytes": 16373412,
+              "seconds": 7.746752100007143,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                0.04237121286004993,
+                0.06469996898329555
+              ],
+              "bytes": 21830996,
+              "seconds": 8.743086199974641,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.048006431993592884,
+                0.059162709702488894
+              ],
+              "bytes": 32746076,
+              "seconds": 10.296291399979964,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.04835883005672389,
+                0.058821363747792454
+              ],
+              "bytes": 43661156,
+              "seconds": 9.055180300027132,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.04835883005672389,
+              0.058821363747792454
+            ],
+            "bytes": 43661068,
+            "seconds": 8.845742999983486
+          },
+          "actual_elapsed_seconds": 54.046790199994575
+        },
+        "bug/oldcard": {
+          "preparation_seconds": 0.4755858000135049,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.07826180919634086,
+                0.08596537387368317
+              ],
+              "bytes": 10915828,
+              "seconds": 8.060790400020778,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.01774922065613501,
+                0.026512963143012006
+              ],
+              "bytes": 16373412,
+              "seconds": 6.858155099966098,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.003921714060845805,
+                0.012596781542786208
+              ],
+              "bytes": 21830996,
+              "seconds": 7.382676300010644,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.00021500639337227525,
+                0.00854642447076312
+              ],
+              "bytes": 32746076,
+              "seconds": 6.822260999993887,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.0004694369196797654,
+                0.008292523546807212
+              ],
+              "bytes": 43661156,
+              "seconds": 5.415438099997118,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.0004694369196797654,
+              0.008292523546807212
+            ],
+            "bytes": 43661068,
+            "seconds": 5.856019099999685
+          },
+          "actual_elapsed_seconds": 41.55498489999445
+        },
+        "bug/vultr": {
+          "preparation_seconds": 0.36592800001380965,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.06708467615872292,
+                0.16452030016365135
+              ],
+              "bytes": 10915828,
+              "seconds": 6.861437499988824,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                0.02081264022070314,
+                0.08153897406654612
+              ],
+              "bytes": 16373412,
+              "seconds": 6.968145499995444,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                0.039808063428501496,
+                0.06246376522010262
+              ],
+              "bytes": 21830996,
+              "seconds": 6.468826299998909,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.045459034111581684,
+                0.05693893192748621
+              ],
+              "bytes": 32746076,
+              "seconds": 8.289831899979617,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.0458099023397702,
+                0.05659696049169445
+              ],
+              "bytes": 43661156,
+              "seconds": 5.839246899995487,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.0458099023397702,
+              0.05659696049169445
+            ],
+            "bytes": 43661068,
+            "seconds": 7.153024100000039
+          },
+          "actual_elapsed_seconds": 42.57600260002073
+        },
+        "oldcard/vultr": {
+          "preparation_seconds": 0.3544401999679394,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.07015969650300058,
+                0.15785606005701652
+              ],
+              "bytes": 10915828,
+              "seconds": 6.960395800007973,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                0.015883202893537944,
+                0.07746665423007504
+              ],
+              "bytes": 16373412,
+              "seconds": 8.66087120003067,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                0.035108635436086714,
+                0.058480006645422
+              ],
+              "bytes": 21830996,
+              "seconds": 7.9574353999923915,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.040674775998405154,
+                0.052960861340225596
+              ],
+              "bytes": 32746076,
+              "seconds": 6.089021700026933,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.04102084656025046,
+                0.05262295708921012
+              ],
+              "bytes": 43661156,
+              "seconds": 8.010928599978797,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.04102084656025046,
+              0.05262295708921012
+            ],
+            "bytes": 43661068,
+            "seconds": 8.518796999996994
+          },
+          "actual_elapsed_seconds": 47.235239600006025
+        }
+      },
+      "menus": {
+        "pair-ax+bug": {
+          "status": "ok",
+          "names": [
+            "ax",
+            "bug"
+          ],
+          "qeval": "bug",
+          "native_point": "bug",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.028147188607672374,
+                "bug": 0.022463427658293567
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.0091435542480686,
+                "bug": 0.004170051780961186
+              }
+            },
+            "8": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.004910673935447659,
+                "bug": 0.00011355680603332154
+              }
+            },
+            "12": {
+              "pick": "bug",
+              "adequate": [
+                "bug"
+              ],
+              "upper_regret": {
+                "ax": 0.003680216958556172,
+                "bug": 0.0
+              }
+            }
+          },
+          "bits": 12,
+          "progressive": {
+            "pick": "bug",
+            "adequate": [
+              "bug"
+            ],
+            "upper_regret": {
+              "ax": 0.003680216958556172,
+              "bug": 0.0
+            }
+          },
+          "direct": {
+            "pick": "bug",
+            "adequate": [
+              "bug"
+            ],
+            "upper_regret": {
+              "ax": 0.0036060123461594193,
+              "bug": 0.0
+            }
+          },
+          "qeval_bytes": 135520,
+          "native_bytes": 43661068,
+          "total_progressive_bytes": 32881596
+        },
+        "pair-ax+oldcard": {
+          "status": "ok",
+          "names": [
+            "ax",
+            "oldcard"
+          ],
+          "qeval": "oldcard",
+          "native_point": "oldcard",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.08652334204854926,
+                "oldcard": 0.07293365324930892
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.028487122893222642,
+                "oldcard": 0.014778853168486452
+              }
+            },
+            "8": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.014835504527121096,
+                "oldcard": 0.0013558939784685043
+              }
+            },
+            "12": {
+              "pick": "oldcard",
+              "adequate": [
+                "oldcard"
+              ],
+              "upper_regret": {
+                "ax": 0.010850814824883833,
+                "oldcard": 0.0
+              }
+            }
+          },
+          "bits": 12,
+          "progressive": {
+            "pick": "oldcard",
+            "adequate": [
+              "oldcard"
+            ],
+            "upper_regret": {
+              "ax": 0.010850814824883833,
+              "oldcard": 0.0
+            }
+          },
+          "direct": {
+            "pick": "oldcard",
+            "adequate": [
+              "oldcard"
+            ],
+            "upper_regret": {
+              "ax": 0.010603684435914529,
+              "oldcard": 0.0
+            }
+          },
+          "qeval_bytes": 135520,
+          "native_bytes": 43661068,
+          "total_progressive_bytes": 32881596
+        },
+        "pair-ax+vultr": {
+          "status": "ok",
+          "names": [
+            "ax",
+            "vultr"
+          ],
+          "qeval": "vultr",
+          "native_point": "vultr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.16675793981605044,
+                "vultr": 0.06375516468216129
+              }
+            },
+            "6": {
+              "pick": "vultr",
+              "adequate": [
+                "vultr"
+              ],
+              "upper_regret": {
+                "ax": 0.08398542917528297,
+                "vultr": 0.0
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "ax": 0.08398542917528297,
+              "vultr": 0.0
+            }
+          },
+          "direct": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "ax": 0.058821363747792454,
+              "vultr": 0.0
+            }
+          },
+          "qeval_bytes": 135520,
+          "native_bytes": 43661068,
+          "total_progressive_bytes": 16508932
+        },
+        "pair-bug+oldcard": {
+          "status": "ok",
+          "names": [
+            "bug",
+            "oldcard"
+          ],
+          "qeval": "oldcard",
+          "native_point": "oldcard",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bug": 0.08596537387368317,
+                "oldcard": 0.07826180919634086
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bug": 0.026512963143012006,
+                "oldcard": 0.01774922065613501
+              }
+            },
+            "8": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bug": 0.012596781542786208,
+                "oldcard": 0.003921714060845805
+              }
+            },
+            "12": {
+              "pick": "oldcard",
+              "adequate": [
+                "oldcard"
+              ],
+              "upper_regret": {
+                "bug": 0.00854642447076312,
+                "oldcard": 0.0
+              }
+            }
+          },
+          "bits": 12,
+          "progressive": {
+            "pick": "oldcard",
+            "adequate": [
+              "oldcard"
+            ],
+            "upper_regret": {
+              "bug": 0.00854642447076312,
+              "oldcard": 0.0
+            }
+          },
+          "direct": {
+            "pick": "oldcard",
+            "adequate": [
+              "oldcard"
+            ],
+            "upper_regret": {
+              "bug": 0.008292523546807212,
+              "oldcard": 0.0
+            }
+          },
+          "qeval_bytes": 135520,
+          "native_bytes": 43661068,
+          "total_progressive_bytes": 32881596
+        },
+        "pair-bug+vultr": {
+          "status": "ok",
+          "names": [
+            "bug",
+            "vultr"
+          ],
+          "qeval": "vultr",
+          "native_point": "vultr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bug": 0.16452030016365135,
+                "vultr": 0.06708467615872292
+              }
+            },
+            "6": {
+              "pick": "vultr",
+              "adequate": [
+                "vultr"
+              ],
+              "upper_regret": {
+                "bug": 0.08153897406654612,
+                "vultr": 0.0
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "bug": 0.08153897406654612,
+              "vultr": 0.0
+            }
+          },
+          "direct": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "bug": 0.05659696049169445,
+              "vultr": 0.0
+            }
+          },
+          "qeval_bytes": 135520,
+          "native_bytes": 43661068,
+          "total_progressive_bytes": 16508932
+        },
+        "pair-oldcard+vultr": {
+          "status": "ok",
+          "names": [
+            "oldcard",
+            "vultr"
+          ],
+          "qeval": "vultr",
+          "native_point": "vultr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "oldcard": 0.15785606005701652,
+                "vultr": 0.07015969650300058
+              }
+            },
+            "6": {
+              "pick": "vultr",
+              "adequate": [
+                "vultr"
+              ],
+              "upper_regret": {
+                "oldcard": 0.07746665423007504,
+                "vultr": 0.0
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "oldcard": 0.07746665423007504,
+              "vultr": 0.0
+            }
+          },
+          "direct": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "oldcard": 0.05262295708921012,
+              "vultr": 0.0
+            }
+          },
+          "qeval_bytes": 135520,
+          "native_bytes": 43661068,
+          "total_progressive_bytes": 16508932
+        },
+        "full-ax+bug+oldcard+vultr": {
+          "status": "ok",
+          "names": [
+            "ax",
+            "bug",
+            "oldcard",
+            "vultr"
+          ],
+          "qeval": "vultr",
+          "native_point": "vultr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.16675793981605044,
+                "bug": 0.16452030016365135,
+                "oldcard": 0.15785606005701652,
+                "vultr": 0.07015969650300058
+              }
+            },
+            "6": {
+              "pick": "vultr",
+              "adequate": [
+                "vultr"
+              ],
+              "upper_regret": {
+                "ax": 0.08398542917528297,
+                "bug": 0.08153897406654612,
+                "oldcard": 0.07746665423007504,
+                "vultr": 0.0
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "ax": 0.08398542917528297,
+              "bug": 0.08153897406654612,
+              "oldcard": 0.07746665423007504,
+              "vultr": 0.0
+            }
+          },
+          "direct": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "ax": 0.058821363747792454,
+              "bug": 0.05659696049169445,
+              "oldcard": 0.05262295708921012,
+              "vultr": 0.0
+            }
+          },
+          "qeval_bytes": 135520,
+          "native_bytes": 43661068,
+          "total_progressive_bytes": 16508932
+        }
+      },
+      "indices": [
+        0,
+        88
+      ]
+    },
+    "qwen/wiki": {
+      "family": "qwen",
+      "scope": "wiki",
+      "manifest": "5fa24e1869e26a11c144998af8ed2f456fc28dcc8000e5c93e75823f42611471",
+      "models": {
+        "ax": {
+          "candidate_input_bytes": 166705728,
+          "documents_sha256": "99f4640e99e3e1cf52a1e8f44c29488abc29f7a1002b415c9da477a1c617ea36",
+          "signature": "7b66ab6aebd10b3e883f8605616c9897c4dc7a4a6c01ec5582fe4350b659ce30"
+        },
+        "bug": {
+          "candidate_input_bytes": 166705728,
+          "documents_sha256": "7ba64bc0179091eb7c75a11233c78f72a09e7dbd06a74fdefd5df1408dbed20e",
+          "signature": "30fcdf2cfe8d78a909645592808fe40e967046c53d024c01ce7a06bf87149ac5"
+        },
+        "oldcard": {
+          "candidate_input_bytes": 166705728,
+          "documents_sha256": "ca2079662eeb5c5c37b29fe9a62fa35fddd111ed6aa0e88eeacf499ccf6d7f5a",
+          "signature": "de75f34302eeed587360ccb3746f46ae4d58160c7da30c99367bfd7e12e9dfca"
+        },
+        "vultr": {
+          "candidate_input_bytes": 166705728,
+          "documents_sha256": "6a2a928394f35aa6639479bcde561d6374cdbdd75c68075e90a98fef0ec97b5a",
+          "signature": "d841e45bbdb13da68e18abef59749954973cf6569115fc57e91d85b089829b68"
+        }
+      },
+      "failed": {},
+      "qeval": {
+        "means": {
+          "ax": 0.04850948766656656,
+          "bug": 0.04943253049550728,
+          "oldcard": 0.05415753294297104,
+          "vultr": 0.017085773804400538
+        },
+        "pick": "vultr",
+        "seconds": 0.8333942000172101,
+        "bytes": 123200
+      },
+      "native_point": {
+        "ax": 0.05484463839264693,
+        "bug": 0.05573287565028891,
+        "oldcard": 0.06124707186049013,
+        "vultr": 0.019499173384406758
+      },
+      "native_point_seconds": 1.039139099942986,
+      "candidate_load_seconds": 4.0697337000165135,
+      "partition_seconds": 28.29260540002724,
+      "pairs": {
+        "ax/bug": {
+          "preparation_seconds": 0.3843726000050083,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.02675252212622435,
+                0.02415259849823782
+              ],
+              "bytes": 9923484,
+              "seconds": 5.75422050000634,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.007437476927469734,
+                0.004983856738281692
+              ],
+              "bytes": 14884924,
+              "seconds": 7.051503400027286,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.003179237183166611,
+                0.001186535665317242
+              ],
+              "bytes": 19846364,
+              "seconds": 6.483027999987826,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.0019234688490211104,
+                1.8206744798994688e-06
+              ],
+              "bytes": 29769164,
+              "seconds": 6.180355500022415,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.0018424418570309772,
+                -6.856550551109604e-05
+              ],
+              "bytes": 39691964,
+              "seconds": 6.100326400017366,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.0018424418570309772,
+              -6.856550551109604e-05
+            ],
+            "bytes": 39691884,
+            "seconds": 7.051979999989271
+          },
+          "actual_elapsed_seconds": 39.82534450001549
+        },
+        "ax/oldcard": {
+          "preparation_seconds": 0.46936479996657,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.07515938468785392,
+                0.08079891382232852
+              ],
+              "bytes": 9923484,
+              "seconds": 6.991917899984401,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.02379450991422866,
+                0.015258435734551483
+              ],
+              "bytes": 14884924,
+              "seconds": 6.384119800000917,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.011345070357756101,
+                0.0028979410603350323
+              ],
+              "bytes": 19846364,
+              "seconds": 6.595534700027201,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.007950269321103846,
+                -0.0011912095536887077
+              ],
+              "bytes": 29769164,
+              "seconds": 6.627535999985412,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.0077251684817764045,
+                -0.0014294414876865273
+              ],
+              "bytes": 39691964,
+              "seconds": 8.474953399971128,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.0077251684817764045,
+              -0.0014294414876865273
+            ],
+            "bytes": 39691884,
+            "seconds": 8.864625399990473
+          },
+          "actual_elapsed_seconds": 45.237206499965396
+        },
+        "ax/vultr": {
+          "preparation_seconds": 0.5372257999842986,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.067540748509749,
+                0.1476969180871424
+              ],
+              "bytes": 9923484,
+              "seconds": 8.165587200026494,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                0.009888232923625334,
+                0.06302463463213578
+              ],
+              "bytes": 14884924,
+              "seconds": 6.793336100003216,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                0.0259315077674218,
+                0.045063923046166014
+              ],
+              "bytes": 19846364,
+              "seconds": 8.364029599993955,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.03072048774889197,
+                0.0395982095238808
+              ],
+              "bytes": 29769164,
+              "seconds": 7.612324999994598,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.031043240942807457,
+                0.03928090750765065
+              ],
+              "bytes": 39691964,
+              "seconds": 7.727546499983873,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.031043240942807457,
+              0.03928090750765065
+            ],
+            "bytes": 39691884,
+            "seconds": 7.351166200009175
+          },
+          "actual_elapsed_seconds": 47.42423050000798
+        },
+        "bug/oldcard": {
+          "preparation_seconds": 0.48669210000662133,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.07372590146640873,
+                0.08387205065475527
+              ],
+              "bytes": 9923484,
+              "seconds": 7.155873800045811,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.02264509806086266,
+                0.016689175334511832
+              ],
+              "bytes": 14884924,
+              "seconds": 6.847653599979822,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.010406380176724407,
+                0.003959226402945959
+              ],
+              "bytes": 19846364,
+              "seconds": 7.3699891999713145,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.007049409035155966,
+                -0.0001705104118279165
+              ],
+              "bytes": 29769164,
+              "seconds": 8.38748430000851,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.0068292649596462815,
+                -0.00041457247424180727
+              ],
+              "bytes": 39691964,
+              "seconds": 7.935729499964509,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.0068292649596462815,
+              -0.00041457247424180727
+            ],
+            "bytes": 39691884,
+            "seconds": 7.219435699982569
+          },
+          "actual_elapsed_seconds": 46.276042599987704
+        },
+        "bug/vultr": {
+          "preparation_seconds": 0.601144700020086,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.06932188120706248,
+                0.15225108908537907
+              ],
+              "bytes": 9923484,
+              "seconds": 8.83322859997861,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                0.010431669505257793,
+                0.06493061155976072
+              ],
+              "bytes": 14884924,
+              "seconds": 7.364130300004035,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                0.02676833277963113,
+                0.04622408611153323
+              ],
+              "bytes": 19846364,
+              "seconds": 6.7769539000000805,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.03166149573859788,
+                0.04057889914735952
+              ],
+              "bytes": 29769164,
+              "seconds": 6.936544700001832,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.03198753790412382,
+                0.04024761818639102
+              ],
+              "bytes": 39691964,
+              "seconds": 8.119494799990207,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.03198753790412382,
+              0.04024761818639102
+            ],
+            "bytes": 39691884,
+            "seconds": 7.67946120002307
+          },
+          "actual_elapsed_seconds": 47.181310900021344
+        },
+        "oldcard/vultr": {
+          "preparation_seconds": 0.5040618000202812,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.07310884702308906,
+                0.14747203727168237
+              ],
+              "bytes": 9923484,
+              "seconds": 7.489945599983912,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                0.013173228535935382,
+                0.06807575037046315
+              ],
+              "bytes": 14884924,
+              "seconds": 7.170183299982455,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                0.02985138738935252,
+                0.049598542604993114
+              ],
+              "bytes": 19846364,
+              "seconds": 6.244116599962581,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.0352086398692049,
+                0.044254034051737744
+              ],
+              "bytes": 29769164,
+              "seconds": 7.208273700030986,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.03555022468555752,
+                0.04393094855184804
+              ],
+              "bytes": 39691964,
+              "seconds": 7.113254800031427,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.03555022468555752,
+              0.04393094855184804
+            ],
+            "bytes": 39691884,
+            "seconds": 8.186471899971366
+          },
+          "actual_elapsed_seconds": 44.863308000029065
+        }
+      },
+      "menus": {
+        "pair-ax+bug": {
+          "status": "ok",
+          "names": [
+            "ax",
+            "bug"
+          ],
+          "qeval": "ax",
+          "native_point": "ax",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.02415259849823782,
+                "bug": 0.02675252212622435
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.004983856738281692,
+                "bug": 0.007437476927469734
+              }
+            },
+            "8": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.001186535665317242,
+                "bug": 0.003179237183166611
+              }
+            },
+            "12": {
+              "pick": "ax",
+              "adequate": [
+                "ax"
+              ],
+              "upper_regret": {
+                "ax": 1.8206744798994688e-06,
+                "bug": 0.0019234688490211104
+              }
+            }
+          },
+          "bits": 12,
+          "progressive": {
+            "pick": "ax",
+            "adequate": [
+              "ax"
+            ],
+            "upper_regret": {
+              "ax": 1.8206744798994688e-06,
+              "bug": 0.0019234688490211104
+            }
+          },
+          "direct": {
+            "pick": "ax",
+            "adequate": [
+              "ax"
+            ],
+            "upper_regret": {
+              "ax": 0.0,
+              "bug": 0.0018424418570309772
+            }
+          },
+          "qeval_bytes": 123200,
+          "native_bytes": 39691884,
+          "total_progressive_bytes": 29892364
+        },
+        "pair-ax+oldcard": {
+          "status": "ok",
+          "names": [
+            "ax",
+            "oldcard"
+          ],
+          "qeval": "ax",
+          "native_point": "ax",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.08079891382232852,
+                "oldcard": 0.07515938468785392
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.015258435734551483,
+                "oldcard": 0.02379450991422866
+              }
+            },
+            "8": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.0028979410603350323,
+                "oldcard": 0.011345070357756101
+              }
+            },
+            "12": {
+              "pick": "ax",
+              "adequate": [
+                "ax"
+              ],
+              "upper_regret": {
+                "ax": 0.0,
+                "oldcard": 0.007950269321103846
+              }
+            }
+          },
+          "bits": 12,
+          "progressive": {
+            "pick": "ax",
+            "adequate": [
+              "ax"
+            ],
+            "upper_regret": {
+              "ax": 0.0,
+              "oldcard": 0.007950269321103846
+            }
+          },
+          "direct": {
+            "pick": "ax",
+            "adequate": [
+              "ax"
+            ],
+            "upper_regret": {
+              "ax": 0.0,
+              "oldcard": 0.0077251684817764045
+            }
+          },
+          "qeval_bytes": 123200,
+          "native_bytes": 39691884,
+          "total_progressive_bytes": 29892364
+        },
+        "pair-ax+vultr": {
+          "status": "ok",
+          "names": [
+            "ax",
+            "vultr"
+          ],
+          "qeval": "vultr",
+          "native_point": "vultr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.1476969180871424,
+                "vultr": 0.067540748509749
+              }
+            },
+            "6": {
+              "pick": "vultr",
+              "adequate": [
+                "vultr"
+              ],
+              "upper_regret": {
+                "ax": 0.06302463463213578,
+                "vultr": 0.0
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "ax": 0.06302463463213578,
+              "vultr": 0.0
+            }
+          },
+          "direct": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "ax": 0.03928090750765065,
+              "vultr": 0.0
+            }
+          },
+          "qeval_bytes": 123200,
+          "native_bytes": 39691884,
+          "total_progressive_bytes": 15008124
+        },
+        "pair-bug+oldcard": {
+          "status": "ok",
+          "names": [
+            "bug",
+            "oldcard"
+          ],
+          "qeval": "bug",
+          "native_point": "bug",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bug": 0.08387205065475527,
+                "oldcard": 0.07372590146640873
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bug": 0.016689175334511832,
+                "oldcard": 0.02264509806086266
+              }
+            },
+            "8": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bug": 0.003959226402945959,
+                "oldcard": 0.010406380176724407
+              }
+            },
+            "12": {
+              "pick": "bug",
+              "adequate": [
+                "bug"
+              ],
+              "upper_regret": {
+                "bug": 0.0,
+                "oldcard": 0.007049409035155966
+              }
+            }
+          },
+          "bits": 12,
+          "progressive": {
+            "pick": "bug",
+            "adequate": [
+              "bug"
+            ],
+            "upper_regret": {
+              "bug": 0.0,
+              "oldcard": 0.007049409035155966
+            }
+          },
+          "direct": {
+            "pick": "bug",
+            "adequate": [
+              "bug"
+            ],
+            "upper_regret": {
+              "bug": 0.0,
+              "oldcard": 0.0068292649596462815
+            }
+          },
+          "qeval_bytes": 123200,
+          "native_bytes": 39691884,
+          "total_progressive_bytes": 29892364
+        },
+        "pair-bug+vultr": {
+          "status": "ok",
+          "names": [
+            "bug",
+            "vultr"
+          ],
+          "qeval": "vultr",
+          "native_point": "vultr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bug": 0.15225108908537907,
+                "vultr": 0.06932188120706248
+              }
+            },
+            "6": {
+              "pick": "vultr",
+              "adequate": [
+                "vultr"
+              ],
+              "upper_regret": {
+                "bug": 0.06493061155976072,
+                "vultr": 0.0
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "bug": 0.06493061155976072,
+              "vultr": 0.0
+            }
+          },
+          "direct": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "bug": 0.04024761818639102,
+              "vultr": 0.0
+            }
+          },
+          "qeval_bytes": 123200,
+          "native_bytes": 39691884,
+          "total_progressive_bytes": 15008124
+        },
+        "pair-oldcard+vultr": {
+          "status": "ok",
+          "names": [
+            "oldcard",
+            "vultr"
+          ],
+          "qeval": "vultr",
+          "native_point": "vultr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "oldcard": 0.14747203727168237,
+                "vultr": 0.07310884702308906
+              }
+            },
+            "6": {
+              "pick": "vultr",
+              "adequate": [
+                "vultr"
+              ],
+              "upper_regret": {
+                "oldcard": 0.06807575037046315,
+                "vultr": 0.0
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "oldcard": 0.06807575037046315,
+              "vultr": 0.0
+            }
+          },
+          "direct": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "oldcard": 0.04393094855184804,
+              "vultr": 0.0
+            }
+          },
+          "qeval_bytes": 123200,
+          "native_bytes": 39691884,
+          "total_progressive_bytes": 15008124
+        },
+        "full-ax+bug+oldcard+vultr": {
+          "status": "ok",
+          "names": [
+            "ax",
+            "bug",
+            "oldcard",
+            "vultr"
+          ],
+          "qeval": "vultr",
+          "native_point": "vultr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "ax": 0.1476969180871424,
+                "bug": 0.15225108908537907,
+                "oldcard": 0.14747203727168237,
+                "vultr": 0.07310884702308906
+              }
+            },
+            "6": {
+              "pick": "vultr",
+              "adequate": [
+                "vultr"
+              ],
+              "upper_regret": {
+                "ax": 0.06302463463213578,
+                "bug": 0.06493061155976072,
+                "oldcard": 0.06807575037046315,
+                "vultr": 0.0
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "ax": 0.06302463463213578,
+              "bug": 0.06493061155976072,
+              "oldcard": 0.06807575037046315,
+              "vultr": 0.0
+            }
+          },
+          "direct": {
+            "pick": "vultr",
+            "adequate": [
+              "vultr"
+            ],
+            "upper_regret": {
+              "ax": 0.03928090750765065,
+              "bug": 0.04024761818639102,
+              "oldcard": 0.04393094855184804,
+              "vultr": 0.0
+            }
+          },
+          "qeval_bytes": 123200,
+          "native_bytes": 39691884,
+          "total_progressive_bytes": 15008124
+        }
+      },
+      "indices": [
+        88,
+        168
+      ]
+    },
+    "gpt2/all": {
+      "family": "gpt2",
+      "scope": "all",
+      "manifest": "972f0028df670cd0faefc37cfc72a04c2c2d1376d03596285db3c139713e6a84",
+      "models": {
+        "al": {
+          "candidate_input_bytes": 1608352,
+          "documents_sha256": "e09b07dd781ea6bc6b75b7d1d375d8a83e8c11d248ecc2e898d741145a674fdf",
+          "signature": "3634065b5316383d2a172986d0c5b1dd864c123fcc00e5888ce62ef72a2f9003"
+        },
+        "bat": {
+          "candidate_input_bytes": 1608352,
+          "documents_sha256": "b60a560d794e0e3e4bd546c68c5e771c7b119e5e2881219cb59cba46e31f04a0",
+          "signature": "2c8501f554bc89f4b1cf76dd8e3a1ce4363d407d678ec2344f8bf4b1165502aa"
+        },
+        "mr": {
+          "candidate_input_bytes": 1608352,
+          "documents_sha256": "38921c267a6b0932acf2f2f875d3f45fce3aa47be0aaa00c32de48f6eb9361f2",
+          "signature": "6bc397f7c92a39160a6764223aa11680c019247e7021e103db71f577ce5a81b9"
+        },
+        "mr-static": {
+          "candidate_input_bytes": 1608352,
+          "documents_sha256": "d08b90010373d141e35ad54511acae9d003e16d4a7f301dc0ee93a4f96c064c1",
+          "signature": "72fff18490be21736f8501e17ca7b66835108688102e5388d4428540ff762c53"
+        },
+        "qf": {
+          "candidate_input_bytes": 1608352,
+          "documents_sha256": "deff2091bd2ec391ce5a5235daec4bd4c960a35f1eb7b3e9800a46265d97dbd8",
+          "signature": "2f428908f321c535812e4604dfb5ec5a27f7c51dcab8b9134f54d9331350c2c7"
+        }
+      },
+      "failed": {},
+      "qeval": {
+        "means": {
+          "al": 0.238338768747983,
+          "bat": 0.3112653097992103,
+          "mr": 0.31035465774611454,
+          "mr-static": 0.334063630790318,
+          "qf": 0.32225866123657265
+        },
+        "pick": "al",
+        "seconds": 7.143343200033996,
+        "bytes": 12320
+      },
+      "native_point": {
+        "al": 0.2961420430307933,
+        "bat": 0.3761400364201564,
+        "mr": 0.3730687211418459,
+        "mr-static": 0.4000088625862834,
+        "qf": 0.38907465381688855
+      },
+      "native_point_seconds": 0.039633699925616384,
+      "candidate_load_seconds": 0.14508630003547296,
+      "partition_seconds": 0.10123070003464818,
+      "pairs": {
+        "al/bat": {
+          "preparation_seconds": 0.0019968999549746513,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.22516199057954572,
+                0.084801787264439
+              ],
+              "bytes": 201140,
+              "seconds": 0.029069299984257668,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.11667710056794989,
+                -0.042726045465364876
+              ],
+              "bytes": 301660,
+              "seconds": 0.027931899996474385,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.08987387739533048,
+                -0.0710716336314639
+              ],
+              "bytes": 402180,
+              "seconds": 0.024147699994500726,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.08086067222638162,
+                -0.0793275293152905
+              ],
+              "bytes": 603212,
+              "seconds": 0.025893100013490766,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.080368699387344,
+                -0.07987404055915445
+              ],
+              "bytes": 804244,
+              "seconds": 0.02700519998325035,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.080368699387344,
+              -0.07987404055915445
+            ],
+            "bytes": 804236,
+            "seconds": 0.028000199992675334
+          },
+          "actual_elapsed_seconds": 0.17561249999562278
+        },
+        "al/mr": {
+          "preparation_seconds": 0.0014288999955169857,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.25044813320009157,
+                0.11997396611926175
+              ],
+              "bytes": 201140,
+              "seconds": 0.03051210002740845,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.12073006003334626,
+                -0.034180825522598726
+              ],
+              "bytes": 301660,
+              "seconds": 0.029259799979627132,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.08818637162577078,
+                -0.06627304341520304
+              ],
+              "bytes": 402180,
+              "seconds": 0.024151100020390004,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.0778730353926441,
+                -0.07607198045263483
+              ],
+              "bytes": 603212,
+              "seconds": 0.026168500015046448,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.07729304221602705,
+                -0.07672381014990236
+              ],
+              "bytes": 804244,
+              "seconds": 0.02713260002201423,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.07729304221602705,
+              -0.07672381014990236
+            ],
+            "bytes": 804236,
+            "seconds": 0.029190099972765893
+          },
+          "actual_elapsed_seconds": 0.1787676999811083
+        },
+        "al/mr-static": {
+          "preparation_seconds": 0.001431700016837567,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.26718514224363876,
+                0.06116962567603661
+              ],
+              "bytes": 201140,
+              "seconds": 0.02991199999814853,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.14389968879331735,
+                -0.06570044190387751
+              ],
+              "bytes": 301660,
+              "seconds": 0.026391199964564294,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.1144384920615473,
+                -0.09455930953612672
+              ],
+              "bytes": 402180,
+              "seconds": 0.030833899974822998,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.10479413009847514,
+                -0.10313857211050355
+              ],
+              "bytes": 603212,
+              "seconds": 0.03261719999136403,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.10427755658157663,
+                -0.10371614289342501
+              ],
+              "bytes": 804244,
+              "seconds": 0.035612900042906404,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.10427755658157663,
+              -0.10371614289342501
+            ],
+            "bytes": 804236,
+            "seconds": 0.029757500044070184
+          },
+          "actual_elapsed_seconds": 0.19876560004195198
+        },
+        "al/qf": {
+          "preparation_seconds": 0.003139300039038062,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.2413673625660091,
+                0.07680417534578735
+              ],
+              "bytes": 201140,
+              "seconds": 0.030483699985779822,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.1309101411409408,
+                -0.054675910072697134
+              ],
+              "bytes": 301660,
+              "seconds": 0.030313100025523454,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.10301840387837842,
+                -0.08363629386678734
+              ],
+              "bytes": 402180,
+              "seconds": 0.029219299962278455,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.09384130769023412,
+                -0.09224124681958944
+              ],
+              "bytes": 603212,
+              "seconds": 0.03278670000145212,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.0933348244062742,
+                -0.09280808246126966
+              ],
+              "bytes": 804244,
+              "seconds": 0.0359545000246726,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.0933348244062742,
+              -0.09280808246126966
+            ],
+            "bytes": 804236,
+            "seconds": 0.02882320003118366
+          },
+          "actual_elapsed_seconds": 0.19994990003760904
+        },
+        "bat/mr": {
+          "preparation_seconds": 0.0013973000459372997,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.1151325698621408,
+                0.13351864789648996
+              ],
+              "bytes": 201140,
+              "seconds": 0.024115300038829446,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.027368314899426385,
+                0.03381161858013321
+              ],
+              "bytes": 301660,
+              "seconds": 0.02761729998746887,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.004401791515832292,
+                0.011160426201690282
+              ],
+              "bytes": 402180,
+              "seconds": 0.03307060000952333,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.0024769461937077324,
+                0.003766606327817139
+              ],
+              "bytes": 603212,
+              "seconds": 0.031258300004992634,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.0028985311848753483,
+                0.0033273643448713795
+              ],
+              "bytes": 804244,
+              "seconds": 0.037997799983713776,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.0028985311848753483,
+              0.0033273643448713795
+            ],
+            "bytes": 804236,
+            "seconds": 0.04226229997584596
+          },
+          "actual_elapsed_seconds": 0.2080331000033766
+        },
+        "bat/mr-static": {
+          "preparation_seconds": 0.0014639999717473984,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.09928503412067358,
+                0.03423675982257212
+              ],
+              "bytes": 201140,
+              "seconds": 0.0333035999792628,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.04080976594262024,
+                -0.009156158677221613
+              ],
+              "bytes": 301660,
+              "seconds": 0.0287860999815166,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.027949445149167633,
+                -0.019998666452637138
+              ],
+              "bytes": 402180,
+              "seconds": 0.03235249995486811,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.024226130007386912,
+                -0.02351839033395899
+              ],
+              "bytes": 603212,
+              "seconds": 0.022739999985788018,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.024004153040195927,
+                -0.02374679950268446
+              ],
+              "bytes": 804244,
+              "seconds": 0.034845100017264485,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.024004153040195927,
+              -0.02374679950268446
+            ],
+            "bytes": 804236,
+            "seconds": 0.029996299999766052
+          },
+          "actual_elapsed_seconds": 0.19797189999371767
+        },
+        "bat/qf": {
+          "preparation_seconds": 0.0022779999999329448,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.0761769828075013,
+                0.0504471306979872
+              ],
+              "bytes": 201140,
+              "seconds": 0.02694569999584928,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.028561340567415015,
+                0.002287186489877475
+              ],
+              "bytes": 301660,
+              "seconds": 0.03150649997405708,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.016676864253997184,
+                -0.008959148223463552
+              ],
+              "bytes": 402180,
+              "seconds": 0.027746900042984635,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.013286124884043796,
+                -0.012608206298710525
+              ],
+              "bytes": 603212,
+              "seconds": 0.039873500005342066,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.013072969040238521,
+                -0.01282719610987351
+              ],
+              "bytes": 804244,
+              "seconds": 0.04238569998415187,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.013072969040238521,
+              -0.01282719610987351
+            ],
+            "bytes": 804236,
+            "seconds": 0.04417900001863018
+          },
+          "actual_elapsed_seconds": 0.2255142999929376
+        },
+        "mr/mr-static": {
+          "preparation_seconds": 0.0017857999773696065,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.16776740263317547,
+                0.08745677928164097
+              ],
+              "bytes": 201140,
+              "seconds": 0.03849659999832511,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.057661373533763584,
+                0.0020208778754235734
+              ],
+              "bytes": 301660,
+              "seconds": 0.03976170002715662,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.034897113533566844,
+                -0.019706553774299036
+              ],
+              "bytes": 402180,
+              "seconds": 0.03862730000400916,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.02762946176020556,
+                -0.026358458940950194
+              ],
+              "bytes": 603212,
+              "seconds": 0.03815879998728633,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.0272012025166965,
+                -0.0267756376074828
+              ],
+              "bytes": 804244,
+              "seconds": 0.036098600015975535,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.0272012025166965,
+              -0.0267756376074828
+            ],
+            "bytes": 804236,
+            "seconds": 0.03581650002161041
+          },
+          "actual_elapsed_seconds": 0.24498989997664467
+        },
+        "mr/qf": {
+          "preparation_seconds": 0.003348099999129772,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.13704342449429358,
+                0.09345537739119772
+              ],
+              "bytes": 201140,
+              "seconds": 0.035687899973709136,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.044086259536529414,
+                0.011481839015610052
+              ],
+              "bytes": 301660,
+              "seconds": 0.03055219998350367,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                -0.023318131707243825,
+                -0.009140238075142334
+              ],
+              "bytes": 402180,
+              "seconds": 0.03849459998309612,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                -0.016661297251878114,
+                -0.015476560921322685
+              ],
+              "bytes": 603212,
+              "seconds": 0.045037199975922704,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                -0.016263772505835106,
+                -0.0158622889790609
+              ],
+              "bytes": 804244,
+              "seconds": 0.030203100002836436,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              -0.016263772505835106,
+              -0.0158622889790609
+            ],
+            "bytes": 804236,
+            "seconds": 0.031134999997448176
+          },
+          "actual_elapsed_seconds": 0.22850629995809868
+        },
+        "mr-static/qf": {
+          "preparation_seconds": 0.0036120000295341015,
+          "curve": {
+            "4": {
+              "interval": [
+                -0.04278803809071065,
+                0.0801535868913322
+              ],
+              "bytes": 201140,
+              "seconds": 0.04097560001537204,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "6": {
+              "interval": [
+                -0.0019336879150390757,
+                0.02520640209739962
+              ],
+              "bytes": 301660,
+              "seconds": 0.03539289999753237,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "8": {
+              "interval": [
+                0.007656366113872237,
+                0.014557011983812995
+              ],
+              "bytes": 402180,
+              "seconds": 0.02746020001359284,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "12": {
+              "interval": [
+                0.010629405444872482,
+                0.01122071615272051
+              ],
+              "bytes": 603212,
+              "seconds": 0.034012200019788,
+              "used_normalizer": false,
+              "unavailable": {}
+            },
+            "16": {
+              "interval": [
+                0.010827134751879821,
+                0.011023647553674699
+              ],
+              "bytes": 804244,
+              "seconds": 0.030896699987351894,
+              "used_normalizer": false,
+              "unavailable": {}
+            }
+          },
+          "direct": {
+            "interval": [
+              0.010827134751879821,
+              0.011023647553674699
+            ],
+            "bytes": 804236,
+            "seconds": 0.026753999991342425
+          },
+          "actual_elapsed_seconds": 0.21295690000988543
+        }
+      },
+      "menus": {
+        "pair-al+bat": {
+          "status": "ok",
+          "names": [
+            "al",
+            "bat"
+          ],
+          "qeval": "al",
+          "native_point": "al",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "al": 0.084801787264439,
+                "bat": 0.22516199057954572
+              }
+            },
+            "6": {
+              "pick": "al",
+              "adequate": [
+                "al"
+              ],
+              "upper_regret": {
+                "al": 0.0,
+                "bat": 0.11667710056794989
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "al",
+            "adequate": [
+              "al"
+            ],
+            "upper_regret": {
+              "al": 0.0,
+              "bat": 0.11667710056794989
+            }
+          },
+          "direct": {
+            "pick": "al",
+            "adequate": [
+              "al"
+            ],
+            "upper_regret": {
+              "al": 0.0,
+              "bat": 0.080368699387344
+            }
+          },
+          "qeval_bytes": 12320,
+          "native_bytes": 804236,
+          "total_progressive_bytes": 313980
+        },
+        "pair-al+mr": {
+          "status": "ok",
+          "names": [
+            "al",
+            "mr"
+          ],
+          "qeval": "al",
+          "native_point": "al",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "al": 0.11997396611926175,
+                "mr": 0.25044813320009157
+              }
+            },
+            "6": {
+              "pick": "al",
+              "adequate": [
+                "al"
+              ],
+              "upper_regret": {
+                "al": 0.0,
+                "mr": 0.12073006003334626
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "al",
+            "adequate": [
+              "al"
+            ],
+            "upper_regret": {
+              "al": 0.0,
+              "mr": 0.12073006003334626
+            }
+          },
+          "direct": {
+            "pick": "al",
+            "adequate": [
+              "al"
+            ],
+            "upper_regret": {
+              "al": 0.0,
+              "mr": 0.07729304221602705
+            }
+          },
+          "qeval_bytes": 12320,
+          "native_bytes": 804236,
+          "total_progressive_bytes": 313980
+        },
+        "pair-al+mr-static": {
+          "status": "ok",
+          "names": [
+            "al",
+            "mr-static"
+          ],
+          "qeval": "al",
+          "native_point": "al",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "al": 0.06116962567603661,
+                "mr-static": 0.26718514224363876
+              }
+            },
+            "6": {
+              "pick": "al",
+              "adequate": [
+                "al"
+              ],
+              "upper_regret": {
+                "al": 0.0,
+                "mr-static": 0.14389968879331735
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "al",
+            "adequate": [
+              "al"
+            ],
+            "upper_regret": {
+              "al": 0.0,
+              "mr-static": 0.14389968879331735
+            }
+          },
+          "direct": {
+            "pick": "al",
+            "adequate": [
+              "al"
+            ],
+            "upper_regret": {
+              "al": 0.0,
+              "mr-static": 0.10427755658157663
+            }
+          },
+          "qeval_bytes": 12320,
+          "native_bytes": 804236,
+          "total_progressive_bytes": 313980
+        },
+        "pair-al+qf": {
+          "status": "ok",
+          "names": [
+            "al",
+            "qf"
+          ],
+          "qeval": "al",
+          "native_point": "al",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "al": 0.07680417534578735,
+                "qf": 0.2413673625660091
+              }
+            },
+            "6": {
+              "pick": "al",
+              "adequate": [
+                "al"
+              ],
+              "upper_regret": {
+                "al": 0.0,
+                "qf": 0.1309101411409408
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "al",
+            "adequate": [
+              "al"
+            ],
+            "upper_regret": {
+              "al": 0.0,
+              "qf": 0.1309101411409408
+            }
+          },
+          "direct": {
+            "pick": "al",
+            "adequate": [
+              "al"
+            ],
+            "upper_regret": {
+              "al": 0.0,
+              "qf": 0.0933348244062742
+            }
+          },
+          "qeval_bytes": 12320,
+          "native_bytes": 804236,
+          "total_progressive_bytes": 313980
+        },
+        "pair-bat+mr": {
+          "status": "ok",
+          "names": [
+            "bat",
+            "mr"
+          ],
+          "qeval": "mr",
+          "native_point": "mr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bat": 0.13351864789648996,
+                "mr": 0.1151325698621408
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bat": 0.03381161858013321,
+                "mr": 0.027368314899426385
+              }
+            },
+            "8": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bat": 0.011160426201690282,
+                "mr": 0.004401791515832292
+              }
+            },
+            "12": {
+              "pick": "mr",
+              "adequate": [
+                "mr"
+              ],
+              "upper_regret": {
+                "bat": 0.003766606327817139,
+                "mr": 0.0
+              }
+            }
+          },
+          "bits": 12,
+          "progressive": {
+            "pick": "mr",
+            "adequate": [
+              "mr"
+            ],
+            "upper_regret": {
+              "bat": 0.003766606327817139,
+              "mr": 0.0
+            }
+          },
+          "direct": {
+            "pick": "mr",
+            "adequate": [
+              "mr"
+            ],
+            "upper_regret": {
+              "bat": 0.0033273643448713795,
+              "mr": 0.0
+            }
+          },
+          "qeval_bytes": 12320,
+          "native_bytes": 804236,
+          "total_progressive_bytes": 615532
+        },
+        "pair-bat+mr-static": {
+          "status": "ok",
+          "names": [
+            "bat",
+            "mr-static"
+          ],
+          "qeval": "bat",
+          "native_point": "bat",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bat": 0.03423675982257212,
+                "mr-static": 0.09928503412067358
+              }
+            },
+            "6": {
+              "pick": "bat",
+              "adequate": [
+                "bat"
+              ],
+              "upper_regret": {
+                "bat": 0.0,
+                "mr-static": 0.04080976594262024
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "bat",
+            "adequate": [
+              "bat"
+            ],
+            "upper_regret": {
+              "bat": 0.0,
+              "mr-static": 0.04080976594262024
+            }
+          },
+          "direct": {
+            "pick": "bat",
+            "adequate": [
+              "bat"
+            ],
+            "upper_regret": {
+              "bat": 0.0,
+              "mr-static": 0.024004153040195927
+            }
+          },
+          "qeval_bytes": 12320,
+          "native_bytes": 804236,
+          "total_progressive_bytes": 313980
+        },
+        "pair-bat+qf": {
+          "status": "ok",
+          "names": [
+            "bat",
+            "qf"
+          ],
+          "qeval": "bat",
+          "native_point": "bat",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bat": 0.0504471306979872,
+                "qf": 0.0761769828075013
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "bat": 0.002287186489877475,
+                "qf": 0.028561340567415015
+              }
+            },
+            "8": {
+              "pick": "bat",
+              "adequate": [
+                "bat"
+              ],
+              "upper_regret": {
+                "bat": 0.0,
+                "qf": 0.016676864253997184
+              }
+            }
+          },
+          "bits": 8,
+          "progressive": {
+            "pick": "bat",
+            "adequate": [
+              "bat"
+            ],
+            "upper_regret": {
+              "bat": 0.0,
+              "qf": 0.016676864253997184
+            }
+          },
+          "direct": {
+            "pick": "bat",
+            "adequate": [
+              "bat"
+            ],
+            "upper_regret": {
+              "bat": 0.0,
+              "qf": 0.013072969040238521
+            }
+          },
+          "qeval_bytes": 12320,
+          "native_bytes": 804236,
+          "total_progressive_bytes": 414500
+        },
+        "pair-mr+mr-static": {
+          "status": "ok",
+          "names": [
+            "mr",
+            "mr-static"
+          ],
+          "qeval": "mr",
+          "native_point": "mr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "mr": 0.08745677928164097,
+                "mr-static": 0.16776740263317547
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "mr": 0.0020208778754235734,
+                "mr-static": 0.057661373533763584
+              }
+            },
+            "8": {
+              "pick": "mr",
+              "adequate": [
+                "mr"
+              ],
+              "upper_regret": {
+                "mr": 0.0,
+                "mr-static": 0.034897113533566844
+              }
+            }
+          },
+          "bits": 8,
+          "progressive": {
+            "pick": "mr",
+            "adequate": [
+              "mr"
+            ],
+            "upper_regret": {
+              "mr": 0.0,
+              "mr-static": 0.034897113533566844
+            }
+          },
+          "direct": {
+            "pick": "mr",
+            "adequate": [
+              "mr"
+            ],
+            "upper_regret": {
+              "mr": 0.0,
+              "mr-static": 0.0272012025166965
+            }
+          },
+          "qeval_bytes": 12320,
+          "native_bytes": 804236,
+          "total_progressive_bytes": 414500
+        },
+        "pair-mr+qf": {
+          "status": "ok",
+          "names": [
+            "mr",
+            "qf"
+          ],
+          "qeval": "mr",
+          "native_point": "mr",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "mr": 0.09345537739119772,
+                "qf": 0.13704342449429358
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "mr": 0.011481839015610052,
+                "qf": 0.044086259536529414
+              }
+            },
+            "8": {
+              "pick": "mr",
+              "adequate": [
+                "mr"
+              ],
+              "upper_regret": {
+                "mr": 0.0,
+                "qf": 0.023318131707243825
+              }
+            }
+          },
+          "bits": 8,
+          "progressive": {
+            "pick": "mr",
+            "adequate": [
+              "mr"
+            ],
+            "upper_regret": {
+              "mr": 0.0,
+              "qf": 0.023318131707243825
+            }
+          },
+          "direct": {
+            "pick": "mr",
+            "adequate": [
+              "mr"
+            ],
+            "upper_regret": {
+              "mr": 0.0,
+              "qf": 0.016263772505835106
+            }
+          },
+          "qeval_bytes": 12320,
+          "native_bytes": 804236,
+          "total_progressive_bytes": 414500
+        },
+        "pair-mr-static+qf": {
+          "status": "ok",
+          "names": [
+            "mr-static",
+            "qf"
+          ],
+          "qeval": "qf",
+          "native_point": "qf",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "mr-static": 0.0801535868913322,
+                "qf": 0.04278803809071065
+              }
+            },
+            "6": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "mr-static": 0.02520640209739962,
+                "qf": 0.0019336879150390757
+              }
+            },
+            "8": {
+              "pick": "qf",
+              "adequate": [
+                "qf"
+              ],
+              "upper_regret": {
+                "mr-static": 0.014557011983812995,
+                "qf": 0.0
+              }
+            }
+          },
+          "bits": 8,
+          "progressive": {
+            "pick": "qf",
+            "adequate": [
+              "qf"
+            ],
+            "upper_regret": {
+              "mr-static": 0.014557011983812995,
+              "qf": 0.0
+            }
+          },
+          "direct": {
+            "pick": "qf",
+            "adequate": [
+              "qf"
+            ],
+            "upper_regret": {
+              "mr-static": 0.011023647553674699,
+              "qf": 0.0
+            }
+          },
+          "qeval_bytes": 12320,
+          "native_bytes": 804236,
+          "total_progressive_bytes": 414500
+        },
+        "full-al+bat+mr+mr-static+qf": {
+          "status": "ok",
+          "names": [
+            "al",
+            "bat",
+            "mr",
+            "mr-static",
+            "qf"
+          ],
+          "qeval": "al",
+          "native_point": "al",
+          "trace": {
+            "4": {
+              "pick": null,
+              "adequate": [],
+              "upper_regret": {
+                "al": 0.11997396611926175,
+                "bat": 0.22516199057954572,
+                "mr": 0.25044813320009157,
+                "mr-static": 0.26718514224363876,
+                "qf": 0.2413673625660091
+              }
+            },
+            "6": {
+              "pick": "al",
+              "adequate": [
+                "al"
+              ],
+              "upper_regret": {
+                "al": 0.0,
+                "bat": 0.11667710056794989,
+                "mr": 0.12073006003334626,
+                "mr-static": 0.14389968879331735,
+                "qf": 0.1309101411409408
+              }
+            }
+          },
+          "bits": 6,
+          "progressive": {
+            "pick": "al",
+            "adequate": [
+              "al"
+            ],
+            "upper_regret": {
+              "al": 0.0,
+              "bat": 0.11667710056794989,
+              "mr": 0.12073006003334626,
+              "mr-static": 0.14389968879331735,
+              "qf": 0.1309101411409408
+            }
+          },
+          "direct": {
+            "pick": "al",
+            "adequate": [
+              "al"
+            ],
+            "upper_regret": {
+              "al": 0.0,
+              "bat": 0.080368699387344,
+              "mr": 0.07729304221602705,
+              "mr-static": 0.10427755658157663,
+              "qf": 0.0933348244062742
+            }
+          },
+          "qeval_bytes": 12320,
+          "native_bytes": 804236,
+          "total_progressive_bytes": 313980
+        }
+      },
+      "indices": [
+        0,
+        8
+      ]
+    }
+  }
+}
