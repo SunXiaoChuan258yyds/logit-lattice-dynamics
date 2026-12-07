@@ -44,3 +44,8 @@ results/market_cross_family/** -text whitespace=cr-at-eol
 # Physical enclosures and per-case forecasts are byte-identified receipts.
 research/verification-cost/**/*.csv -text whitespace=cr-at-eol
 research/verification-cost/**/*.json -text whitespace=cr-at-eol
+
+# Preserve the byte streams bound by the audit and the publisher verification receipt.
+research/prospective-audit/library-information/theory.md -text whitespace=cr-at-eol
+research/prospective-audit/library-information/covering.md -text whitespace=cr-at-eol
+research/prospective-audit/publisher-transfer/OUTCOMES.md -text whitespace=cr-at-eol
