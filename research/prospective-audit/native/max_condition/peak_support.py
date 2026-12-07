@@ -23,7 +23,8 @@ def tables(scale, bits):
         lower[0] = 0
     else:
         lower, upper = weight_table(scale, bits)
-    exponents = np.array([scale * (65535 - 1/64) - 16, scale * (65535 + 1/64) - 16])
+    peak_codes = np.array([65535 - 1/64, 65535 + 1/64], dtype=np.float64)
+    exponents = scale * peak_codes - 16
     peak_lo, peak_hi = exp_hat(exponents) * [1 - 2**-44, 1 + 2**-44]
     capped = np.minimum(upper, peak_hi)
     # The upper bin of every non-eligible prefix ends strictly below the
@@ -43,6 +44,8 @@ class PeakBox:
             raise ValueError("Invalid visible code array or prefix depth")
         if not math.isfinite(scale) or scale < 0 or float(np.float32(scale)) != scale:
             raise ValueError("A finite nonnegative binary32 scale is required")
+        # Public callers may supply NumPy scalars. Compare and cache the decoded value in binary64.
+        scale = float(scale)
         self.n = len(codes)
         self.lo = None
         if not 2**-30 <= scale <= 32/65535:

@@ -2,10 +2,15 @@
 import hashlib
 import json
 import math
+import struct
+from decimal import Decimal, localcontext
 from pathlib import Path
 
+import numpy as np
+
 from seven import run
-from native_intervals import WIDTHS
+from native_intervals import WIDTHS, encode_source_row
+from peak_support import PeakBox, certify_packed_row, tables
 
 HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
@@ -15,7 +20,37 @@ def read(path):
     return json.loads(path.read_bytes())
 
 
+def verify_scale_types():
+    teachers = ([0., 0.0005886504077352583, 0.03124975971877575], [0., 65535 * 2**-30])
+    for values in teachers:
+        teacher = np.asarray(values, dtype=np.float32)
+        a = np.zeros_like(teacher)
+        b = np.asarray([0., 1., -0.9698041677474976][:len(teacher)], dtype=np.float32)
+        row = encode_source_row(teacher)
+        scale = np.float32(struct.unpack_from("<f", row)[0])
+        codes = np.frombuffer(row, dtype="<u2", count=len(teacher), offset=8)
+        with localcontext() as ctx:
+            ctx.prec = 80
+            weights = [Decimal.from_float(float(z)).exp() for z in teacher]
+            contrast = [Decimal.from_float(float(x)) for x in b]
+            gap = (sum(w*x for w, x in zip(weights, contrast)) / sum(weights)
+                   + Decimal(len(a)).ln() - sum(x.exp() for x in contrast).ln())
+
+        def from_numpy():
+            return PeakBox(scale, codes, 16).pair(a, b)
+
+        def from_bytes():
+            return certify_packed_row(row, 16, a, b)
+
+        for first, second in ((from_numpy, from_bytes), (from_bytes, from_numpy)):
+            tables.cache_clear()
+            bounds = first()
+            assert bounds == second()
+            assert Decimal.from_float(bounds[0]) <= gap <= Decimal.from_float(bounds[1])
+
+
 def verify():
+    verify_scale_types()
     recorded = read(HERE / "evidence/seven.json")
     assert json.loads(json.dumps(run())) == recorded and recorded["certified"] == 96
     cases = recorded["cases"]
