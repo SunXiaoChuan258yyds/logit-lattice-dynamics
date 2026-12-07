@@ -14,6 +14,33 @@
     "absolute_precision_residual_row": 6.7061148612788946e-06,
     "absolute_precision_residual_scope": 9.758689799722815e-07
   },
+  "candidate_log_ratio_oscillation": {
+    "definition": "Vocabulary maximum minus minimum of the i1-minus-static logits, subtracted in float64. This equals the oscillation of the log probability ratio.",
+    "rows": 384,
+    "min": 1.9889471530914307,
+    "median": 3.0335108637809753,
+    "max": 10.26526403427124,
+    "greater_than_one": 384
+  },
+  "constant_i1": {
+    "status": "Post-reveal point baseline. The public recipe label alone determines its choice.",
+    "teacher_bytes_per_decision": 0,
+    "candidate_logits_bytes_per_decision": 0,
+    "primary": {
+      "decisions": 4,
+      "strict_wins": 4,
+      "ties": 0,
+      "max_regret": 0.0,
+      "mean_regret": 0.0
+    },
+    "secondary": {
+      "decisions": 32,
+      "strict_wins": 32,
+      "ties": 0,
+      "max_regret": 0.0,
+      "mean_regret": 0.0
+    }
+  },
   "predictions_sha256": "eef040ae8318fca9187ecc7dbd78e9ce2c9f2216b24b3d3e93072561f038c9f9",
   "results_sha256": "a18474fa980ad0164293cb06ab2829fd8c9121deeea87e4a8efb3dbf13ae901b",
   "raw_index_sha256": "80b038d67ddea338c53a4cf70c0d1b6ee052027b0108d632579a09f92017b548",
@@ -35,6 +62,8 @@
           "weighted_tail": -0.00560081540127496,
           "precision_residual": 2.947330388008552e-07,
           "dense": -0.029678889790682145,
+          "constant_i1_pick": "danube-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-01": {
@@ -49,6 +78,8 @@
           "weighted_tail": -0.007170168311812632,
           "precision_residual": 1.9618781814621325e-07,
           "dense": -0.027174084029923037,
+          "constant_i1_pick": "danube-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-02": {
@@ -63,6 +94,8 @@
           "weighted_tail": -0.006574866119021632,
           "precision_residual": 2.9729421689558025e-07,
           "dense": -0.03250984780497403,
+          "constant_i1_pick": "danube-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-03": {
@@ -77,6 +110,8 @@
           "weighted_tail": -0.003981030785197964,
           "precision_residual": 4.002223509272489e-09,
           "dense": -0.025072090194704844,
+          "constant_i1_pick": "danube-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-04": {
@@ -91,6 +126,8 @@
           "weighted_tail": -0.005178331448825983,
           "precision_residual": 6.61265290889552e-07,
           "dense": -0.04882152492920893,
+          "constant_i1_pick": "danube-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-05": {
@@ -105,6 +142,8 @@
           "weighted_tail": -0.009604736306818375,
           "precision_residual": 2.787408655223456e-07,
           "dense": -0.03495255417138691,
+          "constant_i1_pick": "danube-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-06": {
@@ -119,6 +158,8 @@
           "weighted_tail": -0.005822170364583771,
           "precision_residual": 2.3386049579797105e-07,
           "dense": -0.03981204963790973,
+          "constant_i1_pick": "danube-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-07": {
@@ -133,6 +174,8 @@
           "weighted_tail": -0.002570966375866819,
           "precision_residual": 4.13339528313936e-07,
           "dense": -0.013890352181431158,
+          "constant_i1_pick": "danube-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-08": {
@@ -147,6 +190,8 @@
           "weighted_tail": -0.0039042534980724976,
           "precision_residual": 2.731738713319711e-07,
           "dense": -0.015198615375918526,
+          "constant_i1_pick": "danube-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         }
       },
@@ -191,6 +236,8 @@
           "weighted_tail": -0.0036511395653360712,
           "precision_residual": 2.132887747588475e-07,
           "dense": -0.020182220296063307,
+          "constant_i1_pick": "danube-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-01": {
@@ -205,6 +252,8 @@
           "weighted_tail": -0.0027564231734519655,
           "precision_residual": 1.31238745160941e-07,
           "dense": -0.015236775693617746,
+          "constant_i1_pick": "danube-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-02": {
@@ -219,6 +268,8 @@
           "weighted_tail": -0.003928406586615141,
           "precision_residual": 1.1461339737628302e-07,
           "dense": -0.023231549916252096,
+          "constant_i1_pick": "danube-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-03": {
@@ -233,6 +284,8 @@
           "weighted_tail": -0.0026107640228618897,
           "precision_residual": 4.359852135077998e-08,
           "dense": -0.021076060477099628,
+          "constant_i1_pick": "danube-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-04": {
@@ -247,6 +300,8 @@
           "weighted_tail": -0.0039751323190797905,
           "precision_residual": 9.758689799722815e-07,
           "dense": -0.06246432802131894,
+          "constant_i1_pick": "danube-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-05": {
@@ -261,6 +316,8 @@
           "weighted_tail": -0.004901583379606078,
           "precision_residual": 4.200791636988161e-08,
           "dense": -0.01032297117689749,
+          "constant_i1_pick": "danube-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-06": {
@@ -275,6 +332,8 @@
           "weighted_tail": -0.004272540765184712,
           "precision_residual": 7.586739910186036e-08,
           "dense": -0.0028653329940028865,
+          "constant_i1_pick": "danube-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": [
             "qeval_to_dense",
             "coarse_to_dense"
@@ -292,6 +351,8 @@
           "weighted_tail": -0.001906451831504967,
           "precision_residual": 9.066833798605384e-08,
           "dense": -0.003146153049514112,
+          "constant_i1_pick": "danube-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-08": {
@@ -306,6 +367,8 @@
           "weighted_tail": -0.004857814444384029,
           "precision_residual": 2.3244690075269886e-07,
           "dense": -0.023114591039803564,
+          "constant_i1_pick": "danube-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         }
       },
@@ -386,6 +449,8 @@
           "weighted_tail": -0.003293365053667452,
           "precision_residual": 3.370166775255797e-07,
           "dense": -0.019097722079824225,
+          "constant_i1_pick": "olmo-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-01": {
@@ -400,6 +465,8 @@
           "weighted_tail": -0.004604814306473487,
           "precision_residual": 4.146807252243216e-07,
           "dense": -0.023391115531925254,
+          "constant_i1_pick": "olmo-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-02": {
@@ -414,6 +481,8 @@
           "weighted_tail": -0.002166378995050876,
           "precision_residual": 1.7630602168530277e-07,
           "dense": -0.004529387027466128,
+          "constant_i1_pick": "olmo-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-03": {
@@ -428,6 +497,8 @@
           "weighted_tail": -0.0022657779032317043,
           "precision_residual": 3.261298958718286e-07,
           "dense": -0.020814041540138797,
+          "constant_i1_pick": "olmo-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-04": {
@@ -442,6 +513,8 @@
           "weighted_tail": -0.00446751074155882,
           "precision_residual": -1.683637821377934e-07,
           "dense": -0.007246153808430478,
+          "constant_i1_pick": "olmo-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-05": {
@@ -456,6 +529,8 @@
           "weighted_tail": -0.0023013682829529057,
           "precision_residual": 3.310767567811686e-07,
           "dense": -0.01791652724730616,
+          "constant_i1_pick": "olmo-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-06": {
@@ -470,6 +545,8 @@
           "weighted_tail": -0.003781153981344859,
           "precision_residual": 5.43210379942907e-07,
           "dense": -0.03982216842558243,
+          "constant_i1_pick": "olmo-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-07": {
@@ -484,6 +561,8 @@
           "weighted_tail": -0.002320637238738365,
           "precision_residual": 9.142329881664553e-07,
           "dense": -0.017871449902377344,
+          "constant_i1_pick": "olmo-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-08": {
@@ -498,6 +577,8 @@
           "weighted_tail": -0.004439278979988598,
           "precision_residual": 1.5886043467044746e-07,
           "dense": -0.021190933155367197,
+          "constant_i1_pick": "olmo-i1-q4-k-s",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         }
       },
@@ -590,6 +671,8 @@
           "weighted_tail": -0.0027492707468187703,
           "precision_residual": 3.283454076236003e-07,
           "dense": -0.017501651152967992,
+          "constant_i1_pick": "olmo-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-01": {
@@ -604,6 +687,8 @@
           "weighted_tail": -0.002722342063729176,
           "precision_residual": 4.954818730008714e-07,
           "dense": -0.017225318779315345,
+          "constant_i1_pick": "olmo-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-02": {
@@ -618,6 +703,8 @@
           "weighted_tail": -0.0014784527116093076,
           "precision_residual": 3.312564991086719e-07,
           "dense": -0.011678674380392428,
+          "constant_i1_pick": "olmo-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-03": {
@@ -632,6 +719,8 @@
           "weighted_tail": -0.002194722829674042,
           "precision_residual": 3.335635098740018e-07,
           "dense": -0.011888236128516942,
+          "constant_i1_pick": "olmo-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-04": {
@@ -646,6 +735,8 @@
           "weighted_tail": -0.003074458175280651,
           "precision_residual": -1.263391386025956e-08,
           "dense": -0.010381605096015845,
+          "constant_i1_pick": "olmo-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-05": {
@@ -660,6 +751,8 @@
           "weighted_tail": -0.0019185581516759401,
           "precision_residual": 1.569573425116511e-07,
           "dense": -0.01683822089476777,
+          "constant_i1_pick": "olmo-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-06": {
@@ -674,6 +767,8 @@
           "weighted_tail": -0.002276784774147056,
           "precision_residual": 4.1366713870235206e-07,
           "dense": -0.02874898989289831,
+          "constant_i1_pick": "olmo-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-07": {
@@ -688,6 +783,8 @@
           "weighted_tail": -0.0018784379933028622,
           "precision_residual": 5.788065413680465e-07,
           "dense": -0.011213189464086048,
+          "constant_i1_pick": "olmo-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         },
         "window-08": {
@@ -702,6 +799,8 @@
           "weighted_tail": -0.00645040927513113,
           "precision_residual": 3.2966427028346723e-07,
           "dense": -0.032038974587751255,
+          "constant_i1_pick": "olmo-i1-q4-k-m",
+          "constant_i1_regret": 0.0,
           "sign_changes": []
         }
       },

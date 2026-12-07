@@ -40,7 +40,10 @@ certification read 16.40 MB in 15.26 s across the four tasks; direct
 full-word certification read 32.20 MB in 12.60 s. Neither policy abstained.
 Qeval alone needed 0.59 MB. The 960 model-document forwards consumed
 77,445 tokens and 1,028 wall seconds summed over models.
-A shared reference was captured once per family and document.
+A shared reference was captured once per family and document. With serial
+transfer and computation, the 15.80 MB saving offsets the 2.66 additional
+seconds below about 5.94 MB/s; this crossover is a calculation from the
+measured times.
 
 \begin{figure*}[t]\centering
 \includegraphics[width=.92\textwidth]{../research/prospective-audit/external-tasks/windows.pdf}
@@ -73,6 +76,12 @@ difference between qeval and the regrouped score is below \(8\cdot10^{-8}\).
 Thus the omitted tail contrast explains both the sign and magnitude.
 Across all 384 paired document comparisons, all 15 individual sign changes
 are attributable to this term.
+
+In a post-hoc metadata-only comparison, always releasing i1 gave zero
+dense regret in all four main tasks and all 32 windows, with zero
+teacher bytes and no certificate. The prospective result establishes
+a correction to qeval, without a selection advantage over that fixed
+rule on these files.
 
 On the corrected window, static predicted 9 of the 12 final words,
 and i1 and the reference each predicted 7. The observed mean

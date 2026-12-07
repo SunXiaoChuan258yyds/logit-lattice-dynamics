@@ -67,6 +67,7 @@ def main(work, source):
     docs = read(HERE / "inputs.json")["dataset"]["documents"]
     torch, api = qeval(source)
     output = {}
+    oscillations = []
     maximum = dict(chain_row=0., qeval_plus_corrections_row=0., dense_reveal_row=0.,
                    qeval_mean_replay=0., absolute_precision_residual_row=0., absolute_precision_residual_scope=0.)
     checks = 0
@@ -103,6 +104,8 @@ def main(work, source):
                 rows.append(row)
                 if scope == "primary":
                     primary_rows.append(row)
+                    # Candidate softmax normalizers subtract a constant on the vocabulary.
+                    oscillations.append(float(np.ptp(np.subtract(cand[0], cand[1], dtype=np.float64))))
                     if flips := crossing(q, coarse, dense):
                         row_flips.append(dict(index=item, position=i+1, sign_changes=flips,
                                               qeval=q, coarse=coarse, weighted_tail=tail, dense=dense))
@@ -122,17 +125,33 @@ def main(work, source):
                 maximum["qeval_mean_replay"] = max(maximum["qeval_mean_replay"], abs(value-published[name]))
                 assert value == published[name], "qeval replay differs from numerical lock"
             maximum["absolute_precision_residual_scope"] = max(maximum["absolute_precision_residual_scope"], abs(e))
+            i1_regret = max(0., d)
+            assert abs(i1_regret-truth["regrets"][names[0]]) < 1e-12
             scopes[scope] = dict(n=n, actual_qeval_means=published, actual_qeval_pick=sealed["qeval"]["pick"],
                                  qeval=q, coarse=c, weighted_tail=t, precision_residual=e, dense=d,
+                                 constant_i1_pick=names[0], constant_i1_regret=i1_regret,
                                  sign_changes=crossing(q, c, d))
         output[task] = dict(scopes=scopes, unique_primary_row_sign_changes=row_flips)
-    assert len(output) == 4 and checks == 768
+    assert len(output) == 4 and checks == 768 and len(oscillations) == 384
+    pair_oscillation = dict(definition="Vocabulary maximum minus minimum of the i1-minus-static logits, subtracted in float64. This equals the oscillation of the log probability ratio.",
+                            rows=len(oscillations), min=min(oscillations), median=float(np.median(oscillations)),
+                            max=max(oscillations), greater_than_one=sum(x > 1. for x in oscillations))
+    constant_i1 = dict(status="Post-reveal point baseline. The public recipe label alone determines its choice.",
+                       teacher_bytes_per_decision=0, candidate_logits_bytes_per_decision=0)
+    for label in ("primary", "secondary"):
+        cells = [c for item in output.values() for scope,c in item["scopes"].items()
+                 if (scope == "primary") == (label == "primary")]
+        regrets = [c["constant_i1_regret"] for c in cells]
+        constant_i1[label] = dict(decisions=len(cells), strict_wins=sum(c["dense"] < 0 for c in cells),
+                                  ties=sum(c["dense"] == 0 for c in cells), max_regret=max(regrets),
+                                  mean_regret=math.fsum(regrets)/len(cells))
     assert all(maximum[k] < 1e-12 for k in ("chain_row", "qeval_plus_corrections_row", "dense_reveal_row"))
     return dict(status="Post-reveal diagnostic on preselected scopes", direction="KL(p||i1) minus KL(p||static), in nats",
                 identity="dense = exact grouped coarse + teacher-tail-mass weighted conditional gap = actual qeval + precision_residual + weighted_tail",
                 precision="Exact grouped coarse minus registered qeval, including packet rounding and the reader's floors and clamps.",
                 sign_changes="Signs reverse from exact coarse C to dense when C and weighted_tail T have opposite signs and |T|>|C|. From qeval Q the correction is T+precision_residual. Equality is a tie. Secondary windows partition each primary panel. Row positions are 1-based.",
                 unique_pair_rows=384, row_scope_checks=checks, maximum=maximum,
+                candidate_log_ratio_oscillation=pair_oscillation, constant_i1=constant_i1,
                 predictions_sha256=PREDICTIONS_SHA256, results_sha256=sha(HERE/"results.json"),
                 raw_index_sha256=sha(HERE/"raw-index.json"), qeval_source_sha256=sha(source),
                 torch_version=str(torch.__version__), torch_threads=torch.get_num_threads(), tasks=output)

@@ -51,7 +51,8 @@ def build(output):
                   STUDY/"native/fullword/WITNESS.md", STUDY/"native/fullword/normalizer/README.md",
                   STUDY/"tiny-deployment/AMENDMENT.md", STUDY/"tiny-deployment/PROTOCOL.md",
                   STUDY/"native/universal_tail/theorem.tex", STUDY/"native/universal_tail/AUDIT.md",
-                  STUDY/"external-tasks/PROTOCOL.md", STUDY/"external-tasks/SENSITIVITY.md"))
+                  STUDY/"external-tasks/PROTOCOL.md", STUDY/"external-tasks/SENSITIVITY.md",
+                  STUDY/"external-tasks/README.md", STUDY/"external-tasks/tail-check.json", STUDY/"external-tasks/tail-check.py"))
     files.update(HERE.glob("*.md"))
     intro = """# 稿件复核摘要
 

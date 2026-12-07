@@ -14,7 +14,8 @@ def main():
         fig, axes = plt.subplots(1, 4, figsize=(6.75, 2.1), sharey=True)
         for ax, (key, source) in zip(axes, sealed.items(), strict=True):
             fam, preset = key.split("/")
-            ax.set_title(f"{fam.capitalize()} {preset[-1]}", fontsize=9)
+            family_label = {"danube": "Danube", "olmo": "OLMo"}[fam]
+            ax.set_title(f"{family_label} {preset[-1]}", fontsize=9)
             ax.axhline(0, color="#333333", linewidth=.65)
             ax.spines[["top", "right"]].set_visible(False)
             for i in range(1, 9):

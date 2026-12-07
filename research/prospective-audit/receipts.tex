@@ -2,7 +2,7 @@
 The companion artifact contains the Git objects and paired tables. The following
 abbreviated commit IDs identify successive public snapshots. The source-relative
 paths below start at \texttt{research/prospective-audit/}.
-\begin{center}\small
+\begin{center}\footnotesize\renewcommand{\arraystretch}{.92}
 \begin{tabular}{lll}
 \toprule Commit & Frozen information & Location in the artifact\\\midrule
 \texttt{98da1e7} & primary endpoints and stopping criteria & \texttt{PROTOCOL.md}\\
@@ -24,13 +24,7 @@ paths below start at \texttt{research/prospective-audit/}.
 \bottomrule
 \end{tabular}
 \end{center}
-A clean checkout runs \texttt{python -B research/prospective-audit/verify.py}.
-The released per-article observations suffice to recalculate the primary and
-transfer tables without loading a model. The physical-prefix and model-forward
-replays require their corresponding packets, weights and text inputs.
-
-The earlier top-512 hindsight lower bounds and the failed LFM2 cost forecast
-are archived with their proofs and signed data in
-\texttt{research/verification-cost/forecast/}. All prospective
-comparisons above use the indicated dated protocol; the full-word mass
-study and its alternative teachers use already scored Qwen outputs.
+Recompute the tables with \texttt{python -B research/prospective-audit/verify.py}.
+Raw replays additionally need the packets or weights. The full-word Qwen
+analysis is retrospective. The failed LFM2 forecast and proofs are in
+\texttt{research/verification-cost/forecast/}.
