@@ -1,0 +1,2585 @@
+{
+  "inputs": "fc3d92e1986857b044bfc48a48ac5b5a546e87050bf2a249d6b8ecf323709e36",
+  "predictions": "44354eb7999e3e03f5aefb33e568c20f6ea0d1d8393ad8d7d2eded194b370e68",
+  "results": "3ec912d412efe24e8d0faf9f1353db6b8f9022488621b97437acdc8b1fca8160",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "cpu_threads_per_forward": 4,
+  "model_bytes": 5749321568,
+  "dense_arrays_bytes": 242520064,
+  "capture_arrays_bytes": 609488896,
+  "packet_storage_bytes": 243791684,
+  "attempts": 1536,
+  "acquisition_elapsed_seconds": 1154.3022136688232,
+  "acquisition_chunk_bytes": 12582912,
+  "source_download_bytes": 5749321568,
+  "acquisition_accounting": "Verified unique source-object payload; HTTP headers, transport retransmissions and incomplete failed requests were not metered.",
+  "acquisition_retry_messages": [
+    "qwen05-bartowski 251658240 1 SSLError",
+    "lfm350-teacher 251658240 1 SSLError"
+  ],
+  "model_capture_seconds": {
+    "smol135-teacher": 27.276683200034313,
+    "smol135-bartowski": 42.807806199998595,
+    "smol135-mradermacher": 26.08563809999032,
+    "smol135-quantfactory": 27.948642800038215,
+    "smol360-teacher": 49.57867620000616,
+    "smol360-bartowski": 82.77490429999307,
+    "smol360-mradermacher": 71.58035229996312,
+    "smol360-quantfactory": 55.174272699980065,
+    "qwen05-teacher": 46.834702700027265,
+    "qwen05-bartowski": 64.20589890005067,
+    "qwen05-mradermacher": 55.50392799999099,
+    "qwen05-quantfactory": 48.72721789998468,
+    "lfm350-teacher": 29.739722599973902,
+    "lfm350-bartowski": 19.930016700003762,
+    "lfm350-mradermacher": 18.295049399952404,
+    "lfm350-quantfactory": 18.19763349997811
+  },
+  "model_document_attempts": {
+    "smol135-bartowski": 96,
+    "smol135-teacher": 96,
+    "smol135-mradermacher": 96,
+    "smol135-quantfactory": 96,
+    "smol360-bartowski": 96,
+    "smol360-teacher": 96,
+    "smol360-mradermacher": 96,
+    "smol360-quantfactory": 96,
+    "qwen05-bartowski": 96,
+    "qwen05-teacher": 96,
+    "qwen05-mradermacher": 96,
+    "qwen05-quantfactory": 96,
+    "lfm350-bartowski": 96,
+    "lfm350-teacher": 96,
+    "lfm350-mradermacher": 96,
+    "lfm350-quantfactory": 96
+  },
+  "tokens": {
+    "smol135": {
+      "context": 5944,
+      "full_forward_tokens": 6067,
+      "aligned_targets": 123
+    },
+    "smol360": {
+      "context": 5944,
+      "full_forward_tokens": 6067,
+      "aligned_targets": 123
+    },
+    "qwen05": {
+      "context": 5611,
+      "full_forward_tokens": 5729,
+      "aligned_targets": 118
+    },
+    "lfm350": {
+      "context": 5669,
+      "full_forward_tokens": 5792,
+      "aligned_targets": 123
+    }
+  },
+  "named_tensor_content_groups": {
+    "smol135": [
+      [
+        "smol135-bartowski"
+      ],
+      [
+        "smol135-mradermacher"
+      ],
+      [
+        "smol135-quantfactory"
+      ]
+    ],
+    "smol360": [
+      [
+        "smol360-bartowski"
+      ],
+      [
+        "smol360-mradermacher"
+      ],
+      [
+        "smol360-quantfactory"
+      ]
+    ],
+    "qwen05": [
+      [
+        "qwen05-bartowski"
+      ],
+      [
+        "qwen05-mradermacher"
+      ],
+      [
+        "qwen05-quantfactory"
+      ]
+    ],
+    "lfm350": [
+      [
+        "lfm350-bartowski"
+      ],
+      [
+        "lfm350-mradermacher"
+      ],
+      [
+        "lfm350-quantfactory"
+      ]
+    ]
+  },
+  "production": {
+    "writer": {
+      "upstream_source_sha256": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+      "unchanged_core_sha256": "7baf36a4b39f1bc276098243ddebfc564eb46306ff1be01425ec3715ce45c666",
+      "wrapper_and_core_sha256": "379cd6185c737d23bd72cdccf0cdb9f006eed7ac5d5710806d696468b0799b6a",
+      "compiler_args": [
+        "clang",
+        "-target",
+        "x86_64-pc-windows-msvc",
+        "-nostdinc",
+        "-ffreestanding",
+        "-fno-exceptions",
+        "-fno-rtti",
+        "-fno-fast-math",
+        "-ffp-contract=off",
+        "-O1",
+        "-c",
+        "row.cpp",
+        "-o",
+        "row.obj"
+      ],
+      "linker_args": [
+        "lld-link",
+        "/dll",
+        "/noentry",
+        "/nodefaultlib",
+        "/timestamp:0",
+        "/export:audit_row",
+        "/out:row.dll",
+        "row.obj"
+      ],
+      "zig_version": "0.13.0",
+      "zig_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+      "ucrtbase_sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca",
+      "row_dll_sha256": "c98a335ab34b589bcfe23b4f3fc69e8d53bbf97f2ce6846577a6128057d792b1",
+      "operating_system": "Windows-10-10.0.26200-SP0",
+      "compiler_mode": "source-compiled scalar b13032 writer, Windows UCRT expf and log"
+    },
+    "families": {
+      "smol135": {
+        "writer_seconds": 1.2346115999971516,
+        "scopes": {
+          "lambada": {
+            "native_emit_seconds": 0.08740410004975274,
+            "qeval_emit_seconds": 8.105314399988856,
+            "manifest_sha256": "695952201e13b9b51f975ee823d6138f9da00559399ad4e80550ec6f9a928264",
+            "escrow_sha256": "dd49923a348c3eeb4cffd0d03986592aff96319f6442d22b8783b5fbfddeae51"
+          },
+          "lambada-1": {
+            "native_emit_seconds": 0.032244999951217324,
+            "qeval_emit_seconds": 0.042158199998084456,
+            "manifest_sha256": "0d6e1015689b1e7bc1b1ea9a1ea9d930aef361ea53c1688125d03e9bd254b261",
+            "escrow_sha256": "2941c2620ab7f3bb94554ce530969d111ff43853216991cd6b238ddc2d784afa"
+          },
+          "lambada-2": {
+            "native_emit_seconds": 0.03952360001858324,
+            "qeval_emit_seconds": 0.04617719998350367,
+            "manifest_sha256": "9cc3575682ae92105360989386b42c4d7eabd3aa60d4a134c9f6ddc78f7aa3d6",
+            "escrow_sha256": "a8e957a2ec929c27403f738fce48de27894e16c6db9a239730fbcbb31ccb7746"
+          },
+          "lambada-3": {
+            "native_emit_seconds": 0.03363550000358373,
+            "qeval_emit_seconds": 0.04552220000186935,
+            "manifest_sha256": "05868985385726c7f904710b1eac5c96cf49ee04746b5c49ebb18d9c0bc69bd7",
+            "escrow_sha256": "4e3bf402d4bd407f337176b8d079467204773f63396eff0cf23b60a0d2b763a3"
+          },
+          "wiki": {
+            "native_emit_seconds": 0.07987239997601137,
+            "qeval_emit_seconds": 0.07370389997959137,
+            "manifest_sha256": "d957092529dd488ba4260f8aa804e6e1ed5c7be86d42f51faf0ccdc79c3c92a6",
+            "escrow_sha256": "a118b050368352f1a0fcd2a75e4dc5847b3d7a9b25d6bc0bcc5290aa012f4c3c"
+          },
+          "wiki-1": {
+            "native_emit_seconds": 0.0363690999802202,
+            "qeval_emit_seconds": 0.043905300030019134,
+            "manifest_sha256": "c5d2b529b38a70bdaa767a27998d4b5d9fea1aa9dbf3372f2bf80ce0e15dd090",
+            "escrow_sha256": "40c78495e1b117d1b1d01ccd8d9e9d228576bfe5861b6bf289dd8dd0f74fa180"
+          },
+          "wiki-2": {
+            "native_emit_seconds": 0.032985900004860014,
+            "qeval_emit_seconds": 0.04505709995282814,
+            "manifest_sha256": "28f75bb682bc1a69ee8cd0abda149240c43f460214e4e51b2583c5718d8e7dcd",
+            "escrow_sha256": "c4ca82c94cf4ea2f2a5cd78a8a3ac1e9c0e251727542508c3c24d7ea36d11185"
+          },
+          "wiki-3": {
+            "native_emit_seconds": 0.033855500048957765,
+            "qeval_emit_seconds": 0.04142140003386885,
+            "manifest_sha256": "1e28ee334ea1824aca0c9687b09b8d8788b6840d95f8560f49ab5559209ae6d6",
+            "escrow_sha256": "3e877ad38e5f67391eb940ee1d60d0b0a74cf0d4b5244f3de75508451855c052"
+          }
+        }
+      },
+      "smol360": {
+        "writer_seconds": 1.2420572999981232,
+        "scopes": {
+          "lambada": {
+            "native_emit_seconds": 0.10302710003452376,
+            "qeval_emit_seconds": 0.13970310002332553,
+            "manifest_sha256": "ccc04dbf0190409f9f0a53229015e3e6c76157bd9c30be0a0a3a11cb2ed21654",
+            "escrow_sha256": "4ab7073714891b6c879cc9affbe62ad20a7c40e886899a2a131719526cc78db6"
+          },
+          "lambada-1": {
+            "native_emit_seconds": 0.04294870002195239,
+            "qeval_emit_seconds": 0.05288999999174848,
+            "manifest_sha256": "412259a1b33f20f4af3159289d82c943ed9219d9555d996b2540cf1c8787499c",
+            "escrow_sha256": "ae93f0ba0e07562c47cde3ea50d8f1473a70637cb7e1c17cb95156eb1f91569e"
+          },
+          "lambada-2": {
+            "native_emit_seconds": 0.03972770000109449,
+            "qeval_emit_seconds": 0.057116499985568225,
+            "manifest_sha256": "1b4c50f41d9bdd819cb14dbe86f8e7d4948d8b1e669bbc6811a83417f6c78be9",
+            "escrow_sha256": "c9e0b697d5b7631bcfe3b395ac8f4c093d8bbc8e6f4bcb37b13df6b1c6bf5ac3"
+          },
+          "lambada-3": {
+            "native_emit_seconds": 0.03638350003166124,
+            "qeval_emit_seconds": 0.05986290000146255,
+            "manifest_sha256": "51014bdd5d3a6ca60c5460d97e1d958d7b7fd9698ec23bffa7986f1f18a9a2b1",
+            "escrow_sha256": "12fe85732adea108573c0494c46d6c4c7c08593ebf98ce115c4d02337774b184"
+          },
+          "wiki": {
+            "native_emit_seconds": 0.09975390002364293,
+            "qeval_emit_seconds": 0.08989840000867844,
+            "manifest_sha256": "02ef3ffada29dd7470e83c64748855080d60b340fac85845d32a1635f99d1d33",
+            "escrow_sha256": "a0231ee463b61e8dc4c44d5e9f536b00633e9d2404fdbef72909b7c03196c800"
+          },
+          "wiki-1": {
+            "native_emit_seconds": 0.041862100013531744,
+            "qeval_emit_seconds": 0.053911900031380355,
+            "manifest_sha256": "6387abbeb867158d56d996c9366ec7d323a6fc8aae737150385bc318d95b4c45",
+            "escrow_sha256": "916d470e31198769605035a2e0bb736178d31deddad1856f746de5af2934baae"
+          },
+          "wiki-2": {
+            "native_emit_seconds": 0.03916939999908209,
+            "qeval_emit_seconds": 0.05577630002517253,
+            "manifest_sha256": "a87e026827709e3e16362d6e22ceabacd81414847511210e42704cd73265bc38",
+            "escrow_sha256": "cd62e6452793e379461c05f4e7e42488de4f14b70db59fa7880bf38a8b7fadfc"
+          },
+          "wiki-3": {
+            "native_emit_seconds": 0.04189699998823926,
+            "qeval_emit_seconds": 0.06357310002204031,
+            "manifest_sha256": "fb933c6779e9ce378beac1e6e336f61929ac8e481be5ada1d72100f6e533846e",
+            "escrow_sha256": "d93162c212c46f4c32a10dcf8386cb6b6ea1e269157d824cf25cdde2c2a97a23"
+          }
+        }
+      },
+      "qwen05": {
+        "writer_seconds": 1.6671305999625474,
+        "scopes": {
+          "lambada": {
+            "native_emit_seconds": 0.2283045999938622,
+            "qeval_emit_seconds": 0.21028330002445728,
+            "manifest_sha256": "3a6a869910bf1af8a13d7fb0abb8ef519c66a990bfd23bacd5f4e8c48d914cfd",
+            "escrow_sha256": "2b52ebbcce1dbb2cb0ea1e13415fe5fa06c1bdbab6dfe8e093c510e29ff9f683"
+          },
+          "lambada-1": {
+            "native_emit_seconds": 0.08584810001775622,
+            "qeval_emit_seconds": 0.0933532000053674,
+            "manifest_sha256": "8d57f74b981406d366cb0da6b7de41c9f495b16858833c24eea7087a7b607a6e",
+            "escrow_sha256": "b82b5a4d04b8a1b91ae51ed1bb8a0246394f6623ca5697905ba4ddba25758c54"
+          },
+          "lambada-2": {
+            "native_emit_seconds": 0.08627359999809414,
+            "qeval_emit_seconds": 0.10624440002720803,
+            "manifest_sha256": "470b4f727606b91c747eac6fa421eebee451c3f14fc9acd110b22b9b26156ae1",
+            "escrow_sha256": "959771393bdf26548003710dd094749b5573b16088ffcc5373b87667869bc063"
+          },
+          "lambada-3": {
+            "native_emit_seconds": 0.08354530000360683,
+            "qeval_emit_seconds": 0.09385710000060499,
+            "manifest_sha256": "b87fffb6844ff79dd0ac41c738b2863242836dd7b9392406456bf02e00e707e3",
+            "escrow_sha256": "435f134d9e77fb802d0662e5bb974c457defe44183d8e799e7c517f996f425ea"
+          },
+          "wiki": {
+            "native_emit_seconds": 0.23384110000915825,
+            "qeval_emit_seconds": 0.23171250004088506,
+            "manifest_sha256": "a45cd0e187ea3936b56899a97c0e776650ded7eb6270bcffaba5cfb6edf4a3a8",
+            "escrow_sha256": "bff8e11213f079695c0e904ba0cb38a91443480ee0ddda7c8f2b90d0dae2d655"
+          },
+          "wiki-1": {
+            "native_emit_seconds": 0.08306180004728958,
+            "qeval_emit_seconds": 0.09987850004108623,
+            "manifest_sha256": "d45358442e3e1c8b24e112c240ea3b3898a8d610040a019bf0f6c493279abe7e",
+            "escrow_sha256": "f6b29cf6dee12a308b17ad6ca679a48cb270a18b05d188d10c16fd9038b8e099"
+          },
+          "wiki-2": {
+            "native_emit_seconds": 0.0915769999846816,
+            "qeval_emit_seconds": 0.10625770001206547,
+            "manifest_sha256": "2a5b48a221d5d6d7295074557324f41bd278e152bf2379b578a4e8629b00e0df",
+            "escrow_sha256": "e9a15f0277ed9914b8fa13bcb3506ea6156f0c592ae524d9c4c537a91316ba1f"
+          },
+          "wiki-3": {
+            "native_emit_seconds": 0.08918379998067394,
+            "qeval_emit_seconds": 0.08797280001454055,
+            "manifest_sha256": "14c78ea9683691aa408542c7d19b40961090e200b5edf3e1b42df6a545b67787",
+            "escrow_sha256": "805e5cec010ba0d9eeada091dad47120cbf2aa7c7e3a5923bcd2a451b0fbd84a"
+          }
+        }
+      },
+      "lfm350": {
+        "writer_seconds": 1.3579714000225067,
+        "scopes": {
+          "lambada": {
+            "native_emit_seconds": 0.1320117000141181,
+            "qeval_emit_seconds": 0.11856269999407232,
+            "manifest_sha256": "99f3b678d56e68bc130a588cc4065646bc6ba1e953366978bd2ea2f4de2693fe",
+            "escrow_sha256": "95204bbb5bf6c1f4bf09fff1159b2c472a7cd19221254a344302ce1544cbc64c"
+          },
+          "lambada-1": {
+            "native_emit_seconds": 0.04796639998676255,
+            "qeval_emit_seconds": 0.06798489997163415,
+            "manifest_sha256": "f5eb904a3629d7c37b54bb06eef33edbde16aa13996f66a27835a34253d50964",
+            "escrow_sha256": "11d467eee79a2951c69c2b91addaa5a11c65170a46a633040efad414d1c90e72"
+          },
+          "lambada-2": {
+            "native_emit_seconds": 0.04790950001915917,
+            "qeval_emit_seconds": 0.06640010001137853,
+            "manifest_sha256": "73d0f8daebbafdaa3c10e57c3ae7675b4397c8f8a3a5b4aefc8519730008c379",
+            "escrow_sha256": "eacfca2cc9d44d431e67bdeea06ed1b4d4a20f2078b92cc301ec22cb6a736755"
+          },
+          "lambada-3": {
+            "native_emit_seconds": 0.04672540002502501,
+            "qeval_emit_seconds": 0.06804929999634624,
+            "manifest_sha256": "b4bea7e209b9c90a27c5227e7a711e88f321f4133e6d602bc15b0a6191a62e81",
+            "escrow_sha256": "7b855e90e13d441e49928489f66cfca7b08e031608aecb7c2bba00f654816380"
+          },
+          "wiki": {
+            "native_emit_seconds": 0.12386849999893457,
+            "qeval_emit_seconds": 0.13942490000044927,
+            "manifest_sha256": "5c394c2457546feef381d2a0a010615b1238ea5f79b4e2b9b83526059b43c513",
+            "escrow_sha256": "100057d54ea093a79adbd2db1428a4d8d7ded609863ea793f85ca3ecd191c70b"
+          },
+          "wiki-1": {
+            "native_emit_seconds": 0.04910200001904741,
+            "qeval_emit_seconds": 0.06822919996920973,
+            "manifest_sha256": "70fed0182afda71d07cf0cbff0d008da23fa3a95d81d284449e220804c8228b5",
+            "escrow_sha256": "889e27e1bd6e003001b952a59f935582368e7c331a8695f201fc1108ee407a0a"
+          },
+          "wiki-2": {
+            "native_emit_seconds": 0.05298839998431504,
+            "qeval_emit_seconds": 0.0733089999994263,
+            "manifest_sha256": "96457fa841c96d1a8572614c2df7ece7fa95dd9b57c62b6fccc371ea2ee8bed1",
+            "escrow_sha256": "4c1dd4a1db9fd69ecc1ad2d72ce4f8ecb566dc4c4a7d5a821cb218e87d025322"
+          },
+          "wiki-3": {
+            "native_emit_seconds": 0.045602799975313246,
+            "qeval_emit_seconds": 0.06515380000928417,
+            "manifest_sha256": "2604622d99523196bc303193c0d208098a5dc5904e2403a820da462e0220b4d0",
+            "escrow_sha256": "996ea3ea6a37b33f30ff0a3e3110708f537b64f501b91178f04a0c276cfbcd17"
+          }
+        }
+      }
+    }
+  },
+  "binaries": {
+    "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+    "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+    "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+    "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670"
+  },
+  "qeval_source_sha256": "00896ec22cc74f90974b049dfd50fd69ccd371ed8c0833472cfe5232b9438f01",
+  "summary": {
+    "primary_triple": {
+      "registered": 8,
+      "complete": 8,
+      "policies": {
+        "priority/bartowski/mradermacher/quantfactory": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 3,
+          "strict_hits": 4,
+          "mean_regret": 0.001258275939472074,
+          "mean_word_nll": 4.962990281612355,
+          "word_hits": 132,
+          "documents": 384
+        },
+        "priority/bartowski/quantfactory/mradermacher": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 3,
+          "strict_hits": 4,
+          "mean_regret": 0.001258275939472074,
+          "mean_word_nll": 4.962990281612355,
+          "word_hits": 132,
+          "documents": 384
+        },
+        "priority/mradermacher/bartowski/quantfactory": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 4,
+          "strict_hits": 4,
+          "mean_regret": 0.01755645919989032,
+          "mean_word_nll": 4.997374891406776,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "priority/mradermacher/quantfactory/bartowski": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 4,
+          "strict_hits": 4,
+          "mean_regret": 0.01755645919989032,
+          "mean_word_nll": 4.997374891406776,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "priority/quantfactory/bartowski/mradermacher": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 8,
+          "strict_hits": 0,
+          "mean_regret": 0.09341386727119885,
+          "mean_word_nll": 4.979258344317222,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "priority/quantfactory/mradermacher/bartowski": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 8,
+          "strict_hits": 0,
+          "mean_regret": 0.09341386727119885,
+          "mean_word_nll": 4.979258344317222,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "smallest_file": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 6,
+          "strict_hits": 2,
+          "mean_regret": 0.03725390740469459,
+          "mean_word_nll": 5.032848265103305,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "largest_file": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 4,
+          "strict_hits": 4,
+          "mean_regret": 0.057294101854588324,
+          "mean_word_nll": 4.911142125383155,
+          "word_hits": 133,
+          "documents": 384
+        },
+        "explicit_i1": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 4,
+          "strict_hits": 4,
+          "mean_regret": 0.01755645919989032,
+          "mean_word_nll": 4.997374891406776,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "documented_imatrix": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 3,
+          "strict_hits": 4,
+          "mean_regret": 0.001258275939472074,
+          "mean_word_nll": 4.962990281612355,
+          "word_hits": 132,
+          "documents": 384
+        },
+        "qeval": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 7,
+          "mean_regret": 1.2443877779775084e-05,
+          "mean_word_nll": 4.96033857223856,
+          "word_hits": 133,
+          "documents": 384
+        },
+        "stock": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 8,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.972680843314592,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "direct": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 8,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.972680843314592,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "certified": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 8,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.972680843314592,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "matched_midpoint": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 8,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.972680843314592,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "fixed_midpoint_4": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 1,
+          "strict_hits": 6,
+          "mean_regret": 5.2829251600713684e-05,
+          "mean_word_nll": 4.9644062383105725,
+          "word_hits": 133,
+          "documents": 384
+        },
+        "fixed_midpoint_6": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 7,
+          "mean_regret": 1.2443877779775084e-05,
+          "mean_word_nll": 4.96033857223856,
+          "word_hits": 133,
+          "documents": 384
+        },
+        "fixed_midpoint_8": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 7,
+          "mean_regret": 1.2443877779775084e-05,
+          "mean_word_nll": 4.96033857223856,
+          "word_hits": 133,
+          "documents": 384
+        },
+        "fixed_midpoint_12": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 8,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.972680843314592,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "fixed_midpoint_16": {
+          "released": 8,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 8,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.972680843314592,
+          "word_hits": 134,
+          "documents": 384
+        }
+      },
+      "best_fixed_by_kl": "priority/bartowski/mradermacher/quantfactory",
+      "best_metadata_by_kl": "documented_imatrix",
+      "best_fixed_by_nll": "priority/bartowski/mradermacher/quantfactory",
+      "in_budget_corrections": {
+        "priority/bartowski/mradermacher/quantfactory": {
+          "number": 3,
+          "checkpoints": [
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/wiki/all",
+            "smol360/wiki/all",
+            "qwen05/lambada/all"
+          ]
+        },
+        "priority/bartowski/quantfactory/mradermacher": {
+          "number": 3,
+          "checkpoints": [
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/wiki/all",
+            "smol360/wiki/all",
+            "qwen05/lambada/all"
+          ]
+        },
+        "priority/mradermacher/bartowski/quantfactory": {
+          "number": 4,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol360"
+          ],
+          "keys": [
+            "smol360/lambada/all",
+            "qwen05/wiki/all",
+            "lfm350/lambada/all",
+            "lfm350/wiki/all"
+          ]
+        },
+        "priority/mradermacher/quantfactory/bartowski": {
+          "number": 4,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol360"
+          ],
+          "keys": [
+            "smol360/lambada/all",
+            "qwen05/wiki/all",
+            "lfm350/lambada/all",
+            "lfm350/wiki/all"
+          ]
+        },
+        "priority/quantfactory/bartowski/mradermacher": {
+          "number": 8,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada/all",
+            "smol135/wiki/all",
+            "smol360/lambada/all",
+            "smol360/wiki/all",
+            "qwen05/lambada/all",
+            "qwen05/wiki/all",
+            "lfm350/lambada/all",
+            "lfm350/wiki/all"
+          ]
+        },
+        "priority/quantfactory/mradermacher/bartowski": {
+          "number": 8,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada/all",
+            "smol135/wiki/all",
+            "smol360/lambada/all",
+            "smol360/wiki/all",
+            "qwen05/lambada/all",
+            "qwen05/wiki/all",
+            "lfm350/lambada/all",
+            "lfm350/wiki/all"
+          ]
+        },
+        "smallest_file": {
+          "number": 6,
+          "checkpoints": [
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada/all",
+            "smol135/wiki/all",
+            "smol360/lambada/all",
+            "smol360/wiki/all",
+            "qwen05/lambada/all",
+            "qwen05/wiki/all"
+          ]
+        },
+        "largest_file": {
+          "number": 4,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol360"
+          ],
+          "keys": [
+            "smol360/lambada/all",
+            "qwen05/wiki/all",
+            "lfm350/lambada/all",
+            "lfm350/wiki/all"
+          ]
+        },
+        "explicit_i1": {
+          "number": 4,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol360"
+          ],
+          "keys": [
+            "smol360/lambada/all",
+            "qwen05/wiki/all",
+            "lfm350/lambada/all",
+            "lfm350/wiki/all"
+          ]
+        },
+        "documented_imatrix": {
+          "number": 3,
+          "checkpoints": [
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/wiki/all",
+            "smol360/wiki/all",
+            "qwen05/lambada/all"
+          ]
+        },
+        "qeval": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "stock": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "direct": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "certified": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "matched_midpoint": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_4": {
+          "number": 1,
+          "checkpoints": [
+            "smol360"
+          ],
+          "keys": [
+            "smol360/wiki/all"
+          ]
+        },
+        "fixed_midpoint_6": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_8": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_12": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_16": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        }
+      },
+      "billing": {
+        "certified": {
+          "teacher_bytes": 40954720,
+          "seconds": 82.46897280029953
+        },
+        "direct": {
+          "teacher_bytes": 61223776,
+          "seconds": 36.71173000021372
+        },
+        "stock": {
+          "teacher_bytes": 60632416,
+          "seconds": 5.968123500060756
+        },
+        "qeval": {
+          "teacher_bytes": 591360,
+          "seconds": 5.239307000127155
+        }
+      },
+      "claims": {
+        "common_corrected_keys": [],
+        "common_corrected_checkpoints": [],
+        "repeated_correction": false,
+        "paired_common_repeated": false,
+        "fewer_total_bytes": true,
+        "no_more_local_seconds": false,
+        "observed_deployment_improved": false
+      }
+    },
+    "primary_binary": {
+      "registered": 24,
+      "complete": 24,
+      "policies": {
+        "priority/bartowski/mradermacher/quantfactory": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 3,
+          "strict_hits": 20,
+          "mean_regret": 0.000419425313157358,
+          "mean_word_nll": 4.974451818210495,
+          "word_hits": 398,
+          "documents": 1152
+        },
+        "priority/bartowski/quantfactory/mradermacher": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 11,
+          "strict_hits": 12,
+          "mean_regret": 0.02570522800359354,
+          "mean_word_nll": 4.968412969180644,
+          "word_hits": 398,
+          "documents": 1152
+        },
+        "priority/mradermacher/bartowski/quantfactory": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 4,
+          "strict_hits": 20,
+          "mean_regret": 0.0058521530666301065,
+          "mean_word_nll": 4.985913354808635,
+          "word_hits": 400,
+          "documents": 1152
+        },
+        "priority/mradermacher/quantfactory/bartowski": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 12,
+          "strict_hits": 12,
+          "mean_regret": 0.036570683510539034,
+          "mean_word_nll": 4.991336042376925,
+          "word_hits": 402,
+          "documents": 1152
+        },
+        "priority/quantfactory/bartowski/mradermacher": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 19,
+          "strict_hits": 4,
+          "mean_regret": 0.05642375844750246,
+          "mean_word_nll": 4.973835656748933,
+          "word_hits": 400,
+          "documents": 1152
+        },
+        "priority/quantfactory/mradermacher/bartowski": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 20,
+          "strict_hits": 4,
+          "mean_regret": 0.06185648620097522,
+          "mean_word_nll": 4.9852971933470736,
+          "word_hits": 402,
+          "documents": 1152
+        },
+        "smallest_file": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 15,
+          "strict_hits": 8,
+          "mean_regret": 0.024457890940435042,
+          "mean_word_nll": 5.020443219018834,
+          "word_hits": 401,
+          "documents": 1152
+        },
+        "largest_file": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 8,
+          "strict_hits": 16,
+          "mean_regret": 0.03781802057369753,
+          "mean_word_nll": 4.939305792538734,
+          "word_hits": 399,
+          "documents": 1152
+        },
+        "explicit_i1": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 4,
+          "strict_hits": 20,
+          "mean_regret": 0.0058521530666301065,
+          "mean_word_nll": 4.985913354808635,
+          "word_hits": 400,
+          "documents": 1152
+        },
+        "documented_imatrix": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 3,
+          "strict_hits": 20,
+          "mean_regret": 0.000419425313157358,
+          "mean_word_nll": 4.974451818210495,
+          "word_hits": 398,
+          "documents": 1152
+        },
+        "qeval": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 23,
+          "mean_regret": 4.147959259925028e-06,
+          "mean_word_nll": 4.973567915085897,
+          "word_hits": 399,
+          "documents": 1152
+        },
+        "stock": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.977682005444574,
+          "word_hits": 400,
+          "documents": 1152
+        },
+        "direct": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.977682005444574,
+          "word_hits": 400,
+          "documents": 1152
+        },
+        "certified": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.977682005444574,
+          "word_hits": 400,
+          "documents": 1152
+        },
+        "matched_midpoint": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.977682005444574,
+          "word_hits": 400,
+          "documents": 1152
+        },
+        "fixed_midpoint_4": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 1,
+          "strict_hits": 22,
+          "mean_regret": 1.760975053357123e-05,
+          "mean_word_nll": 4.9749238037765675,
+          "word_hits": 399,
+          "documents": 1152
+        },
+        "fixed_midpoint_6": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 23,
+          "mean_regret": 4.147959259925028e-06,
+          "mean_word_nll": 4.973567915085897,
+          "word_hits": 399,
+          "documents": 1152
+        },
+        "fixed_midpoint_8": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 23,
+          "mean_regret": 4.147959259925028e-06,
+          "mean_word_nll": 4.973567915085897,
+          "word_hits": 399,
+          "documents": 1152
+        },
+        "fixed_midpoint_12": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.977682005444574,
+          "word_hits": 400,
+          "documents": 1152
+        },
+        "fixed_midpoint_16": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.977682005444574,
+          "word_hits": 400,
+          "documents": 1152
+        }
+      },
+      "best_fixed_by_kl": "priority/bartowski/mradermacher/quantfactory",
+      "best_metadata_by_kl": "documented_imatrix",
+      "best_fixed_by_nll": "priority/bartowski/quantfactory/mradermacher",
+      "in_budget_corrections": {
+        "priority/bartowski/mradermacher/quantfactory": {
+          "number": 3,
+          "checkpoints": [
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/wiki/bartowski_mradermacher",
+            "smol360/wiki/bartowski_mradermacher",
+            "qwen05/lambada/bartowski_mradermacher"
+          ]
+        },
+        "priority/bartowski/quantfactory/mradermacher": {
+          "number": 11,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada/mradermacher_quantfactory",
+            "smol135/wiki/bartowski_mradermacher",
+            "smol135/wiki/mradermacher_quantfactory",
+            "smol360/lambada/mradermacher_quantfactory",
+            "smol360/wiki/bartowski_mradermacher",
+            "smol360/wiki/mradermacher_quantfactory",
+            "qwen05/lambada/bartowski_mradermacher",
+            "qwen05/lambada/mradermacher_quantfactory",
+            "qwen05/wiki/mradermacher_quantfactory",
+            "lfm350/lambada/mradermacher_quantfactory",
+            "lfm350/wiki/mradermacher_quantfactory"
+          ]
+        },
+        "priority/mradermacher/bartowski/quantfactory": {
+          "number": 4,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol360"
+          ],
+          "keys": [
+            "smol360/lambada/bartowski_mradermacher",
+            "qwen05/wiki/bartowski_mradermacher",
+            "lfm350/lambada/bartowski_mradermacher",
+            "lfm350/wiki/bartowski_mradermacher"
+          ]
+        },
+        "priority/mradermacher/quantfactory/bartowski": {
+          "number": 12,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada/bartowski_quantfactory",
+            "smol135/wiki/bartowski_quantfactory",
+            "smol360/lambada/bartowski_mradermacher",
+            "smol360/lambada/bartowski_quantfactory",
+            "smol360/wiki/bartowski_quantfactory",
+            "qwen05/lambada/bartowski_quantfactory",
+            "qwen05/wiki/bartowski_mradermacher",
+            "qwen05/wiki/bartowski_quantfactory",
+            "lfm350/lambada/bartowski_mradermacher",
+            "lfm350/lambada/bartowski_quantfactory",
+            "lfm350/wiki/bartowski_mradermacher",
+            "lfm350/wiki/bartowski_quantfactory"
+          ]
+        },
+        "priority/quantfactory/bartowski/mradermacher": {
+          "number": 19,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada/bartowski_quantfactory",
+            "smol135/lambada/mradermacher_quantfactory",
+            "smol135/wiki/bartowski_mradermacher",
+            "smol135/wiki/bartowski_quantfactory",
+            "smol135/wiki/mradermacher_quantfactory",
+            "smol360/lambada/bartowski_quantfactory",
+            "smol360/lambada/mradermacher_quantfactory",
+            "smol360/wiki/bartowski_mradermacher",
+            "smol360/wiki/bartowski_quantfactory",
+            "smol360/wiki/mradermacher_quantfactory",
+            "qwen05/lambada/bartowski_mradermacher",
+            "qwen05/lambada/bartowski_quantfactory",
+            "qwen05/lambada/mradermacher_quantfactory",
+            "qwen05/wiki/bartowski_quantfactory",
+            "qwen05/wiki/mradermacher_quantfactory",
+            "lfm350/lambada/bartowski_quantfactory",
+            "lfm350/lambada/mradermacher_quantfactory",
+            "lfm350/wiki/bartowski_quantfactory",
+            "lfm350/wiki/mradermacher_quantfactory"
+          ]
+        },
+        "priority/quantfactory/mradermacher/bartowski": {
+          "number": 20,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada/bartowski_quantfactory",
+            "smol135/lambada/mradermacher_quantfactory",
+            "smol135/wiki/bartowski_quantfactory",
+            "smol135/wiki/mradermacher_quantfactory",
+            "smol360/lambada/bartowski_mradermacher",
+            "smol360/lambada/bartowski_quantfactory",
+            "smol360/lambada/mradermacher_quantfactory",
+            "smol360/wiki/bartowski_quantfactory",
+            "smol360/wiki/mradermacher_quantfactory",
+            "qwen05/lambada/bartowski_quantfactory",
+            "qwen05/lambada/mradermacher_quantfactory",
+            "qwen05/wiki/bartowski_mradermacher",
+            "qwen05/wiki/bartowski_quantfactory",
+            "qwen05/wiki/mradermacher_quantfactory",
+            "lfm350/lambada/bartowski_mradermacher",
+            "lfm350/lambada/bartowski_quantfactory",
+            "lfm350/lambada/mradermacher_quantfactory",
+            "lfm350/wiki/bartowski_mradermacher",
+            "lfm350/wiki/bartowski_quantfactory",
+            "lfm350/wiki/mradermacher_quantfactory"
+          ]
+        },
+        "smallest_file": {
+          "number": 15,
+          "checkpoints": [
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada/bartowski_quantfactory",
+            "smol135/lambada/mradermacher_quantfactory",
+            "smol135/wiki/bartowski_mradermacher",
+            "smol135/wiki/bartowski_quantfactory",
+            "smol135/wiki/mradermacher_quantfactory",
+            "smol360/lambada/bartowski_quantfactory",
+            "smol360/lambada/mradermacher_quantfactory",
+            "smol360/wiki/bartowski_mradermacher",
+            "smol360/wiki/bartowski_quantfactory",
+            "smol360/wiki/mradermacher_quantfactory",
+            "qwen05/lambada/bartowski_mradermacher",
+            "qwen05/lambada/bartowski_quantfactory",
+            "qwen05/lambada/mradermacher_quantfactory",
+            "qwen05/wiki/bartowski_quantfactory",
+            "qwen05/wiki/mradermacher_quantfactory"
+          ]
+        },
+        "largest_file": {
+          "number": 8,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol360"
+          ],
+          "keys": [
+            "smol360/lambada/bartowski_mradermacher",
+            "qwen05/wiki/bartowski_mradermacher",
+            "lfm350/lambada/bartowski_mradermacher",
+            "lfm350/lambada/bartowski_quantfactory",
+            "lfm350/lambada/mradermacher_quantfactory",
+            "lfm350/wiki/bartowski_mradermacher",
+            "lfm350/wiki/bartowski_quantfactory",
+            "lfm350/wiki/mradermacher_quantfactory"
+          ]
+        },
+        "explicit_i1": {
+          "number": 4,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol360"
+          ],
+          "keys": [
+            "smol360/lambada/bartowski_mradermacher",
+            "qwen05/wiki/bartowski_mradermacher",
+            "lfm350/lambada/bartowski_mradermacher",
+            "lfm350/wiki/bartowski_mradermacher"
+          ]
+        },
+        "documented_imatrix": {
+          "number": 3,
+          "checkpoints": [
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/wiki/bartowski_mradermacher",
+            "smol360/wiki/bartowski_mradermacher",
+            "qwen05/lambada/bartowski_mradermacher"
+          ]
+        },
+        "qeval": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "stock": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "direct": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "certified": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "matched_midpoint": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_4": {
+          "number": 1,
+          "checkpoints": [
+            "smol360"
+          ],
+          "keys": [
+            "smol360/wiki/bartowski_mradermacher"
+          ]
+        },
+        "fixed_midpoint_6": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_8": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_12": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_16": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        }
+      },
+      "billing": {
+        "certified": {
+          "teacher_bytes": 87616032,
+          "seconds": 105.85455980041297
+        },
+        "direct": {
+          "teacher_bytes": 183671328,
+          "seconds": 69.08961140044266
+        },
+        "stock": {
+          "teacher_bytes": 181897248,
+          "seconds": 15.07120610011043
+        },
+        "qeval": {
+          "teacher_bytes": 1774080,
+          "seconds": 12.874142200278584
+        }
+      }
+    },
+    "secondary_triple": {
+      "registered": 24,
+      "complete": 24,
+      "policies": {
+        "priority/bartowski/mradermacher/quantfactory": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 8,
+          "strict_hits": 16,
+          "mean_regret": 0.015623897245040638,
+          "mean_word_nll": 4.962990281612355,
+          "word_hits": 132,
+          "documents": 384
+        },
+        "priority/bartowski/quantfactory/mradermacher": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 8,
+          "strict_hits": 16,
+          "mean_regret": 0.015623897245040638,
+          "mean_word_nll": 4.962990281612355,
+          "word_hits": 132,
+          "documents": 384
+        },
+        "priority/mradermacher/bartowski/quantfactory": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 16,
+          "strict_hits": 8,
+          "mean_regret": 0.03192208050545888,
+          "mean_word_nll": 4.997374891406776,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "priority/mradermacher/quantfactory/bartowski": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 16,
+          "strict_hits": 8,
+          "mean_regret": 0.03192208050545888,
+          "mean_word_nll": 4.997374891406776,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "priority/quantfactory/bartowski/mradermacher": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 24,
+          "strict_hits": 0,
+          "mean_regret": 0.1077794885767674,
+          "mean_word_nll": 4.979258344317222,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "priority/quantfactory/mradermacher/bartowski": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 24,
+          "strict_hits": 0,
+          "mean_regret": 0.1077794885767674,
+          "mean_word_nll": 4.979258344317222,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "smallest_file": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 20,
+          "strict_hits": 4,
+          "mean_regret": 0.05161952871026316,
+          "mean_word_nll": 5.032848265103305,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "largest_file": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 18,
+          "strict_hits": 6,
+          "mean_regret": 0.07165972316015688,
+          "mean_word_nll": 4.911142125383155,
+          "word_hits": 133,
+          "documents": 384
+        },
+        "explicit_i1": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 16,
+          "strict_hits": 8,
+          "mean_regret": 0.03192208050545888,
+          "mean_word_nll": 4.997374891406776,
+          "word_hits": 134,
+          "documents": 384
+        },
+        "documented_imatrix": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 8,
+          "strict_hits": 16,
+          "mean_regret": 0.015623897245040638,
+          "mean_word_nll": 4.962990281612355,
+          "word_hits": 132,
+          "documents": 384
+        },
+        "qeval": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.98228694710205,
+          "word_hits": 130,
+          "documents": 384
+        },
+        "stock": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.98228694710205,
+          "word_hits": 130,
+          "documents": 384
+        },
+        "direct": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.98228694710205,
+          "word_hits": 130,
+          "documents": 384
+        },
+        "certified": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.98228694710205,
+          "word_hits": 130,
+          "documents": 384
+        },
+        "matched_midpoint": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.98228694710205,
+          "word_hits": 130,
+          "documents": 384
+        },
+        "fixed_midpoint_4": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 5,
+          "strict_hits": 19,
+          "mean_regret": 0.0007350626311945087,
+          "mean_word_nll": 4.975061149449087,
+          "word_hits": 130,
+          "documents": 384
+        },
+        "fixed_midpoint_6": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.98228694710205,
+          "word_hits": 130,
+          "documents": 384
+        },
+        "fixed_midpoint_8": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.98228694710205,
+          "word_hits": 130,
+          "documents": 384
+        },
+        "fixed_midpoint_12": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.98228694710205,
+          "word_hits": 130,
+          "documents": 384
+        },
+        "fixed_midpoint_16": {
+          "released": 24,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 24,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.98228694710205,
+          "word_hits": 130,
+          "documents": 384
+        }
+      },
+      "best_fixed_by_kl": "priority/bartowski/mradermacher/quantfactory",
+      "best_metadata_by_kl": "documented_imatrix",
+      "best_fixed_by_nll": "priority/bartowski/mradermacher/quantfactory",
+      "in_budget_corrections": {
+        "priority/bartowski/mradermacher/quantfactory": {
+          "number": 8,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-1/all",
+            "smol135/wiki-1/all",
+            "smol135/wiki-2/all",
+            "smol360/wiki-1/all",
+            "smol360/wiki-3/all",
+            "qwen05/lambada-1/all",
+            "lfm350/lambada-2/all",
+            "lfm350/wiki-1/all"
+          ]
+        },
+        "priority/bartowski/quantfactory/mradermacher": {
+          "number": 8,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-1/all",
+            "smol135/wiki-1/all",
+            "smol135/wiki-2/all",
+            "smol360/wiki-1/all",
+            "smol360/wiki-3/all",
+            "qwen05/lambada-1/all",
+            "lfm350/lambada-2/all",
+            "lfm350/wiki-1/all"
+          ]
+        },
+        "priority/mradermacher/bartowski/quantfactory": {
+          "number": 16,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-2/all",
+            "smol135/lambada-3/all",
+            "smol135/wiki-3/all",
+            "smol360/lambada-1/all",
+            "smol360/lambada-2/all",
+            "smol360/lambada-3/all",
+            "smol360/wiki-2/all",
+            "qwen05/lambada-2/all",
+            "qwen05/lambada-3/all",
+            "qwen05/wiki-1/all",
+            "qwen05/wiki-2/all",
+            "qwen05/wiki-3/all",
+            "lfm350/lambada-1/all",
+            "lfm350/lambada-3/all",
+            "lfm350/wiki-2/all",
+            "lfm350/wiki-3/all"
+          ]
+        },
+        "priority/mradermacher/quantfactory/bartowski": {
+          "number": 16,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-2/all",
+            "smol135/lambada-3/all",
+            "smol135/wiki-3/all",
+            "smol360/lambada-1/all",
+            "smol360/lambada-2/all",
+            "smol360/lambada-3/all",
+            "smol360/wiki-2/all",
+            "qwen05/lambada-2/all",
+            "qwen05/lambada-3/all",
+            "qwen05/wiki-1/all",
+            "qwen05/wiki-2/all",
+            "qwen05/wiki-3/all",
+            "lfm350/lambada-1/all",
+            "lfm350/lambada-3/all",
+            "lfm350/wiki-2/all",
+            "lfm350/wiki-3/all"
+          ]
+        },
+        "priority/quantfactory/bartowski/mradermacher": {
+          "number": 24,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-1/all",
+            "smol135/lambada-2/all",
+            "smol135/lambada-3/all",
+            "smol135/wiki-1/all",
+            "smol135/wiki-2/all",
+            "smol135/wiki-3/all",
+            "smol360/lambada-1/all",
+            "smol360/lambada-2/all",
+            "smol360/lambada-3/all",
+            "smol360/wiki-1/all",
+            "smol360/wiki-2/all",
+            "smol360/wiki-3/all",
+            "qwen05/lambada-1/all",
+            "qwen05/lambada-2/all",
+            "qwen05/lambada-3/all",
+            "qwen05/wiki-1/all",
+            "qwen05/wiki-2/all",
+            "qwen05/wiki-3/all",
+            "lfm350/lambada-1/all",
+            "lfm350/lambada-2/all",
+            "lfm350/lambada-3/all",
+            "lfm350/wiki-1/all",
+            "lfm350/wiki-2/all",
+            "lfm350/wiki-3/all"
+          ]
+        },
+        "priority/quantfactory/mradermacher/bartowski": {
+          "number": 24,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-1/all",
+            "smol135/lambada-2/all",
+            "smol135/lambada-3/all",
+            "smol135/wiki-1/all",
+            "smol135/wiki-2/all",
+            "smol135/wiki-3/all",
+            "smol360/lambada-1/all",
+            "smol360/lambada-2/all",
+            "smol360/lambada-3/all",
+            "smol360/wiki-1/all",
+            "smol360/wiki-2/all",
+            "smol360/wiki-3/all",
+            "qwen05/lambada-1/all",
+            "qwen05/lambada-2/all",
+            "qwen05/lambada-3/all",
+            "qwen05/wiki-1/all",
+            "qwen05/wiki-2/all",
+            "qwen05/wiki-3/all",
+            "lfm350/lambada-1/all",
+            "lfm350/lambada-2/all",
+            "lfm350/lambada-3/all",
+            "lfm350/wiki-1/all",
+            "lfm350/wiki-2/all",
+            "lfm350/wiki-3/all"
+          ]
+        },
+        "smallest_file": {
+          "number": 20,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-1/all",
+            "smol135/lambada-2/all",
+            "smol135/lambada-3/all",
+            "smol135/wiki-1/all",
+            "smol135/wiki-2/all",
+            "smol135/wiki-3/all",
+            "smol360/lambada-1/all",
+            "smol360/lambada-2/all",
+            "smol360/lambada-3/all",
+            "smol360/wiki-1/all",
+            "smol360/wiki-2/all",
+            "smol360/wiki-3/all",
+            "qwen05/lambada-1/all",
+            "qwen05/lambada-2/all",
+            "qwen05/lambada-3/all",
+            "qwen05/wiki-1/all",
+            "qwen05/wiki-2/all",
+            "qwen05/wiki-3/all",
+            "lfm350/lambada-2/all",
+            "lfm350/wiki-1/all"
+          ]
+        },
+        "largest_file": {
+          "number": 18,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-2/all",
+            "smol135/lambada-3/all",
+            "smol135/wiki-3/all",
+            "smol360/lambada-1/all",
+            "smol360/lambada-2/all",
+            "smol360/lambada-3/all",
+            "smol360/wiki-2/all",
+            "qwen05/lambada-2/all",
+            "qwen05/lambada-3/all",
+            "qwen05/wiki-1/all",
+            "qwen05/wiki-2/all",
+            "qwen05/wiki-3/all",
+            "lfm350/lambada-1/all",
+            "lfm350/lambada-2/all",
+            "lfm350/lambada-3/all",
+            "lfm350/wiki-1/all",
+            "lfm350/wiki-2/all",
+            "lfm350/wiki-3/all"
+          ]
+        },
+        "explicit_i1": {
+          "number": 16,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-2/all",
+            "smol135/lambada-3/all",
+            "smol135/wiki-3/all",
+            "smol360/lambada-1/all",
+            "smol360/lambada-2/all",
+            "smol360/lambada-3/all",
+            "smol360/wiki-2/all",
+            "qwen05/lambada-2/all",
+            "qwen05/lambada-3/all",
+            "qwen05/wiki-1/all",
+            "qwen05/wiki-2/all",
+            "qwen05/wiki-3/all",
+            "lfm350/lambada-1/all",
+            "lfm350/lambada-3/all",
+            "lfm350/wiki-2/all",
+            "lfm350/wiki-3/all"
+          ]
+        },
+        "documented_imatrix": {
+          "number": 8,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-1/all",
+            "smol135/wiki-1/all",
+            "smol135/wiki-2/all",
+            "smol360/wiki-1/all",
+            "smol360/wiki-3/all",
+            "qwen05/lambada-1/all",
+            "lfm350/lambada-2/all",
+            "lfm350/wiki-1/all"
+          ]
+        },
+        "qeval": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "stock": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "direct": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "certified": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "matched_midpoint": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_4": {
+          "number": 5,
+          "checkpoints": [
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/wiki-2/all",
+            "smol360/lambada-1/all",
+            "smol360/wiki-3/all",
+            "qwen05/lambada-2/all",
+            "qwen05/lambada-3/all"
+          ]
+        },
+        "fixed_midpoint_6": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_8": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_12": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_16": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        }
+      },
+      "billing": {
+        "certified": {
+          "teacher_bytes": 34490912,
+          "seconds": 95.37883979984326
+        },
+        "direct": {
+          "teacher_bytes": 61224480,
+          "seconds": 48.56463639985304
+        },
+        "stock": {
+          "teacher_bytes": 60633120,
+          "seconds": 7.466230099904351
+        },
+        "qeval": {
+          "teacher_bytes": 591360,
+          "seconds": 7.16195869987132
+        }
+      }
+    },
+    "secondary_binary": {
+      "registered": 72,
+      "complete": 72,
+      "policies": {
+        "priority/bartowski/mradermacher/quantfactory": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 10,
+          "strict_hits": 62,
+          "mean_regret": 0.008389422515456758,
+          "mean_word_nll": 4.974451818210495,
+          "word_hits": 398,
+          "documents": 1152
+        },
+        "priority/bartowski/quantfactory/mradermacher": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 32,
+          "strict_hits": 40,
+          "mean_regret": 0.03367522520589293,
+          "mean_word_nll": 4.968412969180644,
+          "word_hits": 398,
+          "documents": 1152
+        },
+        "priority/mradermacher/bartowski/quantfactory": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 18,
+          "strict_hits": 54,
+          "mean_regret": 0.013822150268929505,
+          "mean_word_nll": 4.985913354808635,
+          "word_hits": 400,
+          "documents": 1152
+        },
+        "priority/mradermacher/quantfactory/bartowski": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 40,
+          "strict_hits": 32,
+          "mean_regret": 0.044540680712838426,
+          "mean_word_nll": 4.991336042376925,
+          "word_hits": 402,
+          "documents": 1152
+        },
+        "priority/quantfactory/bartowski/mradermacher": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 54,
+          "strict_hits": 18,
+          "mean_regret": 0.06439375564980185,
+          "mean_word_nll": 4.973835656748933,
+          "word_hits": 400,
+          "documents": 1152
+        },
+        "priority/quantfactory/mradermacher/bartowski": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 62,
+          "strict_hits": 10,
+          "mean_regret": 0.0698264834032746,
+          "mean_word_nll": 4.9852971933470736,
+          "word_hits": 402,
+          "documents": 1152
+        },
+        "smallest_file": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 46,
+          "strict_hits": 26,
+          "mean_regret": 0.03242788814273444,
+          "mean_word_nll": 5.0204432190188335,
+          "word_hits": 401,
+          "documents": 1152
+        },
+        "largest_file": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 26,
+          "strict_hits": 46,
+          "mean_regret": 0.04578801777599692,
+          "mean_word_nll": 4.939305792538734,
+          "word_hits": 399,
+          "documents": 1152
+        },
+        "explicit_i1": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 18,
+          "strict_hits": 54,
+          "mean_regret": 0.013822150268929505,
+          "mean_word_nll": 4.985913354808635,
+          "word_hits": 400,
+          "documents": 1152
+        },
+        "documented_imatrix": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 10,
+          "strict_hits": 62,
+          "mean_regret": 0.008389422515456758,
+          "mean_word_nll": 4.974451818210495,
+          "word_hits": 398,
+          "documents": 1152
+        },
+        "qeval": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 72,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.971465556891893,
+          "word_hits": 395,
+          "documents": 1152
+        },
+        "stock": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 72,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.971465556891893,
+          "word_hits": 395,
+          "documents": 1152
+        },
+        "direct": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 72,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.971465556891893,
+          "word_hits": 395,
+          "documents": 1152
+        },
+        "certified": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 72,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.971465556891893,
+          "word_hits": 395,
+          "documents": 1152
+        },
+        "matched_midpoint": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 72,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.971465556891893,
+          "word_hits": 395,
+          "documents": 1152
+        },
+        "fixed_midpoint_4": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 5,
+          "strict_hits": 67,
+          "mean_regret": 0.0002450208770648362,
+          "mean_word_nll": 4.969056957674238,
+          "word_hits": 395,
+          "documents": 1152
+        },
+        "fixed_midpoint_6": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 72,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.971465556891893,
+          "word_hits": 395,
+          "documents": 1152
+        },
+        "fixed_midpoint_8": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 72,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.971465556891893,
+          "word_hits": 395,
+          "documents": 1152
+        },
+        "fixed_midpoint_12": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 72,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.971465556891893,
+          "word_hits": 395,
+          "documents": 1152
+        },
+        "fixed_midpoint_16": {
+          "released": 72,
+          "abstain": 0,
+          "mistakes": 0,
+          "strict_hits": 72,
+          "mean_regret": 0.0,
+          "mean_word_nll": 4.971465556891893,
+          "word_hits": 395,
+          "documents": 1152
+        }
+      },
+      "best_fixed_by_kl": "priority/bartowski/mradermacher/quantfactory",
+      "best_metadata_by_kl": "documented_imatrix",
+      "best_fixed_by_nll": "priority/bartowski/quantfactory/mradermacher",
+      "in_budget_corrections": {
+        "priority/bartowski/mradermacher/quantfactory": {
+          "number": 10,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-1/bartowski_mradermacher",
+            "smol135/wiki-1/bartowski_mradermacher",
+            "smol135/wiki-2/bartowski_mradermacher",
+            "smol360/wiki-1/bartowski_mradermacher",
+            "smol360/wiki-3/bartowski_mradermacher",
+            "qwen05/lambada-1/bartowski_mradermacher",
+            "lfm350/lambada-1/mradermacher_quantfactory",
+            "lfm350/lambada-2/bartowski_mradermacher",
+            "lfm350/lambada-2/bartowski_quantfactory",
+            "lfm350/wiki-1/bartowski_mradermacher"
+          ]
+        },
+        "priority/bartowski/quantfactory/mradermacher": {
+          "number": 32,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-1/bartowski_mradermacher",
+            "smol135/lambada-1/mradermacher_quantfactory",
+            "smol135/lambada-2/mradermacher_quantfactory",
+            "smol135/lambada-3/mradermacher_quantfactory",
+            "smol135/wiki-1/bartowski_mradermacher",
+            "smol135/wiki-1/mradermacher_quantfactory",
+            "smol135/wiki-2/bartowski_mradermacher",
+            "smol135/wiki-2/mradermacher_quantfactory",
+            "smol135/wiki-3/mradermacher_quantfactory",
+            "smol360/lambada-1/mradermacher_quantfactory",
+            "smol360/lambada-2/mradermacher_quantfactory",
+            "smol360/lambada-3/mradermacher_quantfactory",
+            "smol360/wiki-1/bartowski_mradermacher",
+            "smol360/wiki-1/mradermacher_quantfactory",
+            "smol360/wiki-2/mradermacher_quantfactory",
+            "smol360/wiki-3/bartowski_mradermacher",
+            "smol360/wiki-3/mradermacher_quantfactory",
+            "qwen05/lambada-1/bartowski_mradermacher",
+            "qwen05/lambada-1/mradermacher_quantfactory",
+            "qwen05/lambada-2/mradermacher_quantfactory",
+            "qwen05/lambada-3/mradermacher_quantfactory",
+            "qwen05/wiki-1/mradermacher_quantfactory",
+            "qwen05/wiki-2/mradermacher_quantfactory",
+            "qwen05/wiki-3/mradermacher_quantfactory",
+            "lfm350/lambada-2/bartowski_mradermacher",
+            "lfm350/lambada-2/bartowski_quantfactory",
+            "lfm350/lambada-2/mradermacher_quantfactory",
+            "lfm350/lambada-3/mradermacher_quantfactory",
+            "lfm350/wiki-1/bartowski_mradermacher",
+            "lfm350/wiki-1/mradermacher_quantfactory",
+            "lfm350/wiki-2/mradermacher_quantfactory",
+            "lfm350/wiki-3/mradermacher_quantfactory"
+          ]
+        },
+        "priority/mradermacher/bartowski/quantfactory": {
+          "number": 18,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-2/bartowski_mradermacher",
+            "smol135/lambada-3/bartowski_mradermacher",
+            "smol135/wiki-3/bartowski_mradermacher",
+            "smol360/lambada-1/bartowski_mradermacher",
+            "smol360/lambada-2/bartowski_mradermacher",
+            "smol360/lambada-3/bartowski_mradermacher",
+            "smol360/wiki-2/bartowski_mradermacher",
+            "qwen05/lambada-2/bartowski_mradermacher",
+            "qwen05/lambada-3/bartowski_mradermacher",
+            "qwen05/wiki-1/bartowski_mradermacher",
+            "qwen05/wiki-2/bartowski_mradermacher",
+            "qwen05/wiki-3/bartowski_mradermacher",
+            "lfm350/lambada-1/bartowski_mradermacher",
+            "lfm350/lambada-1/mradermacher_quantfactory",
+            "lfm350/lambada-2/bartowski_quantfactory",
+            "lfm350/lambada-3/bartowski_mradermacher",
+            "lfm350/wiki-2/bartowski_mradermacher",
+            "lfm350/wiki-3/bartowski_mradermacher"
+          ]
+        },
+        "priority/mradermacher/quantfactory/bartowski": {
+          "number": 40,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-1/bartowski_quantfactory",
+            "smol135/lambada-2/bartowski_mradermacher",
+            "smol135/lambada-2/bartowski_quantfactory",
+            "smol135/lambada-3/bartowski_mradermacher",
+            "smol135/lambada-3/bartowski_quantfactory",
+            "smol135/wiki-1/bartowski_quantfactory",
+            "smol135/wiki-2/bartowski_quantfactory",
+            "smol135/wiki-3/bartowski_mradermacher",
+            "smol135/wiki-3/bartowski_quantfactory",
+            "smol360/lambada-1/bartowski_mradermacher",
+            "smol360/lambada-1/bartowski_quantfactory",
+            "smol360/lambada-2/bartowski_mradermacher",
+            "smol360/lambada-2/bartowski_quantfactory",
+            "smol360/lambada-3/bartowski_mradermacher",
+            "smol360/lambada-3/bartowski_quantfactory",
+            "smol360/wiki-1/bartowski_quantfactory",
+            "smol360/wiki-2/bartowski_mradermacher",
+            "smol360/wiki-2/bartowski_quantfactory",
+            "smol360/wiki-3/bartowski_quantfactory",
+            "qwen05/lambada-1/bartowski_quantfactory",
+            "qwen05/lambada-2/bartowski_mradermacher",
+            "qwen05/lambada-2/bartowski_quantfactory",
+            "qwen05/lambada-3/bartowski_mradermacher",
+            "qwen05/lambada-3/bartowski_quantfactory",
+            "qwen05/wiki-1/bartowski_mradermacher",
+            "qwen05/wiki-1/bartowski_quantfactory",
+            "qwen05/wiki-2/bartowski_mradermacher",
+            "qwen05/wiki-2/bartowski_quantfactory",
+            "qwen05/wiki-3/bartowski_mradermacher",
+            "qwen05/wiki-3/bartowski_quantfactory",
+            "lfm350/lambada-1/bartowski_mradermacher",
+            "lfm350/lambada-1/bartowski_quantfactory",
+            "lfm350/lambada-1/mradermacher_quantfactory",
+            "lfm350/lambada-3/bartowski_mradermacher",
+            "lfm350/lambada-3/bartowski_quantfactory",
+            "lfm350/wiki-1/bartowski_quantfactory",
+            "lfm350/wiki-2/bartowski_mradermacher",
+            "lfm350/wiki-2/bartowski_quantfactory",
+            "lfm350/wiki-3/bartowski_mradermacher",
+            "lfm350/wiki-3/bartowski_quantfactory"
+          ]
+        },
+        "priority/quantfactory/bartowski/mradermacher": {
+          "number": 54,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-1/bartowski_mradermacher",
+            "smol135/lambada-1/bartowski_quantfactory",
+            "smol135/lambada-1/mradermacher_quantfactory",
+            "smol135/lambada-2/bartowski_quantfactory",
+            "smol135/lambada-2/mradermacher_quantfactory",
+            "smol135/lambada-3/bartowski_quantfactory",
+            "smol135/lambada-3/mradermacher_quantfactory",
+            "smol135/wiki-1/bartowski_mradermacher",
+            "smol135/wiki-1/bartowski_quantfactory",
+            "smol135/wiki-1/mradermacher_quantfactory",
+            "smol135/wiki-2/bartowski_mradermacher",
+            "smol135/wiki-2/bartowski_quantfactory",
+            "smol135/wiki-2/mradermacher_quantfactory",
+            "smol135/wiki-3/bartowski_quantfactory",
+            "smol135/wiki-3/mradermacher_quantfactory",
+            "smol360/lambada-1/bartowski_quantfactory",
+            "smol360/lambada-1/mradermacher_quantfactory",
+            "smol360/lambada-2/bartowski_quantfactory",
+            "smol360/lambada-2/mradermacher_quantfactory",
+            "smol360/lambada-3/bartowski_quantfactory",
+            "smol360/lambada-3/mradermacher_quantfactory",
+            "smol360/wiki-1/bartowski_mradermacher",
+            "smol360/wiki-1/bartowski_quantfactory",
+            "smol360/wiki-1/mradermacher_quantfactory",
+            "smol360/wiki-2/bartowski_quantfactory",
+            "smol360/wiki-2/mradermacher_quantfactory",
+            "smol360/wiki-3/bartowski_mradermacher",
+            "smol360/wiki-3/bartowski_quantfactory",
+            "smol360/wiki-3/mradermacher_quantfactory",
+            "qwen05/lambada-1/bartowski_mradermacher",
+            "qwen05/lambada-1/bartowski_quantfactory",
+            "qwen05/lambada-1/mradermacher_quantfactory",
+            "qwen05/lambada-2/bartowski_quantfactory",
+            "qwen05/lambada-2/mradermacher_quantfactory",
+            "qwen05/lambada-3/bartowski_quantfactory",
+            "qwen05/lambada-3/mradermacher_quantfactory",
+            "qwen05/wiki-1/bartowski_quantfactory",
+            "qwen05/wiki-1/mradermacher_quantfactory",
+            "qwen05/wiki-2/bartowski_quantfactory",
+            "qwen05/wiki-2/mradermacher_quantfactory",
+            "qwen05/wiki-3/bartowski_quantfactory",
+            "qwen05/wiki-3/mradermacher_quantfactory",
+            "lfm350/lambada-1/bartowski_quantfactory",
+            "lfm350/lambada-2/bartowski_mradermacher",
+            "lfm350/lambada-2/mradermacher_quantfactory",
+            "lfm350/lambada-3/bartowski_quantfactory",
+            "lfm350/lambada-3/mradermacher_quantfactory",
+            "lfm350/wiki-1/bartowski_mradermacher",
+            "lfm350/wiki-1/bartowski_quantfactory",
+            "lfm350/wiki-1/mradermacher_quantfactory",
+            "lfm350/wiki-2/bartowski_quantfactory",
+            "lfm350/wiki-2/mradermacher_quantfactory",
+            "lfm350/wiki-3/bartowski_quantfactory",
+            "lfm350/wiki-3/mradermacher_quantfactory"
+          ]
+        },
+        "priority/quantfactory/mradermacher/bartowski": {
+          "number": 62,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-1/bartowski_quantfactory",
+            "smol135/lambada-1/mradermacher_quantfactory",
+            "smol135/lambada-2/bartowski_mradermacher",
+            "smol135/lambada-2/bartowski_quantfactory",
+            "smol135/lambada-2/mradermacher_quantfactory",
+            "smol135/lambada-3/bartowski_mradermacher",
+            "smol135/lambada-3/bartowski_quantfactory",
+            "smol135/lambada-3/mradermacher_quantfactory",
+            "smol135/wiki-1/bartowski_quantfactory",
+            "smol135/wiki-1/mradermacher_quantfactory",
+            "smol135/wiki-2/bartowski_quantfactory",
+            "smol135/wiki-2/mradermacher_quantfactory",
+            "smol135/wiki-3/bartowski_mradermacher",
+            "smol135/wiki-3/bartowski_quantfactory",
+            "smol135/wiki-3/mradermacher_quantfactory",
+            "smol360/lambada-1/bartowski_mradermacher",
+            "smol360/lambada-1/bartowski_quantfactory",
+            "smol360/lambada-1/mradermacher_quantfactory",
+            "smol360/lambada-2/bartowski_mradermacher",
+            "smol360/lambada-2/bartowski_quantfactory",
+            "smol360/lambada-2/mradermacher_quantfactory",
+            "smol360/lambada-3/bartowski_mradermacher",
+            "smol360/lambada-3/bartowski_quantfactory",
+            "smol360/lambada-3/mradermacher_quantfactory",
+            "smol360/wiki-1/bartowski_quantfactory",
+            "smol360/wiki-1/mradermacher_quantfactory",
+            "smol360/wiki-2/bartowski_mradermacher",
+            "smol360/wiki-2/bartowski_quantfactory",
+            "smol360/wiki-2/mradermacher_quantfactory",
+            "smol360/wiki-3/bartowski_quantfactory",
+            "smol360/wiki-3/mradermacher_quantfactory",
+            "qwen05/lambada-1/bartowski_quantfactory",
+            "qwen05/lambada-1/mradermacher_quantfactory",
+            "qwen05/lambada-2/bartowski_mradermacher",
+            "qwen05/lambada-2/bartowski_quantfactory",
+            "qwen05/lambada-2/mradermacher_quantfactory",
+            "qwen05/lambada-3/bartowski_mradermacher",
+            "qwen05/lambada-3/bartowski_quantfactory",
+            "qwen05/lambada-3/mradermacher_quantfactory",
+            "qwen05/wiki-1/bartowski_mradermacher",
+            "qwen05/wiki-1/bartowski_quantfactory",
+            "qwen05/wiki-1/mradermacher_quantfactory",
+            "qwen05/wiki-2/bartowski_mradermacher",
+            "qwen05/wiki-2/bartowski_quantfactory",
+            "qwen05/wiki-2/mradermacher_quantfactory",
+            "qwen05/wiki-3/bartowski_mradermacher",
+            "qwen05/wiki-3/bartowski_quantfactory",
+            "qwen05/wiki-3/mradermacher_quantfactory",
+            "lfm350/lambada-1/bartowski_mradermacher",
+            "lfm350/lambada-1/bartowski_quantfactory",
+            "lfm350/lambada-2/mradermacher_quantfactory",
+            "lfm350/lambada-3/bartowski_mradermacher",
+            "lfm350/lambada-3/bartowski_quantfactory",
+            "lfm350/lambada-3/mradermacher_quantfactory",
+            "lfm350/wiki-1/bartowski_quantfactory",
+            "lfm350/wiki-1/mradermacher_quantfactory",
+            "lfm350/wiki-2/bartowski_mradermacher",
+            "lfm350/wiki-2/bartowski_quantfactory",
+            "lfm350/wiki-2/mradermacher_quantfactory",
+            "lfm350/wiki-3/bartowski_mradermacher",
+            "lfm350/wiki-3/bartowski_quantfactory",
+            "lfm350/wiki-3/mradermacher_quantfactory"
+          ]
+        },
+        "smallest_file": {
+          "number": 46,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-1/bartowski_mradermacher",
+            "smol135/lambada-1/bartowski_quantfactory",
+            "smol135/lambada-1/mradermacher_quantfactory",
+            "smol135/lambada-2/bartowski_quantfactory",
+            "smol135/lambada-2/mradermacher_quantfactory",
+            "smol135/lambada-3/bartowski_quantfactory",
+            "smol135/lambada-3/mradermacher_quantfactory",
+            "smol135/wiki-1/bartowski_mradermacher",
+            "smol135/wiki-1/bartowski_quantfactory",
+            "smol135/wiki-1/mradermacher_quantfactory",
+            "smol135/wiki-2/bartowski_mradermacher",
+            "smol135/wiki-2/bartowski_quantfactory",
+            "smol135/wiki-2/mradermacher_quantfactory",
+            "smol135/wiki-3/bartowski_quantfactory",
+            "smol135/wiki-3/mradermacher_quantfactory",
+            "smol360/lambada-1/bartowski_quantfactory",
+            "smol360/lambada-1/mradermacher_quantfactory",
+            "smol360/lambada-2/bartowski_quantfactory",
+            "smol360/lambada-2/mradermacher_quantfactory",
+            "smol360/lambada-3/bartowski_quantfactory",
+            "smol360/lambada-3/mradermacher_quantfactory",
+            "smol360/wiki-1/bartowski_mradermacher",
+            "smol360/wiki-1/bartowski_quantfactory",
+            "smol360/wiki-1/mradermacher_quantfactory",
+            "smol360/wiki-2/bartowski_quantfactory",
+            "smol360/wiki-2/mradermacher_quantfactory",
+            "smol360/wiki-3/bartowski_mradermacher",
+            "smol360/wiki-3/bartowski_quantfactory",
+            "smol360/wiki-3/mradermacher_quantfactory",
+            "qwen05/lambada-1/bartowski_mradermacher",
+            "qwen05/lambada-1/bartowski_quantfactory",
+            "qwen05/lambada-1/mradermacher_quantfactory",
+            "qwen05/lambada-2/bartowski_quantfactory",
+            "qwen05/lambada-2/mradermacher_quantfactory",
+            "qwen05/lambada-3/bartowski_quantfactory",
+            "qwen05/lambada-3/mradermacher_quantfactory",
+            "qwen05/wiki-1/bartowski_quantfactory",
+            "qwen05/wiki-1/mradermacher_quantfactory",
+            "qwen05/wiki-2/bartowski_quantfactory",
+            "qwen05/wiki-2/mradermacher_quantfactory",
+            "qwen05/wiki-3/bartowski_quantfactory",
+            "qwen05/wiki-3/mradermacher_quantfactory",
+            "lfm350/lambada-1/mradermacher_quantfactory",
+            "lfm350/lambada-2/bartowski_mradermacher",
+            "lfm350/lambada-2/bartowski_quantfactory",
+            "lfm350/wiki-1/bartowski_mradermacher"
+          ]
+        },
+        "largest_file": {
+          "number": 26,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-2/bartowski_mradermacher",
+            "smol135/lambada-3/bartowski_mradermacher",
+            "smol135/wiki-3/bartowski_mradermacher",
+            "smol360/lambada-1/bartowski_mradermacher",
+            "smol360/lambada-2/bartowski_mradermacher",
+            "smol360/lambada-3/bartowski_mradermacher",
+            "smol360/wiki-2/bartowski_mradermacher",
+            "qwen05/lambada-2/bartowski_mradermacher",
+            "qwen05/lambada-3/bartowski_mradermacher",
+            "qwen05/wiki-1/bartowski_mradermacher",
+            "qwen05/wiki-2/bartowski_mradermacher",
+            "qwen05/wiki-3/bartowski_mradermacher",
+            "lfm350/lambada-1/bartowski_mradermacher",
+            "lfm350/lambada-1/bartowski_quantfactory",
+            "lfm350/lambada-2/mradermacher_quantfactory",
+            "lfm350/lambada-3/bartowski_mradermacher",
+            "lfm350/lambada-3/bartowski_quantfactory",
+            "lfm350/lambada-3/mradermacher_quantfactory",
+            "lfm350/wiki-1/bartowski_quantfactory",
+            "lfm350/wiki-1/mradermacher_quantfactory",
+            "lfm350/wiki-2/bartowski_mradermacher",
+            "lfm350/wiki-2/bartowski_quantfactory",
+            "lfm350/wiki-2/mradermacher_quantfactory",
+            "lfm350/wiki-3/bartowski_mradermacher",
+            "lfm350/wiki-3/bartowski_quantfactory",
+            "lfm350/wiki-3/mradermacher_quantfactory"
+          ]
+        },
+        "explicit_i1": {
+          "number": 18,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-2/bartowski_mradermacher",
+            "smol135/lambada-3/bartowski_mradermacher",
+            "smol135/wiki-3/bartowski_mradermacher",
+            "smol360/lambada-1/bartowski_mradermacher",
+            "smol360/lambada-2/bartowski_mradermacher",
+            "smol360/lambada-3/bartowski_mradermacher",
+            "smol360/wiki-2/bartowski_mradermacher",
+            "qwen05/lambada-2/bartowski_mradermacher",
+            "qwen05/lambada-3/bartowski_mradermacher",
+            "qwen05/wiki-1/bartowski_mradermacher",
+            "qwen05/wiki-2/bartowski_mradermacher",
+            "qwen05/wiki-3/bartowski_mradermacher",
+            "lfm350/lambada-1/bartowski_mradermacher",
+            "lfm350/lambada-1/mradermacher_quantfactory",
+            "lfm350/lambada-2/bartowski_quantfactory",
+            "lfm350/lambada-3/bartowski_mradermacher",
+            "lfm350/wiki-2/bartowski_mradermacher",
+            "lfm350/wiki-3/bartowski_mradermacher"
+          ]
+        },
+        "documented_imatrix": {
+          "number": 10,
+          "checkpoints": [
+            "lfm350",
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/lambada-1/bartowski_mradermacher",
+            "smol135/wiki-1/bartowski_mradermacher",
+            "smol135/wiki-2/bartowski_mradermacher",
+            "smol360/wiki-1/bartowski_mradermacher",
+            "smol360/wiki-3/bartowski_mradermacher",
+            "qwen05/lambada-1/bartowski_mradermacher",
+            "lfm350/lambada-1/mradermacher_quantfactory",
+            "lfm350/lambada-2/bartowski_mradermacher",
+            "lfm350/lambada-2/bartowski_quantfactory",
+            "lfm350/wiki-1/bartowski_mradermacher"
+          ]
+        },
+        "qeval": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "stock": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "direct": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "certified": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "matched_midpoint": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_4": {
+          "number": 5,
+          "checkpoints": [
+            "qwen05",
+            "smol135",
+            "smol360"
+          ],
+          "keys": [
+            "smol135/wiki-2/bartowski_mradermacher",
+            "smol360/lambada-1/bartowski_mradermacher",
+            "smol360/wiki-3/bartowski_mradermacher",
+            "qwen05/lambada-2/bartowski_mradermacher",
+            "qwen05/lambada-3/bartowski_mradermacher"
+          ]
+        },
+        "fixed_midpoint_6": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_8": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_12": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        },
+        "fixed_midpoint_16": {
+          "number": 0,
+          "checkpoints": [],
+          "keys": []
+        }
+      },
+      "billing": {
+        "certified": {
+          "teacher_bytes": 82798176,
+          "seconds": 99.48960089986213
+        },
+        "direct": {
+          "teacher_bytes": 183673440,
+          "seconds": 69.29204749979544
+        },
+        "stock": {
+          "teacher_bytes": 181899360,
+          "seconds": 14.882320199743845
+        },
+        "qeval": {
+          "teacher_bytes": 1774080,
+          "seconds": 13.64663889980875
+        }
+      }
+    }
+  }
+}

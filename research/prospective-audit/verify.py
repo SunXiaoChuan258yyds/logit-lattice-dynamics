@@ -372,6 +372,15 @@ def main():
                     "tiny-deployment/verify.py", "native/universal_tail/limits.py", "external-tasks/verify.py"):
         subprocess.run([sys.executable, "-B", ROOT / checker], check=True)
     verify_external_diagnostics()
+    for checker in ("library-information/verify.py","library-information/physical_summary.py",
+                    "publisher-transfer/verify.py","public-head/verify.py"):
+        subprocess.run([sys.executable, "-B", ROOT / checker], check=True)
+    subprocess.check_output([sys.executable, "-B", ROOT/"publisher-transfer/sensitivity-after-reveal.py"])
+    print("Document sensitivity: checked 100,000 paired draws and leave-one-out results.")
+    ev = ROOT / "transport-trial" / "evidence"
+    transport = subprocess.check_output([sys.executable, "-B", ROOT/"transport-trial/report.py", ev])
+    same(json.loads(transport), read(ev/"summary.json"), "paired HTTP transport")
+    print("Paired HTTP transport: 140 batches, 35 calibrations; all five settings verified.")
     print("All prospective core tables verified.")
 
 

@@ -1,0 +1,29 @@
+{
+  "verifier": "python -I -B verify.py --raw <publisher-transfer-work>",
+  "exit_code": 0,
+  "stdout": "Verified 16 file identities, 96 document identifiers, 128 registered decisions, physical budgets and dense outcomes.",
+  "input_registration_commit": "ce932c0ce27911da060446e34478b61a6afab145",
+  "packet_prediction_commit": "9bdd07122df386ae7408efb2eebcdb6c9d847ca2",
+  "public_head_companion_prediction_commit": "3f7f7e5c96fbd24bcda29bb1c46ec2f00009a2e7",
+  "file_sha256": {
+    "PROTOCOL.md": "3832a857c38694147bfabe7114e92c2edfbe10e28c49a8108916476cc814fcad",
+    "inputs.json": "fc3d92e1986857b044bfc48a48ac5b5a546e87050bf2a249d6b8ecf323709e36",
+    "preflight.json": "224417f1aa172bbabe9ff9b334405116545f4de31fb1804a87c3d85c4caaed8f",
+    "predictions.json": "44354eb7999e3e03f5aefb33e568c20f6ea0d1d8393ad8d7d2eded194b370e68",
+    "read_packets.py": "aadc22da447c78598af26db7aa20ee833e554e39a48b7da330398fa1a4d37f26",
+    "results.json": "3ec912d412efe24e8d0faf9f1353db6b8f9022488621b97437acdc8b1fca8160",
+    "open_truth.py": "a8ded40e0f73524b44e93cca429edf100e4feaa4cb7a29df47bdd8c825fa0f63",
+    "costs.json": "6ed9ba52940ba4c287742158e35032f21aeaca519c936f94b425ab58b451b737",
+    "raw-index.json": "083f1166e1f0b44f03526b9a7f983d8d25ac0625763ec63fb7c5442da01f927a",
+    "verify.py": "6e0e34f22ec3cb6e117374d88f7908520a0a1eb58156b00ddcd2c0e06a4db7bb",
+    "OUTCOMES.md": "15d80f97030d021643f93f0676c49f2051b7c3704ccbab54ef7ac93807f8cd44"
+  },
+  "registered_queries": 128,
+  "distinct_texts": 96,
+  "model_document_forwards": 1536,
+  "checked_raw_files": 1750,
+  "checked_raw_bytes": 6845304559,
+  "independent_replay": "Rehashed all indexed artifacts and rederived each document dense KL and target likelihood/greedy hit from FP32 logits and held-out IDs using separate log-sum-exp implementation; all assertions pass.",
+  "full_scope_allclose_absolute_kl_tolerance": 3e-12,
+  "observed_word_nll_absolute_tolerance": 3e-12
+}

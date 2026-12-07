@@ -1,0 +1,25 @@
+\section{What a catalogue teaches about the next comparison}
+A cache designer may know the entire current model directory when it stores a row. How much would evaluating every pair in the directory teach the next auditor? Write \(k\) for the number of unreported tokens, \(c\) for their common upper bound and \(M\) for their combined probability. The possible tails form
+\[
+P=\{x\in[0,c]^k:\textstyle\sum_i x_i=M\}.
+\]
+Consider \(m\) positive released distributions. Even granting their exact forward-KL differences gives at most \(m-1\) linear measurements \(Ax\): the teacher entropy cancels. Absolute KL measurements would disclose additional nonlinear information.
+
+\paragraph{Exact remaining ambiguity.} For a measurement matrix \(A\), let \(\Delta(A)\) be the largest TV distance between two tails in \(P\) having the same readout. Theorem~\ref{thm:library-width} gives, for \(0\le d\le k-1\),
+\[
+ \min_{A\in\mathbb R^{d\times k}}\Delta(A)
+ =\min\{M,\,kc-M,\,c\lfloor(k-d)/2\rfloor\}.
+\]
+The bound applies to every fixed catalogue, including real-valued reports of unlimited precision. It is achievable by normalized softmax files whose logits differ from a reference at just one coordinate each. If \(k\) is even and \(M=kc/2\), one exact comparison removes \(c\) in the worst case; the second can remove no more. With \(M\ll kc/2\), the ambiguity can remain equal to the entire undisclosed probability mass for many comparisons.
+
+Here is the mechanism. A difference of compatible tails has zero sum, lies in the cube \([-c,c]^k\), and its positive mass cannot exceed either \(M\) or \(kc-M\). At a vertex of the cube section with \(Av=0,\ \sum_i v_i=0\), all but at most \(d+1\) coordinates reach an endpoint. At least \(\lfloor(k-d)/2\rfloor\) endpoints have one sign; the opposite coordinates must carry the same mass. Conversely, observing \(d\) coordinates leaves only \(k-d\) positions on which a difference can live. The smaller sign group has at most \(\lfloor(k-d)/2\rfloor\) entries. The appendix gives the scaling argument, endpoints and normalized construction.
+
+For two as-yet unspecified candidates with log-ratio oscillation bounded by \(B>0\), a cell of TV diameter \(D\) has exact worst excess \(BD/2\) for deterministic decisions and \(BD/4\) for an action randomized between the two candidates (Theorem~\ref{thm:future}). A candidate pair can attain this by tilting a positive reference on the set where two compatible teachers differ positively. Thus the displayed diameter controls a decision, including its exact constant. Future pairs in this statement range over all bounded-oscillation softmaxes. A finite GGUF catalogue can have much smaller ambiguity.
+
+\paragraph{Can a fixed test directory expose every discrepancy?} There is a distinction between detecting any nonzero difference and exposing a fixed fraction of the possible excess. On \(s\) disjoint token pairs, let each teacher put \(M/s\) on one token of each pair, with the second teacher putting mass on the opposite token. A directory that, for every assignment of sides, contains some binary query exposing a fixed fraction \(0<\rho<1\) of the unrestricted worst excess needs
+\[
+  2^{s[1-H_2((1-\rho)/2)]+o(s)}
+\]
+files. This is the optimum within that family. All files obey the \emph{same} bound \(B\) on pairwise log-ratio oscillation. At \(\rho=1\), exactly \(2^s\) files are required. The converse applies to arbitrary positive file distributions. Centering their within-pair log odds reduces each to a vector in a cube; unless one vector correlates with the teacher's assignment, no comparison between two files can reliably expose the gap. The upper bound pairs a binary covering code with its antipodes. The covering-code exponent is classical. Theorem~\ref{thm:library-cover} establishes its applicability to a normalized real-valued directory, including the converse.
+
+\paragraph{Conditioning on real observations.} The global bound optimizes over possible readouts. At a particular teacher \(p\), intersect \(P\) with the affine space that fixes every released score difference. Each vertex has at most \(d+1\) fractional coordinates. Expressing \(p\) as a mixture of the vertices gives a computable lower bound on the distance from \(p\) to another teacher sharing all observations (Appendix~\ref{app:library}). We evaluated it retrospectively on the original 480 rows, granting the auditor the \emph{exact} top 512 entries and the exact current-catalogue differences. The median remaining TV distances were at least .02732 (Pythia), .00543 (Granite), and .00697 (Qwen). For \(B=1\) this bound still forces more than \(\gamma\) deterministic worst excess on 441 rows, or randomized worst excess on 435. These are real-valued probability completions. The next experiment uses actual binary32 arrays and counts the bits needed when the next question stays \emph{within} a published directory.

@@ -40,13 +40,4 @@ pass precede these measurements. A 50\% reduction in teacher bytes read does
 not imply a 50\% reduction in total runtime.
 
 
-The motivating case is a real Qwen file pair on 24 articles. Both cheap
-point estimates select the file with higher teacher KL. The stock 16-bit
-point estimate selects the better file. An auditor sees the same complete
-cache in either case and asks what, if anything, the bytes themselves settle.
-We give an attainable reversal of strict order and a separate upper bound
-on the cost of that reversal. Together they determine the set of guaranteed
-tolerance-optimal files. We then ask how much information a cache must
-retain before a future model pair is known and test actual release
-decisions in two independently specified settings: a deployment capacity
-and a publisher's paired releases on a language-model evaluation task.
+Which comparisons will arrive after the cache is written? We consider three regimes. A fixed catalogue supplies exact linear functionals of the teacher, but an unseen candidate can explore other directions. If the future query is restricted to the current catalogue, the writer can prepare a small supplementary message answering any pair. If the auditor has the public output matrix, a distribution can instead be represented by fitted coordinates plus a verified residual. We test the distinctions on physical caches, independently published quantizations, and actual held-out words.

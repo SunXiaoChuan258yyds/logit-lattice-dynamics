@@ -1,0 +1,531 @@
+{
+ "scope": "Original retrospective Qwen five-file catalogue; independent per-position choices allowed.",
+ "inputs": {
+  "candidate_npy": {
+   "artemis": "012e2f545ca01bad00f3e3d1c08e78990b8dab3e1ed01bde9ca8f5ead6e23c46",
+   "importance": "2e6e83bc1c39c21b56e92771b6bde604147f4f1c8dfea5d341eccc014bd09b09",
+   "rom": "5700a52465f4323a179c1169f64c3dc8f06d33153af3d63bb404df045a46865a",
+   "static": "71c878e77936fa11b79e4c86e12472a686b9b3003a440db058392dff94d40b47",
+   "unsloth": "792aa4865017b57d05d620c62eb31ec783df2e4c653a466ad663fc8640b8b805"
+  },
+  "locked_maximum": "c60493e4fa18d420d61d707b93694d6a696fb40ec8b4c676bc86969b85e906fb",
+  "locked_prediction": "f83c20d3bf2b020f39c32ee265b01b5193c34ad795e1379c66b97740affc28cf",
+  "meta": "29071f44cb851a3c1878a4bc18d1c1d6a1717960873eba3fe768786f8d89df6a",
+  "native_packet": "9889cd54cb737cc26a2d3eb1f896505a20a886474156d9966fc27356f50b19ca",
+  "packet_manifest": "b9fb55cb05b0a41dcac98f5ee37224b930adc15263153c9a090bd6c6d05a1bb1",
+  "prefixes": {
+   "12": "4ed99bd2b9f9f1500430353854a3ce9755f35662755632368eda9613ad4bc7d4",
+   "16": "1d351310b7782b9717493f205630f2b2815719ba3cd96189999d16ab6d212ec8",
+   "4": "6cf2389a019e6d401141bf9431f96f248d7628df0650e739010c996d9bfc5e4b",
+   "6": "e6c0a6b97c1da77549adc6eb5d4ccb886a1fa01dc659b50ee1e86c16aeb765a1",
+   "8": "a615bdc63a9fd6afb14e7aa6df478562fdcff354f0ebf55d9228631e94616d41"
+  },
+  "teacher_npy": "a33ce255bee74ad0b201b387bbbcf22953ed6b3c253c887929125e250d94d979"
+ },
+ "levels": [
+  {
+   "bits": 4,
+   "read_bytes": 11920172,
+   "prefix_sha256": "6cf2389a019e6d401141bf9431f96f248d7628df0650e739010c996d9bfc5e4b",
+   "precedence": [],
+   "n_total_orders": 120,
+   "compatible_orders": null,
+   "upper": {
+    "deterministic": {
+     "messages": 120,
+     "unresolved_pairs": [
+      [
+       "artemis",
+       "importance"
+      ],
+      [
+       "artemis",
+       "rom"
+      ],
+      [
+       "artemis",
+       "static"
+      ],
+      [
+       "artemis",
+       "unsloth"
+      ],
+      [
+       "importance",
+       "rom"
+      ],
+      [
+       "importance",
+       "static"
+      ],
+      [
+       "importance",
+       "unsloth"
+      ],
+      [
+       "rom",
+       "static"
+      ],
+      [
+       "rom",
+       "unsloth"
+      ],
+      [
+       "static",
+       "unsloth"
+      ]
+     ]
+    },
+    "randomized": {
+     "messages": 120,
+     "unresolved_pairs": [
+      [
+       "artemis",
+       "importance"
+      ],
+      [
+       "artemis",
+       "rom"
+      ],
+      [
+       "artemis",
+       "static"
+      ],
+      [
+       "artemis",
+       "unsloth"
+      ],
+      [
+       "importance",
+       "rom"
+      ],
+      [
+       "importance",
+       "static"
+      ],
+      [
+       "importance",
+       "unsloth"
+      ],
+      [
+       "rom",
+       "static"
+      ],
+      [
+       "rom",
+       "unsloth"
+      ],
+      [
+       "static",
+       "unsloth"
+      ]
+     ]
+    }
+   },
+   "numpy_lower": 120,
+   "cpp_unchanged_lower": 120,
+   "cpp_fixed_fallback_lower": 120,
+   "min_numpy_gap": 0.005861872690178992,
+   "counts": {
+    "original_cpp_vs_numpy_fullword_mismatches": 0,
+    "original_cpp_vs_numpy_prefix_mismatches": 0,
+    "row_options": 2562,
+    "cpp_own_pass": 2562,
+    "cpp_archived_pass": 2562
+   },
+   "min_cpp_fixed_fallback_gap": 0.005861872690178992,
+   "cpp_posthoc_lower": 120,
+   "min_posthoc_gap": 0.005861872690178991,
+   "repaired_by_grid": 0,
+   "retained_original_fallbacks": 0
+  },
+  {
+   "bits": 6,
+   "read_bytes": 17879852,
+   "prefix_sha256": "e6c0a6b97c1da77549adc6eb5d4ccb886a1fa01dc659b50ee1e86c16aeb765a1",
+   "precedence": [
+    [
+     "artemis",
+     "importance"
+    ],
+    [
+     "artemis",
+     "rom"
+    ],
+    [
+     "artemis",
+     "static"
+    ],
+    [
+     "artemis",
+     "unsloth"
+    ],
+    [
+     "unsloth",
+     "rom"
+    ],
+    [
+     "unsloth",
+     "static"
+    ]
+   ],
+   "n_total_orders": 8,
+   "compatible_orders": [
+    [
+     "artemis",
+     "importance",
+     "unsloth",
+     "rom",
+     "static"
+    ],
+    [
+     "artemis",
+     "importance",
+     "unsloth",
+     "static",
+     "rom"
+    ],
+    [
+     "artemis",
+     "unsloth",
+     "importance",
+     "rom",
+     "static"
+    ],
+    [
+     "artemis",
+     "unsloth",
+     "importance",
+     "static",
+     "rom"
+    ],
+    [
+     "artemis",
+     "unsloth",
+     "rom",
+     "importance",
+     "static"
+    ],
+    [
+     "artemis",
+     "unsloth",
+     "rom",
+     "static",
+     "importance"
+    ],
+    [
+     "artemis",
+     "unsloth",
+     "static",
+     "importance",
+     "rom"
+    ],
+    [
+     "artemis",
+     "unsloth",
+     "static",
+     "rom",
+     "importance"
+    ]
+   ],
+   "upper": {
+    "deterministic": {
+     "messages": 8,
+     "unresolved_pairs": [
+      [
+       "importance",
+       "rom"
+      ],
+      [
+       "importance",
+       "static"
+      ],
+      [
+       "importance",
+       "unsloth"
+      ],
+      [
+       "rom",
+       "static"
+      ]
+     ]
+    },
+    "randomized": {
+     "messages": 8,
+     "unresolved_pairs": [
+      [
+       "importance",
+       "rom"
+      ],
+      [
+       "importance",
+       "static"
+      ],
+      [
+       "importance",
+       "unsloth"
+      ],
+      [
+       "rom",
+       "static"
+      ]
+     ]
+    }
+   },
+   "numpy_lower": 8,
+   "cpp_unchanged_lower": 3,
+   "cpp_fixed_fallback_lower": 6,
+   "min_numpy_gap": 0.00025081655028329116,
+   "counts": {
+    "original_cpp_vs_numpy_fullword_mismatches": 0,
+    "original_cpp_vs_numpy_prefix_mismatches": 0,
+    "row_options": 498,
+    "cpp_own_pass": 496,
+    "cpp_archived_pass": 496
+   },
+   "min_cpp_fixed_fallback_gap": -6.704132703770507e-05,
+   "cpp_posthoc_lower": 8,
+   "min_posthoc_gap": 0.00025081644816571743,
+   "repaired_by_grid": 2,
+   "retained_original_fallbacks": 0
+  },
+  {
+   "bits": 8,
+   "read_bytes": 23839532,
+   "prefix_sha256": "a615bdc63a9fd6afb14e7aa6df478562fdcff354f0ebf55d9228631e94616d41",
+   "precedence": [
+    [
+     "artemis",
+     "importance"
+    ],
+    [
+     "artemis",
+     "rom"
+    ],
+    [
+     "artemis",
+     "static"
+    ],
+    [
+     "artemis",
+     "unsloth"
+    ],
+    [
+     "importance",
+     "rom"
+    ],
+    [
+     "importance",
+     "static"
+    ],
+    [
+     "unsloth",
+     "importance"
+    ],
+    [
+     "unsloth",
+     "rom"
+    ],
+    [
+     "unsloth",
+     "static"
+    ]
+   ],
+   "n_total_orders": 2,
+   "compatible_orders": null,
+   "upper": {
+    "deterministic": {
+     "messages": 2,
+     "unresolved_pairs": [
+      [
+       "rom",
+       "static"
+      ]
+     ]
+    },
+    "randomized": {
+     "messages": 2,
+     "unresolved_pairs": [
+      [
+       "rom",
+       "static"
+      ]
+     ]
+    }
+   },
+   "numpy_lower": 2,
+   "cpp_unchanged_lower": 2
+  },
+  {
+   "bits": 12,
+   "read_bytes": 35758892,
+   "prefix_sha256": "4ed99bd2b9f9f1500430353854a3ce9755f35662755632368eda9613ad4bc7d4",
+   "precedence": [
+    [
+     "artemis",
+     "importance"
+    ],
+    [
+     "artemis",
+     "rom"
+    ],
+    [
+     "artemis",
+     "static"
+    ],
+    [
+     "artemis",
+     "unsloth"
+    ],
+    [
+     "importance",
+     "rom"
+    ],
+    [
+     "importance",
+     "static"
+    ],
+    [
+     "unsloth",
+     "importance"
+    ],
+    [
+     "unsloth",
+     "rom"
+    ],
+    [
+     "unsloth",
+     "static"
+    ]
+   ],
+   "n_total_orders": 2,
+   "compatible_orders": null,
+   "upper": {
+    "deterministic": {
+     "messages": 2,
+     "unresolved_pairs": [
+      [
+       "rom",
+       "static"
+      ]
+     ]
+    },
+    "randomized": {
+     "messages": 2,
+     "unresolved_pairs": [
+      [
+       "rom",
+       "static"
+      ]
+     ]
+    }
+   },
+   "numpy_lower": 2,
+   "cpp_unchanged_lower": 2
+  },
+  {
+   "bits": 16,
+   "read_bytes": 47678252,
+   "prefix_sha256": "1d351310b7782b9717493f205630f2b2815719ba3cd96189999d16ab6d212ec8",
+   "precedence": [
+    [
+     "artemis",
+     "importance"
+    ],
+    [
+     "artemis",
+     "rom"
+    ],
+    [
+     "artemis",
+     "static"
+    ],
+    [
+     "artemis",
+     "unsloth"
+    ],
+    [
+     "importance",
+     "rom"
+    ],
+    [
+     "importance",
+     "static"
+    ],
+    [
+     "unsloth",
+     "importance"
+    ],
+    [
+     "unsloth",
+     "rom"
+    ],
+    [
+     "unsloth",
+     "static"
+    ]
+   ],
+   "n_total_orders": 2,
+   "compatible_orders": null,
+   "upper": {
+    "deterministic": {
+     "messages": 1,
+     "unresolved_pairs": []
+    },
+    "randomized": {
+     "messages": 1,
+     "unresolved_pairs": []
+    }
+   },
+   "numpy_lower": 1,
+   "cpp_unchanged_lower": 1
+  }
+ ],
+ "randomized_8_12_witness_lower": 0.00019711914321331498,
+ "historical_permutation_row_hashes": {
+  "4": 8,
+  "6": 3
+ },
+ "full_word_rom_static": [
+  -7.79043776711574e-05,
+  0.0006797732609756994
+ ],
+ "compiler": {
+  "compiler_args": [
+   "clang",
+   "-target",
+   "x86_64-pc-windows-msvc",
+   "-nostdinc",
+   "-ffreestanding",
+   "-fno-exceptions",
+   "-fno-rtti",
+   "-fno-fast-math",
+   "-ffp-contract=off",
+   "-O1",
+   "-c",
+   "row.cpp",
+   "-o",
+   "row.obj"
+  ],
+  "compiler_mode": "source-compiled scalar b13032 writer, Windows UCRT expf and log",
+  "linker_args": [
+   "lld-link",
+   "/dll",
+   "/noentry",
+   "/nodefaultlib",
+   "/timestamp:0",
+   "/export:audit_row",
+   "/out:row.dll",
+   "row.obj"
+  ],
+  "operating_system": "Windows-10-10.0.26200-SP0",
+  "row_dll_sha256": "c98a335ab34b589bcfe23b4f3fc69e8d53bbf97f2ce6846577a6128057d792b1",
+  "ucrtbase_sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca",
+  "unchanged_core_sha256": "7baf36a4b39f1bc276098243ddebfc564eb46306ff1be01425ec3715ce45c666",
+  "upstream_source_sha256": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+  "wrapper_and_core_sha256": "379cd6185c737d23bd72cdccf0cdb9f006eed7ac5d5710806d696468b0799b6a",
+  "zig_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+  "zig_version": "0.13.0"
+ },
+ "detailed_receipt_sha256": "6178170814888ead594505e7f98c3403c1965f5d6031be4b6af2f7b06efcb3a2"
+}

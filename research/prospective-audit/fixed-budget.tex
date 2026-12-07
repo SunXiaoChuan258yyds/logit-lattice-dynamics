@@ -135,9 +135,9 @@ This comparison concerns the stated articles, weights and forward divergences.
 It is a near-tolerance test deliberately chosen from earlier held-out
 block comparisons.
 
-\begin{figure*}[t]
+\begin{figure}[htbp]
 \centering
 \includegraphics[width=.92\textwidth]{../research/prospective-audit/native/orbits/observations.pdf}
 \caption{Signed forward-KL differences on 24 articles and 96 positions per panel, in units of $\gamma=10^{-4}$ nat/token. Black segments use only the codes, scale and shared maximum. At Qwen 12 and 16 bits the green segments use the stored normalizer and filled squares are the nonpermutation witnesses. Open circles are re-encoded permutations; triangles mark the measured teacher. The shaded band is $[-\gamma,\gamma]$, where either choice meets tolerance. The shared horizontal axis is linear through $\pm1$ and logarithmic (base ten) outside. These are deterministic enclosures and witnesses.}
 \label{fig:hard}
-\end{figure*}
+\end{figure}

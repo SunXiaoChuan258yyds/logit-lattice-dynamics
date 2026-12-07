@@ -1,0 +1,202 @@
+\section{A known release catalogue and an unseen file pair}\label{app:library}
+
+Fix a teacher's head, and let its tail range over
+\(P=\{x\in[0,c]^k:\sum_i x_i=M\}\), with \(0<M\le\min(1,kc)\) and \(c>0\).
+For \(m\) published positive distributions, all pairwise forward-KL differences
+are determined by the \(m-1\) differences against one reference.
+After subtraction of known constants, these give measurements \(Ax\) of rank
+at most \(m-1\). Conversely, any finite list of linear measurements \(a_jx\)
+can be produced by normalized positive files. Extend \(a_j\) by zero on the
+head and set \(q_j(i)=q_0(i)e^{t a_{ji}}/Z_j\), \(q_0>0\).
+Then \(L_0-L_j=t a_jx-\log Z_j\). For any prescribed \(B>0\), one can choose
+a common \(t>0\) small enough that all log-ratio oscillations are at most \(B\).
+The exact real readout and the matrix fixed before observing the teacher are
+part of the information model.
+
+\begin{thm}\label{thm:library-width}
+For \(0\le d\le k-1\), the smallest possible worst TV diameter after \(d\)
+fixed real linear measurements is
+\[
+ \inf_{A\in\mathbb R^{d\times k}}\max_{\substack{x,y\in P\\Ax=Ay}}
+ \tfrac12\|x-y\|_1=D_d
+ =\min\{M,kc-M,c\lfloor(k-d)/2\rfloor\}.
+\]
+Consequently the optimal worst excess on an arbitrary subsequent positive
+file pair of log-ratio oscillation at most \(B\) is \(BD_d/2\)
+for deterministic choice and \(BD_d/4\) for randomized choice.
+If \(r=\lceil M/c\rceil\) and \(2r\le k\), the smallest catalogue that
+has an oppositely ranked pair with a uniform positive margin for \emph{every}
+two disjoint tails has exactly \(k-2r+2\) files.
+\end{thm}
+
+\begin{proof}
+The difference \(v=x-y\) can arise exactly when
+\(\sum_i v_i=0\), \(\|v\|_\infty\le c\), and
+\(\|v\|_1/2\le\min(M,kc-M)\). Indeed, write \(x=v_++w,\ y=v_-+w\).
+The common part \(w\) must have mass \(M-\|v\|_1/2\) and capacities
+\(c-|v_i|\), which gives these conditions.
+At a vertex of \(\{v:Av=0,\sum v_i=0,\|v\|_\infty\le c\}\), at most
+\(d+1\) coordinates are strictly inside the box; otherwise a nonzero direction
+supported on them gives a feasible line segment through the vertex.
+At least \(\lceil(k-d-1)/2\rceil\) coordinates are saturated with the same
+sign. The positive and negative parts have equal mass, so this vertex has
+\(\|v\|_1/2\ge c\lfloor(k-d)/2\rfloor\). Scaling enforces the remaining
+difference-body inequalities. Measuring \(d\) distinct coordinates attains
+the bound, since one sign in the remaining \(k-d\) entries occurs at most
+\(\lfloor(k-d)/2\rfloor\) times. The excess formulas follow from
+Theorem~\ref{thm:future}. For strictly positive tails and \(M<kc\), common
+smoothing toward the uniform tail gives the same suprema. The case \(M=kc\)
+has zero diameter. This calculation is a Gelfand width of the symmetric
+difference body in the zero-sum subspace in half the \(\ell_1\) norm
+(\href{https://pinkus.net.technion.ac.il/files/2021/02/nwidthsoptimal.pdf}{Pinkus, \S4.C}).
+
+A catalogue of \(m\le k-2r+1\) files leaves \(D_{m-1}=M\). Two disjoint tails
+then give identical gaps on every released pair. Conversely, monitor
+\(k-2r+1\) coordinates. The two sets of \(r\) largest coordinates of disjoint
+tails cannot both lie among the other \(2r-1\) coordinates. One monitored
+coordinate \(j\) has mass at least \(\delta=[M-(r-1)c]/(k-r+1)\) on one side
+and zero on the other. Give each monitored coordinate reference probability
+\((e^{t\delta/2}-1)/(e^t-1)\), where \(t=B/2\). Each is at most
+\(\delta/2\le M/(2k)\), so the remaining tokens can share the residual mass
+strictly positively. Use one additional file per monitored coordinate, tilted
+by \(e^{t\mathbf 1_{\{j\}}}\). Its log ratio against the reference is
+\(t(\mathbf 1_{\{j\}}-\delta/2)\). The signed gaps on the two teachers have
+opposite signs and magnitudes at least \(B\delta/4\); all pairwise oscillations
+are at most \(B\). This is an arbitrarily small positive margin as parameters
+vary. The file count and the message count of Theorem~\ref{thm:future} refer
+to distinct experiments.
+\end{proof}
+
+\paragraph{Conditioning on the actual readout.}
+For measured \(p\in P\), let \(C_p=\{x\in P:Ax=Ap\}\), where \(A\) has
+\(d\) rows. Write decreasing rearrangements with parenthesized subscripts.
+The maximum of \(\mathrm{TV}(p,x)\) on \(C_p\) is at least the greater of
+\[
+ \sum_{j>\lceil M/c\rceil+d}p_{(j)},\qquad
+ M-\sum_i p_i^2/c-\sum_{j=1}^{\min(k,d+1)}
+       \big[p_i(1-p_i/c)\big]_{(j)} .
+\]
+A vertex has at most \(d+1\) entries in \((0,c)\).
+Whenever it has such entries, at most \(\lceil M/c\rceil-1\) others equal
+\(c\). This proves the support bound and the first estimate. Express \(p\) as
+the mean of vertices \(Z\) of \(C_p\). The quantity
+\(\min(p_i,Z_i)-p_iZ_i/c\) vanishes at both endpoints and is at most
+\(p_i(1-p_i/c)\). At most \(d+1\) terms are positive. Subtracting the resulting
+expected overlap from \(M\) proves the second estimate. This uses the same
+cube-vertex property as the flight phase of
+\href{https://doi.org/10.1093/biomet/91.4.893}{Deville and Till\'e (2004), Proposition 1}.
+For a measured finite-logit teacher, smoothing the alternative toward \(p\)
+preserves its entire exact readout, positivity and head tie priorities.
+The result concerns real probabilities. Rows obtained by rerunning a fixed
+neural network impose further constraints.
+
+\begin{thm}\label{thm:library-cover}
+Choose \(s\) disjoint pairs of tail tokens with \(2s\le k\) and \(M/s\le c\).
+For \(\sigma\in\{-1,1\}^s\), put mass \(M/s\) on the selected side of each
+pair. The two teachers indexed by \(\sigma,-\sigma\) define one cell. A fixed
+catalogue has global log-ratio oscillation bound \(B>0\) on every file pair.
+Let \(N_s(\rho)\) be the smallest size for which each such cell has a
+catalogue query attaining fraction \(\rho\) of its unrestricted minimax
+excess. For either deterministic or randomized choice, with
+\(H_2\) the binary entropy function,
+\[
+ \lim_{s\to\infty}s^{-1}\log_2 N_s(\rho)
+     =1-H_2((1-\rho)/2)\quad(0<\rho<1),\qquad N_s(1)=2^s .
+\]
+The limit takes \(k\ge2s\) and admissible \(M,c\) for each \(s\).
+\end{thm}
+
+\begin{proof}
+For each file \(a\), form the log odds \(t_{aj}\) of the two tokens of pair
+\(j\). Across the catalogue each column has range at most \(B\).
+Subtract its midrange and multiply by \(2/B\) to obtain rows
+\(w_a\in[-1,1]^s\). The width of the signed \(a,b\) loss gap on the
+two teachers is \(BM|\sigma\cdot(w_a-w_b)|/(2s)\). Since the two excesses
+are at most one half and one quarter of the width, respectively, achieving
+the requested fraction requires \(\max_a|\sigma\cdot w_a|\ge\rho s\).
+For uniform independent signs,
+\(\mathbb E e^{u\sigma\cdot w_a}\le(\cosh u)^s\).
+Optimizing the exponential tail bound and taking the union over the two signs
+and the files gives \(N_s(\rho)\ge 2^{s[1-H_2((1-\rho)/2)]}/2\).
+When \(\rho=1\), a projection range of \(2s\) requires attaining both
+\(s\) and \(-s\) in every sign direction. Attaining \(s\) requires
+\(w_a=\sigma\), so all \(2^s\) rows are necessary.
+
+Put \(R=\lfloor s(1-\rho)/2\rfloor\),
+\(V_R=\sum_{j=0}^{R}\binom{s}{j}\). A binary covering code of that radius
+with at most \(\lceil(s\ln2+1)2^s/V_R\rceil\) words exists, since that many
+independent uniform centers leave fewer than one uncovered sign in expectation
+(\href{https://aima.eecs.berkeley.edu/~russell/classes/cs289/f04/readings/Dantsin\%2Bal\%3A2002.pdf}{Dantsin et al., Lemma 4}).
+For each codeword \(\tau\) and its negative take a positive base law equal on
+the two sides of each pair and tilt those sides by \(e^{B\tau_j/4}\) and
+\(e^{-B\tau_j/4}\), leaving other weights fixed. All normalizers agree and the
+global oscillation constraint holds. Choose \(\tau\) within \(R\) of
+\(\sigma\). Querying \(\tau,-\tau\) gives opposite gaps of magnitude
+\(BM(\sigma\cdot\tau)/(2s)\ge \rho BM/2\). The binary entropy limit for \(V_R\)
+gives the exponent, and taking all sign vectors gives the endpoint. Mixing
+every teacher with a common uniform tail scales its diameter and the
+attained gaps by the same factor. The exponent is sharp on this complementary
+family and supplies a necessary bound for a catalogue covering every
+disjoint tail pair.
+\end{proof}
+
+\paragraph{Queries inside the known catalogue.}
+On a cell \(C\), query gap \(g=L_i-L_j\), set \(u=\max(0,\sup_Cg)\) and
+\(v=\max(0,-\inf_Cg)\). Choosing \(i\) with probability \(t\) gives worst
+excess \(\max(tu,(1-t)v)\). Hence the optimum is \(\min(u,v)\) for a
+deterministic action and \(uv/(u+v)\) for a randomized action, interpreted
+as zero when \(u+v=0\)
+(\href{https://www.nber.org/papers/w13312}{Manski, 2007}).
+Two teachers conflict if a permitted query has opposite gaps of magnitudes
+\(a,b>0\) with \(\min(a,b)>\gamma\), or with \(ab>\gamma(a+b)\) for a
+randomized reader. If a set exceeds the tolerance, its strict violation is
+witnessed by two members arbitrarily close to the two extremes.
+Thus a common deterministic message is possible exactly on independent
+sets of the conflict graph. With exact catalogue knowledge at the encoder,
+the least message count for the observed cell is its chromatic number.
+This is the one-shot characteristic-graph argument of
+\href{https://doi.org/10.1109/TIT.1976.1055607}{Witsenhausen (1976)};
+for maximal-distortion function computation see
+\href{https://arxiv.org/abs/2204.02586}{Basu, Seo and Varshney (2022)}.
+For zero tolerance and no ties the answer counts order patterns on the
+allowed queries. A full catalogue order always suffices.
+
+\paragraph{Exact counts on a physical five-file catalogue.}
+At the Qwen panel's native 4-, 6-, 8-, 12- and 16-bit readouts,
+the least numbers of supplementary messages for the ten later pair queries are
+\(120,8,2,2,1\), respectively, for both reader types
+(\(7,3,1,1,0\) fixed-length bits). Each teacher consists of 96
+independently permissible FP32 rows. The writer knows the catalogue when
+preparing the message. Original files, common scores used in construction,
+and the search itself were available to the investigator.
+
+For each of 33 contrast directions at four bits and 20 at six bits,
+we fixed an eligible token at the row maximum and filled exponentiated
+mass within the observed code intervals in decreasing contrast order.
+After FP32 rounding we tested the two header floats and each purchased
+code. All \(3{,}168\) and \(1{,}920\) constructed rows passed the original
+NumPy writer. Together with previously verified permutation rows they form
+a finite menu at each position. Each reported complete alternative picks one
+verified row at each position of the panel. We enclosed all five relative
+losses on each row and summed the selected endpoints using exact rationals.
+At four bits all \(120\) strict orders occur, with every adjacent gap at least
+\(0.0058618727\) nat/position. At six bits eight orders occur with gaps at
+least \(0.0002508166\). Any two orders differ on a query whose two gaps
+have opposite signs and magnitudes exceeding \(2\gamma=0.0002\).
+Hence these panels are pairwise incompatible even with randomized choice.
+
+Reading both headers and the six-bit codes costs 17,879,852 bytes.
+The upper gap is \(-0.00077849\) for Artemis minus Unsloth and
+\(-0.00383079\) for Unsloth minus Rom. With the previously certified
+precedences, Artemis precedes all four rivals and Unsloth precedes Rom
+and static. Exactly eight total orders extend these relations, and
+transmitting the order achieves the lower bound. At 8 and 12 bits the
+other nine queries already have adequate actions, while the recorded
+Rom/static witnesses exceed the tolerance in both directions even under
+mixing. At 16 bits the two-header bound makes static adequate on this
+last pair. The supplementary message covers every query on the catalogue.
+The audit package verifies the saved row choices with
+\nolinkurl{library-information/verify.py}.
+
+
+\paragraph{Independent machine replay.} A second implementation reconstructed the original row assignments and separately enclosed all five cross-entropies. Every one of the 2,562 distinct position--variant rows used by the 120 four-bit assignments rewrote the same bytes under both writers. At six bits the original C++ replay passed 496 of 498 distinct rows. Two differing second headers left only three of the original eight whole assignments unchanged. A subsequent search in a fixed perturbation grid selected adjustments by byte equality, then checked all five losses. It restored the eight assignments under both writers, with minimum adjacent gap above 0.0002508164. No file, document, query or tolerance changed. The failures and repaired witnesses are both archived. The C++ statement is conditional on the audited b13032 scalar UCRT and dispatch configuration.

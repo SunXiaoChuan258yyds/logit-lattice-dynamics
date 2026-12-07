@@ -1,0 +1,28 @@
+\section{Prospective comparison across three publishers}
+Can a fixed publisher explain every correct decision? We froze three independently distributed Q4\_K\_M releases for each of four checkpoints under a 400,000,000-byte file cap. All 12 candidates and four high-precision references passed the registered architecture, token ordering and native input checks. The files cover three architectures and two sizes of SmolLM2. We used 48 new LAMBADA documents and passages from 48 distinct WikiText-103 test articles. Each context contributes its prediction immediately before the final word. A family shares its teacher among its three candidates. The same 96 texts are presented to all four checkpoints. Eight three-file decisions are primary. Prespecified binary submenus and shorter windows reuse these data.
+
+Before opening dense KL or word outcomes we published all 128 packet-only choices, their numerical bounds and the eight independent public-head decisions. Baselines include each constant publisher, qeval top-128, the stock native point reader and a midpoint estimator on the exact purchased prefix. The first guarantee has to use at most the cost of qeval plus the full native file. Fixed publishers and the two text metrics were specified before seeing the outcomes.
+
+\begin{table}[t]\centering\small
+\caption{All prospective three-publisher choices. B, M and Q are bartowski, mradermacher and QuantFactory. Entries in the middle are dense forward KL in nat/position. The last columns give the first certified native width and the independent public-head release; a dash denotes abstention. The bold entry is the observed winner.}\label{tab:transfer-new}
+\setlength{\tabcolsep}{2.2pt}
+\begin{tabular}{llrrrrr}\toprule
+Checkpoint & Text & B & M & Q & Bits & Head\\\midrule
+Smol135 & L & .05551 & \textbf{.05541} & .10081 & 16 & --\\
+ & W & .05100 & \textbf{.04221} & .10615 & 8 & M\\
+Smol360 & L & \textbf{.02766} & .03439 & .12057 & 8 & B\\
+ & W & .02825 & \textbf{.02792} & .06459 & 12 & --\\
+Qwen0.5 & L & .03652 & \textbf{.03566} & .06348 & 12 & M\\
+ & W & \textbf{.02738} & .02971 & .05867 & 12 & B\\
+LFM350 & L & \textbf{.46585} & .56437 & .65316 & 6 & B\\
+ & W & \textbf{.36917} & .40202 & .63114 & 8 & B\\
+\bottomrule\end{tabular}
+\end{table}
+
+The strict winner changed with corpus for two checkpoints. Always choosing B, the strongest fixed publisher by mean regret, incurred three material errors on three checkpoints, compared with four for M and eight for Q. Native certification issued eight guarantees and selected all eight strict dense winners. It used 40,954,720 teacher bytes and 82.47 s in the eight timed primary queries, against 61,223,776 bytes and 36.71 s for direct certification. The stock native point reader and the midpoint reader at the same stopping width also chose all eight winners. The matched midpoint borrows the certificate's stopping time; it is a same-byte diagnostic.
+
+Qeval used 591,360 bytes and 5.24 s. It made one strict error, choosing B instead of M for Smol135/LAMBADA. The observed excess was \(0.0000995510\), just \(4.49\times10^{-7}\) nat below tolerance. The full 16-bit outer interval for \(L_B-L_M\) was \([-0.00000778,+0.00022292]\). It guarantees M's adequacy, but it cannot establish the sign or certify B. With the tolerance kept at its registered value, qeval made \emph{zero material errors} in all 128 registered menus, including dependent secondary comparisons. The registered requirement to repeatedly correct both qeval and the strongest fixed publisher failed.
+
+Public-head packets certified six of eight decisions as predicted, with no bad release. The two abstentions were Smol135/LAMBADA and Smol360/WikiText, where the best available upper bounds were \(7.94\gamma\) and \(2.15\gamma\). Thus adding the public head can make a very small warm payload sufficient; buying that head solely for this panel is costly. Across the eight selected models, certified, qeval and fixed-B choices obtained 134, 133 and 132 exact-word hits respectively in 384 model--document evaluations. Their macro mean word NLLs were 4.97268, 4.96034 and 4.96299. The registered NLL-and-hits improvement criterion failed. The study supports fixed-panel teacher-imitation auditing. It does not establish a benefit in ordinary point selection, word prediction, training, or wall-clock latency.
+
+A post-reveal paired sensitivity analysis held the eight actions fixed and resampled the 48 documents within each corpus with common indices across checkpoints. The 95\% bootstrap interval for certified-minus-qeval word NLL was \([-0.00210,+0.02756]\) nat per word (observed \(+0.01234\)). For accuracy the difference was \(+0.26\) percentage points, interval \([-0.52,+1.04]\). On the borderline Smol135/LAMBADA comparison, deleting one document put B's excess over M above the registered tolerance in 19 of 48 deletions; 21 deletions reversed the sign. The deterministic interval above conditions on the original, fixed panel.
