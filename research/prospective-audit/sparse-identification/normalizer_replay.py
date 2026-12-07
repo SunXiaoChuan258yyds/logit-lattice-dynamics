@@ -38,6 +38,15 @@ def game(case,prior=None):
 
 if __name__=="__main__":
     import argparse
+    from fractions import Fraction
+    cert=json.loads((HERE/"head-distance.json").read_bytes())
+    def q(k): return Fraction(cert[k])
+    residual=q("inverse_residual")
+    assert residual<1
+    price=q("dual_residual")*q("B_inf")/(1-residual)
+    lower=(q("dual_dot_abs")-price*q("target_max_abs"))/(q("dual_l1")+price)
+    assert lower==q("alternate_lower_exact") and lower>Fraction("0.90306")
+    assert q("observed_upper_exact")<Fraction("0.007909")
     cli=argparse.ArgumentParser(description=__doc__);cli.add_argument("records",nargs="*",default=["normalizer.json","late.json"])
     for f in cli.parse_args().records:
         data=json.loads((HERE/f).read_bytes())
