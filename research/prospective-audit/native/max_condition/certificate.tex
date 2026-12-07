@@ -1,0 +1,18 @@
+\paragraph{Conditioning on a true maximum.}
+Consider a finite binary32 teacher row from the b13032 writer in round-to-nearest mode. Let \(b\) be its clipped floor, \(M=\max_i z_i\), \(s\) the stored scale and \(w_i=\exp(z_i-b-16)\). The recorded log-normalizer is unnecessary. Write \(u=2^{-24}\) and assume \(2^{-30}\le s\le 32/65535\). Since \(s={\rm RN}_{32}({\rm RN}_{32}(M-b)/65535)\), the exact \((M-b)/s\) lies between \(65535/(1+u)^2\) and \(65535/(1-u)^2\). These endpoints lie strictly inside \(65535\pm1/64\). The writer's pre-integer product at \(M\) lies between \(65535(1-u)^2/(1+u)\) and \(65535(1+u)^2/(1-u)\), hence rounds to code 65535. Thus every true maximum belongs to the visible all-ones prefix group \(E\). Its weight lies in \([A,B]\), with
+\[
+ \begin{aligned}
+ A&=\exp\{s(65535-1/64)-16\},\\
+ B&=\exp\{s(65535+1/64)-16\}.
+ \end{aligned}
+\]
+Use the usual clipped-bin bounds \(l_i,h_i\) and cap every \(h_i\) by \(B\). When \(s\) is an exact power of two, its binary32 reciprocal is exact and multiplication by that reciprocal introduces no error near a nonzero code boundary. The scaled subtraction error is bounded by \(65535u/(1-u)^2<1/256\), so the bin padding \(1/32\) can be replaced by \(1/256\). Rows at other supported positive scales retain \(1/32\). The code group immediately below \(E\) ends below \(A\) since \(65534.5+1/32<65535-1/64\). All members of \(E\) share the same interval. We verify these inequalities again after outward evaluation.
+
+For any trial value \(t\) put \(c_i=d_i-t\), with \(d_i\) the candidate logit contrast. The upper residual on the union over possible true maxima is
+\[
+ F(t)=\sum_i\max(c_i l_i,c_i h_i)
+       +\max_{k\in E}\min(c_k,0)(A-l_k).
+\]
+Indeed, if any \(c_k\ge0\) in \(E\), filling its upper endpoint makes it a true maximum of this box. Otherwise choose a member of \(E\) with largest \(c_k\) and raise its weight to \(A\). Every other eligible coordinate is at its common lower endpoint, and all ineligible upper endpoints are below \(A\). Thus the optimizer satisfies \(w_i\le w_k\) in the selected branch. This takes \(O(V)\) time per trial and includes ties. Applying the formula to \(-d\) gives the other endpoint. These support values describe the stated relaxation of the native file. Further constraints from the second header may tighten it.
+
+Let \(D_-\) enclose \(\sum_i l_i+\min_{k\in E}(A-l_k)\) from below and \(D_+\) enclose \(\sum_i h_i\) from above. Then \(t+\max(0,F(t))/D_-\) bounds the normalized upper mean whenever \(D_->0\). The implementation enlarges validated exponentials by \(2^{-44}\) relatively. For \(V\le2^{24}\) a balanced binary64 sum has depth at most 24. The computed residual is enlarged by \(2^{-40}(\max_i|d_i|+|t|+1)D_+\), covering the rounded differences, products, the balanced sum and the peak correction. The maximum across corrections is 1-Lipschitz in the sup norm. Mass bounds use relative margins \(2^{-43}\). Residual addition, division, final addition and partition offsets round outwards. The trial iterations only locate \(t\). The residual test supplies the guarantee for finite binary32 candidate rows. Outside the supported positive scale range we use the whole probability simplex.

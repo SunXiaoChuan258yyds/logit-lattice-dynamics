@@ -1,0 +1,23 @@
+# Maximum-conditioned extension on Qwen3.5-0.8B
+
+The maximum-conditioned native reader was developed after seeing both Pythia and Granite on GUM and SimpleWiki. Those four cells are retrospective. This additional protocol was written after the Qwen capture and packet production had started, before this extension examined any Qwen packet certificates or dense outcomes on these 24 articles. Publication of the method precedes its application here. The five Qwen files and the 24 articles are those of the original [stress-test protocol](PROTOCOL.md). This is a separately dated prediction. The original primary test and decision rule retain their original definitions.
+
+## Fixed comparisons
+
+Use all 96 scored positions, the entire 248,320-coordinate axis, all ten unordered pairs, and all five public GGUF budgets, with tied sizes entering together. In increasing order the eligible sets add Rom, static, importance, Artemis and Unsloth. Use the exact model-byte thresholds recorded in inputs.json. Apply the same single-maximum union bound from native/max_condition/peak_support.py and the same row averaging from native/max_condition/score.py. At each of 4, 6, 8, 12 and 16 bits, consume the actual RBP1 prefix, retain all rivals, and compare its directed intervals with the original independent-coordinate reader on exactly the same bytes. Candidate matrices and row metadata are public to both readers. File or prefix hashes only authenticate the requested bytes. No full teacher array or dense score enters either prediction.
+
+The signed difference is KL(A) minus KL(B) for lexicographically ordered A,B. A strict comparison requires an upper endpoint below zero or a lower endpoint above zero. For eligible set G, action a is guaranteed at tolerance 0.0001 nat when max of zero and all directed upper gaps from a to its eligible rivals is at most the tolerance. The singleton certifies its sole member at zero bytes before the initial four-bit purchase. Report all guaranteed actions, names gained and lost, strict pair counts, and the sum of all unordered interval widths within every eligible set at every depth. Also report relative width reduction when the original sum is positive. Include zero changes, missing certificates and widened endpoints. A width comparison is undefined when there are no pairs.
+
+For each budget record both readers' first tested depth certifying any action, the threshold-specific uniform and qeval-128 actions, and the fixed full-library uniform incumbent when eligible. For every threshold-specific selector also report the first single shared precision certifying it simultaneously over all thresholds in scope. Ineligible actions are marked inapplicable. A failure at full width is censored with the full-width byte charge. Report cumulative native bytes, four-bit costs, and additional bytes beyond four bits. The cost of acquiring a selected action is accounted for in the original registered prediction. This extension compares native proof bytes given the publicly selected action. It introduces no sparse or FP32 fallback.
+
+The predeclared empirical question is whether the additional physical condition certifies any new action or strictly orders any extra pair at the same native width, and whether it certifies the fixed whole-library incumbent at any earlier tested width. Report the answer separately at every tested setting irrespective of which direction it takes. The five-file market is the primary setting for this extension. No threshold, pair, width or selector will be selected after seeing the Qwen outcomes. The inference target is solely the specified finite set of articles.
+
+## Two locks and reproduction
+
+The first public lock contains this protocol, maximum_extension.py, inputs.json and the existing native maximum-conditioned implementation. The second public lock adds maximum-predictions.json and the original packet-only predictions.json, binds both to SHA-256 and precedes the dense reveal. The extension output contains the ten physical pair intervals at every width once and the metrics for all nested budgets. The truth-stage audit can subsequently check coverage and correct signs against the original released per-document KL differences. It must retain every blind decision.
+
+From the repository root let W point to the external qwen-stress run and P to the directory holding the original blind predictions.json. The command is
+
+```powershell
+python -B research/prospective-audit/qwen-stress/maximum_extension.py --capture "$W/capture" --native-packets "$W/native" --base "$P/predictions.json" --output "$P/maximum-predictions.json"
+```
