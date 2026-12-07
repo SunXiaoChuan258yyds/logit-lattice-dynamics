@@ -372,7 +372,12 @@ def main():
                     "tiny-deployment/verify.py", "native/universal_tail/limits.py", "external-tasks/verify.py"):
         subprocess.run([sys.executable, "-B", ROOT / checker], check=True)
     verify_external_diagnostics()
-    for checker in ("library-information/verify.py","library-information/physical_summary.py",
+    subprocess.run([sys.executable,"-B",ROOT/"chronological-release/verify.py"],check=True)
+    subprocess.check_output([sys.executable,"-B",ROOT/"chronological-release/sensitivity.py"])
+    subprocess.run([sys.executable,"-B",ROOT/"sparse-identification/normalizer_replay.py","normalizer.json","late.json"],check=True)
+    for checker in ("query-menus/menus.py", "directory-feedback/compute.py", "head-conditioned/portable.py",
+                    "sparse-identification/sparse_replay.py",
+                    "library-information/verify.py","library-information/physical_summary.py",
                     "publisher-transfer/verify.py","public-head/verify.py"):
         subprocess.run([sys.executable, "-B", ROOT / checker], check=True)
     subprocess.check_output([sys.executable, "-B", ROOT/"publisher-transfer/sensitivity-after-reveal.py"])

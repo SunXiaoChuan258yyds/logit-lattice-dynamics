@@ -2,7 +2,7 @@
 At a fixed context, let \(p=\mathrm{softmax}(z)\) be the teacher distribution
 and let \(q_a=\mathrm{softmax}(v_a)\) denote a deployed quantization.
 The evaluator has all candidate logits and a compressed teacher record.
-For a fixed panel of \(N\) articles, each with \(J\) measured positions,
+For a fixed panel of \(N\) contexts, each with \(J\) measured positions,
 write \(L_a=(NJ)^{-1}\sum_{i,t}D(p_{it}\Vert q_{a,it})\).
 The interface supplies these numerical bytes, public candidate rows and shared input identities. Authentication receipts identify purchased records; a hash of the hidden full teacher or an oracle that reruns it would change the observation. A file is adequate at tolerance \(\gamma\) when its excess
 \(L_a-\min_b L_b\) is at most \(\gamma\).
@@ -40,4 +40,4 @@ pass precede these measurements. A 50\% reduction in teacher bytes read does
 not imply a 50\% reduction in total runtime.
 
 
-Which comparisons will arrive after the cache is written? We consider three regimes. A fixed catalogue supplies exact linear functionals of the teacher, but an unseen candidate can explore other directions. If the future query is restricted to the current catalogue, the writer can prepare a small supplementary message answering any pair. If the auditor has the public output matrix, a distribution can instead be represented by fitted coordinates plus a verified residual. We test the distinctions on physical caches, independently published quantizations, and actual held-out words.
+The timing of the question matters even with a trusted writer. If all candidate files are known in advance, the writer can score the dense teacher once and transmit the choice. A reusable cache instead records the teacher before a particular file or menu is known. We compare the two access patterns, then ask which decisions really can change among teachers producing the very same bytes. The results concern certifiable imitation of a teacher on a specified panel.

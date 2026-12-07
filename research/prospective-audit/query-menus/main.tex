@@ -1,0 +1,19 @@
+\paragraph{What if the buyer just wants the best file?}
+The most demanding question in Figure~\ref{fig:directory} can be any two-file comparison. A buyer who always takes the best of all five is asking a much easier question. Table~\ref{tab:menu-counts} counts distinguishable messages for each query size. At six bits Artemis already beats each of the four other files. At eight and twelve only the two bottom-ranked files can change the binary decision. None of the larger menus needs to compare those two to determine its winner. These conclusions check regret against every member of the requested menu.
+
+\begin{table}[t]
+\centering\small
+\caption{Minimum number of supplemental messages on the 96-position Qwen panel. The future query may name any subset of the stated size. Each entry is a count for the entire panel, conditional on the purchased prefix.}\label{tab:menu-counts}
+\begin{tabular}{lrrrr}\toprule
+Native bits per entry & Pair & Three & Four & All five\\\midrule
+0 or 4 &120&60&20&5\\
+6 &8&4&2&1\\
+8 or 12 &2&1&1&1\\
+16 &1&1&1&1\\\bottomrule
+\end{tabular}
+\end{table}
+
+With a known catalogue and trusted writer, zero native data and one byte storing the true order suffice for \emph{every} subsequent menu, and the 120 four-bit witnesses prove a seven-bit fixed-length lower bound even at zero native depth. We implemented this baseline: the writer read and authenticated 476,775,040 candidate bytes and 95,355,008 teacher bytes, took 32.83 s to compute and certify the order, and sent byte \texttt{0x13}. The receiving process opened none of these arrays and answered all 31 nonempty menus correctly. This is an answer from a trusted sender; the rank byte alone supplies no independent proof that its sender evaluated the files correctly. Purchasing a multi-megabyte native packet in order to save part of this byte would make no economic sense. Our curve is a conditional information cost for an already held cache. Later files that were unknown or inaccessible to the writer cannot be pre-ranked this way.
+
+\paragraph{A dimension-dependent bound for an entire menu.}
+With three or more files, even the TV diameter need not specify the worst possible regret. Let \(Y\) be the set of compatible vectors of losses, centered by their coordinate mean; set \(r=\dim\operatorname{aff}(Y)\) and \(S=\sup_{x,y\in Y}\operatorname{osc}(x-y)\). Then \(S\le BD\) on one row, and deterministic choice needs at most \(rS/(r+1)\) excess; a lottery over files needs at most \(rS/[2(r+1)]\) in expectation. A cyclic family of normalized positive softmax files attains both constants. On a two-teacher cell of the same diameter, \(r\le1\) for every menu and the original binary upper bounds persist. The deterministic inequality follows from the classical normed-space radius bound. For the lottery, a least-favorable prior can be reduced to \(r+1\) payoff vectors by preserving its mean. A reverse Jensen bound on two independent draws, with zero contribution whenever their minimizing actions coincide, gives the lottery estimate. Appendix~\ref{app:manyfile} proves the bounds and gives an example where every pair of teachers admits a perfect action but the whole cell has none.

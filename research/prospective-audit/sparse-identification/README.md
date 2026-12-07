@@ -32,3 +32,5 @@ python -B research/prospective-audit/sparse-identification/normalizer_replay.py 
 ~~~
 
 **固定真实输出头的一条反证。** Smol135/LAMBADA 源行 53 的六个替代世界中，第一份能发出完全相同的 qeval 字节。用实际输出矩阵加自由公共偏移，真实行在全部 49,152 词元上的一致拟合误差严格小于 0.007909 logit。这一替代行仅在预定步距 48 抽出的 1,024 个词元上，任何拟合的误差已经严格大于 0.90306 logit。用 dyadic 矩阵接受或拒绝近似左逆的提案，最终不等式采用整数和有理数精确计算。这个分离只排除该份替代行，不能断言没有别的同头反例。[证书](head-distance.json) · [重算代码](head_distance.py)
+
+**后发目录预测。** 在开放真实教师评分前，预报冻结在 Git 提交 \`9003698d1efad5874721f7004390614cb9b27ecc\`。新的 Qwen 四文件主目录重写12类世界，确定性下界为 0.05056248，随机下界为 0.03556149；GPT-2 五份文件的20类世界给出 0.03846048 和 0.03100500。上述八位小数均向下截断，单位为 nat/位置。还原完整私包后，给同一恢复命令加 \`--late\` 并传 \`--work ../chronological-release\` 即可重新发射字节。库内小证据可用 \`python -B research/prospective-audit/sparse-identification/normalizer_replay.py late.json\` 复核。[预先登记](NORMALIZER-TEST.md) · [逐行见证和对手权重](late.json)

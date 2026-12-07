@@ -4,18 +4,18 @@ Can a fixed publisher explain every correct decision? We froze three independent
 Before opening dense KL or word outcomes we published all 128 packet-only choices, their numerical bounds and the eight independent public-head decisions. Baselines include each constant publisher, qeval top-128, the stock native point reader and a midpoint estimator on the exact purchased prefix. The first guarantee has to use at most the cost of qeval plus the full native file. Fixed publishers and the two text metrics were specified before seeing the outcomes.
 
 \begin{table}[t]\centering\small
-\caption{All prospective three-publisher choices. B, M and Q are bartowski, mradermacher and QuantFactory. Entries in the middle are dense forward KL in nat/position. The last columns give the first certified native width and the independent public-head release; a dash denotes abstention. The bold entry is the observed winner.}\label{tab:transfer-new}
+\caption{All prospective three-publisher choices. B, M and Q are bartowski, mradermacher and QuantFactory. Entries in the middle are dense forward KL in nat/position. Bold denotes the actual winner. N/H gives first certified native width and independent head choice (dash: abstain). LB is a post-hoc lower bound on worst expected excess for any lottery permitted only the physical qeval packet.}\label{tab:transfer-new}
 \setlength{\tabcolsep}{2.2pt}
 \begin{tabular}{llrrrrr}\toprule
-Checkpoint & Text & B & M & Q & Bits & Head\\\midrule
-Smol135 & L & .05551 & \textbf{.05541} & .10081 & 16 & --\\
- & W & .05100 & \textbf{.04221} & .10615 & 8 & M\\
-Smol360 & L & \textbf{.02766} & .03439 & .12057 & 8 & B\\
- & W & .02825 & \textbf{.02792} & .06459 & 12 & --\\
-Qwen0.5 & L & .03652 & \textbf{.03566} & .06348 & 12 & M\\
- & W & \textbf{.02738} & .02971 & .05867 & 12 & B\\
-LFM350 & L & \textbf{.46585} & .56437 & .65316 & 6 & B\\
- & W & \textbf{.36917} & .40202 & .63114 & 8 & B\\
+Model & Text & B & M & Q & N/H & LB\\\midrule
+Smol135 & L & .05551 & \textbf{.05541} & .10081 & 16/-- & .1199\\
+ & W & .05100 & \textbf{.04221} & .10615 & 8/M & .0338\\
+Smol360 & L & \textbf{.02766} & .03439 & .12057 & 8/B & .0514\\
+ & W & .02825 & \textbf{.02792} & .06459 & 12/-- & .0257\\
+Qwen0.5 & L & .03652 & \textbf{.03566} & .06348 & 12/M & .0636\\
+ & W & \textbf{.02738} & .02971 & .05867 & 12/B & .0184\\
+LFM350 & L & \textbf{.46585} & .56437 & .65316 & 6/B & .1415\\
+ & W & \textbf{.36917} & .40202 & .63114 & 8/B & .1625\\
 \bottomrule\end{tabular}
 \end{table}
 
