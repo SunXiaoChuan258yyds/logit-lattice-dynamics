@@ -1,0 +1,157 @@
+{
+  "registration_git": "377d33300dec5aca93948f8ae74b01a150ceff23",
+  "prediction_and_independent_method_git": "e3da7453003b998be63a1331dd12b1edb7543855",
+  "prediction_sha256": "f83c20d3bf2b020f39c32ee265b01b5193c34ad795e1379c66b97740affc28cf",
+  "meta_sha256": "29071f44cb851a3c1878a4bc18d1c1d6a1717960873eba3fe768786f8d89df6a",
+  "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.10.10",
+  "capture_numpy": "2.2.6",
+  "pyarrow_preparation": "24.0.0",
+  "scoring_numpy": "2.2.6",
+  "qeval_torch": "2.6.0+cpu",
+  "cpu_model_threads": 4,
+  "qeval_torch_threads": 1,
+  "runtime_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+  "capture": {
+    "artemis": {
+      "model": "artemis",
+      "gguf_sha256": "01e0651f0fc5d0f9a3d1a68166fbdf12ab4d3bb135b3d725d694f42becfaa5a4",
+      "meta_sha256": "29071f44cb851a3c1878a4bc18d1c1d6a1717960873eba3fe768786f8d89df6a",
+      "array_sha256": "012e2f545ca01bad00f3e3d1c08e78990b8dab3e1ed01bde9ca8f5ead6e23c46",
+      "articles": 24,
+      "input_tokens": 3072,
+      "queried_positions": 96,
+      "seconds": 20.9971,
+      "git_seal": "377d33300dec5aca93948f8ae74b01a150ceff23"
+    },
+    "importance": {
+      "model": "importance",
+      "gguf_sha256": "d495586e4a85852951988a54dc87061ec5943b8d7233d899a94cf90c7169164d",
+      "meta_sha256": "29071f44cb851a3c1878a4bc18d1c1d6a1717960873eba3fe768786f8d89df6a",
+      "array_sha256": "2e6e83bc1c39c21b56e92771b6bde604147f4f1c8dfea5d341eccc014bd09b09",
+      "articles": 24,
+      "input_tokens": 3072,
+      "queried_positions": 96,
+      "seconds": 20.9835,
+      "git_seal": "377d33300dec5aca93948f8ae74b01a150ceff23"
+    },
+    "rom": {
+      "model": "rom",
+      "gguf_sha256": "acf62996fa13149daf3b3174bd73d6c9b0678451e8ae226570a765907b1ab2ef",
+      "meta_sha256": "29071f44cb851a3c1878a4bc18d1c1d6a1717960873eba3fe768786f8d89df6a",
+      "array_sha256": "5700a52465f4323a179c1169f64c3dc8f06d33153af3d63bb404df045a46865a",
+      "articles": 24,
+      "input_tokens": 3072,
+      "queried_positions": 96,
+      "seconds": 21.3244,
+      "git_seal": "377d33300dec5aca93948f8ae74b01a150ceff23"
+    },
+    "static": {
+      "model": "static",
+      "gguf_sha256": "2c49cd8cb9c15a451dd6087b8ae9676f1fc2556501bb0717cc1ba3fcae413c27",
+      "meta_sha256": "29071f44cb851a3c1878a4bc18d1c1d6a1717960873eba3fe768786f8d89df6a",
+      "array_sha256": "71c878e77936fa11b79e4c86e12472a686b9b3003a440db058392dff94d40b47",
+      "articles": 24,
+      "input_tokens": 3072,
+      "queried_positions": 96,
+      "seconds": 20.6173,
+      "git_seal": "377d33300dec5aca93948f8ae74b01a150ceff23"
+    },
+    "teacher": {
+      "model": "teacher",
+      "gguf_sha256": "cedf89af31c9041b601fa58303285bc46d99c51baee1b13f5e919626ca526ee5",
+      "meta_sha256": "29071f44cb851a3c1878a4bc18d1c1d6a1717960873eba3fe768786f8d89df6a",
+      "array_sha256": "a33ce255bee74ad0b201b387bbbcf22953ed6b3c253c887929125e250d94d979",
+      "articles": 24,
+      "input_tokens": 3072,
+      "queried_positions": 96,
+      "seconds": 34.179,
+      "git_seal": "377d33300dec5aca93948f8ae74b01a150ceff23"
+    },
+    "unsloth": {
+      "model": "unsloth",
+      "gguf_sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517",
+      "meta_sha256": "29071f44cb851a3c1878a4bc18d1c1d6a1717960873eba3fe768786f8d89df6a",
+      "array_sha256": "792aa4865017b57d05d620c62eb31ec783df2e4c653a466ad663fc8640b8b805",
+      "articles": 24,
+      "input_tokens": 3072,
+      "queried_positions": 96,
+      "seconds": 21.9847,
+      "git_seal": "377d33300dec5aca93948f8ae74b01a150ceff23"
+    }
+  },
+  "model_article_forwards": 144,
+  "input_token_evaluations": 18432,
+  "teacher_rows": 96,
+  "candidate_row_evaluations": 480,
+  "fp32_payload_bytes": 572129280,
+  "fp32_array_container_bytes": 572130048,
+  "sum_of_per_file_capture_seconds": 140.086,
+  "native_writer": {
+    "seconds": 1.2316504000336863,
+    "peak_process_bytes": null
+  },
+  "native_readers": {
+    "matched-rows-12": {
+      "seconds": 52.85540429997491,
+      "peak_process_bytes": null
+    },
+    "matched-rows-16": {
+      "seconds": 69.16966750001302,
+      "peak_process_bytes": null
+    },
+    "matched-rows-4": {
+      "seconds": 38.154579400026705,
+      "peak_process_bytes": null
+    },
+    "matched-rows-6": {
+      "seconds": 46.47591119998833,
+      "peak_process_bytes": null
+    },
+    "matched-rows-8": {
+      "seconds": 56.10237609996693,
+      "peak_process_bytes": null
+    },
+    "native16-16": {
+      "seconds": 76.887900599977,
+      "peak_process_bytes": null
+    },
+    "prefix-12": {
+      "seconds": 70.00306740001542,
+      "peak_process_bytes": null
+    },
+    "prefix-16": {
+      "seconds": 56.273377800011076,
+      "peak_process_bytes": null
+    },
+    "prefix-4": {
+      "seconds": 57.612076099961996,
+      "peak_process_bytes": null
+    },
+    "prefix-6": {
+      "seconds": 63.641038800007664,
+      "peak_process_bytes": null
+    },
+    "prefix-8": {
+      "seconds": 67.79555079998681,
+      "peak_process_bytes": null
+    }
+  },
+  "sum_of_native_reader_seconds": 654.9709499999299,
+  "packet_bytes": {
+    "strict_top512": 589824,
+    "qeval128": 147840,
+    "native_progressive_entire_file": 47678252,
+    "native_full_words_entire_file": 47678252
+  },
+  "monetary_accounting": "Local CPU. Zero model API calls. Electricity and hardware cost were not metered.",
+  "timing_scope": "Model clocks measure individual captures. Native reader clocks include their own scans and may cover the same candidates. No aggregate end-to-end timing is implied.",
+  "reveal_elapsed_seconds": 298.3567403,
+  "independent_raw_FP32_reduction": {
+    "method": "coordinate-wise logaddexp reduction, separate teacher entropy and candidate energy, document means from all native coordinates",
+    "model_article_scores_compared": 120,
+    "maximum_absolute_difference": 1.0665635041817723e-12
+  },
+  "results_sha256": "bf1460c03595b30345351a25dc025a487b05951a077c0b24fac009c0c9d52e07"
+}

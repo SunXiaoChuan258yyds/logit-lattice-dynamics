@@ -1,0 +1,103 @@
+\section{When the recommendation is genuinely close}
+\paragraph{Five public files under a download limit.}
+A third held-out comparison fixed five independently distributed
+Q4\_K\_M files for the same Qwen3.5-0.8B architecture.
+We chose this market using its historical results and took the first
+24 of the separately registered 128 articles; we had never scored
+these articles with Qwen. The primary test required both a dense
+winner margin at most \(5\gamma\) and an eight-bit guarantee on the
+top-512 action. Eight bits certified Artemis; its actual lead over
+Unsloth was \(0.018540\), so the near-margin primary test failed.
+
+A registered secondary endpoint varied an operator's maximum GGUF download
+size over \emph{every} distinct file size. The two point readers (top-512
+uniform and public qeval top-128) agreed at every budget. At the second
+threshold they both selected Rom. Its excess over static was
+\(0.00031470=3.147\gamma\); accepting that recommendation would breach
+the stated tolerance. Both native verifiers withheld their guarantee
+for either file even at 16 bits. The stock full-word truncated point
+score chose static correctly on this pair and picked the dense winner
+at all five thresholds. Its point score alone supplies no
+all-compatible-teacher guarantee. An evaluator requiring that guarantee
+learned to escalate; this reader did not determine the replacement. At the
+four-file threshold the maximum-conditioned verifier first certified
+Artemis at six bits (17,879,852 teacher bytes), while the coordinate
+boxes required eight (23,839,532 bytes). Conditioning saved 5,959,680
+bytes for precisely the same action and guarantee. This is the smallest sufficient uniform stage available in the
+menu for this actual recommendation: at four bits a byte-identical
+alternative makes Artemis worse than importance by at least 0.01385635;
+at six the worst certified signed excess against all three rivals is
+$-0.00169673$. The improvement changed no other action set among the
+remaining 24 threshold--width combinations.
+On the full library the earlier two-format saving did not transfer:
+five direct FP32 article reads following top-512 sufficed for the same
+incumbent, with 20,455,424 bytes in total, versus 24,429,356 bytes
+for top-512 followed by eight native bits. The six model captures took
+140.1 s on four CPU threads. The eleven separate native reader runs
+took 655.0 s in total, including repeated work. The byte saving is a
+transfer measure; no service-latency improvement was measured.
+
+\begin{table}[t]\centering
+\caption{All Qwen download budgets. File size is in decimal MB; computation
+uses exact byte lengths. Margin is runner-up minus winner in nat/token.
+The last column is the first tested maximum-conditioned width certifying
+the common point choice. A dash means the choice remained uncertified
+at 16 bits.}\label{tab:budget}
+\setlength{\tabcolsep}{3pt}\small
+\begin{tabular}{rllrr}
+\toprule GGUF limit & Point choice & Dense winner & Margin & Bits\\
+\midrule
+527.503200 & Rom & Rom & single & 0\\
+527.503680 & Rom & static & .000315 & --\\
+527.503936 & importance & importance & .017342 & 8\\
+532.402496 & Artemis & Artemis & .026811 & 6\\
+532.517120 & Artemis & Artemis & .018540 & 8\\
+\bottomrule\end{tabular}\end{table}
+
+\paragraph{Two equal-size single-block quantizations.}
+We separately targeted the historical SmolLM2 block pair using the last
+24 of the registered 128 articles, disjoint from Qwen. Both runnable
+267,567,680-byte files are investigator-designed: one quantizes the
+seven matrices of block 8, the other those of block 26, with the rest
+unchanged. Before running either file we predicted block 26 would win,
+the absolute gap would be at most \(\gamma\), and twelve bits would first
+certify block 26. The actual mean forward losses were
+0.00009319 (block 26) and 0.00013069 (block 8); the difference
+was \(-0.00003750\). All three predictions held. Four point readers
+chose block 26.
+
+At twelve bits the maximum-conditioned gap interval in millionths of
+a nat was \([-101.42,21.82]\). Its upper limit certifies block 26.
+Its lower limit does not yet certify block 8. Reading 18 of 24
+complete articles at the same budget left \([-35467.31,30421.64]\).
+At sixteen bits the maximum-conditioned interval was \([-85.04,5.41]\):
+both files are adequate, while zero is still inside the interval.
+These examples also locate a limit of the observation itself.
+We constructed alternative finite teacher rows offline by permuting logits
+within each observed code group, then re-encoded both row headers and
+every purchased bit (Appendix~\ref{app:orbits}). On the Qwen two-file budget,
+the same eight-bit records admit Rom-minus-static gaps of $-0.00066837$
+and $+0.00126171$. Both exceed the tolerance in magnitude. No selector
+restricted to those bytes can guarantee either file. At sixteen bits,
+the tested permutations give a positive gap from 0.00004471 to 0.00056806;
+they do not settle whether static can be certified from the full observation.
+In an independent build of the pinned original C++ row writer, both
+header fields and every purchased code agreed on all 768 transformed
+rows checked at Qwen 8/16 and Smol 8/16 bits.
+Figure~\ref{fig:hard} plots the actual teacher and the two attainable
+alternatives at every tested precision.
+In Smol the same eight-bit records admit block-26-minus-block-8 gaps of
+$-0.00010135$ and $+0.00001981$. They reverse the strict order, but only
+the first witness excludes a tolerance guarantee for block 8. This
+distinction persists even though the observed dense winner is block 26.
+
+This comparison concerns the stated articles, weights and forward divergences.
+It is a near-tolerance test deliberately chosen from earlier held-out
+block comparisons.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.92\textwidth]{../research/prospective-audit/native/orbits/observations.pdf}
+\caption{Signed forward-KL differences on 24 articles and 96 positions per panel, in units of $\gamma=10^{-4}$ nat/token. Each horizontal segment encloses every compatible teacher for the maximum-conditioned reader. Open circles show two individually attained alternative teacher arrays with exactly the same visible bytes; triangles mark the measured teacher. The shaded band is $[-\gamma,\gamma]$, where either choice meets tolerance. The shared horizontal axis is linear through $\pm1$ and logarithmic (base ten) outside. These are deterministic enclosures and witnesses.}
+\label{fig:hard}
+\end{figure*}

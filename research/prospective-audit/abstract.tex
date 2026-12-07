@@ -1,19 +1,17 @@
 \begin{abstract}
-A reference language model can be more expensive to store at every evaluation
-position than the collection of files being compared. We study how much of
-that reference an evaluator must read to certify a fixed quantization choice
-against every opponent. For documents with a shared menu of positive
-refinement prices classical scheduling theory gives an exact worst-case
-ratio to a shortest certificate in hindsight. We give an explicit randomized
-verifier and prove the ratio is attained with physical teacher-cache bytes.
-It equals 19 for 24 documents and the 4/6/8/12/16-bit menu. A seven-token
-construction attains the bound with identical initial bytes under the
-implemented \texttt{llama.cpp} writer. On two prospective model families
-crossed with two corpora, the high eight bits certify the chosen file on all
-four panels. Reading complete records from half the articles at the same byte
-budget gives the same point choices and no certificate. A simple stage-by-stage
-policy needs fewer average bytes on all four panels than the worst-case-optimal
-randomized policy. On 128 separately registered articles, both selected files
-again beat all five same-family rivals on teacher KL and observed-token
-loss. The simple point readers had made these same choices.
+How many bits of a cached teacher distribution are needed to certify a
+choice between quantized language models? We bound the worst excess
+forward KL over teachers consistent with the purchased bytes. On two
+model families and two corpora, eight bits per token certify all four
+choices; spending the same budget on complete article records certifies
+none. In a preregistered Qwen download budget, two cheap readers choose a
+file whose excess is 3.15 times the tolerance. Two teachers with identical
+eight-bit records make opposite choices exceed the tolerance. At a four-file budget, an indistinguishable counterexample at
+four bits and a certificate at six establish the first sufficient
+precision; this saves 25\% over the coordinate-wise reader. On a near-tied SmolLM2 pair, twelve bits certify one candidate
+and sixteen certify both without resolving their strict order. Finally,
+classical scheduling theory bounds the worst cost relative to a shortest
+certificate in hindsight. We construct physical cache bytes attaining
+the factor of 19 for 24 documents, and a general maximum-conditioned
+verifier attains all 96 witness minima.
 \end{abstract}

@@ -11,7 +11,7 @@ stored scale \(s\) is the rounded value of
 \(\operatorname{fl}(M-m)/65535\). Logits at or below \(m\) receive
 code zero. The public KL reader imposes a second threshold. After
 reconstruction from the codes and headers, it sums only terms with
-absolute log probability strictly greater than \(-16\), using the
+reconstructed log probability strictly greater than \(-16\), using the
 surviving weights without renormalization. We seek the forward-KL
 order under the original normalized teacher. The release fixes both
 \href{https://github.com/ggml-org/llama.cpp/blob/845648f8a0a74c018feeb2209df046b16cb7522a/tools/perplexity/perplexity.cpp}{reader and writer}.

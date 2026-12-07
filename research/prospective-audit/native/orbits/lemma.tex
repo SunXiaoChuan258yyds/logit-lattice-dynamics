@@ -1,0 +1,26 @@
+\subsection{What indistinguishable rows can prove}\label{app:orbits}
+Fix a teacher row and its candidate contrast \(d_i=b_i-a_i\). Group tokens
+by their disclosed code prefix. Within a group \(G\), write
+\(p_{(1)}\le\cdots\le p_{(|G|)}\) for its sorted original teacher
+probabilities and \(d_{[1]}\le\cdots\le d_{[|G|]}\) for its sorted contrasts.
+Over all permutations of the original logits within these groups, the
+largest possible projection is \(\sum_G\sum_j p_{(j)}d_{[j]}\);
+the smallest pairs \(p_{(j)}\) with \(d_{[|G|+1-j]}\). Indeed, swapping
+one inverted pair increases the upper objective by
+\((p_{(k)}-p_{(j)})(d_{[k]}-d_{[j]})\ge0\). A permutation preserves both
+extrema, the real normalizer and each token's observed code prefix.
+The actual writer also rounds a log-normalizer header, which can depend
+on summation order. We therefore re-encode each proposed row and compare
+both header floats and every purchased code bit. When the bytes differ we
+use the original row for that direction, giving an attainable bound. If
+both extreme permutations reproduce the bytes, their values are sharp
+on this permutation class, a subset of all compatible teachers.
+
+Apply the operation separately on each row for each directed rival.
+If a resulting alternative has mean excess greater than \(\gamma\),
+no procedure seeing only those same bytes can guarantee the specified
+action under the finite-row model. By contrast, a compatible alternative
+that merely reverses the order can rule out strict ranking even when both
+files remain adequate. This is a diagnostic with the original teacher
+available to the investigator; it supplies counterexamples to guarantees
+a reader could infer from a prefix.

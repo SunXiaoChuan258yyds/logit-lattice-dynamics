@@ -1,0 +1,24 @@
+\section{Numerical evidence and prior commitments}\label{app:receipts}
+The companion artifact contains the Git objects and paired tables. The following
+abbreviated commit IDs identify successive public snapshots. The source-relative
+paths below start at \texttt{research/prospective-audit/}.
+\begin{center}\small
+\begin{tabular}{lll}
+\toprule Commit & Frozen information & Location in the artifact\\\midrule
+\texttt{98da1e7} & primary endpoints and stopping criteria & \texttt{PROTOCOL.md}\\
+\texttt{9052ea0} & numerical sparse read forecasts & \texttt{predictions/}\\
+\texttt{fd0536c} & native prefix and equal-byte predictions & \texttt{native/predictions/}\\
+\texttt{8311d32} & new 128-article panel, two fixed actions & \texttt{transfer/PROTOCOL.md}\\
+\texttt{6066945} & restricted-vocabulary sensitivity forecasts & \texttt{predictions/}\\
+\texttt{f830e65} & four primary cells and independent-text outcomes & \texttt{results/}, \texttt{transfer/results/}\\
+\texttt{377d333} & five-file Qwen decision curve and hard-margin criterion & \texttt{qwen-stress/PROTOCOL.md}\\
+\texttt{a158aa2} & maximum-conditioned Qwen protocol & \texttt{qwen-stress/MAXIMUM-EXTENSION.md}\\
+\texttt{cd711d7} & Smol equal-size pair, texts and forecasts & \texttt{smol-pair/PROTOCOL.md}\\
+\texttt{e3da745} & all Qwen and Smol packet predictions & \texttt{qwen-stress/predictions/}, \texttt{smol-pair/}\\
+\bottomrule
+\end{tabular}
+\end{center}
+A clean checkout runs \texttt{python -B research/prospective-audit/verify.py}.
+The released per-article observations suffice to recalculate the primary and
+transfer tables without loading a model. The physical-prefix and model-forward
+replays require their corresponding packets, weights and text inputs.

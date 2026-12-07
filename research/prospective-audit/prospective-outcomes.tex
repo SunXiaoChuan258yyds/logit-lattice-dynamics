@@ -39,3 +39,8 @@ would require 10,839,640 bytes. Compared with that hindsight benchmark,
 the rule paid for two extra 589,824-byte sparse packets on Pythia. The
 producer must make both representations available. These reader-side totals
 exclude their construction, shared metadata and candidate inference.
+If the service must materialize both encodings and retain FP32 for fallback,
+its storage is 175,918,512 bytes. Under equal byte charges for writing and
+reading, adding the native cache to a service which already has the sparse
+cache and FP32 pays back on the fourth repetition of this query pattern.
+For a one-time query under this accounting, the native-only route is cheaper.

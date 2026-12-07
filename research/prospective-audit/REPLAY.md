@@ -105,3 +105,7 @@ python -B research/prospective-audit/native/adaptive/compute.py --meta M --candi
 python -B research/prospective-audit/native/adaptive/simulate.py O/STEM-ticks.json O
 python -B research/prospective-audit/native/adaptive/compute.py --meta M --candidates F --packets P --sealed S --corpus C --real-schedule O/STEM-real-schedule.json --output O/STEM-real.json
 ~~~
+
+The maximum-conditioned reader is documented in [its proof and replay instructions](native/max_condition/README.md). The [Qwen study](qwen-stress/PROTOCOL.md) binds its 24 articles, five public model files, code, endpoints and file-size thresholds before the dense comparisons. [The maximum-condition extension](qwen-stress/MAXIMUM-EXTENSION.md) registers the additional reader after its development on the original four cells.
+
+The [equal-size SmolLM2 comparison](smol-pair/README.md) uses the last 24 articles of the separate 128-article manifest, disjoint from the first 24 used for Qwen. The [row-witness replay](native/orbits/README.md) checks 10,560 transformed rows across both panels. The [independently compiled C++ check](native/orbits/UPSTREAM.md) compares all 768 original-writer row proposals at eight and sixteen bits for the two difficult pairs. To regenerate the figure from the small records, run `python research/prospective-audit/native/orbits/plot.py` in an environment with Matplotlib. The core table verifier needs only Python and NumPy.

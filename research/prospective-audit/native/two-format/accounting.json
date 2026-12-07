@@ -251,5 +251,19 @@
     "registered_sparse_read_bytes": 28919808
   },
   "new_model_evaluations": 0,
+  "one_materialization_plus_one_warm_query": {
+    "native_read_bytes": {
+      "plus_one_four_cell_query": 81967456,
+      "retained": 57855152
+    },
+    "new_policy_read_bytes": {
+      "plus_one_four_cell_query": 187937800,
+      "retained": 175918512
+    },
+    "registered_sparse_read_bytes": {
+      "plus_one_four_cell_query": 146983168,
+      "retained": 118063360
+    }
+  },
   "retrospective": true
 }

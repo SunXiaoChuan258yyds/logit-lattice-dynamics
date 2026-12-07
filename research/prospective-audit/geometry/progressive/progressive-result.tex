@@ -26,6 +26,17 @@ For a lower bound, suppose one stage \((i,r)\) first reveals a decisive witness.
 More generally, restrict the witness to a prefix attaining \(\lambda\), with probabilities proportional to \(a_rD_r\). Counting only those stages gives \(1+(N-1)\lambda\) for any policy, by the expanding-search lower bound of Angelopoulos, D\"urr and Lidbetter (2019, Lemma~1). Native tightness requires compatible byte histories.
 
 \paragraph{Native sharpness at \(N=24\).}
+For the lower-bound example, the certificate uses the shared row scale
+and the fact that one token attains the maximum. This is a stronger
+physical test than the coordinate-wise box of
+Section~\ref{sec:native-cache-certificate}. The abstract upper bound
+applies separately to each persistent test, relative to that test's own
+minimum sufficient cost. Sharpness below concerns information in the
+physical bits. We do not assert that the box reader stops on this witness
+or that it has the same hindsight minimum. A general reader that enforces
+the shared-maximum constraint is tested below. The byte-only witness
+checker accepts the 96 positive panels and reports inconclusive on the
+all-original panel after exhausting its additional 1,152 bytes.
 Let \(s=2^{-13}\), \(t=61439\) and \(\epsilon=1/256\). In the b13032 writer take the binary32 logits
 \[
  s(t+.5-\epsilon,57344,60416,61184,61424,0,65535).

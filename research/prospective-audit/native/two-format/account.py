@@ -19,7 +19,7 @@ def verify_hash(path,expected):
     if h.hexdigest()!=expected:raise ValueError('Archived bytes changed: '+str(path))
 
 def audit(captures,packs):
-    rows=[];store={};base={};companions={}
+    rows=[];store={};base={}
     for fam,vocab in CONFIG.items():
         cap=captures/fam;pp=packs/(fam+'-'+str(vocab))
         forecast=read(ROOT/'predictions'/fam/'predictions.json');report=read(ROOT/'results'/fam/'report.json')
@@ -112,8 +112,19 @@ def audit(captures,packs):
         base[fld]={'teacher_payload_and_packet':totals[fld],'cold_shared_headers_and_metadata':extra,
                    'by_family_metadata_and_headers':details,'including_cold_metadata':totals[fld]+extra if totals[fld] is not None else None,
                    'including_cold_metadata_and_candidates':totals[fld]+extra+cand if totals[fld] is not None else None}
+    cache_sets = {
+        'registered_sparse_read_bytes': ('top512', 'exact_teacher_npy'),
+        'native_read_bytes': ('native_progressive',),
+        'new_policy_read_bytes': ('top512', 'native_progressive', 'exact_teacher_npy'),
+    }
+    one_use = {}
+    for field, components in cache_sets.items():
+        retained = sum(family[name] for family in store.values() for name in components)
+        if totals[field] is not None:
+            one_use[field] = {'retained': retained, 'plus_one_four_cell_query': retained + totals[field]}
     return {'conditional_on_both_codecs_available':True,'retrospective':True,'new_model_evaluations':0,'cells':rows,
-            'four_cell_totals':totals,'cold_read_scenarios':base,'family_storage':store}
+            'four_cell_totals':totals,'cold_read_scenarios':base,'family_storage':store,
+            'one_materialization_plus_one_warm_query':one_use}
 
 if __name__=='__main__':
     p=argparse.ArgumentParser(description=__doc__);p.add_argument('--captures',required=True,type=Path)

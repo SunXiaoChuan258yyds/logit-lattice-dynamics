@@ -7,6 +7,8 @@ import csv
 import hashlib
 import json
 import math
+import subprocess
+import sys
 from pathlib import Path
 
 import numpy as np
@@ -303,6 +305,31 @@ def verify_transfer():
     print("  Both locked actions pass:", all(family_gate.values()))
 
 
+def verify_read_costs():
+    record = read(ROOT / "native/two-format/accounting.json")
+    total = record["four_cell_totals"]
+    for cell in record["cells"]:
+        family = cell["family"]
+        vocab = {"pythia-160m": 50304, "granite-4.0-350m": 100352}[family]
+        sparse = cell["nrows"] * 512 * 12
+        native = 44 + cell["nrows"] * (8 + vocab * cell["native_first_bits"] // 8)
+        dense = cell["sparse_dense_documents"] * 16 * vocab
+        same(cell["native_read_bytes"], native, family+" native bytes")
+        same(cell["registered_sparse_read_bytes"], sparse+dense, family+" sparse bytes")
+        same(cell["new_policy_read_bytes"], sparse + (native if dense else 0), family+" combined")
+        same(cell["hindsight_min_of_two_bytes"], min(native,sparse+dense), family+" hindsight")
+    for key, value in total.items():
+        same(sum(cell[key] for cell in record["cells"]),value,key)
+    assets = record["family_storage"].values()
+    for key, components in (("native_read_bytes", ("native_progressive",)),
+                            ("registered_sparse_read_bytes", ("top512", "exact_teacher_npy")),
+                            ("new_policy_read_bytes", ("top512", "native_progressive", "exact_teacher_npy"))):
+        retained = sum(row[k] for row in assets for k in components)
+        same({"retained":retained, "plus_one_four_cell_query":retained + total[key]},
+             record["one_materialization_plus_one_warm_query"][key], key+" lifecycle")
+    print("Four-cell teacher read totals (bytes):", total)
+
+
 def main():
     from verify_native import verify_adaptive, verify_native
 
@@ -311,6 +338,13 @@ def main():
     verify_transfer()
     verify_native()
     verify_adaptive()
+    verify_read_costs()
+    subprocess.run([sys.executable, "-B", ROOT/"native/max_condition/verify_evidence.py"], check=True)
+    for study in ("qwen-stress", "smol-pair"):
+        subprocess.run([sys.executable, "-B", ROOT/study/"verify.py"], check=True)
+    subprocess.run([sys.executable, "-B", ROOT/"native/orbits/verify.py"], check=True)
+    orbit = ROOT/"native/orbits"
+    subprocess.run([sys.executable, "-B", orbit/"check_cpp_writer.py", "--check-receipt", orbit/"evidence/upstream-cpp.json"], check=True)
     print("All prospective core tables verified.")
 
 

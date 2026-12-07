@@ -39,6 +39,15 @@ We measure each purchase on disk. Candidate inference and the one-time teacher
 pass precede these measurements. A 50\% reduction in teacher bytes read does
 not imply a 50\% reduction in total runtime.
 
+A historical example shows the scale of the decision. Each of 30
+SmolLM2-135M files quantized a different transformer block to Q8 at the
+same file size. Across 59 WikiText articles and four prefix lengths,
+dense scoring picked block 26. A stored top-512 point scorer picked
+block 8, ranked 21st by the dense means, with excess loss 0.00011353
+nat/token. The public default with 32,768 entries picked block 26. The
+original forecast of a material error by that default failed. The choice
+of blocks in our subsequent two-file diagnostic was informed by this result.
+
 \section{Two limits on forecasting a sparse audit}
 In the top-512 study, each revealed article replaces its remaining pairwise
 upper bounds by measured differences. With the Qwen library, a specified set
