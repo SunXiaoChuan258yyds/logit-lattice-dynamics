@@ -1,5 +1,9 @@
 # 本轮缓存论文的审阅记录
 
+## 最终本地评审
+
+最终英文 PDF 的 SHA-256 为 `11d84dc422c6236efb9013da71b9f6857dd4a8d8884deac37ad6be6cb69a1373`。两位固定审稿人均给 5/6、置信度 4/5。他们分别从实际候选数组验证了简单固定 i1 对照和振幅范围，并保留单一发行方及 KL 与任务表现不同向的保留意见。[原始终审一](research/prospective-audit/reviews/11d84-paired.md) · [原始终审二](research/prospective-audit/reviews/11d84-fresh.md) · [历次变更](research/prospective-audit/版本复盘.md)
+
 ## 两位评审对上一版的分歧
 
 13 页稿收到 5/6 和 4/6。随后加入发布者预设的四项外部决策，并在评分前公开全部预测。四项主任务均无需纠错。32 个预选小窗口中仅一次纠正教师 KL 的实质错误，所选模型反而少答对两个末词。本次定稿将主张限于固定面板和既定指标的可核验认证。需要读者判断的是这项数值保证对其评估流程的价值。无须额外判断即可运行完整复算。[协议与结果](research/prospective-audit/external-tasks/README.md) · [较低评分的原评语](research/prospective-audit/reviews/5dc2902-fresh.md)

@@ -47,7 +47,7 @@ dest.write_text('\\n'.join(sorted(seen)),encoding='utf8')
 
 def build(output):
     files = traced_files(CHECKS)
-    files.update((ROOT/"paper/main.pdf", STUDY/"中文报告.pdf", STUDY/"版本复盘.md",
+    files.update((ROOT/"REVIEW_ISSUES.md", ROOT/"paper/main.pdf", STUDY/"中文报告.pdf", STUDY/"版本复盘.md",
                   STUDY/"native/fullword/WITNESS.md", STUDY/"native/fullword/normalizer/README.md",
                   STUDY/"tiny-deployment/AMENDMENT.md", STUDY/"tiny-deployment/PROTOCOL.md",
                   STUDY/"native/universal_tail/theorem.tex", STUDY/"native/universal_tail/AUDIT.md",

@@ -330,6 +330,29 @@ def verify_read_costs():
     print("Four-cell teacher read totals (bytes):", total)
 
 
+def verify_external_diagnostics():
+    folder = ROOT / "external-tasks"
+    post = read(folder / "tail-check.json")
+    truth = read(folder / "results.json")
+    forecast = read(folder / "predictions.json")
+    for name in ("results", "predictions", "raw-index"):
+        expected_key = name.replace("-", "_") + "_sha256"
+        check(hashlib.sha256((folder / (name + ".json")).read_bytes()).hexdigest() == post[expected_key],
+              "External diagnostic source " + name)
+    counts = {"primary": 0, "secondary": 0}
+    for task, record in post["tasks"].items():
+        for scope, row in record["scopes"].items():
+            signed = row["qeval"] + row["precision_residual"] + row["weighted_tail"]
+            measured = truth["tasks"][task]["scopes"][scope]["truth"]
+            a, b = forecast["tasks"][task]["scopes"][scope]["names"]
+            check("-i1-" in a and measured["point_winner"] == a, task + " fixed i1")
+            check(abs(signed - (measured["means"][a] - measured["means"][b])) < 1e-12, task + " tail identity")
+            counts["primary" if scope == "primary" else "secondary"] += 1
+    for which, n in counts.items():
+        check(post["constant_i1"][which]["strict_wins"] == n, "Fixed i1 wins")
+    print("External fixed i1 strict wins:", counts, "; tail decomposition checked.")
+
+
 def main():
     from verify_native import verify_adaptive, verify_native
 
@@ -348,6 +371,7 @@ def main():
     for checker in ("native/fullword/verify_mass_witness.py", "native/fullword/normalizer/verify.py",
                     "tiny-deployment/verify.py", "native/universal_tail/limits.py", "external-tasks/verify.py"):
         subprocess.run([sys.executable, "-B", ROOT / checker], check=True)
+    verify_external_diagnostics()
     print("All prospective core tables verified.")
 
 
