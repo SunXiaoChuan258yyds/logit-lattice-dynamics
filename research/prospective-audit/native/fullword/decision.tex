@@ -1,0 +1,47 @@
+The b13032 writer records two binary32 numbers and an unsigned 16-bit word
+for each vocabulary entry. The scale \(s\) translates the word into a
+logit bin; the second field \(h\) records the floor relative to the row's
+log partition. A clipped word zero represents every logit below the floor.
+Even retaining every bit therefore leaves uncertainty about the probability
+assigned to individual tokens. If two zero-code tokens have different candidate
+contrasts, transferring a weight \(t\) between them at fixed total \(W\)
+changes the gap by \(t(d_i-d_j)/W\). The total can constrain the size of
+that move while the encoding leaves its direction ambiguous. Achievability
+after machine rounding has to be checked by rewriting the bytes.
+
+Write \(M=\max_i z_i\), let \(m=\max(\min_i z_i,\mathrm{RN}_{32}(M-16))\),
+and set \(w_i=\exp(z_i-m-16)\), \(W=\sum_i w_i\). The code and its
+precision imply bounds \(l_i\le w_i\le u_i\). At least one token attains
+the actual maximum. We enforce this by considering every eligible index
+as the maximum and taking the union of the resulting intervals. For a
+contrast vector \(d_i=v_{b,i}-v_{a,i}\), the row gap in
+\eqref{eq:pros-gap} is the known difference of candidate log partitions
+plus \(\sum_iw_id_i/W\).
+
+\paragraph{Why the other field matters.}
+In exact arithmetic \(h=m-M-\log\sum_i\exp(z_i-M)\), so
+\(\log W=-16-h\). In the machine writer several rounded operations intervene.
+Suppose they yield an outward interval \(0<L\le W\le U\). For any trial
+price \(k\), put \(H(k)=\sum_i\max\{(d_i-k)l_i,(d_i-k)u_i\}\).
+For each possible maximum index,
+\[
+ \frac{\sum_iw_id_i}{W}\le k+
+ \begin{cases} H(k)/L,& H(k)\ge0,\\ H(k)/U,& H(k)<0.\end{cases}
+\]
+Indeed the numerator after subtraction of \(kW\) is at most \(H(k)\).
+Applying the same inequality to \(-d\) supplies the lower bound. We use
+outward arithmetic and average the endpoints on the fixed panel. This
+fractional-programming step is elementary. The application depends on an
+admissible mass interval from the bytes actually produced.
+
+We obtained such an interval for the archived NumPy 2.2.6 writer and
+a build of the original C++ writer on the pinned Windows UCRT/FMA path.
+For each path we checked the binary32 exponential on its nonpositive input
+domain and bounded the binary64 logarithm by auditing its range reduction,
+tables and polynomials. Both allow the conservative relative exponential
+error \(6\cdot10^{-6}\) on \([-64,0]\), a tail bound and an absolute
+logarithm error \(10^{-7}\) on the required range.
+Appendix~\ref{app:mass} states the rounding assumptions and propagation.
+For another producer, 48 header bytes plus two outward binary32 mass
+endpoints per row give a candidate-independent alternative; the
+teacher-side pass to create that record is an additional cost.

@@ -1,0 +1,58 @@
+\section{Total mass from both native headers}\label{app:mass}
+
+Let $M=\max_i z_i$ for finite binary32 logits, $b$ be the clipped floor,
+$\Delta=M-b$, $T=\sum_i e^{z_i-M}$, and $W=\sum_i w_i=e^{\Delta-16}T$
+with $w_i=e^{z_i-b-16}$. Write $R$ for binary32 rounding to nearest,
+ties to even. The producer forms $A=R(\Delta)$, the stored scale
+$s=R(A/65535)$, and a binary64 sum $\widehat T$ of binary32 exponential
+outputs at $t_i=R(z_i-M)$. Its second header is
+$h=R(-A-R(\mathrm{log}(\widehat T)))$.
+
+Suppose $V\le 2^{24}$, $2^{-30}\le s\le32/65535$, and $|h|\le64$.
+Assume the exponential has relative error at most $\epsilon\le0.01$
+on binary32 $[-64,0]$ and takes values in $[0,2^{-80}]$ below $-64$,
+including $-\infty$. Let $\eta\le0.01$ bound the absolute error of
+the logarithm on $[0.9,2^{25}]$. For a near argument,
+$|t_i-(z_i-M)|\le u=2^{-18}$. A far argument has exact exponential
+below $2^{-92}$. Since $1\le T\le V$, summing these errors and allowing
+at most $V$ rounded binary64 additions along any path gives
+\[
+ \rho=\frac{\epsilon+u}{1-u}+V2^{-79},\qquad
+ g=\frac{V2^{-53}}{1-V2^{-53}},\qquad
+ |\widehat T/T-1|\le\delta=\rho+g+\rho g .
+\]
+This also places $\widehat T$ in the logarithm's admitted interval.
+The final binary32 rounding of its logarithm costs at most $2^{-20}$,
+and the rounding cells for $A$ and $h$ each have radius at most
+$2^{-18}$ on this domain. Hence every compatible row satisfies
+\[
+  |\log W+16+h|\le E
+  =\delta/(1-\delta)+\eta+2^{-20}+2\cdot2^{-18}.
+\]
+
+For each possible maximizing token, intersect the coordinate box
+$\ell_i\le w_i\le u_i$ of Appendix~\ref{app:max} with
+$0<L\le\sum_i w_i\le U$, using outward endpoints of $\exp(-16-h\pm E)$.
+The union of these sets contains every teacher producing the file.
+For candidate logits $a_i,b_i'$ write $d_i=b_i'-a_i$. For any $k$,
+$d\cdot w-k\sum_iw_i\le H(k)=\sum_i\max\{\ell_i(d_i-k),u_i(d_i-k)\}$, so
+\[
+ \frac{d\cdot w}{\sum_i w_i}\le k+
+ \begin{cases}H(k)/L,&H(k)\ge0,\\H(k)/U,&H(k)<0.\end{cases}
+\]
+At fixed mass, filling excess capacity in decreasing order of $d_i$
+maximizes the numerator. Its piecewise affine envelope gives the trial
+prices at $L,U$ and at the unconstrained optimum. Any trial price is valid.
+Use $-d$ for the other bound, take the outer union, add the candidate
+log-partition difference, and average the rows outwards.
+
+The measured Windows x64 LLVM build of the b13032 writer and the
+released NumPy 2.2.6 AVX2 writer satisfy $(\epsilon,\eta)=(6\cdot10^{-6},10^{-7})$
+under their pinned dispatches. Each exponential was checked over its full
+nonpositive binary32 domain. Both logarithm paths reach the audited UCRT
+function. These contracts give Static worst excess at most $0.000077904378$
+against Rom from the original words. The same words also admit both strict
+rankings, so no reader restricted to them can certify a strict winner.
+A separate candidate-independent
+816-byte record encodes $[L,U]$ directly and gives $0.000063449783$
+using the coordinate bounds alone with those mass endpoints.

@@ -1,0 +1,56 @@
+{
+  "actual_float32_ufunc_outputs_including_padding": 17114462720,
+  "checked_negative_pattern_lane_pairs": 17112760328,
+  "code": {
+    "contiguous_float_exp": [
+      3222240,
+      129,
+      "2c686477d5069566fbebf2d5a1fdd03cb7190d6c2c910fd6fa25d4cba448fa25"
+    ],
+    "double_log": [
+      3219376,
+      100,
+      "acf2104ecde9b3ae3dec9c241b1e3d214237166be64bac2335457aff9aabec88"
+    ],
+    "float_exp_kernel": [
+      3222720,
+      925,
+      "8e52d7f6ec43f28e63f7b32a036a03a8d0122a0380403efc3590f6f751c6e28d"
+    ],
+    "legacy_wrapper": [
+      1300000,
+      69,
+      "0aac7e5c15734d8b00d07fcddcd34831b078f89bb3975d4fc921281b56bc642c"
+    ],
+    "log_import_thunk": [
+      3320542,
+      6,
+      "0a321a5732e993753404202243e047059e1773ee697f642029ef3fecbf557bd2"
+    ]
+  },
+  "cpu_seconds": 155.90625,
+  "dtype_inner_rvas": {
+    "exp": "0x312ae0",
+    "log": "0x311fb0"
+  },
+  "failures": 0,
+  "far_nonnegative_upper_bound": 8.271806125530277e-25,
+  "lanes_per_pattern": 8,
+  "log_import_ucrt_rva": "0xa8c60",
+  "max_measured_grid_ratio": 1.0000001518003285,
+  "min_measured_grid_ratio": 0.9999979320095229,
+  "multiarray_pyd_sha256": "483f5a560d2a12185dc9cf232c7c234dd68359bd6322282e501007964cd1cab6",
+  "near_relative_error_bound": 6e-06,
+  "negative_patterns": 2139095041,
+  "numpy_version": "2.2.6",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "positive_zero_lanes": 8,
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "row_width": 248320,
+  "rows_per_phase": 8615,
+  "ucrt_sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca",
+  "wall_seconds": 63.30737479997333,
+  "worker_controlfp": "0x8001f",
+  "worker_fegetround": 0,
+  "workers": 3
+}
