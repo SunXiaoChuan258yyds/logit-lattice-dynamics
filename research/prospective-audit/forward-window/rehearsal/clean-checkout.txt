@@ -1,0 +1,69 @@
+Clean sparse checkout 302123eb016dc3df2da50d4cfa9b5f88357e65cf
+Historical input: chronological-release; independently stored GPT-2 matched packets reused.
+Command: ../qeval-env/Scripts/python.exe -B -m unittest discover -s research/prospective-audit/forward-window -p test_*.py -v
+PowerShell environment used before the command:
+$env:FORWARD_HISTORICAL_REPLAY = (Resolve-Path '../chronological-release').Path
+$env:FORWARD_MATCHED_REUSE = (Resolve-Path '../forward-window-matched/gpt2').Path
+$env:OPENBLAS_NUM_THREADS = '1'
+$env:OMP_NUM_THREADS = '1'
+
+test_absent_failed_and_interrupted_stay_separate (test_enrollment.EnrollmentTest) ... ok
+test_committed_native_manifest_needs_original_order_and_output_bytes (test_enrollment.EnrollmentTest) ... ok
+test_confirmatory_scan_needs_next_day_and_stable_roster (test_enrollment.EnrollmentTest) ... ok
+test_costs_preserve_measured_zero_missing_and_failed_work (test_enrollment.EnrollmentTest) ... ok
+test_real_native_interface_uses_all_registered_tokens_and_four_threads (test_enrollment.EnrollmentTest) ... ok
+test_recovered_earlier_event_invalidates_but_does_not_replace (test_enrollment.EnrollmentTest) ... ok
+test_slot_ledger_and_source_binding (test_enrollment.EnrollmentTest) ... ok
+test_validation_before_capture (test_enrollment.EnrollmentTest) ... ok
+test_metadata_uses_instant_then_public_event_id (test_forecast.Boundaries) ... ok
+test_modern_capture_success_failure_and_positions (test_forecast.Boundaries) ... ok
+test_no_substitute_when_one_capture_fails (test_forecast.Boundaries) ... ok
+test_prefix_stopping_abstention_and_hard_cap (test_forecast.Boundaries) ... ok
+test_strict_packet_bytes_and_standalone_creation (test_forecast.Boundaries) ... ok
+test_three_way_requires_every_contrast (test_forecast.Boundaries) ... ok
+test_unusable_packet_spec_leaves_only_failure_receipt (test_forecast.Boundaries) ... Failure receipt: C:\Users\27586\AppData\Local\Temp\tmpq5wqzbvq\forecast.json.failure-8xgkaigr.json
+ok
+test_published_gpt2_triple_and_pairs (test_forecast.HistoricalReplay) ... ok
+test_duplicate_signature_wrong_preset_and_incompatible_identity (test_identity_summary.SummaryTest) ... ok
+test_missing_kept_separate_and_unknown_or_control_files_rejected (test_identity_summary.SummaryTest) ... ok
+test_registered_union_and_original_ten (test_identity_summary.SummaryTest) ... ok
+test_wrong_provenance_binding_and_malformed_types (test_identity_summary.SummaryTest) ... ok
+test_remote_blob_checked_and_never_clobbers (test_procurement.Publication) ... ok
+test_unpublished_or_unrelated_forecast_never_opens_dense (test_procurement.Publication) ... ok
+test_abstentions_and_failed_menu_never_become_errors_corrected (test_procurement.Settlement) ... ok
+test_dirty_execution_rejected_before_reopening_roster (test_procurement.Settlement) ... ok
+test_enclosures_have_signed_orientation_and_keep_exceptions (test_procurement.Settlement) ... ok
+test_material_boundary_and_identical_triples (test_procurement.Settlement) ... ok
+test_membership (test_procurement.Settlement) ... ok
+test_metadata_tie_must_not_cherry_pick_competitor (test_procurement.Settlement) ... ok
+test_published_old_menu_charges_and_signed_intervals (test_procurement.Settlement) ... ok
+test_real_budget_cannot_be_overridden_by_failed_forecast (test_procurement.Settlement) ... ok
+test_all_attempts_include_abstentions_and_failed_slots (test_settlement_audit.SettlementAuditTest) ... ok
+test_covered_competitor_survives_unresolved_threshold (test_settlement_audit.SettlementAuditTest) ... ok
+test_failed_capture_keeps_uncertain_policy_in_competition (test_settlement_audit.SettlementAuditTest) ... ok
+test_rational_tolerance_at_binary64_boundary (test_settlement_audit.SettlementAuditTest) ... ok
+test_dense_intervals_and_rank_bytes (test_truth.TruthTest) ... ok
+test_exact_tie_and_invalid_rank (test_truth.TruthTest) ... ok
+test_historical_gpt2_only (test_truth.TruthTest) ... ok
+test_complete_one_slot_per_external_producer (test_watch.TestWatch) ... ok
+test_cutoff_alias_repack_producer_and_pending (test_watch.TestWatch) ... ok
+test_file_filters_and_integrity (test_watch.TestWatch) ... ok
+test_frozen_packet_budgets (test_watch.TestWatch) ... ok
+test_future_cutoff_and_unpublished_project (test_watch.TestWatch) ... ok
+test_invalid_or_late_public_event (test_watch.TestWatch) ... ok
+test_missing_old_object_does_not_leapfrog (test_watch.TestWatch) ... ok
+test_no_releases_and_new_repository_copying_prior_update (test_watch.TestWatch) ... ok
+test_public_server_activity_and_push_event_fallback (test_watch.TestWatch) ... ok
+
+----------------------------------------------------------------------
+Ran 46 tests in 86.798s
+
+OK
+
+Second check from the full clean checkout of the same code commit:
+python -B research/prospective-audit/verify.py
+Archived core table verification; run log SHA-256 ffa786d5fb3da4cd0ed9ec45a0ec19dc60cf12f9a67e99a9a7c0671167f7cdf0
+External fixed i1 strict wins: {'primary': 4, 'secondary': 32} ; tail decomposition checked.
+Document sensitivity: checked 100,000 paired draws and leave-one-out results.
+Paired HTTP transport: 140 batches, 35 calibrations; all five settings verified.
+All prospective core tables verified.
