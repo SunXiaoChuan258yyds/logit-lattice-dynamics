@@ -106,6 +106,11 @@ def verify(raw):
         assert math.isclose(v,sum(q["outcomes"]["seconds"][k] for q in result["panels"].values()),rel_tol=1e-14)
     costs=read(HERE/"costs.json");idx=read(HERE/"raw-index.json")
     assert sum(x["bytes"] for x in idx["files"].values())==idx["total_bytes"]
+    if raw:
+        for name,info in idx["files"].items():
+            file=raw/name
+            assert file.stat().st_size==info["bytes"]
+            if "/" not in name:assert sha(file)==info["sha256"]
     assert costs["attempted_forwards"]<=672 and costs["unique_model_documents"]==(1+len(names))*96
     for n,q in costs["deployed_files"].items():
         case=result["panels"][n]["outcomes"]

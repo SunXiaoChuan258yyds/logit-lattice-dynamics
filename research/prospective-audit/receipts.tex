@@ -15,6 +15,9 @@ paths below start at \texttt{research/prospective-audit/}.
 \texttt{a158aa2} & maximum-conditioned Qwen protocol & \texttt{qwen-stress/MAXIMUM-EXTENSION.md}\\
 \texttt{cd711d7} & Smol equal-size pair, texts and forecasts & \texttt{smol-pair/PROTOCOL.md}\\
 \texttt{e3da745} & all Qwen and Smol packet predictions & \texttt{qwen-stress/predictions/}, \texttt{smol-pair/}\\
+\texttt{32d796c} & fixed 512 MiB, six native candidates, 96 articles & \texttt{tiny-deployment/PROTOCOL.md}\\
+\texttt{974cad8} & tokenizer gate failure and five-file amendment & \texttt{tiny-deployment/AMENDMENT.md}\\
+\texttt{ae985fd} & eight panel choices, intervals and planned fallbacks & \texttt{tiny-deployment/predictions.json}\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -22,3 +25,9 @@ A clean checkout runs \texttt{python -B research/prospective-audit/verify.py}.
 The released per-article observations suffice to recalculate the primary and
 transfer tables without loading a model. The physical-prefix and model-forward
 replays require their corresponding packets, weights and text inputs.
+
+The earlier top-512 hindsight lower bounds and the failed LFM2 cost forecast
+are archived with their proofs and signed data in
+\texttt{research/verification-cost/forecast/}. All prospective
+comparisons above use the indicated dated protocol; the full-word mass
+study and its alternative teachers use already scored Qwen outputs.

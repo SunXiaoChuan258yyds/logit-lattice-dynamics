@@ -4,7 +4,7 @@ and let \(q_a=\mathrm{softmax}(v_a)\) denote a deployed quantization.
 The evaluator has all candidate logits and a compressed teacher record.
 For a fixed panel of \(N\) articles, each with \(J\) measured positions,
 write \(L_a=(NJ)^{-1}\sum_{i,t}D(p_{it}\Vert q_{a,it})\).
-A file is adequate at tolerance \(\gamma\) when its excess
+The interface supplies these numerical bytes, public candidate rows and shared input identities. Authentication receipts identify purchased records; a hash of the hidden full teacher or an oracle that reruns it would change the observation. A file is adequate at tolerance \(\gamma\) when its excess
 \(L_a-\min_b L_b\) is at most \(\gamma\).
 A point reader fills in missing probabilities and ranks the resulting scores.
 A certificate answers a different operational question. If a second evaluator
@@ -39,32 +39,13 @@ We measure each purchase on disk. Candidate inference and the one-time teacher
 pass precede these measurements. A 50\% reduction in teacher bytes read does
 not imply a 50\% reduction in total runtime.
 
-A historical example shows the scale of the decision. Each of 30
-SmolLM2-135M files quantized a different transformer block to Q8 at the
-same file size. Across 59 WikiText articles and four prefix lengths,
-dense scoring picked block 26. A stored top-512 point scorer picked
-block 8, ranked 21st by the dense means, with excess loss 0.00011353
-nat/token. The public default with 32,768 entries picked block 26. The
-original forecast of a material error by that default failed. The choice
-of blocks in our subsequent two-file diagnostic was informed by this result.
 
-\section{Two limits on forecasting a sparse audit}
-In the top-512 study, each revealed article replaces its remaining pairwise
-upper bounds by measured differences. With the Qwen library, a specified set
-of eight of 21 cases certifies the chosen file; after any seven reads a
-compatible teacher can still make a competitor better by more than the
-tolerance. The corresponding optimum for a 16-file LFM2 library was 35 of 48.
-The forecast of at most 24 on LFM2 failed. The lower bounds here use a
-relaxation allowing independent unseen FP32 output rows. The counterexamples
-reproduce the stored packet bytes. They need not be outputs of the original
-network under another set of learned weights.
-
-Optimal hindsight cost also differs from the cost of a predeclared reading
-order. On Qwen, the same initial packet and the same first seven replies admit
-two teachers on which a fixed policy first obtains its certificate at reads
-8 and 20. A point forecast based on those seven replies incurs error at
-least 6 on one of the two inputs. Neither lower bound precludes a good point
-forecast for the teachers actually encountered. We therefore publish numerical
-cost predictions on previously unused libraries before reading any of their
-dense losses. This test retains the inexpensive interval midpoint, which
-predicted 9 and 36 reads on the two historical panels.
+The motivating case is a real Qwen file pair on 24 articles. Both cheap
+point estimates select the file with higher teacher KL. The stock 16-bit
+point estimate selects the better file. An auditor sees the same complete
+cache in either case and asks what, if anything, the bytes themselves settle.
+We give an attainable reversal of strict order and a separate upper bound
+on the cost of that reversal. Together they determine the set of guaranteed
+tolerance-optimal files. A second study tests an independently specified
+storage constraint; the modeling target there also requires matched native
+input tokens.

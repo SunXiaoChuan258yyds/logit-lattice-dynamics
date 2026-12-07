@@ -32,6 +32,15 @@ def data():
 
 def main():
     rows = list(data())
+    full = ROOT / "native/fullword"
+    header = json.loads((full / "normalizer/evidence/ucrt-header-reader.json").read_bytes())
+    lower, upper = header["mean_signed_pair_bounds"]["header_exp_6e-06_log_1e-07"]
+    witness = json.loads((full / "mass-witness.json").read_bytes())
+    attained = sum(witness["constructions"]["all_code_bins"]["interval"])/2
+    twelve = json.loads((full / "normalizer/evidence/prefix12-witness.json").read_bytes())
+    new_witness = {12: sum(twelve["witness_interval"])/2, 16: attained}
+    twelve_reader = json.loads((full / "normalizer/evidence/prefix12-reader.json").read_bytes())
+    both_headers = {12: twelve_reader["signed_gap_interval"], 16: (lower, upper)}
     with (HERE/"observations.csv").open("w", newline="", encoding="utf8") as table:
         writer = csv.writer(table, lineterminator="\n")
         writer.writerow(("panel","bits","gamma","outer_lower","outer_upper","attained_min","attained_max","observed_gap"))
@@ -48,6 +57,11 @@ def main():
                 ax.plot([wmin/gamma,wmax/gamma], [i,i], linestyle="none", marker="o", ms=4.5,
                         color="#006591", mfc="white", mew=1.15)
                 ax.plot(truth/gamma, i-.13, "v", ms=4, color="#ad4610")
+                if study == "qwen-stress" and width in both_headers:
+                    lower, upper = both_headers[width]
+                    ax.plot([lower/gamma,upper/gamma], [i+.16,i+.16], color="#147347",
+                            marker="|", ms=6, lw=1.7)
+                    ax.plot(new_witness[width]/gamma, i+.16, "s", ms=3.5, color="#147347")
             ax.set_title(title, fontsize=9, loc="left")
             ax.set_xticks([-100,-10,-1,0,1,10,100])
             ax.xaxis.set_major_formatter(ScalarFormatter())
@@ -55,10 +69,11 @@ def main():
             ax.spines[["top","right"]].set_visible(False)
         axes[0].set(yticks=range(5), yticklabels=[str(w) for w in WIDTHS], ylim=(4.5,-.5), ylabel="Bits read per code")
         fig.supxlabel("Signed mean forward-KL gap / tolerance", y=.15, fontsize=9)
-        handles = [Line2D([],[],color="#333333",marker="|",lw=1,label="Outer bound"),
-                   Line2D([],[],color="#006591",marker="o",mfc="white",linestyle="none",label="Attainable teachers"),
-                   Line2D([],[],color="#ad4610",marker="v",linestyle="none",label="Observed teacher")]
-        fig.legend(handles=handles, ncol=3, loc="lower center", frameon=False, fontsize=8)
+        handles = [Line2D([],[],color="#333333",marker="|",lw=1,label="Code + scale"),
+                   Line2D([],[],color="#006591",marker="o",mfc="white",linestyle="none",label="Permutations"),
+                   Line2D([],[],color="#ad4610",marker="v",linestyle="none",label="Observed"),
+                   Line2D([],[],color="#147347",marker="s",ms=3.5,lw=1,label="Both headers / witness")]
+        fig.legend(handles=handles, ncol=4, loc="lower center", frameon=False, fontsize=8)
         fig.subplots_adjust(left=.085,right=.985,top=.85,bottom=.33,wspace=.15)
         fig.savefig(HERE/"observations.pdf", metadata={"Title":"Identical-cache alternatives on two near-tolerance decisions","CreationDate":None,"ModDate":None})
         plt.close(fig)

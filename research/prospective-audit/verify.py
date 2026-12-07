@@ -345,6 +345,9 @@ def main():
     subprocess.run([sys.executable, "-B", ROOT/"native/orbits/verify.py"], check=True)
     orbit = ROOT/"native/orbits"
     subprocess.run([sys.executable, "-B", orbit/"check_cpp_writer.py", "--check-receipt", orbit/"evidence/upstream-cpp.json"], check=True)
+    for checker in ("native/fullword/verify_mass_witness.py", "native/fullword/normalizer/verify.py",
+                    "tiny-deployment/verify.py"):
+        subprocess.run([sys.executable, "-B", ROOT / checker], check=True)
     print("All prospective core tables verified.")
 
 

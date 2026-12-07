@@ -1,0 +1,162 @@
+{
+  "platform": "Windows-10-10.0.26200-SP0",
+  "processor": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+  "cpu_threads_native": 4,
+  "shared_external_dependencies": {
+    "prospective-corpus/simple.parquet": {
+      "bytes": 156885218,
+      "sha256": "31bded16768a47c286becd292079122f5d7d4397a17b87d4250a00ccd581e6f0"
+    },
+    "prospective-corpus/qeval-source.py": {
+      "bytes": 11527,
+      "sha256": "00896ec22cc74f90974b049dfd50fd69ccd371ed8c0833472cfe5232b9438f01"
+    },
+    "native-cache/bin/llama.dll": {
+      "bytes": 4324352,
+      "sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171"
+    },
+    "native-cache/bin/ggml.dll": {
+      "bytes": 78848,
+      "sha256": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644"
+    },
+    "native-cache/bin/ggml-base.dll": {
+      "bytes": 856064,
+      "sha256": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595"
+    },
+    "native-cache/bin/ggml-cpu-alderlake.dll": {
+      "bytes": 1511936,
+      "sha256": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670"
+    },
+    "native-cache/bin/ggml-rpc.dll": {
+      "bytes": 249344,
+      "sha256": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616"
+    }
+  },
+  "model_files_bytes": 5141482720,
+  "model_download_first_local_file_utc": "2026-12-07T06:44:02.679283+00:00",
+  "model_last_write_utc": "2026-12-07T07:04:42.427469+00:00",
+  "model_acquisition_elapsed_seconds": 1239.7481853961945,
+  "acquisition_clock": "Filesystem timestamp span; includes network pauses and resumed requests. Network retransmitted bytes unmeasured.",
+  "attempted_forwards": 576,
+  "unique_model_documents": 576,
+  "tokens": 73728,
+  "full_audit_seconds": 23.1843099,
+  "capture_seconds": {
+    "teacher": 180.16931760002626,
+    "imatrix-iq3-m": 105.004619299958,
+    "imatrix-iq3-s": 107.13165130000561,
+    "imatrix-iq3-xs": 107.89026299997931,
+    "imatrix-iq3-xxs": 112.33264360000612,
+    "imatrix-q3-k-s": 104.61057409999194
+  },
+  "capture_peak_process_bytes": null,
+  "production": {
+    "panel-01": {
+      "native_seconds": 0.11933969997335225,
+      "qeval_seconds": 7.91177260002587,
+      "qeval_sha256": "75c9e6df509caeed0d6ace5f29b8ec77e11a5e357bc50d80dde700a32fa4f5ae",
+      "native_manifest_sha256": "5824e3a36c4983763eac577f705b8c9318357fabb10bc453e9debecd1e45a83c"
+    },
+    "panel-02": {
+      "native_seconds": 0.18052580003859475,
+      "qeval_seconds": 0.05860589997610077,
+      "qeval_sha256": "ebd1a1f57b54eefd11540c6e432b53ea83e0b3b824fae2c6d338cbaf5a457dc2",
+      "native_manifest_sha256": "6a91ffc37e192f5349eced4cd9efc8f825ec1fa0e54da298023876b8129379ed"
+    },
+    "panel-03": {
+      "native_seconds": 0.17295320000266656,
+      "qeval_seconds": 0.04688819998409599,
+      "qeval_sha256": "2b7ba909c902fc7ab4688fe4ab437de6868697f18a9215f5facf379f66076b0b",
+      "native_manifest_sha256": "e7c712d698795613d815e95914ac1d0d8633e7cfb66e97aa02c917f135e5d762"
+    },
+    "panel-04": {
+      "native_seconds": 0.16342539998004213,
+      "qeval_seconds": 0.05516150000039488,
+      "qeval_sha256": "142d4c64e689e9d44a417db46ba145d34fb67963b55f359f3f7c8c18ea3d8b2e",
+      "native_manifest_sha256": "0843e1833abd319b2faa4938b74b88e563478118ba5d48e81c4f34baa44035b8"
+    },
+    "panel-05": {
+      "native_seconds": 0.16330200002994388,
+      "qeval_seconds": 0.04556659999070689,
+      "qeval_sha256": "5eebbb622ac44aca7bc1f9c702f08cb8b4c6da5d9817cf6e5d3c2cb91356541b",
+      "native_manifest_sha256": "4743892f2696454be6c39b59e6554ce243b94cf93f01a4a1def107bcc3aaba2a"
+    },
+    "panel-06": {
+      "native_seconds": 0.15263169998070225,
+      "qeval_seconds": 0.04900830000406131,
+      "qeval_sha256": "53bafcb70884e8b776676a27b5cf82002d8c5fe0b8105988d9068cbeb8d8a399",
+      "native_manifest_sha256": "d68307c7e8c01284284035c67a72171f0a68f659415eb23b8d236e1ba88abd48"
+    },
+    "panel-07": {
+      "native_seconds": 0.1659860999789089,
+      "qeval_seconds": 0.04465270001674071,
+      "qeval_sha256": "fcc08919acb7d1ce556c793be31dba2b9e7c98636e81b3eede108fdcdf5a103c",
+      "native_manifest_sha256": "f0c15f6ad58142c130fe6e116984fd9ce04926dca839098d0b3392ae92d74800"
+    },
+    "panel-08": {
+      "native_seconds": 0.14789379999274388,
+      "qeval_seconds": 0.050048000004608184,
+      "qeval_sha256": "c84e5cce13d21088961c3d0b32996d3fb2960ebbde68664bcb7ce88517a4a68d",
+      "native_manifest_sha256": "f7acd2a4427f7865839099925e724627175d77c1256552573887ec9ef213581e"
+    }
+  },
+  "online_totals": {
+    "qeval_only": 6.57181589998072,
+    "stock_only": 1.873782399983611,
+    "progressive_native_only": 34.66957950015785,
+    "direct_native_only": 15.798195600218605,
+    "primary": 41.24139540013857,
+    "direct": 22.370011500199325
+  },
+  "deployed_files": {
+    "panel-01": {
+      "choice": "imatrix-iq3-s",
+      "model_bytes": 500876192,
+      "free_default_tmp_bytes": 35994720
+    },
+    "panel-02": {
+      "choice": "imatrix-iq3-s",
+      "model_bytes": 500876192,
+      "free_default_tmp_bytes": 35994720
+    },
+    "panel-03": {
+      "choice": "imatrix-iq3-s",
+      "model_bytes": 500876192,
+      "free_default_tmp_bytes": 35994720
+    },
+    "panel-04": {
+      "choice": "imatrix-iq3-s",
+      "model_bytes": 500876192,
+      "free_default_tmp_bytes": 35994720
+    },
+    "panel-05": {
+      "choice": "imatrix-iq3-m",
+      "model_bytes": 516195232,
+      "free_default_tmp_bytes": 20675680
+    },
+    "panel-06": {
+      "choice": "imatrix-iq3-s",
+      "model_bytes": 500876192,
+      "free_default_tmp_bytes": 35994720
+    },
+    "panel-07": {
+      "choice": "imatrix-iq3-m",
+      "model_bytes": 516195232,
+      "free_default_tmp_bytes": 20675680
+    },
+    "panel-08": {
+      "choice": "imatrix-iq3-s",
+      "model_bytes": 500876192,
+      "free_default_tmp_bytes": 35994720
+    }
+  },
+  "rates_are_descriptive": "Eight contiguous panels from one fixed corpus. Positions share articles; all panels share teacher and candidates.",
+  "median_panel_seconds": {
+    "qeval_only": 0.17456275000586174,
+    "stock_only": 0.23083190000033937,
+    "progressive_native_only": 4.3279246000165585,
+    "direct_native_only": 1.9927826000202913,
+    "primary": 4.515109200001461,
+    "direct": 2.1636087500082795
+  }
+}

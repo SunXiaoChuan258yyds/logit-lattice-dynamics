@@ -1,4 +1,4 @@
-\section{When the recommendation is genuinely close}
+\section{Strict rank and tolerance on real model files}
 \paragraph{Five public files under a download limit.}
 A third held-out comparison fixed five independently distributed
 Q4\_K\_M files for the same Qwen3.5-0.8B architecture.
@@ -14,12 +14,14 @@ size over \emph{every} distinct file size. The two point readers (top-512
 uniform and public qeval top-128) agreed at every budget. At the second
 threshold they both selected Rom. Its excess over static was
 \(0.00031470=3.147\gamma\); accepting that recommendation would breach
-the stated tolerance. Both native verifiers withheld their guarantee
-for either file even at 16 bits. The stock full-word truncated point
+the stated tolerance. The two preregistered readers withheld their guarantee
+for both files at 16 bits. They used the scale and omitted the mass information. The stock full-word truncated point
 score chose static correctly on this pair and picked the dense winner
 at all five thresholds. Its point score alone supplies no
-all-compatible-teacher guarantee. An evaluator requiring that guarantee
-learned to escalate; this reader did not determine the replacement. At the
+all-compatible-teacher guarantee. The two-file set is feasible only on the 256-byte range
+$[527{,}503{,}680,527{,}503{,}936)$. Deleting one article at a time leaves
+only 16 of 24 means above $+\gamma$. Its measured frequency of deployment
+is unknown. The four-file set below spans 114,624 bytes. At the
 four-file threshold the maximum-conditioned verifier first certified
 Artemis at six bits (17,879,852 teacher bytes), while the coordinate
 boxes required eight (23,839,532 bytes). Conditioning saved 5,959,680
@@ -78,14 +80,47 @@ within each observed code group, then re-encoded both row headers and
 every purchased bit (Appendix~\ref{app:orbits}). On the Qwen two-file budget,
 the same eight-bit records admit Rom-minus-static gaps of $-0.00066837$
 and $+0.00126171$. Both exceed the tolerance in magnitude. No selector
-restricted to those bytes can guarantee either file. At sixteen bits,
-the tested permutations give a positive gap from 0.00004471 to 0.00056806;
-they do not settle whether static can be certified from the full observation.
-In an independent build of the pinned original C++ row writer, both
-header fields and every purchased code agreed on all 768 transformed
-rows checked at Qwen 8/16 and Smol 8/16 bits.
-Figure~\ref{fig:hard} plots the actual teacher and the two attainable
-alternatives at every tested precision.
+restricted to those bytes can guarantee either file. At sixteen bits the permutations alone give positive gaps.
+Allowing movement within bins and redistributing the clipped mass produces
+a nonpermutation teacher with a negative gap. Its two headers and all
+248,320 code words match the original at every one of the 96 positions in
+both actual writers. The recorded positive permutation witness also
+produces all these bytes. These are finite FP32 output arrays; no
+alternative trained network is posited.
+
+\begin{prop}\label{prop:full}
+On these 96 Qwen rows, no reader of the 12-bit records can guarantee
+either file. On the registered menu \(4,6,8,12,16\), the 16-bit file is
+the first sufficient purchase: it guarantees exactly one file, static,
+while admitting both strict rankings. This holds under each audited writer.
+\end{prop}
+\begin{proof}
+Write \(\Delta=L_{\rm Rom}-L_{\rm static}\).
+At twelve bits the 35,758,892 purchased bytes are identical for the
+observed teacher (\(\Delta>0.000314704614\)) and an alternative
+(\(\Delta<-0.000527567761\)). Both writers reproduce the two headers
+and every purchased bit on each of the 96 rows. Both teachers face the same candidates; the reader has no teacher
+identity oracle, hash of unpaid bytes or free rerun. The two gaps exclude
+opposite files. Even a reader selecting Rom with probability \(p\)
+incurs worst expected excess at least \(\max(pA,(1-p)B)\), for
+\(A=0.000314704614\) and \(B=0.000527567761\). Its minimum
+\(AB/(A+B)>1.9711\gamma\). All earlier stages share this obstruction.
+At sixteen bits the 47,678,252-byte file has an attained negative witness with
+\(-0.000059485211<\Delta<-0.000059485205\).
+Another compatible witness gives \(\Delta>0.00056806\), excluding Rom
+at tolerance \(0.0001\).
+The two-header reader encloses \emph{all} compatible gaps in
+\([-0.000077904378,0.000679773261]\).
+Thus the worst excess of static lies between \(0.5948\gamma\) and
+\(0.7791\gamma\), whereas the sign of \(\Delta\) is unidentified.
+\end{proof}
+The 816-byte mass supplement tightens the upper bound on static's excess
+to \(0.6345\gamma\). Creating it took 7.47 CPU seconds on the recorded
+machine; the existing-header and supplemented readers took 24.55 and
+23.92 CPU seconds. Both read the same two public 95,355,008-byte candidate
+arrays. This full-word analysis was developed after the registered
+comparisons were scored. Figure~\ref{fig:hard} displays the successive
+guarantees and the alternative teachers.
 In Smol the same eight-bit records admit block-26-minus-block-8 gaps of
 $-0.00010135$ and $+0.00001981$. They reverse the strict order, but only
 the first witness excludes a tolerance guarantee for block 8. This
@@ -98,6 +133,6 @@ block comparisons.
 \begin{figure*}[t]
 \centering
 \includegraphics[width=.92\textwidth]{../research/prospective-audit/native/orbits/observations.pdf}
-\caption{Signed forward-KL differences on 24 articles and 96 positions per panel, in units of $\gamma=10^{-4}$ nat/token. Each horizontal segment encloses every compatible teacher for the maximum-conditioned reader. Open circles show two individually attained alternative teacher arrays with exactly the same visible bytes; triangles mark the measured teacher. The shaded band is $[-\gamma,\gamma]$, where either choice meets tolerance. The shared horizontal axis is linear through $\pm1$ and logarithmic (base ten) outside. These are deterministic enclosures and witnesses.}
+\caption{Signed forward-KL differences on 24 articles and 96 positions per panel, in units of $\gamma=10^{-4}$ nat/token. Black segments use only the codes, scale and shared maximum. At Qwen 12 and 16 bits the green segments use the stored normalizer and filled squares are the nonpermutation witnesses. Open circles are re-encoded permutations; triangles mark the measured teacher. The shaded band is $[-\gamma,\gamma]$, where either choice meets tolerance. The shared horizontal axis is linear through $\pm1$ and logarithmic (base ten) outside. These are deterministic enclosures and witnesses.}
 \label{fig:hard}
 \end{figure*}

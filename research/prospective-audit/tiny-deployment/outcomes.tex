@@ -1,0 +1,63 @@
+\section{A deployment budget fixed outside the model catalog}
+The Qwen reversal uses a 256-byte-wide choice set. To test a budget fixed
+independently of model sizes, we used the documented
+\href{https://docs.aws.amazon.com/lambda/latest/dg/configuration-ephemeral-storage.html}{AWS Lambda default}
+of \(512\) MiB for writable temporary storage. We considered a cold instance
+with an empty model directory, staging one GGUF directly to its final path.
+The default Ollama TinyLlama Q4\_0 file (637,699,456 bytes) exceeds
+536,870,912 bytes. Six three-bit models from two specified release catalogs
+fit. The base, catalogs and three-bit class are investigator selections;
+the disk cap comes from the service. All measurements use local inference.
+
+\paragraph{Input compatibility changed the comparison.}
+We registered 96 articles in eight panels of 12, with the same four
+positions as the other studies. Vocabulary strings and IDs agreed between
+Ollama and the importance-matrix release, but 31,744 segmentation scores
+and one token type differed. On all 96 articles the native 128-token
+prefixes differed between distributors. The registered six-file comparison
+failed before any model forward. A separate pre-inference amendment kept
+all 96 articles and all five distinct importance-matrix candidates.
+Their native tokens agree byte for byte. The F16 reference received these
+candidate-native IDs; its output vocabulary is aligned. This tests
+selection among the five files with their own native prefixes.
+
+\paragraph{What did the guarantee change?}
+The eight packet-only predictions were published before scoring the dense
+teacher. Both point baselines and the released action selected the strict
+dense winner on all eight panels. The winner itself varied between two
+files (Table~\ref{tab:tiny}). The four-bit reader withheld every cheap
+recommendation, all of which proved adequate. The progressive reader
+issued eight valid certificates with zero action changes and zero dense
+fallbacks. The preregistered requirement to correct at least one material
+default error failed. The sets of documents are disjoint; the model
+library and the source of text are shared across all panels.
+
+\begin{table}[t]\centering
+\caption{Eight fixed-budget TinyLlama panels. Each contains 12 distinct
+articles. IQ3\_S and IQ3\_M are the two observed winners among five
+candidates. Margin is the observed runner-up's excess in units of
+\(\gamma\). Width is the first purchased stage certifying the chosen file.
+MB includes qeval and the native prefix (decimal).}\label{tab:tiny}
+\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{crrrr}\toprule
+Panel & Winner & Margin & Bits & MB\\\midrule
+1 & IQ3\_S & 49.45 & 8 & 1.610 \\
+2 & IQ3\_S & 143.51 & 6 & 1.226 \\
+3 & IQ3\_S & 52.81 & 8 & 1.610 \\
+4 & IQ3\_S & 7.18 & 12 & 2.378 \\
+5 & IQ3\_M & 44.09 & 8 & 1.610 \\
+6 & IQ3\_S & 10.38 & 12 & 2.378 \\
+7 & IQ3\_M & 52.77 & 8 & 1.610 \\
+8 & IQ3\_S & 38.04 & 8 & 1.610 \\
+\bottomrule\end{tabular}\end{table}
+
+The eight progressive decisions read 14,034,784 teacher bytes, compared
+with 25,170,784 for qeval plus the direct 16-bit certificate, a
+\(44.24\%\) reduction. Recorded local query times summed to 41.24 and
+22.37 seconds respectively; repeated interval evaluation cost time.
+Qeval alone used 591,360 bytes and 6.57 seconds, and the stock 16-bit
+point reader used 24,579,424 bytes and 1.87 seconds. The two point
+baselines offered no worst-teacher guarantee. These timings sum measured
+components on one Windows host, including shared preparation where
+needed; hardware, cache reuse and library implementations affect them.
+The 576 forwards and packet production are separate one-time costs.

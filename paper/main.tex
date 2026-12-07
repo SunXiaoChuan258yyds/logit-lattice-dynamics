@@ -22,12 +22,13 @@
 \end{icmlauthorlist}
 \icmlaffiliation{anon}{Anonymous Institution}
 \icmlcorrespondingauthor{Anonymous authors}{}
-\makeatletter
-\gdef\icmlcorrespondingauthor@text{anonymous authors (details withheld)}
-\makeatother
 \icmlkeywords{language models, teacher caches, model selection, quantization}
 \vskip 0.3in
 ]
+\makeatletter
+\expandafter\gdef\csname @affilname1\endcsname{Affiliation withheld for review}
+\gdef\icmlcorrespondingauthor@text{the authors (details withheld for review)}
+\makeatother
 \printAffiliationsAndNotice{}
 \input{../research/prospective-audit/manuscript}
 \section*{Impact Statement}
@@ -39,13 +40,14 @@ OpenAI Codex agents contributed to research ideation, mathematical derivations, 
 \clearpage
 \appendix
 \onecolumn
+\section{Code ranges, rounding and byte costs}
+\input{../research/prospective-audit/native/certificate}
 \section{Enforcing a shared row maximum}\label{app:max}
 \input{../research/prospective-audit/native/max_condition/certificate}
 \input{../research/prospective-audit/native/orbits/lemma}
-\section{The classical scheduling value and its cache interpretation}
+\input{../research/prospective-audit/native/fullword/normalizer/proof}
+\section{The classical scheduling value and its cache interpretation}\label{app:schedule}
+\input{../research/prospective-audit/geometry/progressive/progressive-result}
 \input{../research/prospective-audit/geometry/progressive/precedence-proof}
 \input{../research/prospective-audit/receipts}
-\section{Earlier lower bounds for top-512 audits}
-\input{market-query-proof}
-\input{../research/verification-cost/forecast/forecast}
 \end{document}

@@ -1,5 +1,12 @@
 # 本轮缓存论文的审阅记录
 
+## 本次定稿的复核入口
+
+同一份 15 页稿的两份独立本地评语均为 4/6。两位都要求核实从完整缓存能否给真实选型提供保证，以及真实误选究竟依赖多窄的预算带。此次在 96 个实际位置逐字节验证了 12 位不足、16 位首次能保证唯一合格文件且不能保证严格名次，同时保留两种便宜点读法已选对的全部场合。[逐版评语](research/prospective-audit/版本复盘.md) · [实际相容输出](research/prospective-audit/native/fullword/WITNESS.md) · [两字段证明及重放](research/prospective-audit/native/fullword/normalizer/README.md)
+
+独立容量测试的两套原生分词在 96/96 篇的 128 词元前缀上不同。原六候选登记失败。模型前向之前已公开修订，只比较共享实际前缀的五个独立权重，并保留原始 96 篇。该测试能评估固定容量、指定分词和给定语料上的点选择与认证成本；跨厂商原生部署的差异尚无可比结果。[初始口径](research/prospective-audit/tiny-deployment/PROTOCOL.md) · [预检及修订](research/prospective-audit/tiny-deployment/AMENDMENT.md)
+
+
 ## 追加研究的证据与反对理由
 
 1. 原教师、点读法和可证实的选择分别回答不同问题。常用读法在五文件市场面板和 GUM 均选中 Artemis。论文仍缺“当前默认设置真实选错且修正能改善部署”的市场反例。保留全部点估计与配对文档区间，见 [市场测量](docs/MARKET_RESULTS.md) 和 [GUM 结果](results/market-corpus/README.md)。

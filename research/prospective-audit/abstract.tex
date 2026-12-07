@@ -1,17 +1,21 @@
 \begin{abstract}
-How many bits of a cached teacher distribution are needed to certify a
-choice between quantized language models? We bound the worst excess
-forward KL over teachers consistent with the purchased bytes. On two
-model families and two corpora, eight bits per token certify all four
-choices; spending the same budget on complete article records certifies
-none. In a preregistered Qwen download budget, two cheap readers choose a
-file whose excess is 3.15 times the tolerance. Two teachers with identical
-eight-bit records make opposite choices exceed the tolerance. At a four-file budget, an indistinguishable counterexample at
-four bits and a certificate at six establish the first sufficient
-precision; this saves 25\% over the coordinate-wise reader. On a near-tied SmolLM2 pair, twelve bits certify one candidate
-and sixteen certify both without resolving their strict order. Finally,
-classical scheduling theory bounds the worst cost relative to a shortest
-certificate in hindsight. We construct physical cache bytes attaining
-the factor of 19 for 24 documents, and a general maximum-conditioned
-verifier attains all 96 witness minima.
+Two quantizations can exchange rank under teacher outputs that produce
+exactly the same complete evaluation cache. Can those bytes nevertheless
+identify a model guaranteed to be close enough to the best? We answer this
+question on a published five-file Qwen library, using forward KL on a fixed
+panel and a tolerance of \(10^{-4}\) nat/token. In one two-file comparison,
+identical twelve-bit records admit teachers for which either choice loses
+by more than the tolerance; even randomized choice incurs at least
+1.97 tolerances in worst expected excess. Sixteen bits are first sufficient among
+\(4,6,8,12,16\): strict ranking remains impossible, yet the full codes,
+scale and stored log normalizer together certify one file. Its worst possible excess is between \(0.5948\) and \(0.7791\)
+tolerances, while the observed competing file loses by \(3.147\).
+The upper bound uses the audited numerical contract of two actual cache
+producers; an 816-byte per-panel supplement gives a portable alternative.
+On four preregistered Pythia and Granite panels, eight bits certify every
+chosen file, whereas equal-byte sampling of whole articles certifies none.
+In a separate 512 MiB TinyLlama test the winner changed across document
+panels, yet cheap scoring chose correctly in all eight. Progressive
+certification read 44\% fewer bytes than direct full-word certification
+and took more local computation time.
 \end{abstract}

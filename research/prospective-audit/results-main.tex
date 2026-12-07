@@ -48,8 +48,19 @@ comparison is exploratory; the uniform-width test was registered.
 \toprule Library & Source & Stage & Mixture & Minimum\\\midrule
 Pythia & GUM & 2.386 (.001) & 2.767 (.039) & 47 \\
 Pythia & Wiki & 1.954 (.002) & 2.373 (.038) & 35 \\
-Granite & GUM & 1.945 (.002) & 2.711 (.061) & 17 \\
+Granite & GUM & 1.945 (.002) & 2.711 (.060) & 17 \\
 Granite & Wiki & 2.152 (.002) & 2.988 (.066) & 20 \\
 \bottomrule
 \end{tabular}
 \end{table}
+
+The random mixture guarantees at most 19 times the least sufficient
+additional cost in hindsight at \(N=24\), for successive per-document
+prices \(2,2,4,4\). The abstract value follows from classical scheduling
+results. Appendix~\ref{app:schedule} gives an explicit sampler and native
+seven-token instances attaining it. On all 96 constructed positive panels
+the general maximum-conditioned reader stopped at their exact minima
+(8, 16, 32 or 48 additional bytes); it abstained on the common negative
+panel. On the real panels enforcing the maximum increased strict pair
+decisions at six bits from 4 to 7 of 18; the recommended files first
+qualified at the same tested widths \(8,8,6,6\).

@@ -1,0 +1,421 @@
+{
+  "files": {
+    "tokens.npy": {
+      "bytes": 49280,
+      "sha256": "73613b57a87960e18a61677483711dca3a3f4156aabe74c7afffe79cf3ed3be4"
+    },
+    "weights/imatrix-iq3-m.gguf": {
+      "bytes": 516195232,
+      "sha256": "bcc231e2910b6f3ef047112c119d2d9be55356c90bf0f8680130b0493ce45faf"
+    },
+    "weights/imatrix-iq3-s.gguf": {
+      "bytes": 500876192,
+      "sha256": "fe787861b4458f7daa38435638427200805c96f7d7b9d014811e067d6f91774e"
+    },
+    "weights/imatrix-iq3-xs.gguf": {
+      "bytes": 477627296,
+      "sha256": "14637fc13d17aaba5c8d34ff8621084e6f7fcc27f9779edcaae3adad52c8a2af"
+    },
+    "weights/imatrix-iq3-xxs.gguf": {
+      "bytes": 445133728,
+      "sha256": "92ed4d72d2620d6254ba7afde3569294c44e9840a451241ff46796927679d5c0"
+    },
+    "weights/imatrix-q3-k-s.gguf": {
+      "bytes": 499344288,
+      "sha256": "6dc97a54c3a3c7699738f966f7e617af7dfbb96e97d80e013d13147c7729a661"
+    },
+    "weights/teacher.gguf": {
+      "bytes": 2201990464,
+      "sha256": "659305c3a0fd063570a58783dc80acd60fbfa5a5c197fa5baef62ac6456946dd"
+    },
+    "weights/ollama-q3-k-s.gguf": {
+      "bytes": 500315520,
+      "sha256": "b75914b2a475dd771f4dfdab666efe21efacea69dafdcc19f7dc20b2d92bd50f"
+    },
+    "panel-01/meta.json": {
+      "bytes": 4335,
+      "sha256": "fe68b27a6c9ebfa3c8696bb5527d72e7e81aef5c5f70aac1cb9c620346c4be9a"
+    },
+    "panel-01/qeval.bin": {
+      "bytes": 73920,
+      "sha256": "75c9e6df509caeed0d6ace5f29b8ec77e11a5e357bc50d80dde700a32fa4f5ae"
+    },
+    "panel-01/native/packet-manifest.json": {
+      "bytes": 5701,
+      "sha256": "5824e3a36c4983763eac577f705b8c9318357fabb10bc453e9debecd1e45a83c"
+    },
+    "panel-01/native/cell-0.u16": {
+      "bytes": 3072428,
+      "sha256": "8ee8abd34a46619cba513f726fa3d7aa710b4f992b1e019d8f4af3441856dd22"
+    },
+    "panel-01/native/cell-0.rbp": {
+      "bytes": 3072428,
+      "sha256": "a5128db691b08a0f398eda4a96cb57d6b2792d02ed7d718d08a0ffe33365ddd4"
+    },
+    "panel-01/teacher.npy": {
+      "bytes": 6144128,
+      "sha256": "2a25301c81ba5236e6f71a694ffd042f586ec925d13f8a7ff2e89548c763323e"
+    },
+    "panel-01/imatrix-iq3-m.npy": {
+      "bytes": 6144128,
+      "sha256": "b02244fd3b814a1e4199d09e811ae66ed84b314bc6f21592d3f19ea3c9900844"
+    },
+    "panel-01/imatrix-iq3-s.npy": {
+      "bytes": 6144128,
+      "sha256": "fc1dd8baf218bc4f4f5fc2f3fe3c3842fd9294f597f93981a236a0c2b963dace"
+    },
+    "panel-01/imatrix-iq3-xs.npy": {
+      "bytes": 6144128,
+      "sha256": "13f96b3b2a8fdf322e150ea1b1ac6e0eadd34980d058f82f4c6d3ad1e921ed68"
+    },
+    "panel-01/imatrix-iq3-xxs.npy": {
+      "bytes": 6144128,
+      "sha256": "0b0f1221aee84c66c8ac1842f10672b417667db5b78d6bd1f03577f793139e1e"
+    },
+    "panel-01/imatrix-q3-k-s.npy": {
+      "bytes": 6144128,
+      "sha256": "edbe5c3e2b7dbaef64e0a42864f0c43d129f8ba9a304465220d26ff53683001b"
+    },
+    "panel-02/meta.json": {
+      "bytes": 4319,
+      "sha256": "5a1d17cfc2107a479c1b30e9f6c56d223502e1f10c97b04c2f4a3910e2c8c54d"
+    },
+    "panel-02/qeval.bin": {
+      "bytes": 73920,
+      "sha256": "ebd1a1f57b54eefd11540c6e432b53ea83e0b3b824fae2c6d338cbaf5a457dc2"
+    },
+    "panel-02/native/packet-manifest.json": {
+      "bytes": 5701,
+      "sha256": "6a91ffc37e192f5349eced4cd9efc8f825ec1fa0e54da298023876b8129379ed"
+    },
+    "panel-02/native/cell-0.u16": {
+      "bytes": 3072428,
+      "sha256": "2c1b31d26c9dec374c4d8b42f13231af392cf512fd3cdeaa164d5d53919b254e"
+    },
+    "panel-02/native/cell-0.rbp": {
+      "bytes": 3072428,
+      "sha256": "466fb7bcf9addf6b1c7c7e1c5d518fe7594c9d441d8e19f9f103502ed75fe117"
+    },
+    "panel-02/teacher.npy": {
+      "bytes": 6144128,
+      "sha256": "0fe9d33097710471177de7f582aba717577b9dd8db12af9e3290f7fa31b0d9d4"
+    },
+    "panel-02/imatrix-iq3-m.npy": {
+      "bytes": 6144128,
+      "sha256": "bb8ac635c2f9fe3f275f780ce630044676bbc26aa29aee40826185b466003382"
+    },
+    "panel-02/imatrix-iq3-s.npy": {
+      "bytes": 6144128,
+      "sha256": "86ee825f4925d8633c9e637edbea9af5c5e48c2808c6bdd9d637f2423870d3a0"
+    },
+    "panel-02/imatrix-iq3-xs.npy": {
+      "bytes": 6144128,
+      "sha256": "a07add139396cb675714fe9a2afc4518ba2b214dd5cd0c4417c1eb463c580f44"
+    },
+    "panel-02/imatrix-iq3-xxs.npy": {
+      "bytes": 6144128,
+      "sha256": "41ec632f4c702126c243bff9ef329c6835c9a80066d453023cc895ccf6c9f057"
+    },
+    "panel-02/imatrix-q3-k-s.npy": {
+      "bytes": 6144128,
+      "sha256": "606cc1192e6b8fb8220d18409cd1601bf83890c152782c7e410dea06486cc8de"
+    },
+    "panel-03/meta.json": {
+      "bytes": 4339,
+      "sha256": "8c5e88ddd4da07006dfcf52b8374c53da23bded9ba15c6d023675ac8f46968d2"
+    },
+    "panel-03/qeval.bin": {
+      "bytes": 73920,
+      "sha256": "2b7ba909c902fc7ab4688fe4ab437de6868697f18a9215f5facf379f66076b0b"
+    },
+    "panel-03/native/packet-manifest.json": {
+      "bytes": 5701,
+      "sha256": "e7c712d698795613d815e95914ac1d0d8633e7cfb66e97aa02c917f135e5d762"
+    },
+    "panel-03/native/cell-0.u16": {
+      "bytes": 3072428,
+      "sha256": "eac3b4e7d5fa49508237bb62c43926a506afc111157a76c10b8e77f22be9f074"
+    },
+    "panel-03/native/cell-0.rbp": {
+      "bytes": 3072428,
+      "sha256": "f2a6cfa9b4cc1b0d67bdff86fbadb080c6bb640bfea3cdb6c75b2fd67557fa0c"
+    },
+    "panel-03/teacher.npy": {
+      "bytes": 6144128,
+      "sha256": "77b1c9f8d4292da526484135b7c9f419bcda36c7ac344fd95b7f7f44ada52b77"
+    },
+    "panel-03/imatrix-iq3-m.npy": {
+      "bytes": 6144128,
+      "sha256": "85ae579c1d48a8e9db26307c816d5e523ba842ffa5ffc18f49fd6cad42a37244"
+    },
+    "panel-03/imatrix-iq3-s.npy": {
+      "bytes": 6144128,
+      "sha256": "dbdfb10942e07c4fb41257c3d1444aa01088e27df818e0eca495098a34370a0f"
+    },
+    "panel-03/imatrix-iq3-xs.npy": {
+      "bytes": 6144128,
+      "sha256": "16ab30c42b22e06fe396c567a8c772e434ab3bc8ea7cfca12daf3b0f883ff87b"
+    },
+    "panel-03/imatrix-iq3-xxs.npy": {
+      "bytes": 6144128,
+      "sha256": "24229d7d22c495ed6aeafaa6063db70848ed1d297c4f3bfab93303a5309a9012"
+    },
+    "panel-03/imatrix-q3-k-s.npy": {
+      "bytes": 6144128,
+      "sha256": "3bb3335a254e40eb301971604f53f8c31eb47f11c922305b4bb436ced6d509c0"
+    },
+    "panel-04/meta.json": {
+      "bytes": 4327,
+      "sha256": "1a1c6dbd61d30da6357473da98c1f64d28630f7ea661d41b1eccd30902c17432"
+    },
+    "panel-04/qeval.bin": {
+      "bytes": 73920,
+      "sha256": "142d4c64e689e9d44a417db46ba145d34fb67963b55f359f3f7c8c18ea3d8b2e"
+    },
+    "panel-04/native/packet-manifest.json": {
+      "bytes": 5701,
+      "sha256": "0843e1833abd319b2faa4938b74b88e563478118ba5d48e81c4f34baa44035b8"
+    },
+    "panel-04/native/cell-0.u16": {
+      "bytes": 3072428,
+      "sha256": "75e66481f041eb89fc7a5eb51c867238fd472fd89ab07111f95a72ba3cbca138"
+    },
+    "panel-04/native/cell-0.rbp": {
+      "bytes": 3072428,
+      "sha256": "b593658209faca50516ddc465419395a4b5f91f68336538469ce7cde11916528"
+    },
+    "panel-04/teacher.npy": {
+      "bytes": 6144128,
+      "sha256": "072094f01205b3376cbfad4cf92d4e8525293e5f0087183cbb637f9739ae86ad"
+    },
+    "panel-04/imatrix-iq3-m.npy": {
+      "bytes": 6144128,
+      "sha256": "f0c610158df17a66a726772c4af512c877a26adfc787690d08c647c850f7c35b"
+    },
+    "panel-04/imatrix-iq3-s.npy": {
+      "bytes": 6144128,
+      "sha256": "63d5512a18b0eba8dd127f9821797954f5aa194110b68a4262ee50a72acacda3"
+    },
+    "panel-04/imatrix-iq3-xs.npy": {
+      "bytes": 6144128,
+      "sha256": "6435c008e71d02a3e8e63e3224557841f7f162412842fe2630fac84aaa8e9281"
+    },
+    "panel-04/imatrix-iq3-xxs.npy": {
+      "bytes": 6144128,
+      "sha256": "d169e2db340c5c1a93196dc3062cd057ad6728f68ba2ba7f1864399275af11e3"
+    },
+    "panel-04/imatrix-q3-k-s.npy": {
+      "bytes": 6144128,
+      "sha256": "6012b86876b4ad4998d27212113a9499b22e7420088c8a30cbf99b4d7a2066e6"
+    },
+    "panel-05/meta.json": {
+      "bytes": 4339,
+      "sha256": "79033f9bcbdc0b57d40067e5695456c81d5cdfba869523fa1c3b0a3c0bd46722"
+    },
+    "panel-05/qeval.bin": {
+      "bytes": 73920,
+      "sha256": "5eebbb622ac44aca7bc1f9c702f08cb8b4c6da5d9817cf6e5d3c2cb91356541b"
+    },
+    "panel-05/native/packet-manifest.json": {
+      "bytes": 5701,
+      "sha256": "4743892f2696454be6c39b59e6554ce243b94cf93f01a4a1def107bcc3aaba2a"
+    },
+    "panel-05/native/cell-0.u16": {
+      "bytes": 3072428,
+      "sha256": "b21b888ec6e5e1a390d975c16fb75d3f29d9704ce61cbc59f10901116f49fdb2"
+    },
+    "panel-05/native/cell-0.rbp": {
+      "bytes": 3072428,
+      "sha256": "13cdda0e5d09e09cc9830e5067531672ed0a2840bbd49795cbb28c5f4bacb3af"
+    },
+    "panel-05/teacher.npy": {
+      "bytes": 6144128,
+      "sha256": "8c358731b051a0b31339831bea3cca1069a8068e5d42ecc858d07f08d8054d38"
+    },
+    "panel-05/imatrix-iq3-m.npy": {
+      "bytes": 6144128,
+      "sha256": "c6e8fb5ad0d2571e1bcefb50b66ad299e06d7b80a396ad7d857f90bd62eb6297"
+    },
+    "panel-05/imatrix-iq3-s.npy": {
+      "bytes": 6144128,
+      "sha256": "3371c767e294c3cec192f9eb6c470a1c7eefb042819bdc2b124f9e9332d952cc"
+    },
+    "panel-05/imatrix-iq3-xs.npy": {
+      "bytes": 6144128,
+      "sha256": "20591766c4ff59d8f77eb34a6426f7a7d7322b654b7420106351c5f633f12f35"
+    },
+    "panel-05/imatrix-iq3-xxs.npy": {
+      "bytes": 6144128,
+      "sha256": "5b8fc2c323b9b0d78380f12ceadccb677ad6b671ab284832c81f773a4ae3b1d5"
+    },
+    "panel-05/imatrix-q3-k-s.npy": {
+      "bytes": 6144128,
+      "sha256": "4f56973478a0b439974bb5b706e456d86255d685a3cc46f966762999d538e670"
+    },
+    "panel-06/meta.json": {
+      "bytes": 4327,
+      "sha256": "776302cfe51e80a456f22226061068a84565bcef835304b6bbf71db0113f869c"
+    },
+    "panel-06/qeval.bin": {
+      "bytes": 73920,
+      "sha256": "53bafcb70884e8b776676a27b5cf82002d8c5fe0b8105988d9068cbeb8d8a399"
+    },
+    "panel-06/native/packet-manifest.json": {
+      "bytes": 5701,
+      "sha256": "d68307c7e8c01284284035c67a72171f0a68f659415eb23b8d236e1ba88abd48"
+    },
+    "panel-06/native/cell-0.u16": {
+      "bytes": 3072428,
+      "sha256": "569354374db862579b5b8e3bf8034448ce0012b2b8172c6ef6035ac29adf9a7e"
+    },
+    "panel-06/native/cell-0.rbp": {
+      "bytes": 3072428,
+      "sha256": "f329f6159ebb08c00539463eb51f533cf61a51557ddec0f48cf8eab1e3117a04"
+    },
+    "panel-06/teacher.npy": {
+      "bytes": 6144128,
+      "sha256": "2708a411d4dd29fbeae302463f2bf2420626552d313dda3c0df848c5b0fcc597"
+    },
+    "panel-06/imatrix-iq3-m.npy": {
+      "bytes": 6144128,
+      "sha256": "25e4307f358aa7b16766d1a72a16f8bc11b57a0f9cd7db7c75883c83f831b5f1"
+    },
+    "panel-06/imatrix-iq3-s.npy": {
+      "bytes": 6144128,
+      "sha256": "944b61f9678cff1771f2e7d634287516cca1c4803a8bc5d17370047f46b3edfc"
+    },
+    "panel-06/imatrix-iq3-xs.npy": {
+      "bytes": 6144128,
+      "sha256": "b39305dfb3b357afc06175bbcd96591cc6b4248b9c06986a51079ec3c745efaa"
+    },
+    "panel-06/imatrix-iq3-xxs.npy": {
+      "bytes": 6144128,
+      "sha256": "413d27ef96c8890e0238e3b345f92dfc6b81a449d4a37864ccb44ffb99d42198"
+    },
+    "panel-06/imatrix-q3-k-s.npy": {
+      "bytes": 6144128,
+      "sha256": "38121670f0edc2a6397fffcd3c4ce78b0cbdbc4fb70663b7ee70729b110bfa48"
+    },
+    "panel-07/meta.json": {
+      "bytes": 4319,
+      "sha256": "d17e1597070c701cec52fdb9524153af4c8401830880780967641752b891dcf1"
+    },
+    "panel-07/qeval.bin": {
+      "bytes": 73920,
+      "sha256": "fcc08919acb7d1ce556c793be31dba2b9e7c98636e81b3eede108fdcdf5a103c"
+    },
+    "panel-07/native/packet-manifest.json": {
+      "bytes": 5701,
+      "sha256": "f0c15f6ad58142c130fe6e116984fd9ce04926dca839098d0b3392ae92d74800"
+    },
+    "panel-07/native/cell-0.u16": {
+      "bytes": 3072428,
+      "sha256": "2d75cdf438fe25eb0d9f4fd5711918a9ab2ac1c7063a703394ab7a8ab4418a2b"
+    },
+    "panel-07/native/cell-0.rbp": {
+      "bytes": 3072428,
+      "sha256": "a65672f27fa28def4f8ded2455a4b23d98635715864312c25320d1b8c4def899"
+    },
+    "panel-07/teacher.npy": {
+      "bytes": 6144128,
+      "sha256": "b3cdcd1677125ac77bf3ead16f4ac9ec530a8beaf46eb106b9f9275025cb5a98"
+    },
+    "panel-07/imatrix-iq3-m.npy": {
+      "bytes": 6144128,
+      "sha256": "4c36e9719e86a29e60378bc5d810835b46a4a5b5e40794530705fab64e473e9b"
+    },
+    "panel-07/imatrix-iq3-s.npy": {
+      "bytes": 6144128,
+      "sha256": "11bb9fc3195de913cba1ae7c1f2421c2f2ff058b2a2e694d532ff213eff6ff49"
+    },
+    "panel-07/imatrix-iq3-xs.npy": {
+      "bytes": 6144128,
+      "sha256": "72eddd3447a3d0d0866d01677969a19cc023c5d7fab1d11683db310acba3bc29"
+    },
+    "panel-07/imatrix-iq3-xxs.npy": {
+      "bytes": 6144128,
+      "sha256": "fa6d8a65418e291c1ac857bacaf713172e7bd43c18d6a55732f79790e65214d1"
+    },
+    "panel-07/imatrix-q3-k-s.npy": {
+      "bytes": 6144128,
+      "sha256": "5631bf7ba1201900ba76be18f89475322b7b8d1b69f918c6dfdf45d035b5d15e"
+    },
+    "panel-08/meta.json": {
+      "bytes": 4315,
+      "sha256": "16486a477075c1b1e9c61b4b959300f46c80d2f309ab5d6c903951b12932627a"
+    },
+    "panel-08/qeval.bin": {
+      "bytes": 73920,
+      "sha256": "c84e5cce13d21088961c3d0b32996d3fb2960ebbde68664bcb7ce88517a4a68d"
+    },
+    "panel-08/native/packet-manifest.json": {
+      "bytes": 5701,
+      "sha256": "f7acd2a4427f7865839099925e724627175d77c1256552573887ec9ef213581e"
+    },
+    "panel-08/native/cell-0.u16": {
+      "bytes": 3072428,
+      "sha256": "0b177c6d0da7f0b7a190080479ce8f6c7d7c70e922aa0c3878df7e982b82b7a7"
+    },
+    "panel-08/native/cell-0.rbp": {
+      "bytes": 3072428,
+      "sha256": "bd913a817ff2d29c9a16c43e5b2811ad91e696f92d878dd5534fed1b02c4f1c5"
+    },
+    "panel-08/teacher.npy": {
+      "bytes": 6144128,
+      "sha256": "de7ad4cfa37436a7cd7f9b76b0637f2139ec9f15d7494ddd739f7289139985b9"
+    },
+    "panel-08/imatrix-iq3-m.npy": {
+      "bytes": 6144128,
+      "sha256": "53921c06fd80903783da53957a6bd8862ba6dae73c4b0fcb74093f70f73ebf52"
+    },
+    "panel-08/imatrix-iq3-s.npy": {
+      "bytes": 6144128,
+      "sha256": "33b2fde0b7d6f98c4d750eba13564903d1fe70136b8948d0ed7cfb6ecf152e05"
+    },
+    "panel-08/imatrix-iq3-xs.npy": {
+      "bytes": 6144128,
+      "sha256": "614247efab71642d91b01b8a7fe1934457a1f018c2179ae1b172d6e3b0e288d5"
+    },
+    "panel-08/imatrix-iq3-xxs.npy": {
+      "bytes": 6144128,
+      "sha256": "248f169a4dff7a7f336835097ccd02ce4bb45764c94f5e27bcae26adbaa2ee26"
+    },
+    "panel-08/imatrix-q3-k-s.npy": {
+      "bytes": 6144128,
+      "sha256": "f6d75b7cf2977bb430e0a79b74c00094623541077d52718b3566052532e7fc3f"
+    },
+    "forward-attempts.jsonl": {
+      "bytes": 12996,
+      "sha256": "604b026b56d823e3acd4eb26450e7ad3e12b8714eb9410bb8720615d0050249b"
+    },
+    "capture-times.json": {
+      "bytes": 5555,
+      "sha256": "99aad3217e40e77104285ecb33b8dfedcecbaac9311e724c5d8ac123b9719008"
+    },
+    "packet-production.json": {
+      "bytes": 2328,
+      "sha256": "d5dc57dc56cf605f78c30e4d9ec90ea03e57b5d61d4eebde139c55534cb863d6"
+    },
+    "full-audit-wall-seconds.txt": {
+      "bytes": 10,
+      "sha256": "ae153561ef9b17ab718b6e6cc9209efc0d46f767ddcd7e16447b5fcc1036448a"
+    },
+    "fetch_teacher_ranges.py": {
+      "bytes": 2577,
+      "sha256": "9bc2f7ae09a10b1b7d639e19c3fe84bd369644a299cf2b710d84410b1e68bc54"
+    },
+    "fetch-teacher-ranges.json": {
+      "bytes": 927,
+      "sha256": "550ebcb1b10d7ce2c0656e5218fbb653840ed40a27e70b980af51edb523545ad"
+    },
+    "fetch.log": {
+      "bytes": 502,
+      "sha256": "c9507d1b1d0ffc8997206a240b412d52202b3e199563f8097055293d853b9801"
+    },
+    "fetch-ranges.log": {
+      "bytes": 1759,
+      "sha256": "47cab5ab505e3bf5e941d304dd50f88ee2181b63b8187f16c3fc5a1d58288981"
+    }
+  },
+  "total_bytes": 5486307234
+}
