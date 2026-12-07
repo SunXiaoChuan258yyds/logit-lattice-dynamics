@@ -1,0 +1,255 @@
+{
+  "candidate_sha256": {
+    "artemis": "3d8afad4336f94ffcca303adbdf36c7334cc989acfb4cd5182751198f32aa732",
+    "importance": "914ebedd9d1736f3059966b709222536cc88559a6eaf765ae9a3cc9465d76e34",
+    "rom": "655a6d9a919198452c908af51fdb885834ea1c79c7050d33c04a2f75bda1e5d0",
+    "static": "1553902b34d30fa422b81cf5f3815d312c52a3b6d6671805f9408adf8a3e4e8a",
+    "unsloth": "f9202724d3769b4508dde3f9c7a9bd11bbcb337483f31376ef2e9abc44c74c11",
+    "control": "ebb71a5f63b44e89dedfd60bb6d8602f696c07fe9db5aecb49da809bd8cea009"
+  },
+  "selection_sha256": "232842584eca2747a38eb02409a0ceabad44310c6af02ad25d12fbeafd1cbe9c",
+  "packet_sha256": "0597e5db331e559833c3e61306fe62ff48c2457e01404ebeef10c6bfb473215f",
+  "opened_table_sha256": "c42fb9675e6869792f4a81cbfeab52caa13015afb5b4966abcb176b8e86a854a",
+  "denominator": 2251799813685248,
+  "aggregate_grid": 1099511627776,
+  "gamma": "1/10000",
+  "external_winners": [
+    "artemis"
+  ],
+  "local_winners": [
+    "artemis"
+  ],
+  "external_mean": {
+    "artemis": 0.01653408734253497,
+    "importance": 0.03449165182238787,
+    "rom": 0.06347925566331127,
+    "static": 0.0619674539723719,
+    "unsloth": 0.02876713150237297
+  },
+  "local_mean": {
+    "artemis": 0.016564606641806836,
+    "importance": 0.03457478645654802,
+    "rom": 0.0634056710438773,
+    "static": 0.06218507801748487,
+    "unsloth": 0.02882119481705763
+  },
+  "pair_gaps": [
+    {
+      "a": "artemis",
+      "b": "importance",
+      "external": -0.017957564479852903,
+      "local": -0.01801017981474118,
+      "change": -5.2615334888275744e-05,
+      "reversed": false
+    },
+    {
+      "a": "artemis",
+      "b": "rom",
+      "external": -0.0469451683207763,
+      "local": -0.04684106440207046,
+      "change": 0.00010410391870583485,
+      "reversed": false
+    },
+    {
+      "a": "artemis",
+      "b": "static",
+      "external": -0.045433366629836935,
+      "local": -0.04562047137567803,
+      "change": -0.00018710474584109765,
+      "reversed": false
+    },
+    {
+      "a": "artemis",
+      "b": "unsloth",
+      "external": -0.012233044159838002,
+      "local": -0.012256588175250792,
+      "change": -2.3544015412789443e-05,
+      "reversed": false
+    },
+    {
+      "a": "importance",
+      "b": "rom",
+      "external": -0.02898760384092339,
+      "local": -0.02883088458732928,
+      "change": 0.0001567192535941106,
+      "reversed": false
+    },
+    {
+      "a": "importance",
+      "b": "static",
+      "external": -0.02747580214998403,
+      "local": -0.027610291560936855,
+      "change": -0.00013448941095282538,
+      "reversed": false
+    },
+    {
+      "a": "importance",
+      "b": "unsloth",
+      "external": 0.005724520320014902,
+      "local": 0.005753591639490387,
+      "change": 2.9071319475484567e-05,
+      "reversed": false
+    },
+    {
+      "a": "rom",
+      "b": "static",
+      "external": 0.0015118016909393614,
+      "local": 0.0012205930263924272,
+      "change": -0.00029120866454693424,
+      "reversed": false
+    },
+    {
+      "a": "rom",
+      "b": "unsloth",
+      "external": 0.03471212416093829,
+      "local": 0.03458447622681967,
+      "change": -0.00012764793411861736,
+      "reversed": false
+    },
+    {
+      "a": "static",
+      "b": "unsloth",
+      "external": 0.033200322469998926,
+      "local": 0.03336388320042724,
+      "change": 0.00016356073042831515,
+      "reversed": false
+    }
+  ],
+  "pair_reversals": 0,
+  "largest_absolute_gap_change": 0.00029120866454693424,
+  "inner_infeasible_rows": [],
+  "subsets_per_candidate": 2097152,
+  "hindsight_dyadic_lower": {
+    "reads": 8,
+    "candidate": "artemis",
+    "by_candidate": {
+      "artemis": {
+        "reads": 8,
+        "cases": [
+          "en_prose_129",
+          "ja_prose_129",
+          "python_code_513",
+          "sql_code_1025",
+          "arithmetic_65",
+          "wiki2_r1",
+          "wiki2_r3",
+          "wiki2_r7"
+        ]
+      },
+      "importance": null,
+      "rom": null,
+      "static": null,
+      "unsloth": null
+    }
+  },
+  "hindsight_fp32_permutation_lower": {
+    "reads": 8,
+    "candidate": "artemis",
+    "by_candidate": {
+      "artemis": {
+        "reads": 8,
+        "cases": [
+          "en_prose_129",
+          "ja_prose_129",
+          "python_code_513",
+          "sql_code_1025",
+          "arithmetic_65",
+          "structured_257",
+          "wiki2_r1",
+          "wiki2_r3"
+        ]
+      },
+      "importance": null,
+      "rom": null,
+      "static": null,
+      "unsloth": null
+    }
+  },
+  "hindsight_categorical_combined_lower": {
+    "reads": 8,
+    "candidate": "artemis",
+    "by_candidate": {
+      "artemis": {
+        "reads": 8,
+        "cases": [
+          "en_prose_129",
+          "ja_prose_129",
+          "python_code_513",
+          "sql_code_1025",
+          "arithmetic_65",
+          "wiki2_r1",
+          "wiki2_r3",
+          "wiki2_r7"
+        ]
+      },
+      "importance": null,
+      "rom": null,
+      "static": null,
+      "unsloth": null
+    }
+  },
+  "hindsight_upper": {
+    "reads": 8,
+    "candidate": "artemis",
+    "by_candidate": {
+      "artemis": {
+        "reads": 8,
+        "cases": [
+          "en_prose_129",
+          "ja_prose_129",
+          "python_code_513",
+          "sql_code_1025",
+          "arithmetic_65",
+          "wiki2_r1",
+          "wiki2_r3",
+          "wiki2_r7"
+        ]
+      },
+      "importance": null,
+      "rom": null,
+      "static": null,
+      "unsloth": null
+    }
+  },
+  "fp32_exact_minimum": 8,
+  "categorical_exact_minimum": 8,
+  "paired_fp32_witness": {
+    "incumbent": "artemis",
+    "rival": "unsloth",
+    "actual_ranking": [
+      "artemis",
+      "unsloth",
+      "importance",
+      "static",
+      "rom"
+    ],
+    "actual_gap": {
+      "lower_numerator": -2259662882189,
+      "upper_numerator": -2259662881545,
+      "denominator": 184717953466368,
+      "status": "negative material"
+    },
+    "alternative_ranking": [
+      "unsloth",
+      "importance",
+      "artemis",
+      "static",
+      "rom"
+    ],
+    "alternative_mean": {
+      "artemis": 0.2377672421502286,
+      "importance": 0.2359575258602773,
+      "rom": 0.2636038990437495,
+      "static": 0.2631529738244553,
+      "unsloth": 0.22076877300438386
+    },
+    "alternative_gap": {
+      "lower_numerator": 3139922427783,
+      "upper_numerator": 3139922437578,
+      "denominator": 184717953466368,
+      "status": "positive material"
+    },
+    "same_packet_rows": 168,
+    "changed_logits": 41589565
+  }
+}

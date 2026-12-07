@@ -1,0 +1,332 @@
+{
+  "input_sha256": {
+    "selection.json": "232842584eca2747a38eb02409a0ceabad44310c6af02ad25d12fbeafd1cbe9c",
+    "opened-bounds.csv": "c42fb9675e6869792f4a81cbfeab52caa13015afb5b4966abcb176b8e86a854a",
+    "fp32-witness.csv": "aaee209b0e0b0b77f5a2fe87db9e75dbce31aa1999adc96cc2afa0af071f1a1e"
+  },
+  "rows": 168,
+  "cases": 21,
+  "rows_per_case": 8,
+  "maximum_opened_cases": 7,
+  "subsets_checked": 198440,
+  "direction": "KL(teacher || artemis) - KL(teacher || unsloth)",
+  "incumbent": "artemis",
+  "rival": "unsloth",
+  "gamma": "1/10000",
+  "grid_denominator": 1099511627776,
+  "original": {
+    "lower_ticks": -2259662882189,
+    "upper_ticks": -2259662881545,
+    "denominator": 184717953466368,
+    "lower_nat_per_token": -0.012233044161570476,
+    "upper_nat_per_token": -0.01223304415808408
+  },
+  "alternative": {
+    "lower_ticks": 3139922427783,
+    "upper_ticks": 3139922437578,
+    "denominator": 184717953466368,
+    "lower_nat_per_token": 0.01699846911932517,
+    "upper_nat_per_token": 0.016998469172351958
+  },
+  "other_candidates_actual_excess_over_incumbent": {
+    "importance": {
+      "lower_ticks": 3317084559627,
+      "upper_ticks": 3317084560287,
+      "denominator": 184717953466368,
+      "lower_nat_per_token": 0.017957564478056805,
+      "upper_nat_per_token": 0.01795756448162982
+    },
+    "rom": {
+      "lower_ticks": 8671615416984,
+      "upper_ticks": 8671615417714,
+      "denominator": 184717953466368,
+      "lower_nat_per_token": 0.046945168318805894,
+      "upper_nat_per_token": 0.046945168322757864
+    },
+    "static": {
+      "lower_ticks": 8392358502590,
+      "upper_ticks": 8392358503317,
+      "denominator": 184717953466368,
+      "lower_nat_per_token": 0.04543336662788447,
+      "upper_nat_per_token": 0.045433366631820196
+    },
+    "unsloth": {
+      "lower_ticks": 2259662881545,
+      "upper_ticks": 2259662882189,
+      "denominator": 184717953466368,
+      "lower_nat_per_token": 0.01223304415808408,
+      "upper_nat_per_token": 0.012233044161570476
+    }
+  },
+  "minimal_lower_ticks_across_subsets": 30597081747,
+  "panel_denominator": 184717953466368,
+  "minimal_lower_nat_per_token": 0.00016564216511077184,
+  "margin_numerator": 2526101333409,
+  "margin_denominator": 38482906972160000,
+  "margin_above_gamma_nat_per_token": 6.564216511077185e-05,
+  "best_opened_cases": [
+    "ja_prose_129",
+    "arithmetic_65",
+    "en_prose_129",
+    "python_code_513",
+    "sql_code_1025",
+    "wiki2_r1",
+    "wiki2_r3"
+  ],
+  "per_case": [
+    {
+      "case": "agent_code_513",
+      "original_ticks": [
+        -69738921251,
+        -69738921220
+      ],
+      "alternative_ticks": [
+        81205881585,
+        81205882056
+      ],
+      "reduction_ticks": 150944802836
+    },
+    {
+      "case": "arithmetic_65",
+      "original_ticks": [
+        -126150292522,
+        -126150292494
+      ],
+      "alternative_ticks": [
+        484230501183,
+        484230501627
+      ],
+      "reduction_ticks": 610380793705
+    },
+    {
+      "case": "code_4097",
+      "original_ticks": [
+        -38047299795,
+        -38047299757
+      ],
+      "alternative_ticks": [
+        -34881820773,
+        -34881820173
+      ],
+      "reduction_ticks": 3165479022
+    },
+    {
+      "case": "en_prose_129",
+      "original_ticks": [
+        -161755414832,
+        -161755414804
+      ],
+      "alternative_ticks": [
+        354370316097,
+        354370316541
+      ],
+      "reduction_ticks": 516125730929
+    },
+    {
+      "case": "ja_prose_129",
+      "original_ticks": [
+        -135001196434,
+        -135001196406
+      ],
+      "alternative_ticks": [
+        497268224457,
+        497268224839
+      ],
+      "reduction_ticks": 632269420891
+    },
+    {
+      "case": "natural_4097",
+      "original_ticks": [
+        -70801174953,
+        -70801174917
+      ],
+      "alternative_ticks": [
+        75883262535,
+        75883263097
+      ],
+      "reduction_ticks": 146684437488
+    },
+    {
+      "case": "python_code_513",
+      "original_ticks": [
+        -283110748684,
+        -283110748651
+      ],
+      "alternative_ticks": [
+        70945579055,
+        70945579516
+      ],
+      "reduction_ticks": 354056327739
+    },
+    {
+      "case": "rust_code_257",
+      "original_ticks": [
+        -206899299026,
+        -206899298994
+      ],
+      "alternative_ticks": [
+        39731056763,
+        39731057219
+      ],
+      "reduction_ticks": 246630355789
+    },
+    {
+      "case": "sql_code_1025",
+      "original_ticks": [
+        -255661287770,
+        -255661287738
+      ],
+      "alternative_ticks": [
+        93564499342,
+        93564499830
+      ],
+      "reduction_ticks": 349225787112
+    },
+    {
+      "case": "structured_257",
+      "original_ticks": [
+        5258006114,
+        5258006150
+      ],
+      "alternative_ticks": [
+        59794049813,
+        59794050467
+      ],
+      "reduction_ticks": 54536043699
+    },
+    {
+      "case": "wiki2_r0",
+      "original_ticks": [
+        -114701224306,
+        -114701224276
+      ],
+      "alternative_ticks": [
+        -46874976776,
+        -46874976334
+      ],
+      "reduction_ticks": 67826247530
+    },
+    {
+      "case": "wiki2_r1",
+      "original_ticks": [
+        -52425649119,
+        -52425649090
+      ],
+      "alternative_ticks": [
+        285337944669,
+        285337945089
+      ],
+      "reduction_ticks": 337763593788
+    },
+    {
+      "case": "wiki2_r2",
+      "original_ticks": [
+        -119557565372,
+        -119557565340
+      ],
+      "alternative_ticks": [
+        26924587952,
+        26924588416
+      ],
+      "reduction_ticks": 146482153324
+    },
+    {
+      "case": "wiki2_r3",
+      "original_ticks": [
+        -119338428682,
+        -119338428652
+      ],
+      "alternative_ticks": [
+        190165263190,
+        190165263577
+      ],
+      "reduction_ticks": 309503691872
+    },
+    {
+      "case": "wiki2_r4",
+      "original_ticks": [
+        -205205126743,
+        -205205126716
+      ],
+      "alternative_ticks": [
+        38697987398,
+        38697987834
+      ],
+      "reduction_ticks": 243903114141
+    },
+    {
+      "case": "wiki2_r5",
+      "original_ticks": [
+        -110825437699,
+        -110825437670
+      ],
+      "alternative_ticks": [
+        115664446539,
+        115664446997
+      ],
+      "reduction_ticks": 226489884238
+    },
+    {
+      "case": "wiki2_r6",
+      "original_ticks": [
+        -13712173258,
+        -13712173228
+      ],
+      "alternative_ticks": [
+        54161749512,
+        54161749986
+      ],
+      "reduction_ticks": 67873922770
+    },
+    {
+      "case": "wiki2_r7",
+      "original_ticks": [
+        -65543049661,
+        -65543049631
+      ],
+      "alternative_ticks": [
+        234285307611,
+        234285308058
+      ],
+      "reduction_ticks": 299828357272
+    },
+    {
+      "case": "wiki2_r8",
+      "original_ticks": [
+        -62134328063,
+        -62134328036
+      ],
+      "alternative_ticks": [
+        66392673207,
+        66392673635
+      ],
+      "reduction_ticks": 128527001270
+    },
+    {
+      "case": "wiki2_r9",
+      "original_ticks": [
+        1178087511,
+        1178087540
+      ],
+      "alternative_ticks": [
+        293750857398,
+        293750857807
+      ],
+      "reduction_ticks": 292572769887
+    },
+    {
+      "case": "zh_tech_257",
+      "original_ticks": [
+        -55490357644,
+        -55490357615
+      ],
+      "alternative_ticks": [
+        159305037026,
+        159305037494
+      ],
+      "reduction_ticks": 214795394670
+    }
+  ],
+  "seven_cannot_certify_incumbent": true,
+  "seven_cannot_certify_any_candidate": true
+}

@@ -35,10 +35,22 @@ Output precision can materially alter a reported language-model evaluation. The 
 \section*{AI Disclosure Statement}
 OpenAI Codex agents contributed to research ideation, mathematical derivations, literature search, experiment design, implementation, execution, numerical analysis, and manuscript drafting. Independent agent passes, deterministic calculations and held-out measurements were used to check the results. Model outputs were not used as training labels or as a scoring judge. No claim of human validation is made.
 \bibliographystyle{icml2027}
-\bibliography{../refs,../refs-conference,../refs-native,../refs-decision,../refs-strong,../refs-complexity,../refs-ranking,../refs-transfer}
+\bibliography{../refs,../refs-conference,../refs-native,../refs-decision,../refs-strong,../refs-complexity,../refs-ranking,../refs-transfer,../refs-market}
 \clearpage
 \appendix
 \onecolumn
+\section{Additional candidate and backend comparisons}\label{app:panels}
+\input{rank-evidence}
+\input{transfer-results}
+\input{reference-budget}
 \input{rank-appendix}
 \input{transfer-appendix}
+\section{Queries and certification}
+\input{market-query-proof}
+\input{market-cover}
+\section{Reference sampling designs and complete results}\label{sec:sampling-designs}
+\input{transfer-method}
+\input{packet-results}
+\input{packet-interpretation}
+\input{variable-allocation}
 \end{document}

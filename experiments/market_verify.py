@@ -242,6 +242,73 @@ def smallest_certificate(actual, upper):
     return best
 
 
+
+def verify_outward(directory, record, cases, models, incumbent):
+    scale = 1 << 40
+    denominator = 8 * len(cases) * scale
+
+    def fetch(name):
+        result = np.zeros((len(cases), len(models), len(models)), dtype=np.int64)
+        keys = set()
+        for row in read_csv(directory / name):
+            i, j = models.index(row["a"]), models.index(row["b"])
+            case = cases.index(row["case"])
+            slot = int(row["stratum"])
+            key = position_key(row), slot, min(i,j), max(i,j)
+            require(i != j and 0 <= slot < 8 and key not in keys, f"outward duplicate {key}")
+            keys.add(key)
+            low, high = number(row,"lower"), number(row,"upper")
+            require(-4096 <= low <= high <= 4096, f"outward bounds {key}")
+            for a,b,bound in ((i,j,high),(j,i,-low)):
+                num, den = bound.as_integer_ratio()
+                result[case,a,b] += -((-num * scale) // den)
+        return result, keys
+
+    outer, keys = fetch("contrasts.csv")
+    opened, obs = fetch("opened-bounds.csv")
+    require(obs == keys and len(keys) == 1680, "outward row alignment")
+    revealed = np.minimum(opened, outer)
+    threshold = denominator // 10000
+    require(record["denominator"] == denominator and record["threshold_ticks"] == threshold,
+            "outward normalization")
+    require(len(record["trajectory"]) == len(cases) + 1, "outward trajectory length")
+    chosen = np.zeros(len(cases), dtype=bool)
+    g = models.index(incumbent)
+    order = []
+    first = None
+    for k, state in enumerate(record["trajectory"]):
+        total = np.where(chosen[:,None,None], revealed, outer).sum(axis=0)
+        maxima = total.max(axis=1)
+        arg = min(range(len(models)), key=lambda i:(int(maxima[i]), models[i]))
+        best = int(maxima[arg])
+        if first is None and best <= threshold:
+            first = k
+        require(state["reads"] == k and state["upper_ticks"] == best and state["candidate"] == models[arg],
+                f"outward minimax certificate at budget {k}")
+        compare(best / denominator, state["upper_regret"], f"outward scaled value at budget {k}")
+        signs = sum(min(int(total[i,j]),int(total[j,i])) < 0 for i,j in combinations(range(len(models)),2))
+        winner = any(all(total[i,j] < 0 for j in range(len(models)) if i != j) for i in range(len(models)))
+        require(state["signs"] == signs and state["strict_best"] == winner, f"outward sign count at {k}")
+        if k < len(cases):
+            rival=min((i for i in range(len(models)) if g != i),key=lambda i:(-int(total[g,i]),models[i]))
+            selected=min(np.flatnonzero(~chosen),
+                         key=lambda i:(-int(outer[i,g,rival]+outer[i,rival,g]),cases[i]))
+            chosen[selected] = True
+            order.append(cases[selected])
+    require(order == record["greedy_order"] and first == record["greedy_certificate"],
+            "outward order or first certificate")
+    require(len(record["random_first"]) == RANDOM_ORDERS, "outward random order count")
+    init = outer.sum(axis=0)
+    rng = np.random.Generator(np.random.PCG64(RANDOM_SEED))
+    for i, expected in enumerate(record["random_first"]):
+        shuffled = rng.permutation(len(cases))
+        path = np.vstack((init[None,:,:], init+(revealed[shuffled]-outer[shuffled]).cumsum(axis=0)))
+        certified = np.flatnonzero(path.max(axis=2).min(axis=1) <= threshold)
+        require(len(certified) > 0 and int(certified[0]) == expected, f"outward random history {i}")
+    return {"denominator":denominator, "threshold_ticks":threshold, "greedy_certificate":first,
+            "random_histories":RANDOM_ORDERS}
+
+
 def verify(directory):
     cases, models, means, actual, lower, upper, controls = load_panel(directory)
     decision = json.loads((directory / "decision.json").read_text(encoding="utf-8-sig"))
@@ -279,6 +346,25 @@ def verify(directory):
     require(order == audit["greedy_order"], f"greedy order {order} != {audit['greedy_order']}")
     greedy_first = first_read(greedy)
     require(greedy_first == audit["greedy_certificate"], f"greedy first certificate at {greedy_first}")
+    if "trajectory" in audit:
+        require(len(audit["trajectory"]) == len(greedy), "greedy trajectory length")
+        dense_winner = models.index(winners["dense"])
+        dense_scores = np.array([dense[model] for model in models])
+        for state, record in zip(greedy, audit["trajectory"]):
+            up = state["hi"]
+            regret = up.max(axis=1)
+            pairs = list(combinations(range(len(models)), 2))
+            strict_pairs = [(i, j) for i, j in pairs if up[i, j] < 0 or up[j, i] < 0]
+            material = sum(abs(dense_scores[i] - dense_scores[j]) >= MARGIN for i, j in strict_pairs)
+            require(record["reads"] == state["budget"], "greedy checkpoint identity")
+            compare(regret.min(), record["upper_regret"], "greedy minimum upper regret")
+            compare(regret[models.index(record["best_certified_upper"])], regret.min(),
+                    "greedy candidate with smallest upper regret")
+            compare((up - state["lo"]).max(), record["max_width"], "greedy maximum width")
+            require(len(strict_pairs) == record["certified_signs"], f"strict signs at {state['budget']}")
+            require(material == record["certified_material_signs"], f"material signs at {state['budget']}")
+            strict_win = all(up[dense_winner, j] < 0 for j in range(len(models)) if j != dense_winner)
+            require(strict_win == record["strict_winner_certified"], f"strict winner at {state['budget']}")
     rng = np.random.Generator(np.random.PCG64(RANDOM_SEED))
     counts = [first_read(history(cases, models, incumbent, actual, lower, upper, rng.permutation(len(cases))))
               for _ in range(RANDOM_ORDERS)]
@@ -289,8 +375,9 @@ def verify(directory):
     if "min_read_gamma" in audit:
         require(minimum == audit["min_read_gamma"], f"minimum certificate needs {minimum} case(s)")
 
+    outward = verify_outward(directory,audit["outward"],cases,models,incumbent) if "outward" in audit else None
     return {
-        "cases": len(cases), "models": models, "mean_scores": means, "control": controls,
+        "cases": len(cases), "models": models, "mean_scores": means, "control": controls, "outward": outward,
         "winners": winners, "greedy_order": order, "greedy_certificate": greedy_first,
         "random_count_by_first_read": dict(sorted(Counter(counts).items())),
         "min_read_gamma": minimum,

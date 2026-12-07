@@ -1,0 +1,211 @@
+{
+  "cases": 21,
+  "models": [
+    "artemis",
+    "importance",
+    "rom",
+    "static",
+    "unsloth"
+  ],
+  "mean_scores": {
+    "panel": {
+      "dense": {
+        "artemis": 0.01653408734253497,
+        "importance": 0.03449165182238787,
+        "rom": 0.06347925566331127,
+        "static": 0.0619674539723719,
+        "unsloth": 0.02876713150237297
+      },
+      "uniform512": {
+        "artemis": 0.13614597230335831,
+        "importance": 0.15342512252434556,
+        "rom": 0.17882631786576136,
+        "static": 0.1790935653247512,
+        "unsloth": 0.1471492022127175
+      },
+      "grouped512": {
+        "artemis": 0.015648133907151567,
+        "importance": 0.03242160489351605,
+        "rom": 0.05859555222061384,
+        "static": 0.05772139027385801,
+        "unsloth": 0.026982223323867176
+      },
+      "uniform32768": {
+        "artemis": 0.017654927847499557,
+        "importance": 0.03561061056080378,
+        "rom": 0.06451876296619875,
+        "static": 0.06299801282762582,
+        "unsloth": 0.029895274767992735
+      },
+      "grouped32768": {
+        "artemis": 0.016915671316480144,
+        "importance": 0.03485250456404734,
+        "rom": 0.06372479439945893,
+        "static": 0.06221071655454993,
+        "unsloth": 0.029143778411928317
+      }
+    },
+    "wiki": {
+      "dense": {
+        "artemis": 0.017312399509779048,
+        "importance": 0.03384470022205364,
+        "rom": 0.05941886382382215,
+        "static": 0.055338778120465934,
+        "unsloth": 0.027115216431677587
+      },
+      "uniform512": {
+        "artemis": 0.12653004953485308,
+        "importance": 0.14318014352509573,
+        "rom": 0.16858388527797713,
+        "static": 0.16527672977497404,
+        "unsloth": 0.1359705044679726
+      },
+      "grouped512": {
+        "artemis": 0.0165665525665122,
+        "importance": 0.032101560167589666,
+        "rom": 0.05638735347022335,
+        "static": 0.05246710003075078,
+        "unsloth": 0.02561632755753946
+      },
+      "uniform32768": {
+        "artemis": 0.018287626420518822,
+        "importance": 0.034821946721130995,
+        "rom": 0.06034872455573624,
+        "static": 0.05630230284768876,
+        "unsloth": 0.028116059693342015
+      },
+      "grouped32768": {
+        "artemis": 0.017683817832956528,
+        "importance": 0.034201816515583364,
+        "rom": 0.059714979399307776,
+        "static": 0.05565987060715381,
+        "unsloth": 0.02750188820499307
+      }
+    },
+    "authored": {
+      "dense": {
+        "artemis": 0.015826530826858535,
+        "importance": 0.03507978964087354,
+        "rom": 0.06717052097193771,
+        "static": 0.06799352292865005,
+        "unsloth": 0.030268872475732414
+      },
+      "uniform512": {
+        "artemis": 0.1448877202747267,
+        "importance": 0.1627387397963909,
+        "rom": 0.18813762021829247,
+        "static": 0.19165432491545775,
+        "unsloth": 0.1573116547079401
+      },
+      "grouped512": {
+        "artemis": 0.014813207853187354,
+        "importance": 0.032712554644358224,
+        "rom": 0.060603005630059756,
+        "static": 0.06249801776759187,
+        "unsloth": 0.028223946747801466
+      },
+      "uniform32768": {
+        "artemis": 0.017079747326572955,
+        "importance": 0.03632757768777905,
+        "rom": 0.06830970697571012,
+        "static": 0.06908502190029588,
+        "unsloth": 0.031512743017675204
+      },
+      "grouped32768": {
+        "artemis": 0.016217356301501614,
+        "importance": 0.03544403915356005,
+        "rom": 0.06737008076323268,
+        "static": 0.06816603105218277,
+        "unsloth": 0.030636405872778535
+      }
+    }
+  },
+  "control": {
+    "kl": 4.621476574881901e-05,
+    "top1_agreement": 0.9940476190476191,
+    "max_case_mean_kl": 8.783644435961218e-05,
+    "alignment_guard": true
+  },
+  "outward": {
+    "denominator": 184717953466368,
+    "threshold_ticks": 18471795346,
+    "greedy_certificate": 8,
+    "random_histories": 1000
+  },
+  "winners": {
+    "dense": "artemis",
+    "uniform512": "artemis",
+    "grouped512": "artemis",
+    "uniform32768": "artemis",
+    "grouped32768": "artemis"
+  },
+  "greedy_order": [
+    "ja_prose_129",
+    "arithmetic_65",
+    "en_prose_129",
+    "python_code_513",
+    "wiki2_r1",
+    "sql_code_1025",
+    "wiki2_r3",
+    "wiki2_r9",
+    "wiki2_r7",
+    "rust_code_257",
+    "wiki2_r5",
+    "wiki2_r4",
+    "zh_tech_257",
+    "agent_code_513",
+    "wiki2_r2",
+    "natural_4097",
+    "wiki2_r8",
+    "wiki2_r0",
+    "wiki2_r6",
+    "structured_257",
+    "code_4097"
+  ],
+  "greedy_certificate": 8,
+  "random_count_by_first_read": {
+    "9": 1,
+    "10": 22,
+    "11": 69,
+    "12": 140,
+    "13": 249,
+    "14": 225,
+    "15": 195,
+    "16": 84,
+    "17": 15
+  },
+  "min_read_gamma": 8,
+  "checkpoints": [
+    {
+      "budget": 0,
+      "max_incumbent_upper": 0.020917085195735825,
+      "certified": []
+    },
+    {
+      "budget": 5,
+      "max_incumbent_upper": 0.005827309179425894,
+      "certified": []
+    },
+    {
+      "budget": 10,
+      "max_incumbent_upper": 0.0,
+      "certified": [
+        "artemis"
+      ]
+    },
+    {
+      "budget": 15,
+      "max_incumbent_upper": 0.0,
+      "certified": [
+        "artemis"
+      ]
+    },
+    {
+      "budget": 21,
+      "max_incumbent_upper": 0.0,
+      "certified": [
+        "artemis"
+      ]
+    }
+  ]
+}

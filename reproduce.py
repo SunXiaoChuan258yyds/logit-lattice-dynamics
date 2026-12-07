@@ -225,12 +225,16 @@ def draw_figure(rows, out):
         plt.close(fig)
 
 
-def run(output, transfer_only=False):
+def run(output, transfer_only=False, market_only=False):
     out = output.resolve()
     protected = [ROOT / x for x in ("forecasts", "results", "tables", "figures", "experiments", "paper", "tests")]
     if out == ROOT or ROOT.is_relative_to(out) or any(out.is_relative_to(p) for p in protected):
         raise ValueError("Choose a separate reproduction directory to preserve the archived inputs.")
     out.mkdir(parents=True, exist_ok=True)
+    import market_replay
+    market_replay.run(out)
+    if market_only:
+        return
     if transfer_only:
         import transfer_replay
         transfer_replay.run(out,same)
@@ -299,5 +303,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, default=Path("reproduced"))
     parser.add_argument("--transfer-only", action="store_true", help="recompute the transfer study and its two main tables")
+    parser.add_argument("--market-only", action="store_true", help="rebuild the five-GGUF study, its certificates and independent-corpus table")
     args=parser.parse_args()
-    run(args.output,args.transfer_only)
+    run(args.output,args.transfer_only,args.market_only)

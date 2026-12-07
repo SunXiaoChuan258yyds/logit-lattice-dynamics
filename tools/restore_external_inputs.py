@@ -41,6 +41,28 @@ def checksum(path):
     return h.hexdigest()
 
 
+def source_chunks(url,size,hub,start=0):
+    while start<size:
+        end=min(size,start+(32<<20))-1
+        for attempt in range(6):
+            try:
+                request=Request(f"{hub}/{url}?download=true&range={start}-{end}&attempt={attempt}",
+                    headers={"Range":f"bytes={start}-{end}","Accept-Encoding":"identity","User-Agent":"python-requests/2.32.3"})
+                with urlopen(request,timeout=120) as resp:
+                    if resp.status!=206 or resp.headers.get("Content-Range")!=f"bytes {start}-{end}/{size}":
+                        raise IOError("Source did not return the specified range")
+                    blob=resp.read(end-start+2)
+                if len(blob)!=end-start+1:
+                    raise IOError("Unexpected response length")
+                break
+            except OSError:
+                if attempt==5:
+                    raise
+                time.sleep(attempt+1)
+        yield blob
+        start=end+1
+
+
 def restore(dest,entry,hub):
     name,url,size,sha=entry
     file=dest/name
@@ -54,26 +76,9 @@ def restore(dest,entry,hub):
     if start>size:
         raise ValueError(f"Invalid partial length: {tmp}")
     with tmp.open("ab") as out:
-        while start<size:
-            end=min(size,start+(32<<20))-1
-            for attempt in range(6):
-                try:
-                    request=Request(f"{hub}/{url}?download=true&range={start}-{end}&attempt={attempt}",
-                        headers={"Range":f"bytes={start}-{end}","Accept-Encoding":"identity","User-Agent":"python-requests/2.32.3"})
-                    with urlopen(request,timeout=120) as resp:
-                        if resp.status!=206 or resp.headers.get("Content-Range")!=f"bytes {start}-{end}/{size}":
-                            raise IOError("Source did not return the specified range")
-                        blob=resp.read(end-start+2)
-                    if len(blob)!=end-start+1:
-                        raise IOError("Unexpected response length")
-                    break
-                except OSError:
-                    if attempt==5:
-                        raise
-                    time.sleep(attempt+1)
+        for blob in source_chunks(url,size,hub,start):
             out.write(blob)
             out.flush()
-            start=end+1
     if checksum(tmp)!=sha:
         raise ValueError(f"Source digest mismatch; preserved partial file {tmp}")
     tmp.replace(file)

@@ -1,0 +1,22 @@
+\subsection{A library can require a combinatorial choice of cases}
+\label{app:cover}
+The single-pair formula does not extend by sorting one list of widths for a library.
+The vertex-cover reduction for uncertain additive weights already appears in \citet[Theorem~7.2]{erlebach2016cheapest}, even for sets of size two.
+The following reduction realizes a vertex-cover instance with actual rounded softmax packets, common teacher rows and integer candidate logits.
+
+\begin{thm}[Minimum replay for a candidate library]\label{thm:market-cover}
+Let $K=1$ or $K=512$. Each unqueried row supplies only its top $K$ IDs and probabilities rounded down in units of $2^{-40}$. A query opens its FP32 teacher logits. The rows can be completed independently, and all candidate logits are known. For the mean forward KL over $N$ equally weighted rows, computing the smallest set of queries that certifies any $\gamma$-optimal candidate on a given realization is NP-hard. This holds with vocabulary $K+2$, one initially known full row and $\gamma=0$ or $\gamma=1/(10KN)$.
+\end{thm}
+
+\emph{Proof.}
+For a finite simple graph with $n$ vertices and at least one edge, use one unopened row per vertex and one known row, so $N=n+1$. The realized logits in every row are $(2,\ldots,2,1,-1)$, with $K$ leading twos. Write $Z=Ke^2+e+e^{-1}$ and $d=(e-e^{-1})/Z$. Swapping the last two logits gives exactly the same top-$K$ bytes. Both assignments use FP32 integers and have the same normalizer; all head ties retain their original order. For every categorical distribution consistent with an unopened row, its combined tail mass is at most
+\[
+ u=(e+e^{-1})/Z+K2^{-40}.
+\]
+Indeed each reported head mass loses less than one tick. For either value of $K$, $d>1/(10K)$ and $u<2d$. The first follows from $Z<12K$ and $e-e^{-1}>2$. For the second, $(e-3e^{-1})/Z>1/(12K)>K2^{-40}$.
+
+Take an incumbent with logits $(0,\ldots,0,1,0)$ on every row. For each edge add a rival whose last two logits are exchanged on the two endpoint rows and the known row; elsewhere its logits equal the incumbent's. The candidate normalizers agree. On an affected row the incumbent-minus-rival KL is the last probability minus the penultimate one. Its realized value is $-d$, it becomes $+d$ on swapping the teacher tails, and every compatible value is at most $u$. Under the realized teacher each rival is worse than the incumbent by $3d/N>\gamma$. Therefore only the incumbent can be certified.
+
+For an edge with at least one queried endpoint the sum of its three contrasts is at most $\max(-3d,u-2d)<0$. Its rival loses under every completion. For an edge with neither endpoint queried, swap the two teacher tails at its endpoints, keeping all other rows as realized. This completion agrees on every byte available to the reader and gives that rival a $d/N>\gamma$ advantage. A set of revealed rows suffices exactly when its vertices cover all edges. The optimum number of rows is thus the minimum vertex-cover size. All input arrays have polynomial description length. \hfill$\square$
+
+The reduction concerns a variable number of candidates, a known realization for planning, and exact certificates for every compatible unopened row. It makes no hardness assertion for a fixed five-file library or for a fixed positive tolerance as $N$ grows. A feasible certificate on one realized panel can be checked without solving the cheapest-set problem.

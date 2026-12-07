@@ -1,0 +1,96 @@
+% Input fragment. Uses amssymb for the empty-set symbol.
+\subsection{How many full records determine one comparison?}
+\label{sec:row-query-complexity}
+Fix two candidates and a finite panel. Let $x_i$ be the contribution of
+record $i$ to their mean KL difference, with its prespecified weight
+already included, and put $D=\sum_{i=1}^N x_i$. Assume that the possible
+values of $x_i$ form a bounded interval $I_i$, that every value in $I_i$
+is attainable, and that independently chosen records can be combined.
+One unit-cost query returns a complete record, including $x_i$.
+For a set $S$ of queried indices let $R_S=\sum_{i\notin S} I_i$, with
+$R_{\{1,\ldots,N\}}=\{0\}$. For $d>0$ define
+\[
+ K(d)=\min\{|S| : d\notin R_S-R_S\},\qquad
+ R-R=\{u-v : u,v\in R\}.
+\]
+For closed intervals of widths $w_{(1)}\ge\cdots\ge w_{(N)}$ this becomes
+\[
+ K(d)=\min\left\{k:\sum_{j=k+1}^{N}w_{(j)}<d\right\}.
+\]
+More generally a set $S$ also suffices when the residual width equals
+$d$ and a residual endpoint is excluded. The endpoint convention can
+therefore change the answer by one query at an exact tie.
+
+\begin{thm}[Exact numbers of record queries]\label{thm:query-cost}
+Fix $\gamma>0$ and assume at least one material input, $|D|\ge\gamma$,
+exists. Each reader must return the correct strict sign on every material
+input. In each case below the complexity is the minimum, over
+deterministic adaptive readers, of the maximum number of queries on
+material inputs.
+\begin{enumerate}
+\item If the reader may assume $|D|\ge\gamma$, and both signs are
+initially possible under this promise, the complexity is $K(2\gamma)$.
+If only one promised sign is possible, the complexity is zero.
+\item Suppose every issued strict sign certificate must be valid for
+all completions of its observed records, including completions with
+$|D|<\gamma$. If $0\in R_{\varnothing}$, the complexity is $K(\gamma)$.
+If $0\notin R_{\varnothing}$, the complexity is zero. A reader can
+check the sign immediately after each query without knowing $\gamma$.
+\end{enumerate}
+\end{thm}
+
+\emph{Proof.}
+Suppose a transcript admits two target sums $s<t$. Write $c$ for the
+fixed contribution already observed. If the next record has interval
+$J$, denote by $R$ the interval sum of the other unread records. The
+possible replies preserving $s$, respectively $t$, belong to
+$J\cap(s-c-R)$ and $J\cap(t-c-R)$. Both intersections are nonempty.
+When $t-s\in R-R$, the intervals $s-c-R$ and $t-c-R$ also intersect.
+Three pairwise intersecting intervals on the real line have a common
+point, including for intervals with excluded endpoints. A reply at
+that common point preserves both target sums. The adversary can return
+any full record attaining the chosen reply because the admissible
+records form a product. Thus every reader can be kept unable to
+distinguish $s$ and $t$ through every prefix with fewer than $K(t-s)$
+queries.
+
+For the promised verdict take $s=-\gamma$, $t=\gamma$. Both values
+are initially attainable by the interval property. The adversary gives
+the lower bound. Conversely, after revealing a minimizing set for
+$K(2\gamma)$, the conditional range is a translate of $R_S$ and
+cannot contain both target sums. As it is an interval, it cannot
+contain inputs from both promised signs. For an unrestricted sign
+certificate, choose $s=0,t=\gamma$ or $s=-\gamma,t=0$, according to
+which material side is attainable. The indistinguishable completion
+at the material endpoint forces the reader to continue. After querying
+a minimizing set for $K(\gamma)$, the presence of a material sum in the
+conditional range excludes zero, so the entire range has its strict
+sign. This proves both assertions. For closed intervals the residual
+width is the sum of the unread widths, minimized at each budget by
+revealing the widest intervals. For arbitrary endpoints, $d$ belongs
+to $R-R$ precisely when it is smaller than the width of $R$, or when
+it equals that width and both extrema are attained. At a width tie
+one may query closed intervals first to retain excluded endpoints in
+the unread collection. This order attains $K(d)$ at every $d>0$.
+
+\paragraph{An asymmetric example.}
+Take $\gamma=1$, $I_1=[-4,3]$ and $I_2=[0,3/2]$. The two audits need
+one and two queries respectively. Upon seeing $x_1=-6/5$, the
+conditional interval is $[-6/5,3/10]$. The promised reader can return
+the negative sign, while an unconditional strict sign certificate still
+requires $x_2$. To see the endpoint effect, replace $I_2$ with $[0,2]$.
+After $x_1=-1$ both promised endpoints are attainable, and two queries
+are necessary in the worst case. Replacing $[0,2]$ with $[0,2)$ makes
+one query sufficient again even though the two interval widths agree.
+
+\paragraph{Scope.}
+The formulas concern one scalar comparison with a worst-case cap on
+exact record reads. The requirement on the row projection matters for
+a physical packet. For example, take $\gamma=1$, $I_2=[0,2]$, and
+let the first contribution range over the two points $\{-4,3\}$.
+Revealing the first record always determines the sign. Replacing its
+feasible set by the interval $[-4,3]$ gives the two-query example above.
+A self-score constraint can produce such disconnected projections.
+For independent interval enclosures or an outer product model for a
+shared teacher, the displayed fixed-set rules remain sufficient.
+The matching lower bounds require attainable joint completions.

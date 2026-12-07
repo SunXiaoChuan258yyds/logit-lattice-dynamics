@@ -1,16 +1,12 @@
 \begin{abstract}
-A teacher's stored top tokens can be sufficient for evaluating one quantization yet select the wrong model among close alternatives. For an affine logit family containing the teacher, we characterize preservation of all nearby orders by equality of a feature mean. On a 30-way equal-size SmolLM2 choice the default public cache preserved the optimum. A top-512 cache chose the block ranked 21st. Reading its tail as one event recovered the optimum using identical bytes, but increased error on a preregistered Qwen holdout. On a separate LFM2 grid even the uncompressed order changed on 40 of 120 pairs across inference backends, while the winner stayed fixed. Using all 20,480 positions from an external Qwen deployment benchmark, dense checks on a full sparse inventory reduced gap RMSE 89-fold relative to storing only 127 dense positions. A deterministic all-position cache was more accurate still for that pair. At a fixed total of 492,160 bytes on 160 held-out positions, assigning residual token samples according to teacher mass reduced the conditional gap standard deviation from 24.51 to 8.54 micro-nats. On those 160 positions all 32 draws of each writer chose the same model. These measurements separate changes of action from improvements in the precision of a score.
+A compressed teacher can recommend a quantized language model without containing enough information to justify the choice. We characterize fidelity of all nearby candidate rankings in an affine logit family and derive sharp query counts for one comparison when individual contributions range over independent intervals. In a registered five-file Qwen3.5-0.8B comparison, four sparse readers chose the true winner on an external panel and on 24 held-out GUM documents. One lower-ranked pair reversed on the external panel. At tolerance $10^{-4}$ nat/token, eight of the 21 external cases were necessary and sufficient under the stored packet: after any seven reads, an FP32 teacher with identical observed bytes could still make the selected model worse. The prescribed policy used eight reads, versus a median of 14 in random order. A separate equal-size SmolLM2 panel illustrates the cost of accepting the score at face value: top-512 selected the block ranked 21st by the full teacher. The results distinguish a correct recommendation from the teacher information needed to guarantee it.
 \end{abstract}
 
 \input{rank-main}
-\input{rank-evidence}
+\input{market-method}
+\input{market-results}
 \input{rank-layer-results}
-\input{transfer-results}
-\input{reference-budget}
-\input{transfer-method}
-\input{packet-results}
-\input{packet-interpretation}
-\input{variable-allocation}
+\input{market-prior-results}
 
 \section{Scope}
 A shared reconstruction self-score cannot guarantee concordance for unseen model pairs. The full teacher's order can survive all measurements in a family even when the general guarantee fails. The strongest adverse selection we measured in the original 30-way panel occurred at the smaller cache and depended on replacing the tail shape. We keep uncertainty about future documents distinct from accuracy for one fixed numerical benchmark. Absolute sparse-score offsets, student-training loss, model throughput and human task utility require other measurements. The accompanying volume \emph{Supporting Studies on Logit Caches and Numerical Training} treats a separate decision about the realized distortion of a dense packet with a specified writer contract. Its reference compiler and reader do not supply independent evidence about the distribution of practical ranking errors.
