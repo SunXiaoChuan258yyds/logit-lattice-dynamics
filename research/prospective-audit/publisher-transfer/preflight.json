@@ -1,0 +1,602 @@
+{
+  "inputs": "fc3d92e1986857b044bfc48a48ac5b5a546e87050bf2a249d6b8ecf323709e36",
+  "dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+  "files": {
+    "lfm350-bartowski": {
+      "status": "ok",
+      "sha256": "340a7fb24b98a7dbe933169dbbb869f4d89f8c7bf27ee45d62afabfc5b376743",
+      "signature": "68f60fcfa54ce398315d5e8e136cbcf7954fb74405d821cde3793866d66381b2",
+      "architecture": "lfm2",
+      "file_type": 15,
+      "imatrix_fields": {
+        "quantize.imatrix.file": "/models_out/LFM2-350M-Extract-GGUF/LiquidAI_LFM2-350M-Extract-imatrix.gguf",
+        "quantize.imatrix.dataset": "/training_dir/calibration_datav5.txt",
+        "quantize.imatrix.entries_count": 92,
+        "quantize.imatrix.chunks_count": 856
+      },
+      "geometry": {
+        "lfm2.block_count": 16,
+        "lfm2.context_length": 128000,
+        "lfm2.embedding_length": 1024,
+        "lfm2.feed_forward_length": 4608,
+        "lfm2.attention.head_count": 16,
+        "lfm2.attention.head_count_kv": [
+          0,
+          0,
+          8,
+          0,
+          0,
+          8,
+          0,
+          0,
+          8,
+          0,
+          8,
+          0,
+          8,
+          0,
+          8,
+          0
+        ],
+        "lfm2.rope.freq_base": 1000000.0,
+        "lfm2.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "lfm2.vocab_size": 65536,
+        "lfm2.shortconv.l_cache": 3
+      },
+      "vocab": 65536,
+      "vocab_sha256": "67f6c3a801ac48a3345da79f0a2c8d2eede01469f21fbcad149e99672beba4d8",
+      "observed_ids_sha256": "fdf753a6da1fec2e67d26d6670942f8f3313847741401217d2dc7be7bfc95e6b",
+      "tensor_types": {
+        "14": 11,
+        "0": 55,
+        "12": 82
+      }
+    },
+    "lfm350-mradermacher": {
+      "status": "ok",
+      "sha256": "1831ae45824138da05cf4ca8c592c2d9b19a997652ea112a961efc2d0952ebb2",
+      "signature": "20ee7c6d96a5657aefbdd62f94067a88df79314ba4f82f7b9c561753b5b0651c",
+      "architecture": "lfm2",
+      "file_type": 15,
+      "imatrix_fields": {
+        "quantize.imatrix.file": "LFM2-350M-Extract-i1-GGUF/LFM2-350M-Extract.imatrix.gguf",
+        "quantize.imatrix.dataset": "imatrix-training-full-3",
+        "quantize.imatrix.entries_count": 92,
+        "quantize.imatrix.chunks_count": 328
+      },
+      "geometry": {
+        "lfm2.block_count": 16,
+        "lfm2.context_length": 128000,
+        "lfm2.embedding_length": 1024,
+        "lfm2.feed_forward_length": 4608,
+        "lfm2.attention.head_count": 16,
+        "lfm2.attention.head_count_kv": [
+          0,
+          0,
+          8,
+          0,
+          0,
+          8,
+          0,
+          0,
+          8,
+          0,
+          8,
+          0,
+          8,
+          0,
+          8,
+          0
+        ],
+        "lfm2.rope.freq_base": 1000000.0,
+        "lfm2.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "lfm2.vocab_size": 65536,
+        "lfm2.shortconv.l_cache": 3
+      },
+      "vocab": 65536,
+      "vocab_sha256": "67f6c3a801ac48a3345da79f0a2c8d2eede01469f21fbcad149e99672beba4d8",
+      "observed_ids_sha256": "fdf753a6da1fec2e67d26d6670942f8f3313847741401217d2dc7be7bfc95e6b",
+      "tensor_types": {
+        "14": 11,
+        "0": 55,
+        "12": 82
+      }
+    },
+    "lfm350-quantfactory": {
+      "status": "ok",
+      "sha256": "e81d7067a878ce3936902ab611914d9f87a677d5d2c3bf4912733bf332d2b98b",
+      "signature": "8f1299e226315da81a623edb4213ca12573359ad1cfe2578b487c0791897ea54",
+      "architecture": "lfm2",
+      "file_type": 15,
+      "imatrix_fields": {},
+      "geometry": {
+        "lfm2.block_count": 16,
+        "lfm2.context_length": 128000,
+        "lfm2.embedding_length": 1024,
+        "lfm2.feed_forward_length": 4608,
+        "lfm2.attention.head_count": 16,
+        "lfm2.attention.head_count_kv": [
+          0,
+          0,
+          8,
+          0,
+          0,
+          8,
+          0,
+          0,
+          8,
+          0,
+          8,
+          0,
+          8,
+          0,
+          8,
+          0
+        ],
+        "lfm2.rope.freq_base": 1000000.0,
+        "lfm2.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "lfm2.vocab_size": 65536,
+        "lfm2.shortconv.l_cache": 3
+      },
+      "vocab": 65536,
+      "vocab_sha256": "67f6c3a801ac48a3345da79f0a2c8d2eede01469f21fbcad149e99672beba4d8",
+      "observed_ids_sha256": "fdf753a6da1fec2e67d26d6670942f8f3313847741401217d2dc7be7bfc95e6b",
+      "tensor_types": {
+        "14": 11,
+        "12": 83,
+        "0": 55
+      }
+    },
+    "lfm350-teacher": {
+      "status": "ok",
+      "sha256": "048aa54285a04e70338b70fbae6d5943cd3d0ffca62ca90dac2cf7f0e85cc90e",
+      "signature": "e8115e0dca145ebc92e6d4e66d9e11254a6881130301c7a032ec14ba86b24593",
+      "architecture": "lfm2",
+      "file_type": 32,
+      "imatrix_fields": {},
+      "geometry": {
+        "lfm2.block_count": 16,
+        "lfm2.context_length": 128000,
+        "lfm2.embedding_length": 1024,
+        "lfm2.feed_forward_length": 4608,
+        "lfm2.attention.head_count": 16,
+        "lfm2.attention.head_count_kv": [
+          0,
+          0,
+          8,
+          0,
+          0,
+          8,
+          0,
+          0,
+          8,
+          0,
+          8,
+          0,
+          8,
+          0,
+          8,
+          0
+        ],
+        "lfm2.rope.freq_base": 1000000.0,
+        "lfm2.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "lfm2.vocab_size": 65536,
+        "lfm2.shortconv.l_cache": 3
+      },
+      "vocab": 65536,
+      "vocab_sha256": "67f6c3a801ac48a3345da79f0a2c8d2eede01469f21fbcad149e99672beba4d8",
+      "observed_ids_sha256": "fdf753a6da1fec2e67d26d6670942f8f3313847741401217d2dc7be7bfc95e6b",
+      "tensor_types": {
+        "30": 93,
+        "0": 55
+      }
+    },
+    "qwen05-bartowski": {
+      "status": "ok",
+      "sha256": "6eb923e7d26e9cea28811e1a8e852009b21242fb157b26149d3b188f3a8c8653",
+      "signature": "08dd8618dd14854b1dba9ef168967d91656c4591230092408e1ac442b430e457",
+      "architecture": "qwen2",
+      "file_type": 15,
+      "imatrix_fields": {
+        "quantize.imatrix.file": "/models_out/Qwen2.5-0.5B-Instruct-GGUF/Qwen2.5-0.5B-Instruct.imatrix",
+        "quantize.imatrix.dataset": "/training_dir/calibration_datav3.txt",
+        "quantize.imatrix.entries_count": 168,
+        "quantize.imatrix.chunks_count": 128
+      },
+      "geometry": {
+        "qwen2.block_count": 24,
+        "qwen2.context_length": 32768,
+        "qwen2.embedding_length": 896,
+        "qwen2.feed_forward_length": 4864,
+        "qwen2.attention.head_count": 14,
+        "qwen2.attention.head_count_kv": 2,
+        "qwen2.rope.freq_base": 1000000.0,
+        "qwen2.attention.layer_norm_rms_epsilon": 9.999999974752427e-07
+      },
+      "vocab": 151936,
+      "vocab_sha256": "e2fadeac783c911f535d21f858f43127672a1d261af510d3f895e34bd2f6fb10",
+      "observed_ids_sha256": "a06b2622f0d920f8d7024c9f030ba3e48496810ad26108acc61b3f76565a454e",
+      "tensor_types": {
+        "8": 13,
+        "0": 121,
+        "14": 12,
+        "6": 132,
+        "12": 12
+      }
+    },
+    "qwen05-mradermacher": {
+      "status": "ok",
+      "sha256": "7d633024a15ed48048e197690017aad2eaf2a01dcdf68b7760199947f0ffead8",
+      "signature": "871406a40d1a1e0f8b0a7670718717144f70d01afca70ac5ba30684c47e962f3",
+      "architecture": "qwen2",
+      "file_type": 15,
+      "imatrix_fields": {
+        "quantize.imatrix.file": "Qwen2.5-0.5B-Instruct-i1-GGUF/imatrix.dat",
+        "quantize.imatrix.dataset": "imatrix-training-full-3",
+        "quantize.imatrix.entries_count": 168,
+        "quantize.imatrix.chunks_count": 318
+      },
+      "geometry": {
+        "qwen2.block_count": 24,
+        "qwen2.context_length": 32768,
+        "qwen2.embedding_length": 896,
+        "qwen2.feed_forward_length": 4864,
+        "qwen2.attention.head_count": 14,
+        "qwen2.attention.head_count_kv": 2,
+        "qwen2.rope.freq_base": 1000000.0,
+        "qwen2.attention.layer_norm_rms_epsilon": 9.999999974752427e-07
+      },
+      "vocab": 151936,
+      "vocab_sha256": "e2fadeac783c911f535d21f858f43127672a1d261af510d3f895e34bd2f6fb10",
+      "observed_ids_sha256": "a06b2622f0d920f8d7024c9f030ba3e48496810ad26108acc61b3f76565a454e",
+      "tensor_types": {
+        "8": 13,
+        "0": 121,
+        "14": 12,
+        "6": 132,
+        "12": 12
+      }
+    },
+    "qwen05-quantfactory": {
+      "status": "ok",
+      "sha256": "bfb8508e3f15c0aa6c5c5599af03681d953e87044c2e2e031d52cd8d07f85d21",
+      "signature": "85243ea6f64096d23c0f3d42ca86f989db34499df56691e8bfb5ee2ad0100fc7",
+      "architecture": "qwen2",
+      "file_type": 15,
+      "imatrix_fields": {},
+      "geometry": {
+        "qwen2.block_count": 24,
+        "qwen2.context_length": 32768,
+        "qwen2.embedding_length": 896,
+        "qwen2.feed_forward_length": 4864,
+        "qwen2.attention.head_count": 14,
+        "qwen2.attention.head_count_kv": 2,
+        "qwen2.rope.freq_base": 1000000.0,
+        "qwen2.attention.layer_norm_rms_epsilon": 9.999999974752427e-07
+      },
+      "vocab": 151936,
+      "vocab_sha256": "e2fadeac783c911f535d21f858f43127672a1d261af510d3f895e34bd2f6fb10",
+      "observed_ids_sha256": "a06b2622f0d920f8d7024c9f030ba3e48496810ad26108acc61b3f76565a454e",
+      "tensor_types": {
+        "8": 13,
+        "0": 121,
+        "14": 12,
+        "6": 132,
+        "12": 12
+      }
+    },
+    "qwen05-teacher": {
+      "status": "ok",
+      "sha256": "f1ad9d1174ce6ab47b584d522634c47e411b75bffdffd9a4e106e21e882392e5",
+      "signature": "709017a3203294b73581c14282bed6bf0be6a3cd5731b6349c218474de578df1",
+      "architecture": "qwen2",
+      "file_type": 1,
+      "imatrix_fields": {},
+      "geometry": {
+        "qwen2.block_count": 24,
+        "qwen2.context_length": 32768,
+        "qwen2.embedding_length": 896,
+        "qwen2.feed_forward_length": 4864,
+        "qwen2.attention.head_count": 14,
+        "qwen2.attention.head_count_kv": 2,
+        "qwen2.rope.freq_base": 1000000.0,
+        "qwen2.attention.layer_norm_rms_epsilon": 9.999999974752427e-07
+      },
+      "vocab": 151936,
+      "vocab_sha256": "e2fadeac783c911f535d21f858f43127672a1d261af510d3f895e34bd2f6fb10",
+      "observed_ids_sha256": "a06b2622f0d920f8d7024c9f030ba3e48496810ad26108acc61b3f76565a454e",
+      "tensor_types": {
+        "1": 169,
+        "0": 121
+      }
+    },
+    "smol135-bartowski": {
+      "status": "ok",
+      "sha256": "2e8040ceae7815abe0dcb3540b9995eaa1fa0d2ca9e797d0a635ae4433c68c2d",
+      "signature": "13aaf1062bf8f0d46079e290ea00842dba2ddcf66129f9ca2b50472bd083e1a8",
+      "architecture": "llama",
+      "file_type": 15,
+      "imatrix_fields": {
+        "quantize.imatrix.file": "/models_out/SmolLM2-135M-Instruct-GGUF/SmolLM2-135M-Instruct.imatrix",
+        "quantize.imatrix.dataset": "/training_dir/calibration_datav3.txt",
+        "quantize.imatrix.entries_count": 210,
+        "quantize.imatrix.chunks_count": 141
+      },
+      "geometry": {
+        "llama.block_count": 30,
+        "llama.context_length": 8192,
+        "llama.embedding_length": 576,
+        "llama.feed_forward_length": 1536,
+        "llama.attention.head_count": 9,
+        "llama.attention.head_count_kv": 3,
+        "llama.rope.freq_base": 100000.0,
+        "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "llama.vocab_size": 49152,
+        "llama.rope.dimension_count": 64
+      },
+      "vocab": 49152,
+      "vocab_sha256": "ecc2f33f7cdf683196646ea97b005f82398e5ddbb0e143fbe95a402277eb1788",
+      "observed_ids_sha256": "5708d6096a55a68ac52d5c0e973869b0b7547ad2f7458fe545e05c036de6df00",
+      "tensor_types": {
+        "8": 15,
+        "0": 61,
+        "14": 14,
+        "6": 166,
+        "12": 16
+      }
+    },
+    "smol135-mradermacher": {
+      "status": "ok",
+      "sha256": "db4989a3a602f5688a27e750228fc5b6df0707d32d2a1cf264454d438e50927e",
+      "signature": "bca06e4f460fe3d0de65839ce93894d54d7c79afe8cd5ba99943dd779921dcb7",
+      "architecture": "llama",
+      "file_type": 15,
+      "imatrix_fields": {
+        "quantize.imatrix.file": "SmolLM2-135M-Instruct-i1-GGUF/imatrix.dat",
+        "quantize.imatrix.dataset": "imatrix-training-full-3",
+        "quantize.imatrix.entries_count": 210,
+        "quantize.imatrix.chunks_count": 337
+      },
+      "geometry": {
+        "llama.block_count": 30,
+        "llama.context_length": 8192,
+        "llama.embedding_length": 576,
+        "llama.feed_forward_length": 1536,
+        "llama.attention.head_count": 9,
+        "llama.attention.head_count_kv": 3,
+        "llama.rope.freq_base": 100000.0,
+        "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "llama.vocab_size": 49152,
+        "llama.rope.dimension_count": 64
+      },
+      "vocab": 49152,
+      "vocab_sha256": "ecc2f33f7cdf683196646ea97b005f82398e5ddbb0e143fbe95a402277eb1788",
+      "observed_ids_sha256": "5708d6096a55a68ac52d5c0e973869b0b7547ad2f7458fe545e05c036de6df00",
+      "tensor_types": {
+        "0": 61,
+        "8": 15,
+        "6": 166,
+        "14": 14,
+        "12": 16
+      }
+    },
+    "smol135-quantfactory": {
+      "status": "ok",
+      "sha256": "8030f04528538d47bda434f6f0bdf3952c40a58123e4d5e755332f23731a8684",
+      "signature": "37eeba301816fc41aaf060698ce1b2c21a03f0d706114e85a17491003a781c6f",
+      "architecture": "llama",
+      "file_type": 15,
+      "imatrix_fields": {},
+      "geometry": {
+        "llama.block_count": 30,
+        "llama.context_length": 8192,
+        "llama.embedding_length": 576,
+        "llama.feed_forward_length": 1536,
+        "llama.attention.head_count": 9,
+        "llama.attention.head_count_kv": 3,
+        "llama.rope.freq_base": 100000.0,
+        "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "llama.vocab_size": 49152,
+        "llama.rope.dimension_count": 64
+      },
+      "vocab": 49152,
+      "vocab_sha256": "ecc2f33f7cdf683196646ea97b005f82398e5ddbb0e143fbe95a402277eb1788",
+      "observed_ids_sha256": "5708d6096a55a68ac52d5c0e973869b0b7547ad2f7458fe545e05c036de6df00",
+      "tensor_types": {
+        "8": 15,
+        "0": 61,
+        "14": 14,
+        "6": 166,
+        "12": 16
+      }
+    },
+    "smol135-teacher": {
+      "status": "ok",
+      "sha256": "f535f83ec568d040f88ddc04a199fa6da90923bbb41d4dcaed02caa924d6ef57",
+      "signature": "a5e214ed695926f0b0dbad94c723302fac9bcc45a56c49ce062ccc7b9d439c33",
+      "architecture": "llama",
+      "file_type": 1,
+      "imatrix_fields": {},
+      "geometry": {
+        "llama.block_count": 30,
+        "llama.context_length": 8192,
+        "llama.embedding_length": 576,
+        "llama.feed_forward_length": 1536,
+        "llama.attention.head_count": 9,
+        "llama.attention.head_count_kv": 3,
+        "llama.rope.freq_base": 100000.0,
+        "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "llama.vocab_size": 49152,
+        "llama.rope.dimension_count": 64
+      },
+      "vocab": 49152,
+      "vocab_sha256": "ecc2f33f7cdf683196646ea97b005f82398e5ddbb0e143fbe95a402277eb1788",
+      "observed_ids_sha256": "5708d6096a55a68ac52d5c0e973869b0b7547ad2f7458fe545e05c036de6df00",
+      "tensor_types": {
+        "1": 211,
+        "0": 61
+      }
+    },
+    "smol360-bartowski": {
+      "status": "ok",
+      "sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+      "signature": "0dbd429886f46353684bbe28920b491f8b12c0ecf5ae6349e4b9748f6db620a8",
+      "architecture": "llama",
+      "file_type": 15,
+      "imatrix_fields": {
+        "quantize.imatrix.file": "/models_out/SmolLM2-360M-Instruct-GGUF/SmolLM2-360M-Instruct.imatrix",
+        "quantize.imatrix.dataset": "/training_dir/calibration_datav3.txt",
+        "quantize.imatrix.entries_count": 224,
+        "quantize.imatrix.chunks_count": 141
+      },
+      "geometry": {
+        "llama.block_count": 32,
+        "llama.context_length": 8192,
+        "llama.embedding_length": 960,
+        "llama.feed_forward_length": 2560,
+        "llama.attention.head_count": 15,
+        "llama.attention.head_count_kv": 5,
+        "llama.rope.freq_base": 100000.0,
+        "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "llama.vocab_size": 49152,
+        "llama.rope.dimension_count": 64
+      },
+      "vocab": 49152,
+      "vocab_sha256": "ecc2f33f7cdf683196646ea97b005f82398e5ddbb0e143fbe95a402277eb1788",
+      "observed_ids_sha256": "5708d6096a55a68ac52d5c0e973869b0b7547ad2f7458fe545e05c036de6df00",
+      "tensor_types": {
+        "8": 17,
+        "0": 65,
+        "14": 16,
+        "6": 176,
+        "12": 16
+      }
+    },
+    "smol360-mradermacher": {
+      "status": "ok",
+      "sha256": "263b1221cc052eb0eb1eee83173212de3669e6209fa9c6f16bdf1327cd247bda",
+      "signature": "eba5916c1331e99d3d530b4c1f3fa9d715fc8c43eb18e6bff4693bfde46b5bbc",
+      "architecture": "llama",
+      "file_type": 15,
+      "imatrix_fields": {
+        "quantize.imatrix.file": "SmolLM2-360M-Instruct-i1-GGUF/imatrix.dat",
+        "quantize.imatrix.dataset": "imatrix-training-full-3",
+        "quantize.imatrix.entries_count": 224,
+        "quantize.imatrix.chunks_count": 337
+      },
+      "geometry": {
+        "llama.block_count": 32,
+        "llama.context_length": 8192,
+        "llama.embedding_length": 960,
+        "llama.feed_forward_length": 2560,
+        "llama.attention.head_count": 15,
+        "llama.attention.head_count_kv": 5,
+        "llama.rope.freq_base": 100000.0,
+        "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "llama.vocab_size": 49152,
+        "llama.rope.dimension_count": 64
+      },
+      "vocab": 49152,
+      "vocab_sha256": "ecc2f33f7cdf683196646ea97b005f82398e5ddbb0e143fbe95a402277eb1788",
+      "observed_ids_sha256": "5708d6096a55a68ac52d5c0e973869b0b7547ad2f7458fe545e05c036de6df00",
+      "tensor_types": {
+        "0": 65,
+        "8": 17,
+        "6": 176,
+        "14": 16,
+        "12": 16
+      }
+    },
+    "smol360-quantfactory": {
+      "status": "ok",
+      "sha256": "75c4346ef9e855ed630f80078a2430cf63aaca599e340360998a313070fcdc47",
+      "signature": "dfdf114b43e3a376f650e6c340c9980b405e9f744d9f1febffcc66a3d7597f69",
+      "architecture": "llama",
+      "file_type": 15,
+      "imatrix_fields": {},
+      "geometry": {
+        "llama.block_count": 32,
+        "llama.context_length": 8192,
+        "llama.embedding_length": 960,
+        "llama.feed_forward_length": 2560,
+        "llama.attention.head_count": 15,
+        "llama.attention.head_count_kv": 5,
+        "llama.rope.freq_base": 100000.0,
+        "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "llama.vocab_size": 49152,
+        "llama.rope.dimension_count": 64
+      },
+      "vocab": 49152,
+      "vocab_sha256": "ecc2f33f7cdf683196646ea97b005f82398e5ddbb0e143fbe95a402277eb1788",
+      "observed_ids_sha256": "5708d6096a55a68ac52d5c0e973869b0b7547ad2f7458fe545e05c036de6df00",
+      "tensor_types": {
+        "8": 17,
+        "0": 65,
+        "14": 16,
+        "6": 176,
+        "12": 16
+      }
+    },
+    "smol360-teacher": {
+      "status": "ok",
+      "sha256": "7d23be4097d67c5c43c3df62ebc19609a25f483c7d0b77d3989e1d94e36ccab6",
+      "signature": "12455a17ff8df5400e4ee11cb41f672c7a0728e176682c38b3f307719023d69b",
+      "architecture": "llama",
+      "file_type": 1,
+      "imatrix_fields": {},
+      "geometry": {
+        "llama.block_count": 32,
+        "llama.context_length": 8192,
+        "llama.embedding_length": 960,
+        "llama.feed_forward_length": 2560,
+        "llama.attention.head_count": 15,
+        "llama.attention.head_count_kv": 5,
+        "llama.rope.freq_base": 100000.0,
+        "llama.attention.layer_norm_rms_epsilon": 9.999999747378752e-06,
+        "llama.vocab_size": 49152,
+        "llama.rope.dimension_count": 64
+      },
+      "vocab": 49152,
+      "vocab_sha256": "ecc2f33f7cdf683196646ea97b005f82398e5ddbb0e143fbe95a402277eb1788",
+      "observed_ids_sha256": "5708d6096a55a68ac52d5c0e973869b0b7547ad2f7458fe545e05c036de6df00",
+      "tensor_types": {
+        "1": 225,
+        "0": 65
+      }
+    }
+  },
+  "families": {
+    "smol135": {
+      "candidates": [
+        "smol135-bartowski",
+        "smol135-mradermacher",
+        "smol135-quantfactory"
+      ],
+      "errors": {}
+    },
+    "smol360": {
+      "candidates": [
+        "smol360-bartowski",
+        "smol360-mradermacher",
+        "smol360-quantfactory"
+      ],
+      "errors": {}
+    },
+    "qwen05": {
+      "candidates": [
+        "qwen05-bartowski",
+        "qwen05-mradermacher",
+        "qwen05-quantfactory"
+      ],
+      "errors": {}
+    },
+    "lfm350": {
+      "candidates": [
+        "lfm350-bartowski",
+        "lfm350-mradermacher",
+        "lfm350-quantfactory"
+      ],
+      "errors": {}
+    }
+  }
+}

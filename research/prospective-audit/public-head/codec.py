@@ -89,11 +89,13 @@ def encode(matrix, z, binding):
     return bytes(payload), rank, radii
 
 
-def decode(matrix, data, binding):
+def decode(matrix, data, binding, expected_rows):
     magic,n,v,d,wsha,rows = HEADER.unpack_from(data)
     if (magic,v,d,wsha.hex(),rows.hex()) != (FORMAT,matrix.vocab,matrix.width,
                                              matrix.info["sha256"],binding):
         raise ValueError("Packet identity mismatch")
+    if n != expected_rows or n == 0:
+        raise ValueError("Packet row count differs from the registered panel")
     t = np.dtype([("h","<f2",d),("radius","<f4")])
     if len(data) != HEADER.size+n*t.itemsize:
         raise ValueError("Packet size mismatch")

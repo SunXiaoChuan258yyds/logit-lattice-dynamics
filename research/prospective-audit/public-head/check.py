@@ -23,7 +23,7 @@ def verify():
     z[3]=0.
     data,rank,radii=encode(matrix,z,binding)
     assert rank==5 and radii[2]>max(radii[0],radii[1])
-    center,r=decode(matrix,data,binding)
+    center,r=decode(matrix,data,binding,len(z))
     for i in range(len(z)):
         teacher=certified_softmax(z[i])[0]
         center_sm=certified_softmax(center[i])
@@ -34,9 +34,12 @@ def verify():
             lo,hi=contrast_interval(center_sm,r[i],a,b,za,zb)
             observed=np.sum(teacher*(b-a))+np.logaddexp.reduce(a)-np.logaddexp.reduce(b)
             assert lo<=observed<=hi
-    try:decode(matrix,data,"01"*32)
+    try:decode(matrix,data,"01"*32,len(z))
     except ValueError:pass
     else:raise AssertionError("Reader accepted wrong context binding")
+    try:decode(matrix,data,binding,len(z)+1)
+    except ValueError:pass
+    else:raise AssertionError("Reader accepted a short panel")
     print(json.dumps(dict(rows=4,intervals=144,rank=rank,radii=radii)))
 
 

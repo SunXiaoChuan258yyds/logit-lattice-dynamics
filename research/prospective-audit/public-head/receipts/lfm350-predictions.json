@@ -1,0 +1,87 @@
+{
+  "family": "lfm350",
+  "gamma": 0.0001,
+  "manifest": "fc3d92e1986857b044bfc48a48ac5b5a546e87050bf2a249d6b8ecf323709e36",
+  "codec": "fa2d93185979d9796a33ddb0bed69a66c457bdd67bdf79db6332710a96b7e019",
+  "reader": "bcd09ceb4af0f7b3134e6f793e91dc2513990d0ff6d6c6aaa5cae312d3f5503f",
+  "scopes": {
+    "lambada": {
+      "packet_sha256": "4fb7a2143d74012ba343cae0ec6225d4b24997fd83b04b5f3a43cc98e83eb495",
+      "bytes": 98576,
+      "row_bytes": 2052,
+      "header_bytes": 80,
+      "dense16_row_bytes": 131080,
+      "break_even_rows": 1041,
+      "candidate_initial_row_bytes": 37748736,
+      "centers": {
+        "lfm350-bartowski": 4.121993291634582,
+        "lfm350-mradermacher": 4.220521486721558,
+        "lfm350-quantfactory": 4.309309098316796
+      },
+      "center_pick": "lfm350-bartowski",
+      "pick": "lfm350-bartowski",
+      "regret_upper": {
+        "lfm350-bartowski": 0.0,
+        "lfm350-mradermacher": 0.09853744649825405,
+        "lfm350-quantfactory": 0.18733022230011892
+      },
+      "bounds": {
+        "lfm350-bartowski/lfm350-mradermacher": [
+          -0.09853744649825405,
+          -0.0985189436757071
+        ],
+        "lfm350-bartowski/lfm350-quantfactory": [
+          -0.18733022230011892,
+          -0.1873013910643125
+        ],
+        "lfm350-mradermacher/lfm350-quantfactory": [
+          -0.08880172591798602,
+          -0.08877349727248429
+        ]
+      },
+      "max_reader_radius": 1.9694172181241464e-06,
+      "median_reader_radius": 1.6896460018900245e-06,
+      "min_reader_radius": 1.432838250421616e-06,
+      "reader_seconds": 5.711638299981132
+    },
+    "wiki": {
+      "packet_sha256": "38de69bb7546b6ff4c3e8243edba58c7eb6a0945319172755f2ad3f546ba73d1",
+      "bytes": 98576,
+      "row_bytes": 2052,
+      "header_bytes": 80,
+      "dense16_row_bytes": 131080,
+      "break_even_rows": 1041,
+      "candidate_initial_row_bytes": 37748736,
+      "centers": {
+        "lfm350-bartowski": 4.430944244816664,
+        "lfm350-mradermacher": 4.463794565467454,
+        "lfm350-quantfactory": 4.692908110290655
+      },
+      "center_pick": "lfm350-bartowski",
+      "pick": "lfm350-bartowski",
+      "regret_upper": {
+        "lfm350-bartowski": 0.0,
+        "lfm350-mradermacher": 0.03286024611257163,
+        "lfm350-quantfactory": 0.2619790202901689
+      },
+      "bounds": {
+        "lfm350-bartowski/lfm350-mradermacher": [
+          -0.03286024611257163,
+          -0.03284039518900731
+        ],
+        "lfm350-bartowski/lfm350-quantfactory": [
+          -0.2619790202901689,
+          -0.261948710657811
+        ],
+        "lfm350-mradermacher/lfm350-quantfactory": [
+          -0.2291286111708221,
+          -0.22909847847557893
+        ]
+      },
+      "max_reader_radius": 2.0545521004257138e-06,
+      "median_reader_radius": 1.6615544228480792e-06,
+      "min_reader_radius": 1.299906346926614e-06,
+      "reader_seconds": 5.476409000053536
+    }
+  }
+}

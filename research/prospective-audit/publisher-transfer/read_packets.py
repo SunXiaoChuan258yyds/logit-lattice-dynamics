@@ -1,5 +1,6 @@
 """Packet-only multiway decisions. The operational and diagnostic reads are separately timed."""
 from hashlib import sha256
+from concurrent.futures import ProcessPoolExecutor
 from itertools import combinations, permutations
 import json
 import math
@@ -9,7 +10,9 @@ import time
 
 import numpy as np
 from study import GAMMA,HERE, INPUTS,PUBS,QEV,WORK,catalog,menus,read,save,scopes,sha
-from reader import evaluate, load_candidates, point, prepare
+from reader import evaluate, load_candidates, point
+from market_score import certified_softmax
+from peak_support import contrast_with_partitions
 from native_intervals import WIDTHS,weight_table
 from panel_io import UNIT_BITS,WIRE
 from panel_reader import raw_consumer
@@ -92,7 +95,12 @@ def query(folder,m,work,fam,names,docs,i,cap):
     t=time.perf_counter();arr,cbytes,dig=load_candidates(work,fam,names,docs,cap,i);loadtime=time.perf_counter()-t
     q=point(folder/"qeval.bin",m,arr,QEV);default=q["pick"]
     t=time.perf_counter()
-    parts={pair:prepare(arr,pair) for pair in combinations(names,2)}
+    # A triple contains each candidate in two contrasts. Its floating partition
+    # enclosure is a function of this single candidate, independent of its rival.
+    partitions={n:[certified_softmax(row)[2] for row in arr[n]] for n in names}
+    parts={(a,b):[contrast_with_partitions(x.astype(float),y.astype(float),za,zb)
+                   for x,y,za,zb in zip(arr[a],arr[b],partitions[a],partitions[b])]
+           for a,b in combinations(names,2)}
     prep=time.perf_counter()-t
     t=time.perf_counter();previous={};trace={}
     for bits,heads,codes,volume in prefix(folder/"prefix.bin",m):
@@ -123,32 +131,49 @@ def query(folder,m,work,fam,names,docs,i,cap):
                 direct=direct,stock=stock,midpoints=mids,metadata=metadata(names,catalog()))
 
 
-def run():
+def process_family(job):
+    fam,phase,binding=job
     pre=read(HERE/"preflight.json");cap=read(WORK/"capture.json");prod=read(WORK/"production.json")
-    docs=read(INPUTS)["dataset"]["documents"];all_results={}
+    docs=read(INPUTS)["dataset"]["documents"];results={}
+    work=WORK/"partial-locks"
+    qeval(QEV)
+    group=pre["families"][fam]
+    for sid,i,j in scopes():
+        for mid,names in menus(group["candidates"]):
+            primary_triple="-" not in sid and mid=="all"
+            if primary_triple!=(phase=="primary_triple"):continue
+            key="/".join([fam,sid,mid]);path=work/(key.replace("/","_")+".json")
+            if path.exists():
+                prior=read(path)
+                if prior["binding"]!=binding:raise ValueError("Different inputs for resumable prediction")
+                results[key]=prior["result"];continue
+            reasons=[n for n in names if n in group["errors"]]
+            reasons += [n for n in [fam+"-teacher",*names] if n in cap["failures"]]
+            if reasons:r=dict(status="failed",invalid_files=sorted(set(reasons)),names=names)
+            else:
+                folder=WORK/fam/"packets"/sid;m=read(folder/"manifest.json")
+                assert sha(folder/"manifest.json")==prod["families"][fam]["scopes"][sid]["manifest_sha256"]
+                assert sha(folder/"meta.json")==m["meta"]
+                r=dict(status="ok",**query(folder,m,WORK,fam,names,docs[i:j],i,cap))
+            temp=path.with_suffix(".tmp");save(temp,dict(binding=binding,result=r));temp.replace(path)
+            results[key]=r
+            print(key,"packet decisions recorded",flush=True)
+    return results
+
+
+def run():
     binding=dict(inputs=sha(INPUTS),preflight=sha(HERE/"preflight.json"),reader=sha(Path(__file__)),
                  shared=sha(HERE/"study.py"),production=sha(WORK/"production.json"),capture=sha(WORK/"capture.json"))
-    work=WORK/"partial-locks";work.mkdir(exist_ok=True)
-    qeval(QEV)
-    for fam,group in pre["families"].items():
-        for sid,i,j in scopes():
-            for mid,names in menus(group["candidates"]):
-                key="/".join([fam,sid,mid]);path=work/(key.replace("/","_")+".json")
-                if path.exists():
-                    prior=read(path)
-                    if prior["binding"]!=binding:raise ValueError("Different inputs for resumable prediction")
-                    all_results[key]=prior["result"];continue
-                reasons=[n for n in names if n in group["errors"]]
-                reasons += [n for n in [fam+"-teacher",*names] if n in cap["failures"]]
-                if reasons:r=dict(status="failed",invalid_files=sorted(set(reasons)),names=names)
-                else:
-                    folder=WORK/fam/"packets"/sid;m=read(folder/"manifest.json")
-                    assert sha(folder/"manifest.json")==prod["families"][fam]["scopes"][sid]["manifest_sha256"]
-                    assert sha(folder/"meta.json")==m["meta"]
-                    r=dict(status="ok",**query(folder,m,WORK,fam,names,docs[i:j],i,cap))
-                save(path,dict(binding=binding,result=r));all_results[key]=r
-            print(fam,sid,"packet predictions locked locally",flush=True)
-    save(HERE/"predictions.json",dict(binding=binding,gamma=GAMMA,tasks=all_results))
+    families=list(read(HERE/"preflight.json")["families"]);(WORK/"partial-locks").mkdir(exist_ok=True)
+    all_results={}
+    for fam in families:
+        all_results.update(process_family((fam,"primary_triple",binding)))
+    with ProcessPoolExecutor(max_workers=2) as pool:
+        for part in pool.map(process_family,[(fam,"secondary_or_pair",binding) for fam in families]):
+            all_results.update(part)
+    save(HERE/"predictions.json",dict(binding=binding,gamma=GAMMA,
+         timing=dict(primary_triple_workers=1,other_family_workers_at_most=2,within_query_threads_qeval=1),
+         tasks=all_results))
 
 
 if __name__=="__main__":run()

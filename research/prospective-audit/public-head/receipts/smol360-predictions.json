@@ -1,0 +1,87 @@
+{
+  "family": "smol360",
+  "gamma": 0.0001,
+  "manifest": "fc3d92e1986857b044bfc48a48ac5b5a546e87050bf2a249d6b8ecf323709e36",
+  "codec": "fa2d93185979d9796a33ddb0bed69a66c457bdd67bdf79db6332710a96b7e019",
+  "reader": "bcd09ceb4af0f7b3134e6f793e91dc2513990d0ff6d6c6aaa5cae312d3f5503f",
+  "scopes": {
+    "lambada": {
+      "packet_sha256": "78558e77295d2864c957370210a17f3f045b674d702aa5633389597e43a18705",
+      "bytes": 92432,
+      "row_bytes": 1924,
+      "header_bytes": 80,
+      "dense16_row_bytes": 98312,
+      "break_even_rows": 980,
+      "candidate_initial_row_bytes": 28311552,
+      "centers": {
+        "smol360-bartowski": 3.4821778099577467,
+        "smol360-mradermacher": 3.488902836214988,
+        "smol360-quantfactory": 3.57511718039471
+      },
+      "center_pick": "smol360-bartowski",
+      "pick": "smol360-bartowski",
+      "regret_upper": {
+        "smol360-bartowski": 0.0,
+        "smol360-mradermacher": 0.007353965680662281,
+        "smol360-quantfactory": 0.09411628612779024
+      },
+      "bounds": {
+        "smol360-bartowski/smol360-mradermacher": [
+          -0.007353965680662281,
+          -0.006096086833813172
+        ],
+        "smol360-bartowski/smol360-quantfactory": [
+          -0.09411628612779024,
+          -0.09176245474613345
+        ],
+        "smol360-mradermacher/smol360-quantfactory": [
+          -0.0874353127611931,
+          -0.08499337559825519
+        ]
+      },
+      "max_reader_radius": 0.0007689435189873476,
+      "median_reader_radius": 0.0002444660175027454,
+      "min_reader_radius": 2.9121894156929313e-05,
+      "reader_seconds": 7.387639699969441
+    },
+    "wiki": {
+      "packet_sha256": "632866fb375e43415b803605730b426b78d16f6febec2f8b2515a646d2ca280d",
+      "bytes": 92432,
+      "row_bytes": 1924,
+      "header_bytes": 80,
+      "dense16_row_bytes": 98312,
+      "break_even_rows": 980,
+      "candidate_initial_row_bytes": 28311552,
+      "centers": {
+        "smol360-bartowski": 2.5561851292107476,
+        "smol360-mradermacher": 2.555858814278061,
+        "smol360-quantfactory": 2.592532630394498
+      },
+      "center_pick": "smol360-mradermacher",
+      "pick": null,
+      "regret_upper": {
+        "smol360-bartowski": 0.0008677388894546569,
+        "smol360-mradermacher": 0.00021510902406409257,
+        "smol360-quantfactory": 0.03765776423490301
+      },
+      "bounds": {
+        "smol360-bartowski/smol360-mradermacher": [
+          -0.00021510902406409257,
+          0.0008677388894546569
+        ],
+        "smol360-bartowski/smol360-quantfactory": [
+          -0.03728692275019524,
+          -0.035408079617287105
+        ],
+        "smol360-mradermacher/smol360-quantfactory": [
+          -0.03765776423490301,
+          -0.0356898679979699
+        ]
+      },
+      "max_reader_radius": 0.0010556604067934094,
+      "median_reader_radius": 0.0001746004366971264,
+      "min_reader_radius": 2.979872180246651e-06,
+      "reader_seconds": 5.741083600034472
+    }
+  }
+}

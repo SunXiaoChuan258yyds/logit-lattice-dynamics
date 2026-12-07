@@ -1,0 +1,87 @@
+{
+  "family": "smol135",
+  "gamma": 0.0001,
+  "manifest": "fc3d92e1986857b044bfc48a48ac5b5a546e87050bf2a249d6b8ecf323709e36",
+  "codec": "fa2d93185979d9796a33ddb0bed69a66c457bdd67bdf79db6332710a96b7e019",
+  "reader": "bcd09ceb4af0f7b3134e6f793e91dc2513990d0ff6d6c6aaa5cae312d3f5503f",
+  "scopes": {
+    "lambada": {
+      "packet_sha256": "6daea915151d5fcf4e369224900bff679f618c54100bf2bffd0f38b3ef3b0c1d",
+      "bytes": 55568,
+      "row_bytes": 1156,
+      "header_bytes": 80,
+      "dense16_row_bytes": 98312,
+      "break_even_rows": 583,
+      "candidate_initial_row_bytes": 28311552,
+      "centers": {
+        "smol135-bartowski": 4.221281647421496,
+        "smol135-mradermacher": 4.2211588237092,
+        "smol135-quantfactory": 4.266545197122278
+      },
+      "center_pick": "smol135-mradermacher",
+      "pick": null,
+      "regret_upper": {
+        "smol135-bartowski": 0.0010396664120046932,
+        "smol135-mradermacher": 0.0007940189874128625,
+        "smol135-quantfactory": 0.046962086206882234
+      },
+      "bounds": {
+        "smol135-bartowski/smol135-mradermacher": [
+          -0.0007940189874128625,
+          0.0010396664120046932
+        ],
+        "smol135-bartowski/smol135-quantfactory": [
+          -0.04678388051788238,
+          -0.04374321888367648
+        ],
+        "smol135-mradermacher/smol135-quantfactory": [
+          -0.046962086206882234,
+          -0.04381066061926843
+        ]
+      },
+      "max_reader_radius": 0.0007090056490953154,
+      "median_reader_radius": 0.00026615521376140865,
+      "min_reader_radius": 4.8394748467272445e-05,
+      "reader_seconds": 7.104739699978381
+    },
+    "wiki": {
+      "packet_sha256": "85c756e561f031a0a37014c0bda5b30c2341336fa603c949e5348771c421addc",
+      "bytes": 55568,
+      "row_bytes": 1156,
+      "header_bytes": 80,
+      "dense16_row_bytes": 98312,
+      "break_even_rows": 583,
+      "candidate_initial_row_bytes": 28311552,
+      "centers": {
+        "smol135-bartowski": 3.0898269870356003,
+        "smol135-mradermacher": 3.0810230319470127,
+        "smol135-quantfactory": 3.1449881072518413
+      },
+      "center_pick": "smol135-mradermacher",
+      "pick": "smol135-mradermacher",
+      "regret_upper": {
+        "smol135-bartowski": 0.009659666970614314,
+        "smol135-mradermacher": 0.0,
+        "smol135-quantfactory": 0.0655229296827361
+      },
+      "bounds": {
+        "smol135-bartowski/smol135-mradermacher": [
+          0.007948243206566601,
+          0.009659666970614314
+        ],
+        "smol135-bartowski/smol135-quantfactory": [
+          -0.0566736234804525,
+          -0.053648616952020306
+        ],
+        "smol135-mradermacher/smol135-quantfactory": [
+          -0.0655229296827361,
+          -0.06240722092691768
+        ]
+      },
+      "max_reader_radius": 0.0008637524900097636,
+      "median_reader_radius": 0.0002291697980648729,
+      "min_reader_radius": 4.969638206202589e-06,
+      "reader_seconds": 5.216591500036884
+    }
+  }
+}

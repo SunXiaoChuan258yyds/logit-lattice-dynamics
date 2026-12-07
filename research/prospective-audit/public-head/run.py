@@ -1,6 +1,7 @@
 """The writer has teacher logits. The prediction reader receives the published packet and candidates only."""
 import argparse
 from hashlib import sha256
+from fractions import Fraction
 from itertools import combinations
 import json
 import math
@@ -23,22 +24,32 @@ SETTINGS = (("lambada",0,48),("wiki",48,96))
 def context(fam, start, stop, src):
     docs = src["dataset"]["documents"][start:stop]
     ids = [d["index"] for d in docs]
-    if ids != list(range(start,stop)):
-        raise ValueError("Rows do not match the frozen manifest")
+    if len(set(ids))!=stop-start:
+        raise ValueError("Duplicate document identifier")
     binding = sha256(json.dumps([sha(INPUTS),fam,ids]).encode()).hexdigest()
     return ids,binding
 
 
-def first_rows(fam, name, ids, cap):
+def first_rows(fam, name, ids, cap, vocab):
     model = cap["models"][name]
     if model.get("alias_of") or name in cap["failures"]:
         raise ValueError("Missing or aliased capture "+name)
     rows=[]
+    ordered=read(INPUTS)["dataset"]["documents"]
+    ordinal={doc["index"]:k for k,doc in enumerate(ordered)}
+    if len(ordinal)!=len(ordered):
+        raise ValueError("Capture identifiers repeat across corpora")
     for i in ids:
         p=WORK/fam/"capture"/name/(str(i)+".npy")
-        if sha(p)!=model["array_sha256"][i]:
+        if sha(p)!=model["array_sha256"][ordinal[i]]:
             raise ValueError("Capture checksum differs")
-        rows.append(np.load(p,mmap_mode="r",allow_pickle=False)[0].copy())
+        arr=np.load(p,mmap_mode="r",allow_pickle=False)
+        if arr.dtype!=np.float32 or arr.ndim!=2 or arr.shape[0]<1 or arr.shape[1]!=vocab:
+            raise ValueError("Unexpected capture dtype or dimensions")
+        row=arr[0].copy()
+        if not np.isfinite(row).all():
+            raise ValueError("Nonfinite candidate or teacher row")
+        rows.append(row)
     return np.stack(rows)
 
 
@@ -53,10 +64,11 @@ def writer(fam):
               capture_hashes=cap["models"][name]["array_sha256"],scopes={})
     for corpus,start,stop in SETTINGS:
         ids,binding=context(fam,start,stop,src)
-        z=first_rows(fam,name,ids,cap)
+        z=first_rows(fam,name,ids,cap,matrix.vocab)
         t=time.perf_counter(); data,rank,radii=encode(matrix,z,binding);secs=time.perf_counter()-t
         p=HERE/"packets"/(fam+"-"+corpus+".bin")
         p.parent.mkdir(parents=True,exist_ok=True);p.write_bytes(data)
+        p.with_suffix(".sha256").write_text(sha(p)+"\n",encoding="ascii")
         meta["scopes"][corpus]=dict(packet_sha256=sha(p),bytes=len(data),teacher_input_bytes=z.nbytes,
             binding=binding,writer_seconds=secs,rank=rank,per_row_radii=radii)
     meta["total_seconds_with_verification"]=time.perf_counter()-start_time
@@ -73,8 +85,11 @@ def reader(fam):
         t=time.perf_counter()
         ids,binding=context(fam,start,stop,src)
         p=HERE/"packets"/(fam+"-"+corpus+".bin")
-        data=p.read_bytes();center,r=decode(matrix,data,binding)
-        a={n:first_rows(fam,n,ids,cap) for n in names}
+        data=p.read_bytes()
+        if sha256(data).hexdigest()!=p.with_suffix(".sha256").read_text("ascii").strip():
+            raise ValueError("Published packet digest mismatch")
+        center,r=decode(matrix,data,binding,len(ids))
+        a={n:first_rows(fam,n,ids,cap,matrix.vocab) for n in names}
         pairs=list(combinations(names,2)); intervals={p:[] for p in pairs}; pts={n:[] for n in names}
         for i,row in enumerate(center):
             sm=certified_softmax(row)
@@ -90,7 +105,7 @@ def reader(fam):
             bounds[x+"/"+y]=[lo,hi];upper[x]=max(upper[x],hi);upper[y]=max(upper[y],-lo)
         scores={n:math.fsum(l)/len(ids) for n,l in pts.items()}
         center_choice=min(names,key=lambda n:(scores[n],n))
-        good=[n for n in names if upper[n]<=GAMMA]
+        good=[n for n in names if Fraction.from_float(upper[n])<=Fraction(1,10000)]
         pick=center_choice if center_choice in good else min(good,key=lambda n:(upper[n],n),default=None)
         results[corpus]=dict(packet_sha256=sha(p),bytes=len(data),row_bytes=2*matrix.width+4,header_bytes=HEADER.size,
             dense16_row_bytes=2*matrix.vocab+8,
