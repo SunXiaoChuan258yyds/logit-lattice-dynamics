@@ -58,9 +58,30 @@ def report():
     if full:
         e,r,k=min(full);lines.extend(["",f"在覆盖全部菜单的规则中，事后按超容差次数、平均遗憾和名称排序，最佳是 {k}，超容差 {e}/{all_menus}。"])
     for n,(covered,bad) in sorted(counts.items()):lines.append(f"{n} 有决定 {covered}/{all_menus}，其中超容差 {bad}。")
+    corrected=[];abstain=[]
+    for key,item in result["scopes"].items():
+        for menu,d in item["decisions"].items():
+            if d["status"]!="ok":continue
+            p=pred["scopes"][key]["menus"][menu]
+            if d["material"].get("qeval") and p["progressive"]["pick"]:
+                loser=d["actions"]["qeval"];pick=p["progressive"]["pick"]
+                corrected.append(f"{key} 的 {DISPLAY[pick]} 与 {DISPLAY[loser]} 两项比较中，qeval 选择 {DISPLAY[loser]}，密集遗憾为 {d['regrets'][loser]:.12f} nat/位置。原生读者在 {p['bits']} 位选择并认证 {DISPLAY[pick]}，共读取 {p['total_progressive_bytes']:,} 个教师字节。零教师字节的较早发布和较大文件规则在此对也选中 {DISPLAY[pick]}。")
+            if not p["progressive"]["pick"]:
+                abstain.append(f"{key} 的 {'、'.join(DISPLAY[k] for k in p['names'])} 全码仍弃权，该对密集差为 {d['gap']:.12f} nat/位置。")
+    lines.extend(["",*corrected,*abstain,
+        "五个全目录的 qeval、原生点估计和证书都选中了密集最优文件。这一次超过容差的修正来自登记的二元菜单。"])
     lines.extend(["","逐文件 KL、逐行真实下一词元 NLL、top-1、密集对比界、每一阶段的证书和实际费用可用离线脚本复算。",
         "[登记和权限](PROTOCOL.md) · [来源与日期](sources.json) · [数值预测锁](predictions.json) · [逐项结果](results.json) · [离线校验](verify.py)"])
     tex+=["\\bottomrule","\\end{tabular}"]
+    main=result["scopes"]["qwen/all"];dense=main["truth"]
+    correction=main["decisions"]["pair-bug+oldcard"]["regrets"]["oldcard"]
+    sender=main["primary_known_sender"]
+    tex+=["",r"\par The public Qwen3.5-0.8B archive contains full FP32 logits from a BF16 teacher run on 27 October 2026. The four exact Q4\_K\_M objects first appeared in their publishers' repositories after this release. The second teacher is a single eight-position GPT-2 fixture in an April 2021 ONNX Model Zoo archive. We encoded the historical rows after registering the new file menus. Both dense sources remain publicly accessible.",
+          "On the 168-position Qwen panel a sender with the four-file directory sent a five-bit permutation index in one byte. It answered all 15 nonempty menus after reading "
+          +f"{sender['teacher_bytes']:,} teacher bytes and {sender['candidate_bytes']:,} candidate bytes in {sender['rank_only_sender']['wall']:.3f} seconds. "
+          +"The candidate-blind reader and qeval both selected the dense winner on all five full menus. Across 37 distinct full or binary decisions the native reader certified 36, all within tolerance. "
+          +f"On the registered BugByte14/oldcard-lab pair, qeval selected oldcard-lab with excess {correction:.9f} nat per position. Twelve native bits certified BugByte14. "
+          +"The earlier-release and larger-file rules also selected BugByte14 in this comparison. The complete-code reader abstained on axteam/oldcard-lab, whose observed gap was below the tolerance. The original point reader made zero material errors across the 37 decisions."]
     (HERE/"OUTCOMES.md").write_text("\n".join(lines)+"\n",encoding="utf-8")
     (HERE/"outcomes.tex").write_text("\n".join(tex)+"\n",encoding="utf-8")
 
