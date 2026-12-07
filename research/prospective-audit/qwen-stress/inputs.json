@@ -1,0 +1,241 @@
+{
+  "family": "qwen3.5-0.8b",
+  "selection": "first 24 of transfer/articles.json in its original order",
+  "source_article_manifest_sha256": "4d01d936a9a25368898a166df22d19919ad9dede9a963896d6a3952636553c9e",
+  "source_revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+  "source_url": "https://huggingface.co/datasets/wikimedia/wikipedia/resolve/b04c8d1ceb2f5cd4588862100d08de323dccfbaa/20231101.simple/train-00000-of-00001.parquet",
+  "source_sha256": "31bded16768a47c286becd292079122f5d7d4397a17b87d4250a00ccd581e6f0",
+  "attribution": "Simple English Wikipedia contributors; original article links retained",
+  "runtime_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+  "inventory_sha256": "dc22d4b6f4a234cda388bd788e7011c7345c72b16ab546a14a7da279fb47e8c3",
+  "native_width": 248320,
+  "original_token_id_analysis_width": 248070,
+  "tokens_per_article": 128,
+  "positions": [
+    64,
+    80,
+    96,
+    112
+  ],
+  "threads": 4,
+  "models": {
+    "teacher": {
+      "key": "control",
+      "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+      "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+      "upstream_filename": "Qwen3.5-0.8B-BF16.gguf",
+      "bytes": 1516744736,
+      "sha256": "cedf89af31c9041b601fa58303285bc46d99c51baee1b13f5e919626ca526ee5"
+    },
+    "artemis": {
+      "key": "artemis",
+      "repo": "turintech/Qwen3.5-0.8B-Artemis-GGUF",
+      "revision": "f54960d4620b338f8f83e61dad7c7b0badb23b33",
+      "upstream_filename": "Qwen3.5-0.8B-Artemis-Q4_K_M.gguf",
+      "bytes": 532402496,
+      "sha256": "01e0651f0fc5d0f9a3d1a68166fbdf12ab4d3bb135b3d725d694f42becfaa5a4"
+    },
+    "importance": {
+      "key": "importance",
+      "repo": "mradermacher/Qwen3.5-0.8B-i1-GGUF",
+      "revision": "f71c3f0f5cb66f9fe783521e600c7cb2cfc6c15c",
+      "upstream_filename": "Qwen3.5-0.8B.i1-Q4_K_M.gguf",
+      "bytes": 527503936,
+      "sha256": "d495586e4a85852951988a54dc87061ec5943b8d7233d899a94cf90c7169164d"
+    },
+    "rom": {
+      "key": "rom",
+      "repo": "Romarchive/Qwen3.5-0.8B-GGUF",
+      "revision": "f43f017c6b5534d2ac450062ec5e2cc07cec71a0",
+      "upstream_filename": "Qwen3.5 0.8B Q4_K_M (2026)[Romarchive].gguf",
+      "bytes": 527503200,
+      "sha256": "acf62996fa13149daf3b3174bd73d6c9b0678451e8ae226570a765907b1ab2ef"
+    },
+    "static": {
+      "key": "static",
+      "repo": "mradermacher/Qwen3.5-0.8B-GGUF",
+      "revision": "78fc4c891ff7dee2e8286c3f4cdc8a26f7544a07",
+      "upstream_filename": "Qwen3.5-0.8B.Q4_K_M.gguf",
+      "bytes": 527503680,
+      "sha256": "2c49cd8cb9c15a451dd6087b8ae9676f1fc2556501bb0717cc1ba3fcae413c27"
+    },
+    "unsloth": {
+      "key": "unsloth",
+      "repo": "unsloth/Qwen3.5-0.8B-GGUF",
+      "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+      "upstream_filename": "Qwen3.5-0.8B-Q4_K_M.gguf",
+      "bytes": 532517120,
+      "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+    }
+  },
+  "articles": [
+    {
+      "id": "479789",
+      "title": "Sakematsuri",
+      "source_url": "https://simple.wikipedia.org/wiki/Sakematsuri",
+      "text_sha256": "43c710ecb20db486caffbf576cba93d1a1348724bfadc22327991bc98d4cc33f",
+      "token_prefix_sha256": "01ce6a1686b2708ec308bd8860fcdebfc28be208b36fc981c56a58c187c692e2"
+    },
+    {
+      "id": "31051",
+      "title": "Shooting star",
+      "source_url": "https://simple.wikipedia.org/wiki/Shooting%20star",
+      "text_sha256": "73b9e4f9fe8804ebcf62b6adc20c3ad5094a5a83c2016759ec7d7d692d51621d",
+      "token_prefix_sha256": "920dcabd452d24b3324a54bd5bc2337763f25ce144476bf25ed65eaae58ea485"
+    },
+    {
+      "id": "404473",
+      "title": "Rock Me (One Direction song)",
+      "source_url": "https://simple.wikipedia.org/wiki/Rock%20Me%20%28One%20Direction%20song%29",
+      "text_sha256": "749cd27124688ad9a0e41552300d6ecf6acec233379fe51748ad7d56ba9a171c",
+      "token_prefix_sha256": "3c2e011cf512258b69d7cb04c863091c8ff48c8fc63b5c4cc1d46e45a5523c4b"
+    },
+    {
+      "id": "66373",
+      "title": "Broom (shrub)",
+      "source_url": "https://simple.wikipedia.org/wiki/Broom%20%28shrub%29",
+      "text_sha256": "4cd2766148a765f337298d57a2364f73d0bca975cc4eb4ce3651d3d41590bf6e",
+      "token_prefix_sha256": "ecaa4ea17e93e7036228278677ba6185caae474f0914e676429b63c78ce60cb5"
+    },
+    {
+      "id": "996974",
+      "title": "List of Israeli highways",
+      "source_url": "https://simple.wikipedia.org/wiki/List%20of%20Israeli%20highways",
+      "text_sha256": "d50cde8ef073d668dea9110340fa3ed89b47137e19c0da97ba80952af90a99f9",
+      "token_prefix_sha256": "384c73fd01d14ba0ea23f6feb1b29f0a1e7c8e42aa51abdec886a7474304473c"
+    },
+    {
+      "id": "126406",
+      "title": "1979–80 NHL season",
+      "source_url": "https://simple.wikipedia.org/wiki/1979%E2%80%9380%20NHL%20season",
+      "text_sha256": "258fe478022ee39ac18d010767a6e858617047c11b5d866ac638a0167e96c552",
+      "token_prefix_sha256": "09e17c319471aabf595a9bca69749a739120f2853ae85ac552f9515bb9701318"
+    },
+    {
+      "id": "845300",
+      "title": "Chuckle Time",
+      "source_url": "https://simple.wikipedia.org/wiki/Chuckle%20Time",
+      "text_sha256": "310ef479eb1a50f36fcfdadee42f283e28f769450536eb198013246c16f4c172",
+      "token_prefix_sha256": "c5ffb3d3e78ffa477d8475a5fa02a7fe46b395fb7ffda14e71f2cb6f6df05ba2"
+    },
+    {
+      "id": "682352",
+      "title": "Work hardening",
+      "source_url": "https://simple.wikipedia.org/wiki/Work%20hardening",
+      "text_sha256": "e3260d1d9883fade60202a5d2e11a48aa93be719d0142754719686e221e1e8a6",
+      "token_prefix_sha256": "8b976a24a78c8495d6da50cd0c5b8221b1c13a748af28cac64b53b74344e5f73"
+    },
+    {
+      "id": "976986",
+      "title": "Chrysophyllum",
+      "source_url": "https://simple.wikipedia.org/wiki/Chrysophyllum",
+      "text_sha256": "d289c5ce352fdf6e3fdac09f823f9fa15c721539ff51499c24359c74a443f6f6",
+      "token_prefix_sha256": "06497f4f42e94035738058f5b888d64a2c26d35eefbe7c418e82f80c721a1e74"
+    },
+    {
+      "id": "253051",
+      "title": "José Manuel Balmaceda",
+      "source_url": "https://simple.wikipedia.org/wiki/Jos%C3%A9%20Manuel%20Balmaceda",
+      "text_sha256": "6bbe9ddc0fb874f6fca3a546ff77d4dffba9858c9c2724c8eead80ade68e20f3",
+      "token_prefix_sha256": "ec674e369f19119ab5ac63b8db8f8a83d35d6a6cc576d301e1abef8b47540ab3"
+    },
+    {
+      "id": "163212",
+      "title": "The Aristocats",
+      "source_url": "https://simple.wikipedia.org/wiki/The%20Aristocats",
+      "text_sha256": "aa667994a3c1f31c0212e5e4841ed68d1739acc1cb1c0682d38c2d01fa7fc784",
+      "token_prefix_sha256": "b147c5af7b1e9be37e7b4ec578eca557f8dc58e8c55953435f7c8957ab13b45a"
+    },
+    {
+      "id": "113486",
+      "title": "March on Washington for Jobs and Freedom",
+      "source_url": "https://simple.wikipedia.org/wiki/March%20on%20Washington%20for%20Jobs%20and%20Freedom",
+      "text_sha256": "b549eeac3d98bd73032569b28ccf61072eac938d44776973d702ac81de57a24f",
+      "token_prefix_sha256": "7cb70a93d711ccd777576c841b76cb9193c5cb1bdc8c2c3593b7b87c18d20626"
+    },
+    {
+      "id": "179156",
+      "title": "Mountain Dew",
+      "source_url": "https://simple.wikipedia.org/wiki/Mountain%20Dew",
+      "text_sha256": "490ef40b83b7c3926a23205def0489d4d36e6392199b4693025f590dafe6fdbb",
+      "token_prefix_sha256": "7b519d213dddb37c047bc3ced21919e885b6a0bc983ca4bcfbb74cda3dd6fd28"
+    },
+    {
+      "id": "357748",
+      "title": "Ambergris Caye",
+      "source_url": "https://simple.wikipedia.org/wiki/Ambergris%20Caye",
+      "text_sha256": "850766393776ebf43513a5e517ed5a78d1bdd43b30f4bca79c1cd2712be980ad",
+      "token_prefix_sha256": "26b3cb42ce60b2fda786c0da68e11e92abadfbf16ef9f053c9cfc37991652ad5"
+    },
+    {
+      "id": "656803",
+      "title": "Fenella Fielding",
+      "source_url": "https://simple.wikipedia.org/wiki/Fenella%20Fielding",
+      "text_sha256": "3bc624614cb09a5a356264e7eedad720a8ad1bf29b5e7455e19898b39f06258d",
+      "token_prefix_sha256": "ac366e9f679a526c57bbf44bd262af9d9b6fbdb9a27670a9cf39f7900198ea6a"
+    },
+    {
+      "id": "613602",
+      "title": "Robert Mundell",
+      "source_url": "https://simple.wikipedia.org/wiki/Robert%20Mundell",
+      "text_sha256": "d884200b17d0f0d00458646b0f3d93a1888ca94289530b866985d1c1d752566b",
+      "token_prefix_sha256": "3731b98c9f579cf438d93439f17afc22f0f0fbb0b390ac52669021136b440354"
+    },
+    {
+      "id": "398514",
+      "title": "Jeremy Shada",
+      "source_url": "https://simple.wikipedia.org/wiki/Jeremy%20Shada",
+      "text_sha256": "213512bfa203e28a8a1c8794fa2ff01726a1aff0a17f7701dadea77036619369",
+      "token_prefix_sha256": "175969e6bc4c3a06b7c36b30a86fc77485efe80763e4b009effb97314c544354"
+    },
+    {
+      "id": "205926",
+      "title": "Masanori Sanada",
+      "source_url": "https://simple.wikipedia.org/wiki/Masanori%20Sanada",
+      "text_sha256": "1bc8754a872f61c0dc6960dae30ca259379bddaeb07bc330b8c41ef3aaf09353",
+      "token_prefix_sha256": "488b4fa19146a87cd301195db39c09a17e953d9f08063c96c3cef40f5fde12a6"
+    },
+    {
+      "id": "451986",
+      "title": "The United States in the 19th century",
+      "source_url": "https://simple.wikipedia.org/wiki/The%20United%20States%20in%20the%2019th%20century",
+      "text_sha256": "3606ae9524e51a88c13e275ef5869fc94f3c6805f4efbd342bfeae4571474f11",
+      "token_prefix_sha256": "44af6dda6d94ee37fabe09f546e8ce337e1af40e64e9b1a6d4ad7174b47cd12a"
+    },
+    {
+      "id": "71123",
+      "title": "1904 Summer Olympics",
+      "source_url": "https://simple.wikipedia.org/wiki/1904%20Summer%20Olympics",
+      "text_sha256": "79c886180fd6cfb386f754e9cfc3c07eec4ce39189d1394d62f4a11b6095edc9",
+      "token_prefix_sha256": "defa8a48352d15e4dac2964a928c90d899a8771697fedee51d402252f85af6e7"
+    },
+    {
+      "id": "675486",
+      "title": "Zenzizenzizenzic",
+      "source_url": "https://simple.wikipedia.org/wiki/Zenzizenzizenzic",
+      "text_sha256": "025a101dde80f59ae3c8e64ede28e802eafd6efbad834dc07e2ab4b9ffc4146f",
+      "token_prefix_sha256": "9eedc390ee3da058dbe25b5e86e3e884d2a191d83bcd0daece494008f2202da8"
+    },
+    {
+      "id": "1028517",
+      "title": "Bellwether",
+      "source_url": "https://simple.wikipedia.org/wiki/Bellwether",
+      "text_sha256": "a674290be753029ba7768c8fb392f27b6b4455e51a33d3078c737879d8ea05e8",
+      "token_prefix_sha256": "810ca3082cab99eca73459aaa5dbc7abf743af5cc8606bda1876f65f94b17920"
+    },
+    {
+      "id": "45868",
+      "title": "Binomial nomenclature",
+      "source_url": "https://simple.wikipedia.org/wiki/Binomial%20nomenclature",
+      "text_sha256": "02ede96b495190ee6745c2d92982acea4ed9629acfe86771cb4407cf487187c1",
+      "token_prefix_sha256": "d5e7aab2e3a8ec79de2587e1f15ffefe554d9ae5576955a2e3910aac577f06db"
+    },
+    {
+      "id": "198268",
+      "title": "Mountain View, California",
+      "source_url": "https://simple.wikipedia.org/wiki/Mountain%20View%2C%20California",
+      "text_sha256": "efc04f2df1c59999aed54df0058a0287804a82e297b44ed07cb1d42333a947fe",
+      "token_prefix_sha256": "9fc9b8efe94d22a090def2dd05686113491d6115448dfb2d4641ce1ba14d3655"
+    }
+  ]
+}
