@@ -197,9 +197,27 @@ def read_query(args):
     wall,cpu=time.perf_counter(),time.process_time()
     data,n,v,k,raw=packet(args.packet)
     signature=hashlib.sha256(data).digest()
-    meta=json.loads(args.meta.read_bytes())
-    require(digest(args.meta)==k and len(meta["rows"])==n and meta["valid"]==v and
-            all(a in meta["names"] for a in (args.left,args.right)),"Candidate metadata mismatch")
+    expected=None
+    if args.meta is not None:
+        meta=json.loads(args.meta.read_bytes())
+        require(digest(args.meta)==k and len(meta["rows"])==n and meta["valid"]==v and
+                all(a in meta["names"] for a in (args.left,args.right)),"Candidate metadata mismatch")
+        documents=[r["id"] for r in meta["rows"]]
+        contract={"mode":"legacy-meta","sha256":digest(args.meta)}
+    else:
+        path=args.descriptor or HERE/"fullword-inputs.json"
+        desc=json.loads(path.read_bytes())
+        require(set(desc)=={"rows","vocab","paid_packet_sha256","paid_header_tag","ordered_article_ids",
+                            "candidate_sha256"},"Unexpected descriptor fields")
+        ids=desc["ordered_article_ids"]
+        require(isinstance(ids,list) and len(set(ids))==len(ids) and all(isinstance(x,str) for x in ids),
+                "Invalid article order")
+        documents=[doc for doc in ids for _ in range(4)]
+        expected=desc["candidate_sha256"]
+        require(desc["paid_packet_sha256"]==signature.hex() and desc["paid_header_tag"]==k and
+                desc["vocab"]==v and len(documents)==desc["rows"]==n and
+                set(expected)=={args.left,args.right},"Paid packet or candidate mismatch")
+        contract={"mode":"paid-words-and-common-inputs","sha256":digest(path)}
     arrays={}
     candidate_hashes={}
     for name in (args.left,args.right):
@@ -209,6 +227,7 @@ def read_query(args):
         require(arr.dtype.str=="<f4" and arr.shape==(n,v),"Candidate shape mismatch")
         arrays[name]=arr
         candidate_hashes[name]=digest(path)
+    require(expected is None or expected==candidate_hashes,"Candidate hash differs from descriptor")
     supplemental=None
     side_info={}
     if args.sidecar:
@@ -228,14 +247,14 @@ def read_query(args):
         if supplemental is not None:
             masses["supplemental"]=list(map(float,supplemental[i]))
         interval,anchors=bounds(raw[i],arrays[args.left][i],arrays[args.right][i],masses)
-        records.append({"row":i,"scored_document":meta["rows"][i]["id"],"anchor_count":anchors,
+        records.append({"row":i,"scored_document":documents[i],"anchor_count":anchors,
                         "mass_intervals":masses,"pair_bounds":interval})
     means={name:[lower_mean([r["pair_bounds"][name][j] for r in records],j==1) for j in (0,1)]
            for name in records[0]["pair_bounds"]}
     return {"stage":"reader","orientation":[args.left,args.right],"gamma":GAMMA,"rows":n,"vocab":v,
             "native_sha256":signature.hex(),"native_read_bytes":len(data),**side_info,
             "teacher_packet_bytes":len(data)+side_info.get("supplemental_bytes",0),
-            "candidate_sha256":candidate_hashes,"meta_sha256":k,"header_log_mass_radii":{
+            "candidate_sha256":candidate_hashes,"meta_sha256":k,"input_contract":contract,"header_log_mass_radii":{
                 f"header_exp_{e:g}_log_{l:g}":r for (e,l),r in radii.items()},"rows_observed":records,
             "mean_signed_pair_bounds":means,
             "certified_actions":{m:[action for action,risk in ((args.left,hi),(args.right,-lo)) if risk<=GAMMA]
@@ -249,9 +268,12 @@ if __name__=="__main__":
     w=sub.add_parser("write")
     r=sub.add_parser("read")
     for parser,fields in [(w,("teacher","manifest","packet","sidecar","receipt")),
-                          (r,("meta","candidates","packet","receipt"))]:
+                          (r,("candidates","packet","receipt"))]:
         for field in fields:
             parser.add_argument("--"+field,type=Path,required=True)
+    inputs=r.add_mutually_exclusive_group()
+    inputs.add_argument("--descriptor",type=Path,help="Public two-candidate descriptor; default: fullword-inputs.json")
+    inputs.add_argument("--meta",type=Path,help="Legacy capture metadata input for historical command lines")
     r.add_argument("--sidecar",type=Path)
     r.add_argument("--error",type=float,nargs=2,action="append",metavar=("EXP_REL","LOG_ABS"))
     r.add_argument("--left",default="rom")

@@ -7,7 +7,7 @@ On 24 articles and 96 positions, the released full-word teacher file contains 47
 | Native 16-bit file, both header fields and audited producer | $[-0.000077904378,\ 0.000679773261]$ | 47,678,252 | 24.55 / 27.52 |
 | Native 16-bit file and newly produced total-mass endpoints | $[-0.000063449783,\ 0.000670274301]$ | 47,679,068 | 23.92 / 25.87 |
 
-Both queries also read the public metadata and two archived binary32 candidate arrays. Each candidate file is 95,355,008 bytes. The second row uses an additional candidate-independent teacher record produced after the original dense reveal, at a cost of 7.47 CPU s and 8.62 wall s. The query for this row uses the scale and quantization words plus the new endpoints. Its proof needs no accuracy contract for the writer's exponential or logarithm. [Producer receipt](evidence/writer.json) · [Sidecar reader](evidence/supplemental-reader.json)
+Each current query reads the [minimal public descriptor](fullword-inputs.json) and two binary32 candidate arrays in addition to its purchased teacher bytes. The 32-byte tag in the paid file header is compared as an opaque byte string. The reader does not open its preimage. The descriptor lists the common article order, shape, candidate hashes and the hash of the already purchased full-word file. The compatibility claim ranges over finite logit arrays yielding the same paid bytes. It makes no claim that an alternative array was produced by the same named neural network. Each candidate file is 95,355,008 bytes. The second row uses an additional candidate-independent teacher record produced after the original dense reveal, at a cost of 7.47 CPU s and 8.62 wall s. The query for this row uses the scale and quantization words plus the new endpoints. Its proof needs no accuracy contract for the writer's exponential or logarithm. [Producer receipt](evidence/writer.json) · [Sidecar reader](evidence/supplemental-reader.json)
 
 ## The second header constrains the total
 
@@ -68,6 +68,8 @@ For the two-file Rom/Static budget, 16 bits is the first uniform width in the te
 
 To construct the second teacher offline, each visible 12-bit cell admits 16 consecutive full-word codes. For every token we find the first and last binary32 logit in this combined cell using the fixed source floor and peak. We fix one allowed maximum at the source peak, start at the lower endpoints, and transfer weight to tokens in increasing order of the candidate logit contrast until the source's total mass is reached. The interpolated token rounds to binary32. Each row's first proposal was accepted by both the published NumPy encoder and the compiled b13032 C++ encoder. Both complete binary32 headers and every purchased high code matched in 96/96 positions for both teachers. Packing the resulting headers and all four ordered bit blocks reproduced the SHA-256 of the actual released prefix. The hidden low four bits are free. The smaller menu observations are prefixes of these identical bytes, so none can distinguish the two actions either. The result also excludes a randomized recommendation with worst-case expected regret at most the tolerance. Its probability $p$ of choosing Rom is the same for the two identical inputs. With $A$ the lower endpoint of the positive source gap and $B$ the negated upper endpoint of the negative witness gap, its worst expected regret is at least $\max(pA,(1-p)B)\ge AB/(A+B)>0.000197119$, or $1.97119\gamma$. The proof concerns uniform-width observations with common candidates and descriptor. An independent raw-teacher identity oracle or a nonuniform acquisition policy defines a different information model. [Witness generator](prefix12_witness.py) · [96 paired witnesses](evidence/prefix12-witness.json)
 
+The [restricted query replay](verify_contract.py) creates two separate input directories, each with only the purchased file and the common candidate arrays; the supplemental query also receives its 816-byte record. Both run without access through their input directories to producer metadata, the teacher array, or the other query's unpaid records. The [receipt](evidence/fullword-contract.json) binds the earlier and current output SHA-256 values. Every row interval, outward mean, action, byte count and input data hash matched the archived outputs. The explicit `--meta` option remains available to replay older command lines. No regular query requires the producer manifest.
+
 ## Replay
 
 From the repository root, run `python -B research/prospective-audit/native/fullword/normalizer/verify.py` for portable read-only checks of the committed records. To regenerate the finite audits on the recorded Windows binaries and to repeat the producer/reader from the external archives, use a fresh output directory. Set `$zig` to the pinned Zig 0.13.0 executable.
@@ -81,9 +83,10 @@ python -B "$n/audit_expf.py" --zig $zig --output "$out/ucrt-expf.json"
 python -B "$n/audit_numpy.py" --output "$out/numpy-math.json"
 python -B "$n/ucrt_log.py"
 python -B "$n/normalizer.py" write --teacher "$q/capture/teacher.npy" --manifest "$q/native/packet-manifest.json" --packet "$q/native/cell-0.u16" --sidecar "$out/mass.bin" --receipt "$out/writer.json"
-$inputArgs = @('--meta',"$q/capture/meta.json",'--candidates',"$q/capture",'--packet',"$q/native/cell-0.u16")
+$inputArgs = @('--candidates',"$q/capture",'--packet',"$q/native/cell-0.u16")
 python -B "$n/normalizer.py" read @inputArgs --error 0.000006 0.0000001 --receipt "$out/two-headers.json"
 python -B "$n/normalizer.py" read @inputArgs --sidecar "$out/mass.bin" --receipt "$out/sidecar-reader.json"
+python -B "$n/verify_contract.py" --work $q --receipt "$out/fullword-contract.json"
 python -B "$n/prefix12.py" --work $q --output "$out/prefix12-reader.json"
 python -B "$n/prefix12_witness.py" --work $q --source ../native-cache/upstream-perplexity.cpp --zig $zig --output "$out/prefix12-witness.json"
 ```

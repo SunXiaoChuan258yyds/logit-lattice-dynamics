@@ -12,6 +12,7 @@ import numpy as np
 from normalizer import HEADER, MAGIC, MassSupport, certified_mass, exp_hat, header_radius
 from normalizer import header_mass
 import ucrt_log
+import verify_contract
 
 HERE = Path(__file__).resolve().parent
 E = HERE/"evidence"
@@ -195,6 +196,7 @@ if __name__ == "__main__":
     small=small_exact_programs()
     cases,rows=published()
     twelve_bits()
+    verify_contract.verify(read(E/"fullword-contract.json"))
     print(f"{small} exact small LP directions, {cases} full-word mass contracts and both incompatible "
           f"12-bit actions checked on {rows} rows. Randomized worst expected regret exceeds "
           f"1.97119 gamma at 12 bits. First adequate menu width: 16.")
