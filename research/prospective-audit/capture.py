@@ -25,9 +25,13 @@ def save(path,data):
 def family_assets(assets,library,tag):
     frozen=next(f for f in json.loads(assets.read_bytes()) if f['base'].rsplit('/',1)[1]==tag)
     inputs=json.loads((library/(tag+'-weights.json')).read_bytes())
+    allowed={c['sha256'] for c in frozen['candidates']}
+    indexed={e['sha256']:e for e in inputs}
+    if not allowed.issubset(indexed):raise ValueError('Candidate weight audit incomplete')
     groups={}
-    for entry in sorted(inputs,key=lambda e:e['repo'].casefold()):
+    for entry in sorted((indexed[h] for h in allowed),key=lambda e:e['repo'].casefold()):
         groups.setdefault(entry['tensor_sha256'],entry)
+    if len(groups)<3:raise ValueError('Fewer than three distinct candidate weight sets')
     names={}
     for tensor,entry in sorted(groups.items()):
         publisher=entry['repo'].split('/')[0].lower()
