@@ -1,0 +1,1415 @@
+{
+  "earlier_full_tensor_signatures": {
+    "gpt2-al": "3634065b5316383d2a172986d0c5b1dd864c123fcc00e5888ce62ef72a2f9003",
+    "gpt2-bat": "2c8501f554bc89f4b1cf76dd8e3a1ce4363d407d678ec2344f8bf4b1165502aa",
+    "gpt2-mr": "6bc397f7c92a39160a6764223aa11680c019247e7021e103db71f577ce5a81b9",
+    "gpt2-mr-static": "72fff18490be21736f8501e17ca7b66835108688102e5388d4428540ff762c53",
+    "gpt2-qf": "2f428908f321c535812e4604dfb5ec5a27f7c51dcab8b9134f54d9331350c2c7",
+    "qwen-andy": "aeddd0c166b2bf4e834ead68d92c7c8f4c0d93ad604eb7a5e908fce9823f5698",
+    "qwen-ax": "7b66ab6aebd10b3e883f8605616c9897c4dc7a4a6c01ec5582fe4350b659ce30",
+    "qwen-bug": "30fcdf2cfe8d78a909645592808fe40e967046c53d024c01ce7a06bf87149ac5",
+    "qwen-oldcard": "de75f34302eeed587360ccb3746f46ae4d58160c7da30c99367bfd7e12e9dfca",
+    "qwen-vultr": "d841e45bbdb13da68e18abef59749954973cf6569115fc57e91d85b089829b68"
+  },
+  "earlier_known_file_objects": {
+    "01e0651f0fc5d0f9a3d1a68166fbdf12ab4d3bb135b3d725d694f42becfaa5a4": {
+      "family": "qwen",
+      "path": "Qwen3.5-0.8B-Artemis-Q4_K_M.gguf",
+      "revision": "f54960d4620b338f8f83e61dad7c7b0badb23b33",
+      "source": "turintech/Qwen3.5-0.8B-Artemis-GGUF"
+    },
+    "096555c1af636acbb1ce7576bbf8b12bc683cc0e29f15c9c3d97f68c97020d1a": {
+      "family": "gpt2",
+      "path": "ggml-model-Q4_K_M.gguf",
+      "revision": "2c46ec8400ca79e6fc957f22ddf5fa018f08f4fb",
+      "source": "batmac/gpt2-gguf"
+    },
+    "2c49cd8cb9c15a451dd6087b8ae9676f1fc2556501bb0717cc1ba3fcae413c27": {
+      "family": "qwen",
+      "path": "Qwen3.5-0.8B.Q4_K_M.gguf",
+      "revision": "78fc4c891ff7dee2e8286c3f4cdc8a26f7544a07",
+      "source": "mradermacher/Qwen3.5-0.8B-GGUF"
+    },
+    "371425b33a2f6ec683ba1746cc288703da48584641d521176f35866059f13946": {
+      "family": "gpt2",
+      "path": "gpt2.Q4_K_M.gguf",
+      "revision": "6a15a979f17ec368cc1ba84532e83c756a110745",
+      "source": "mradermacher/gpt2-GGUF"
+    },
+    "55610166020310ac2096269e890fcd067d3660886af399b0bdfa9c84204cd459": {
+      "family": "gpt2",
+      "path": "gpt2.Q4_K_M.gguf",
+      "revision": "b43d06668c862f2b87e96f5ab4a571dceb64c595",
+      "source": "QuantFactory/gpt2-GGUF"
+    },
+    "59b8577b502fd90a7d86869d96333460d8a2e89761525d0d92960f19654a7853": {
+      "family": "gpt2",
+      "path": "gpt2_Q4_K_M.gguf",
+      "revision": "aa86e9cd150efee0da95aff1e3dbdef7971611b3",
+      "source": "Alcoft/gpt2-GGUF"
+    },
+    "60fde9d52ffc430d225592dd4f01f0705ae44a74009e99f775b8bf8613a1272c": {
+      "family": "gpt2",
+      "path": "gpt2.i1-Q4_K_M.gguf",
+      "revision": "30ba3c49d5a258c44c3c267c943023c9b04b636c",
+      "source": "mradermacher/gpt2-i1-GGUF"
+    },
+    "ac055d1d30442ade433268abb8f4ab2770150b9062b63ce173b5a67ed73f4db5": {
+      "family": "qwen",
+      "path": "Qwen3.5-0.8B-hq-mix.gguf",
+      "revision": "cd362790c568bb703caa7da3673b673d95c6da4b",
+      "source": "emee-ai/Qwen3.5-0.8B-hand-quant"
+    },
+    "acf62996fa13149daf3b3174bd73d6c9b0678451e8ae226570a765907b1ab2ef": {
+      "family": "qwen",
+      "path": "Qwen3.5 0.8B Q4_K_M (2026)[Romarchive].gguf",
+      "revision": "f43f017c6b5534d2ac450062ec5e2cc07cec71a0",
+      "source": "Romarchive/Qwen3.5-0.8B-GGUF"
+    },
+    "b4e71cb32694733ba40c69e595a0524dfbc2cabe3c28fb7fef99eed4cf8730bf": {
+      "family": "qwen",
+      "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+      "revision": "b566b214a68da59ccdf7c1ef0b11b0155f403db2",
+      "source": "axteam/Qwen3.5-0.8B-GGUF"
+    },
+    "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517": {
+      "family": "qwen",
+      "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+      "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+      "source": "unsloth/Qwen3.5-0.8B-GGUF"
+    },
+    "ca176cffa36a0fcaeeff8e437c68761a67de40cbc0b2aa5c502a3158f4d4de94": {
+      "family": "qwen",
+      "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+      "revision": "091e3dabb221748e99e0c8a13c8aa921f981e385",
+      "source": "vultr/Qwen3.5-0.8B-GGUF"
+    },
+    "cea41ad1eaabc347b806121ca9661e13559a307c1ad1bca62246851aa661264f": {
+      "family": "qwen",
+      "path": "qwen3.5-0.8b-q4_k_m.gguf",
+      "revision": "0dbcaf9111a4738c7c6c10b62c665dc9db256ff9",
+      "source": "BugByte14/Qwen3.5-0.8B-Q4_K_M-GGUF"
+    },
+    "cedf89af31c9041b601fa58303285bc46d99c51baee1b13f5e919626ca526ee5": {
+      "family": "qwen",
+      "path": "Qwen3.5-0.8B-BF16.gguf",
+      "revision": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0",
+      "source": "unsloth/Qwen3.5-0.8B-GGUF"
+    },
+    "d495586e4a85852951988a54dc87061ec5943b8d7233d899a94cf90c7169164d": {
+      "family": "qwen",
+      "path": "Qwen3.5-0.8B.i1-Q4_K_M.gguf",
+      "revision": "f71c3f0f5cb66f9fe783521e600c7cb2cfc6c15c",
+      "source": "mradermacher/Qwen3.5-0.8B-i1-GGUF"
+    },
+    "de98950ab4327338d3026fa0b9de0a218ddcb3869b8aed1091e8ba730c9ab659": {
+      "family": "qwen",
+      "path": "Qwen3.5-0.8B-Q4_K_M-from-Q8_0.gguf",
+      "revision": "ab9475e12feb6c4e73d2f018ba86b249ebf2b0cc",
+      "source": "oldcard-lab/Qwen3.5-0.8B-Kepler-GGUF"
+    }
+  },
+  "families": {
+    "gpt2": {
+      "repos": {
+        "Alcoft/gpt2-GGUF": {
+          "created_utc": "2024-11-30T23:29:18.000Z",
+          "files": [
+            {
+              "blob_id": "70c2c3a1e2462ea5a66b92a161ca1fbd7413101e",
+              "bytes": 112858752,
+              "path": "gpt2_Q4_K_M.gguf",
+              "sha256": "59b8577b502fd90a7d86869d96333460d8a2e89761525d0d92960f19654a7853"
+            }
+          ],
+          "head": "2d2383f8adac1d4a58301938f0665ae58d1617bb"
+        },
+        "CelDom/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2024-11-11T03:43:38.000Z",
+          "files": [
+            {
+              "blob_id": "1e984eed2fe8cccaa1e256fb9e9485eec2d21199",
+              "bytes": 112858848,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "5961947e6a6b4c3a3a3dd13a08496478d6b5e481ea6c674e94e5e722d1f28001"
+            }
+          ],
+          "head": "aa467fc675b5160b09e944bcbdb30bee45b0cf57"
+        },
+        "Gargaz/gpt2-gguf": {
+          "created_utc": "2024-03-19T06:27:56.000Z",
+          "files": [],
+          "head": "4ab4bbaff0066960c268bf920874cbb4b27a6cdf"
+        },
+        "Leths/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2024-06-28T16:10:18.000Z",
+          "files": [
+            {
+              "blob_id": "104c5cf8a655a7205ab7cc4b84b58d174ac06dd4",
+              "bytes": 112858624,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "67027f93ace5b0af66c4ffceeb529e556facd9968e63c4f822d7b4a351e835e1"
+            }
+          ],
+          "head": "cecf83df4c30f4d7d57d364b2b47ff9d871db259"
+        },
+        "Mungert/gpt2-GGUF": {
+          "created_utc": "2025-06-08T00:23:46.000Z",
+          "files": [
+            {
+              "blob_id": "90c58c72555bdaed706e4712f09aeb759311e15a",
+              "bytes": 90798080,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "380e03c02f145270a764d134c7b59e5a3da16f2c5b703ddbb8c1b97ba104f6ee"
+            }
+          ],
+          "head": "20d202edabda79a8371f59343a260b43b353facc"
+        },
+        "Parallax-LM/gpt2": {
+          "created_utc": "2026-10-10T01:53:42.000Z",
+          "files": [],
+          "head": "650521525d10aad709897f4c97e38e2dabb6d554"
+        },
+        "QuantFactory/gpt2-GGUF": {
+          "created_utc": "2024-07-04T04:54:24.000Z",
+          "files": [
+            {
+              "blob_id": "f436145a7ea1710b3f33dcba35c6f0eb21e0ebab",
+              "bytes": 112858624,
+              "path": "gpt2.Q4_K_M.gguf",
+              "sha256": "55610166020310ac2096269e890fcd067d3660886af399b0bdfa9c84204cd459"
+            }
+          ],
+          "head": "7eae6f079f0164bff66b86eea5159f7a368f9381"
+        },
+        "R-V/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2024-07-24T14:58:23.000Z",
+          "files": [
+            {
+              "blob_id": "bfbeab777601f915c0cc87884465581186f749b7",
+              "bytes": 112858848,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "34d3d8b52d801af52cafc1f55846a089065c9532f9f3827e4bf1e6cbe3c0c6cb"
+            }
+          ],
+          "head": "308450be9c1554df448b258a6d347383bb22c675"
+        },
+        "Rizhk/gpt2": {
+          "created_utc": "2025-06-08T06:34:57.000Z",
+          "files": [],
+          "head": "4dd72946f0612a2ff4f18d1f52210e48a4f8e22c"
+        },
+        "WhiteFawks/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2024-08-07T18:43:50.000Z",
+          "files": [
+            {
+              "blob_id": "bfbeab777601f915c0cc87884465581186f749b7",
+              "bytes": 112858848,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "34d3d8b52d801af52cafc1f55846a089065c9532f9f3827e4bf1e6cbe3c0c6cb"
+            }
+          ],
+          "head": "625d3ac7da7b0a548edb7c28956cff9880ba016c"
+        },
+        "ahmeddawood/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2024-11-07T22:51:13.000Z",
+          "files": [
+            {
+              "blob_id": "1e984eed2fe8cccaa1e256fb9e9485eec2d21199",
+              "bytes": 112858848,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "5961947e6a6b4c3a3a3dd13a08496478d6b5e481ea6c674e94e5e722d1f28001"
+            }
+          ],
+          "head": "6e4cd0251d823439191ac5ffa38c536a0a6d5676"
+        },
+        "atahmih/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2025-09-11T21:04:05.000Z",
+          "files": [
+            {
+              "blob_id": "49aafc70a68643a851cbecf4a636a5c9bdd8fdef",
+              "bytes": 91147744,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "089ec82aa2067a5ab21c5ce09aeaba216599b711e97c7d429816fb86b647bcb3"
+            }
+          ],
+          "head": "c22c43c233a874ebbd72fdd930c1f4b6e0195818"
+        },
+        "basedkarim/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2025-01-22T09:21:41.000Z",
+          "files": [
+            {
+              "blob_id": "1d796afbe60530f121c1d7c2442180c0afbefd1d",
+              "bytes": 112858848,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "efb0d2a45e4342b3d8348b65dfe4f7562e01a5985eb5be008ba1aea240fcaef6"
+            }
+          ],
+          "head": "b76a9fa64cbb61f5198673fe1c1148b70f6a97f0"
+        },
+        "batmac/gpt2-gguf": {
+          "created_utc": "2024-06-08T01:56:40.000Z",
+          "files": [
+            {
+              "blob_id": "409141a8643d6e1dddabd91ec46e555859368d6f",
+              "bytes": 112858624,
+              "path": "ggml-model-Q4_K_M.gguf",
+              "sha256": "096555c1af636acbb1ce7576bbf8b12bc683cc0e29f15c9c3d97f68c97020d1a"
+            }
+          ],
+          "head": "c1da8c368b6068c0e7f85fd281638ee6fb631af4"
+        },
+        "coolva/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2025-02-21T16:59:24.000Z",
+          "files": [
+            {
+              "blob_id": "1d796afbe60530f121c1d7c2442180c0afbefd1d",
+              "bytes": 112858848,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "efb0d2a45e4342b3d8348b65dfe4f7562e01a5985eb5be008ba1aea240fcaef6"
+            }
+          ],
+          "head": "83bfab4de10f9bfc4a6d3bd41b228d2d5c18e833"
+        },
+        "druvx13/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2025-05-28T12:15:45.000Z",
+          "files": [
+            {
+              "blob_id": "49aafc70a68643a851cbecf4a636a5c9bdd8fdef",
+              "bytes": 91147744,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "089ec82aa2067a5ab21c5ce09aeaba216599b711e97c7d429816fb86b647bcb3"
+            }
+          ],
+          "head": "9317c43402e86b8c49ba064889a2306b73cc4114"
+        },
+        "egrhfnfdg/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2025-02-17T23:57:06.000Z",
+          "files": [
+            {
+              "blob_id": "1d796afbe60530f121c1d7c2442180c0afbefd1d",
+              "bytes": 112858848,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "efb0d2a45e4342b3d8348b65dfe4f7562e01a5985eb5be008ba1aea240fcaef6"
+            }
+          ],
+          "head": "a3a920afc9b47da99e9d99fedd238002ec4d826c"
+        },
+        "ehristoforu/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2024-04-21T09:40:34.000Z",
+          "files": [
+            {
+              "blob_id": "b33b2a04173b1307a50354c27789cd7cae7cf0b4",
+              "bytes": 111285728,
+              "path": "gpt2.Q4_K_M.gguf",
+              "sha256": "cf9f245018587532685aedf1146e168c1795d97e5fe0965df6646634596eaa18"
+            }
+          ],
+          "head": "5cd605deb99d55cc59dbb6f4e35703444eea66e0"
+        },
+        "enacimie/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2024-06-26T22:10:09.000Z",
+          "files": [
+            {
+              "blob_id": "104c5cf8a655a7205ab7cc4b84b58d174ac06dd4",
+              "bytes": 112858624,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "67027f93ace5b0af66c4ffceeb529e556facd9968e63c4f822d7b4a351e835e1"
+            }
+          ],
+          "head": "f273bb57fe6ccad3d9ef415577a1b5c8d051544e"
+        },
+        "fareshzm/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2024-11-11T17:38:56.000Z",
+          "files": [
+            {
+              "blob_id": "1e984eed2fe8cccaa1e256fb9e9485eec2d21199",
+              "bytes": 112858848,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "5961947e6a6b4c3a3a3dd13a08496478d6b5e481ea6c674e94e5e722d1f28001"
+            }
+          ],
+          "head": "0749d1abee2d1089fe1c34376741d2e7b02b5ed8"
+        },
+        "hacer201145/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2025-03-24T20:18:41.000Z",
+          "files": [
+            {
+              "blob_id": "49aafc70a68643a851cbecf4a636a5c9bdd8fdef",
+              "bytes": 91147744,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "089ec82aa2067a5ab21c5ce09aeaba216599b711e97c7d429816fb86b647bcb3"
+            }
+          ],
+          "head": "47efff3379f85072f5700280db893be25a28eac9"
+        },
+        "hikettei/gpt2-gguf": {
+          "created_utc": "2024-11-17T08:31:12.000Z",
+          "files": [],
+          "head": "13edf1a8deb0709d8f606c3682303781700caecb"
+        },
+        "jdumanski/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2024-07-18T20:13:14.000Z",
+          "files": [
+            {
+              "blob_id": "104c5cf8a655a7205ab7cc4b84b58d174ac06dd4",
+              "bytes": 112858624,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "67027f93ace5b0af66c4ffceeb529e556facd9968e63c4f822d7b4a351e835e1"
+            }
+          ],
+          "head": "3a5df80cf5112c1e254f46f936c1d2c62d0ebf29"
+        },
+        "jevolo/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2024-10-29T07:53:38.000Z",
+          "files": [
+            {
+              "blob_id": "bfbeab777601f915c0cc87884465581186f749b7",
+              "bytes": 112858848,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "34d3d8b52d801af52cafc1f55846a089065c9532f9f3827e4bf1e6cbe3c0c6cb"
+            }
+          ],
+          "head": "313c1b5c6d0c3398b2779a47e5ec2cac26710e1c"
+        },
+        "kaiest/GPT2-GGUF": {
+          "created_utc": "2024-11-30T14:38:56.000Z",
+          "files": [],
+          "head": "f0329d91718ee494eb2fa76671227057574c8f29"
+        },
+        "kvrma/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2024-11-07T06:38:54.000Z",
+          "files": [
+            {
+              "blob_id": "1e984eed2fe8cccaa1e256fb9e9485eec2d21199",
+              "bytes": 112858848,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "5961947e6a6b4c3a3a3dd13a08496478d6b5e481ea6c674e94e5e722d1f28001"
+            }
+          ],
+          "head": "e6a93f0364b1c8a83123d7fae8d2ebf646579ea3"
+        },
+        "mradermacher/gpt2-GGUF": {
+          "created_utc": "2024-09-08T02:08:10.000Z",
+          "files": [
+            {
+              "blob_id": "346d3f5e80d12df2cbe0a12159b672559a0d1690",
+              "bytes": 112859296,
+              "path": "gpt2.Q4_K_M.gguf",
+              "sha256": "371425b33a2f6ec683ba1746cc288703da48584641d521176f35866059f13946"
+            }
+          ],
+          "head": "0cda0c2b1459ccd32256c6ddde9d230934112c1c"
+        },
+        "mradermacher/gpt2-i1-GGUF": {
+          "created_utc": "2024-09-08T14:31:09.000Z",
+          "files": [
+            {
+              "blob_id": "fcab64bf1432e1b2e68ccc07f4e487545a70e7e1",
+              "bytes": 112859520,
+              "path": "gpt2.i1-Q4_K_M.gguf",
+              "sha256": "60fde9d52ffc430d225592dd4f01f0705ae44a74009e99f775b8bf8613a1272c"
+            }
+          ],
+          "head": "a8bf14882207e6abed7351e55c1cf5b0130991e0"
+        },
+        "saharat-robo/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2025-01-23T07:08:34.000Z",
+          "files": [
+            {
+              "blob_id": "1d796afbe60530f121c1d7c2442180c0afbefd1d",
+              "bytes": 112858848,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "efb0d2a45e4342b3d8348b65dfe4f7562e01a5985eb5be008ba1aea240fcaef6"
+            }
+          ],
+          "head": "07fa63474b0e2b2c34345ae3cc59c84d40c4b29c"
+        },
+        "straino/gpt2-Q4_K_M-GGUF": {
+          "created_utc": "2025-09-08T11:05:39.000Z",
+          "files": [
+            {
+              "blob_id": "49aafc70a68643a851cbecf4a636a5c9bdd8fdef",
+              "bytes": 91147744,
+              "path": "gpt2-q4_k_m.gguf",
+              "sha256": "089ec82aa2067a5ab21c5ce09aeaba216599b711e97c7d429816fb86b647bcb3"
+            }
+          ],
+          "head": "53a9676dd9894d83424c331d710ca4aa72e40877"
+        },
+        "stratalab-org/gpt2-GGUF": {
+          "created_utc": "2026-03-15T03:26:09.000Z",
+          "files": [
+            {
+              "blob_id": "f436145a7ea1710b3f33dcba35c6f0eb21e0ebab",
+              "bytes": 112858624,
+              "path": "gpt2.Q4_K_M.gguf",
+              "sha256": "55610166020310ac2096269e890fcd067d3660886af399b0bdfa9c84204cd459"
+            }
+          ],
+          "head": "98b6b378440596a4c1f7eae0c7f74168ba1c5823"
+        },
+        "svshrithik12/GPT2": {
+          "created_utc": "2025-12-30T18:43:56.000Z",
+          "files": [
+            {
+              "blob_id": "5030209e385ac5d0a8d1734170e0a81a85dc7931",
+              "bytes": 91178688,
+              "path": "src/gpt2-Q4_K_M_2.gguf",
+              "sha256": "cf034ab39728980da8fbc2d57213ca3810fc23ebbacf0366e589b9470be358b9"
+            }
+          ],
+          "head": "2205fab8a051b83b0ddacc826133f3d75f4a6d00"
+        },
+        "tensorblock/gpt2-GGUF": {
+          "created_utc": "2024-11-12T04:05:15.000Z",
+          "files": [],
+          "head": "5b01870b15c4b2e43695d7f3f3bfb5b26106f23b"
+        }
+      },
+      "search_hits": 1139,
+      "search_ids_sha256": "2ed5010c3a482d48a6a63dc76184c3f44cedab83bea01f6ef496938d60057033"
+    },
+    "qwen": {
+      "repos": {
+        "AaryanK/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-02T13:54:50.000Z",
+          "files": [
+            {
+              "blob_id": "cca3b5fde94d0eb0304354dabd07c232e0be7b5d",
+              "bytes": 527503328,
+              "path": "Qwen3.5-0.8B.q4_k_m.gguf",
+              "sha256": "e8e388246c2a6ddbbb9fffc0df7ef0bd0ad71622f3c851b68df6cc58b78a51af"
+            }
+          ],
+          "head": "0dfdf2c0bb789c1b3b327b434fff9ed0a1a8aba5"
+        },
+        "Ares-Realm-Studios/Qwen3.5-0.8B-Q4_K_M-GGUF": {
+          "created_utc": "2026-04-29T19:00:12.000Z",
+          "files": [
+            {
+              "blob_id": "b905a7d986df079b0564032b8c5447d38340677f",
+              "bytes": 529297312,
+              "path": "qwen3.5-0.8b-q4_k_m.gguf",
+              "sha256": "0f5b3fd77990f44761275bb8d990d7fa0860c9aa8ad56e0559e402a1f1b03f54"
+            }
+          ],
+          "head": "14a9811f907d2f62c1f896da8d9b9cf396325974"
+        },
+        "Athithya117/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-11-09T00:13:35.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "9b53bc3af639703b9e6ed31a9342c4aa6fd9f208"
+        },
+        "Azizbek8189/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-08-25T17:42:06.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "2365741b12c5428dbb5d3ff0c264d76bd3ed07a0"
+        },
+        "BiAffect/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-31T02:12:44.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "16f929e3bbb1773d74f67042d5a4aefaa49c60d2"
+        },
+        "BugByte14/Qwen3.5-0.8B-Q4_K_M-GGUF": {
+          "created_utc": "2026-11-06T18:28:27.000Z",
+          "files": [
+            {
+              "blob_id": "7ef86ce68027f317979943a56dfa554946d3f2f7",
+              "bytes": 541903680,
+              "path": "qwen3.5-0.8b-q4_k_m.gguf",
+              "sha256": "cea41ad1eaabc347b806121ca9661e13559a307c1ad1bca62246851aa661264f"
+            }
+          ],
+          "head": "d5feb9f9068712a5a1025671ed19f1b811cfcfca"
+        },
+        "CLLG/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-05-26T15:27:15.000Z",
+          "files": [
+            {
+              "blob_id": "68f6a4ff07b73901093ef7ecab7e9d37a4bc57c8",
+              "bytes": 529297120,
+              "path": "Q4_K_M.gguf",
+              "sha256": "6e7642a3c7b4d052bb6edb0ea8b23e66f1a07c95780760054757be53cec529a9"
+            }
+          ],
+          "head": "190065d165b35668ef2f59e773f447728f28f33b"
+        },
+        "ChuanShun/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-20T03:23:13.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "50309f50be3aa7c548999630435a66fe95ea68ec"
+        },
+        "EnclaveHost/qwen3.5-0.8b-gguf": {
+          "created_utc": "2026-07-25T01:55:46.000Z",
+          "files": [],
+          "head": "f1b8cab689624ae5bdcae39808655788f9720ca3"
+        },
+        "FastFlowLM/Qwen3.5-0.8B-gguf": {
+          "created_utc": "2026-08-18T21:26:13.000Z",
+          "files": [],
+          "head": "e0971f3f8660a6be35670d2dddedfeaec004e05a"
+        },
+        "FenomAI/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-05-30T00:37:09.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "e3e6052035b5b4dc3ab25bf68450946b07b72000"
+        },
+        "JamePeng2023/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-09-17T00:08:37.000Z",
+          "files": [
+            {
+              "blob_id": "2b0bb1eb391f301e721273b9ce6f42609606b4d9",
+              "bytes": 541903776,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "91462e6b1b38b5333b29ab407263cabdf1395c4463b27d57c0b220ef8f49a51a"
+            }
+          ],
+          "head": "b0f773d6323ab08f262f88f53f73a8d869b59635"
+        },
+        "Kichu123/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-05-19T14:31:07.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "0bc0835440167bbefbf9b5ddf64c2e4f55fd028a"
+        },
+        "LlamaPal/Qwen3.5-0.8B-Q4_K_M-GGUF": {
+          "created_utc": "2026-11-17T13:38:34.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "f8559ad5b5617b0b2baa76e4e9f4620e62aa242e"
+        },
+        "Lufel6848/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-08-14T21:11:11.000Z",
+          "files": [
+            {
+              "blob_id": "a5cf9899291e29a7218c8626210ed76bcc50bf2a",
+              "bytes": 541903648,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "d40da51608dfcdb58436b8a90fc3252aad948544f644757339f68fb1f9352600"
+            }
+          ],
+          "head": "5d7b31dae359e1b77638f548812c8ceaeb4b4b93"
+        },
+        "Manojb/Qwen3.5-0.8B-Q4_K_M.gguf": {
+          "created_utc": "2026-03-11T07:07:03.000Z",
+          "files": [
+            {
+              "blob_id": "b1deb7982db44fc9a31ee8f9ccbab2572233897b",
+              "bytes": 527502816,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "f5b14da98939b60bbe1019a964eba656407e1e0b64f1fe3003ff6d650e93bfec"
+            }
+          ],
+          "head": "2e52f0c71e5ee834df93134a2d3015161c82794f"
+        },
+        "Manojb/Qwen_Qwen3.5-0.8B-Q4_K_M.gguf": {
+          "created_utc": "2026-03-11T09:38:33.000Z",
+          "files": [
+            {
+              "blob_id": "8553a893eb70690e4cfa4c6f3b5a40de59b0eff0",
+              "bytes": 556982432,
+              "path": "Qwen_Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "9d8472987aed5b36a0d167543a695bcbf349939445ca5382a4245219829f4581"
+            }
+          ],
+          "head": "cc0a15fa0a005de9432f2c568bb190c27fa2258d"
+        },
+        "Mejanuj12/Qwen3.5-0.8B-Q4_K_M-GGUF": {
+          "created_utc": "2026-08-28T06:45:14.000Z",
+          "files": [
+            {
+              "blob_id": "19842f4007cf986159d978fa33300185cd236738",
+              "bytes": 541903936,
+              "path": "qwen3.5-0.8b-q4_k_m-imat.gguf",
+              "sha256": "12fb976372bcb172c7fce705baff5867eb614e66b9bc174c0eda61d6675ca0e5"
+            }
+          ],
+          "head": "2bf045b618480c69da7fc2fc3ffa0263044e8cee"
+        },
+        "Mungert/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-07T15:34:11.000Z",
+          "files": [
+            {
+              "blob_id": "85a1cfcd7526d7f87ff9df1d447f1e0a3c9b6709",
+              "bytes": 533614976,
+              "path": "Qwen3.5-0.8B-q4_k_m.gguf",
+              "sha256": "8bd70fa4eb6015c7b28a60d8f16322c5313cbcddd11f2dac20fff72d70a4c8a8"
+            }
+          ],
+          "head": "d14363a822a02a44beac55ece87b7f140cdff714"
+        },
+        "Mustafaege/Qwen3.5-0.8B-GGUF-q4_k_m": {
+          "created_utc": "2026-03-05T22:54:47.000Z",
+          "files": [
+            {
+              "blob_id": "34c37cb3743d0fe60e1fa3eae6269f74e3064100",
+              "bytes": 527502976,
+              "path": "Qwen3.5-0.8B.Q4_K_M.gguf",
+              "sha256": "7db7a4ebb35a680148423298f2446e8d68bb81777722b80ecbb5d4f6af2d9341"
+            }
+          ],
+          "head": "3e87221ce04c87dd600da4c80a2c1acc4c8cc6ea"
+        },
+        "NobodyWho/Qwen_Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-06-16T04:37:15.000Z",
+          "files": [
+            {
+              "blob_id": "672ebfc671fd5e9b8d232f56e241fb2d65e0af85",
+              "bytes": 532517344,
+              "path": "Qwen_Qwen3.5-0.8B-Q4_K_M-vendor-sampling.gguf",
+              "sha256": "422a19bd1bba00a631fff37ba2533e9d9b56a65d704078a3f1d9cc9952b4aece"
+            }
+          ],
+          "head": "c60c7209c706d1d6ecbbab33474fa2f76641b9e1"
+        },
+        "Romarchive/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-02T12:44:29.000Z",
+          "files": [
+            {
+              "blob_id": "078e2c9d684ca6111c82d7408fea0e7fe00a8a26",
+              "bytes": 527503200,
+              "path": "Qwen3.5 0.8B Q4_K_M (2026)[Romarchive].gguf",
+              "sha256": "acf62996fa13149daf3b3174bd73d6c9b0678451e8ae226570a765907b1ab2ef"
+            }
+          ],
+          "head": "f43f017c6b5534d2ac450062ec5e2cc07cec71a0"
+        },
+        "SandLogicTechnologies/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-18T12:00:36.000Z",
+          "files": [
+            {
+              "blob_id": "868e4789db7e0df5585a9b0ecf0eff62ad54be1b",
+              "bytes": 527503264,
+              "path": "Qwen3.5-0.8B_Q4_k_m.gguf",
+              "sha256": "865dbbaec30f7b3286b990f1f20b0ec0f93c42da906ee699123be5ac87c8540c"
+            }
+          ],
+          "head": "352b0aba5c8d2052cc65708651854975661e67a9"
+        },
+        "ShadowKnight2851/Qwen3.5-0.8B-Q4_K_M-GGUF": {
+          "created_utc": "2026-10-19T13:07:32.000Z",
+          "files": [
+            {
+              "blob_id": "7ef86ce68027f317979943a56dfa554946d3f2f7",
+              "bytes": 541903680,
+              "path": "qwen3.5-0.8b-q4_k_m.gguf",
+              "sha256": "cea41ad1eaabc347b806121ca9661e13559a307c1ad1bca62246851aa661264f"
+            }
+          ],
+          "head": "b1adcef87dc8cfd18ce0d1686160cdaa19a8e8ea"
+        },
+        "Smallthrow22/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-27T21:56:11.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "95cbcb308f44772f7a7e7a68c6d9434a6a7d8b85"
+        },
+        "SpacemiT/Qwen3.5-0.8B": {
+          "created_utc": "2026-08-24T02:10:39.000Z",
+          "files": [],
+          "head": "4e16011bef7b7d16c9df015705e37a1b1874e704"
+        },
+        "TWei-flm/Qwen3.5-0.8B-Q4_K_M-GGUF": {
+          "created_utc": "2026-04-29T22:26:12.000Z",
+          "files": [
+            {
+              "blob_id": "d49089801c09fc0e7be2946cb9fd21c64450255c",
+              "bytes": 529297536,
+              "path": "qwen3.5-0.8b-q4_k_m-imat.gguf",
+              "sha256": "784f1df153e2ae9f9cb399fac9eecaa3bf6b506df13525cd1539421a570d3527"
+            },
+            {
+              "blob_id": "b905a7d986df079b0564032b8c5447d38340677f",
+              "bytes": 529297312,
+              "path": "qwen3.5-0.8b-q4_k_m.gguf",
+              "sha256": "0f5b3fd77990f44761275bb8d990d7fa0860c9aa8ad56e0559e402a1f1b03f54"
+            }
+          ],
+          "head": "3f733c081867f02a16ec538cb047ab381851aaf9"
+        },
+        "TheStageAI/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-07-20T21:37:11.000Z",
+          "files": [
+            {
+              "blob_id": "8e6ae513519664c59fd7fdd6867934f3d6fc97d2",
+              "bytes": 436743552,
+              "path": "Qwen3.5-0.8B-M-TS-Q4_K_M.gguf",
+              "sha256": "635788bdc1b0ba1335e47cca0159e531811c722ffad4e3c7b363c2b55ecc26c8"
+            }
+          ],
+          "head": "fff685b81430bd58e703547bb6014f7b5d482f48"
+        },
+        "TypeUnsafe/Qwen3.5-0.8B": {
+          "created_utc": "2026-04-05T11:51:04.000Z",
+          "files": [
+            {
+              "blob_id": "7080b37c7732cf99ece7b2c89563a459e43ef92d",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "0cad32760ba87b31081d9850891991a3fd1a8488017622742cf8217f73bb4fc6"
+            }
+          ],
+          "head": "ea4ca81f7ec77e441e7ef617000e0d1eea7e56cf"
+        },
+        "Vocabook/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-08-11T15:53:57.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "df007d0e49f0f2904f2dda6c612a1561c836e2e4"
+        },
+        "XformAI-india/Qwen3.5-0.8B-gguf": {
+          "created_utc": "2026-03-05T07:55:33.000Z",
+          "files": [
+            {
+              "blob_id": "0d2589ca6dde6315d1c76e944cbdcf3eaaeb7a66",
+              "bytes": 527502784,
+              "path": "Qwen3.5-0.8B-q4_k_m.gguf",
+              "sha256": "de4cf077d6e3700cb190cfed01f7023e4ad0e897b77c597c7224adc2f65ddde2"
+            }
+          ],
+          "head": "4440fc762de3860c27f0a5813c2499d990efa089"
+        },
+        "Xlnk/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-03T12:12:32.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "229b82b757f2fed7b76f18e7b0d608ff6bffb6ff"
+        },
+        "Zombe123/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-07-15T14:03:05.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "480952432cf24b8bd73297c4b57c3927e42f347a"
+        },
+        "ZuzeTt/Qwen3.5-0.8B-imatrix-GGUF": {
+          "created_utc": "2026-03-02T13:09:09.000Z",
+          "files": [
+            {
+              "blob_id": "944100fe4905c8208af492d3209d14f04a0d06e0",
+              "bytes": 527503520,
+              "path": "Qwen3.5-0.8B-imatrix-Q4_K_M.gguf",
+              "sha256": "fc16d1fbada061ff3ec3ee02c16ccc34edee21708231b3c3d18cec18f1ba4797"
+            }
+          ],
+          "head": "ccf65fdd70f79770dea8cfed5c80b53529454719"
+        },
+        "aashish1904/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-02T13:58:18.000Z",
+          "files": [
+            {
+              "blob_id": "9110cf5d5d49c25eb0f317139a3cfd86d51ee19c",
+              "bytes": 527503264,
+              "path": "Qwen3.5-0.8B.Q4_K_M.gguf",
+              "sha256": "e10c951e8cc657fc0709ae506147485b407ba1638b5c2b87bf8cccfda083d83b"
+            }
+          ],
+          "head": "22fba4dba21a68af716f5f46768ceb251918f8c6"
+        },
+        "arzathnutpa/qwen3.5-0.8b-Q4_K_M": {
+          "created_utc": "2026-05-20T11:29:18.000Z",
+          "files": [
+            {
+              "blob_id": "6f710d3df924f678d76bbad952ece559f69d62a7",
+              "bytes": 541903680,
+              "path": "qwen3.5-0.8b-Q4_K_M.gguf",
+              "sha256": "ab41100641495ace9565a5a335a6c83e1aed17ab35036725858700b682dd749e"
+            }
+          ],
+          "head": "d773246ffe2ee68a9e7f21977831a75342d12f66"
+        },
+        "axana-labs/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-07-01T07:52:20.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "30b728f08e0e1fafea15892cfac34f8031f95bc3"
+        },
+        "axteam/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-10-29T01:38:49.000Z",
+          "files": [
+            {
+              "blob_id": "28696a004af5cd8d342172e6d68aa859404c8623",
+              "bytes": 541903360,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "b4e71cb32694733ba40c69e595a0524dfbc2cabe3c28fb7fef99eed4cf8730bf"
+            }
+          ],
+          "head": "09ad5aaffcab6b7575c030f347beb2635f26cc7d"
+        },
+        "bartowski/Qwen_Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-01T15:35:02.000Z",
+          "files": [
+            {
+              "blob_id": "12a018f92b0cc4b7a82447bfad8d76468b807506",
+              "bytes": 579615840,
+              "path": "Qwen_Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "fb044e93939a70469c905781334f5de1e6c8b608ced6cbc8c9249bd4127d9526"
+            }
+          ],
+          "head": "f36b1ea49a332ede8fe5f389bbf5b3575ef71f48"
+        },
+        "bluexmas/Qwen3.5-0.8B-q4_k_m": {
+          "created_utc": "2026-08-06T00:12:08.000Z",
+          "files": [
+            {
+              "blob_id": "e0fa3e4d85552f149f5e1636fadd8b0dc8397f9d",
+              "bytes": 541903680,
+              "path": "Qwen3.5-0.8B-q4_k_m.gguf",
+              "sha256": "64066c9294a64f3951e72e59417f69fcec181afc108c0632232852cc472f3eb4"
+            }
+          ],
+          "head": "5a82673bfbd648e696f17e1c615e57a120d29c1a"
+        },
+        "bubiche/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-04-09T17:20:32.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "a323e36b5b6293311a0bf61a9b6485b3dee9065a"
+        },
+        "daniloreddy/Qwen3.5-0.8B_GGUF": {
+          "created_utc": "2026-03-07T16:58:31.000Z",
+          "files": [
+            {
+              "blob_id": "a4c7d1a5bc4338bf248b5b2f77ecbc5a193e23ae",
+              "bytes": 527503264,
+              "path": "Qwen3.5-0.8B_Q4_K_M.gguf",
+              "sha256": "b94a0832d1530519adf4618b9e075c76d837b54b0feb5383474b7b26fa34b00f"
+            }
+          ],
+          "head": "3bc05d0fbb4ce0e4ab367d069a8a574afb30eedd"
+        },
+        "diodel/Qwen3.5-0.8B-Q4_K_M-GGUF": {
+          "created_utc": "2026-03-14T08:24:41.000Z",
+          "files": [
+            {
+              "blob_id": "ecb6431d7ef8200e40d198039d9e2590de831ad9",
+              "bytes": 529297312,
+              "path": "qwen3.5-0.8b-Q4_K_M.gguf",
+              "sha256": "fb89581c3863314f6e6e1810f11b0bbb30a07315e7b1229a5c7db10fb0100ca6"
+            }
+          ],
+          "head": "dfdaeea1fdbef1d8900313cf5bed689abff3feec"
+        },
+        "dkingtutcd/Qwen3.5-0.8B-gguf": {
+          "created_utc": "2026-05-19T08:38:32.000Z",
+          "files": [],
+          "head": "df6e13873560e37ab408035466fa44a1d8b15b4c"
+        },
+        "enacimie/Qwen3.5-0.8B-Q4_K_M-GGUF": {
+          "created_utc": "2026-04-07T20:24:04.000Z",
+          "files": [
+            {
+              "blob_id": "b905a7d986df079b0564032b8c5447d38340677f",
+              "bytes": 529297312,
+              "path": "qwen3.5-0.8b-q4_k_m.gguf",
+              "sha256": "0f5b3fd77990f44761275bb8d990d7fa0860c9aa8ad56e0559e402a1f1b03f54"
+            }
+          ],
+          "head": "947a9949bb7ebad00291e52b116622d502d8516a"
+        },
+        "ensu-app/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-09-09T08:20:30.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "e004dcb7dac7bc1f9b58685caa47e3d4228c41a0"
+        },
+        "ente-ai/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-09-09T08:21:33.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "f44fc9bf306e407078288aee9ff7a83b457d260a"
+        },
+        "ggml-org/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-04-28T06:23:31.000Z",
+          "files": [],
+          "head": "1c0b5292de5ccd62235595d1557c0d70d46c3d9d"
+        },
+        "gguf/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-10-08T19:52:54.000Z",
+          "files": [
+            {
+              "blob_id": "e4ddb4fc2da331a9e9d5876ec17ed84141c01de0",
+              "bytes": 541903360,
+              "path": "qwen3.5-0.8b-Q4_K_M.gguf",
+              "sha256": "34c03032b8697e0f2be00a51fc87309cddf284ed03b670ef51b656f0560b291f"
+            }
+          ],
+          "head": "a31484731fd59fc997ff746ec6d7055ac216a32b"
+        },
+        "handsphotos770/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-15T15:58:06.000Z",
+          "files": [
+            {
+              "blob_id": "538c0549f9d0dc3836892e38aad8267f21c6fd6b",
+              "bytes": 529297312,
+              "path": "qwen3.5-0.8b-q4_k_m.gguf",
+              "sha256": "2e8650219ed31bf61917ea14b5eb48363ed6104926f7b8372a611a5a184359ca"
+            }
+          ],
+          "head": "27212810da5df5ae722aa79e474cc49c76ffc4b5"
+        },
+        "ikangzi/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-08-19T09:29:55.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "676333fab9e65a9c40bd920a7c3737e27209f797"
+        },
+        "jc-builds/Qwen3.5-0.8B-Q4_K_M-GGUF": {
+          "created_utc": "2026-09-14T03:35:33.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "40a8f2ff8e8a1bae4ba2e95ae99ce2c345e49869"
+        },
+        "keisuke-miyako/Qwen3.5-0.8B-gguf": {
+          "created_utc": "2026-06-04T21:54:08.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "3e12a8e3c0a000b90935a535242d9a56839a33b5"
+        },
+        "kelexine/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-06-02T02:49:49.000Z",
+          "files": [],
+          "head": "3d63274ce89365b90386f606f501cacc42468420"
+        },
+        "kjarni-ai/Qwen3.5-0.8B": {
+          "created_utc": "2026-12-04T16:34:22.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "6fdf134102e91599333da9f7f1d17e02a1378620"
+        },
+        "kosm2/Qwen3.5-0.8B-Q4_K_M-GGUF": {
+          "created_utc": "2026-03-13T21:55:52.000Z",
+          "files": [
+            {
+              "blob_id": "90d596acc9f2ad9d529c6a700d7ae3a56013d86a",
+              "bytes": 1274396512,
+              "path": "qwen3.5_0.8b_Q4_K_M.gguf",
+              "sha256": "9898f6cff14d965e9ddcab53c0215a2acf7c53ce1750280ec488560d1c652c91"
+            }
+          ],
+          "head": "dbd8c1308c2c8961b8073ad59203787dec96bbac"
+        },
+        "liamhvn/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-04-28T16:39:38.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "da66efa17e1b7faac4b90b74c46053496d7c8dff"
+        },
+        "lmstudio-community/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-02T13:34:09.000Z",
+          "files": [
+            {
+              "blob_id": "b1deb7982db44fc9a31ee8f9ccbab2572233897b",
+              "bytes": 527502816,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "f5b14da98939b60bbe1019a964eba656407e1e0b64f1fe3003ff6d650e93bfec"
+            }
+          ],
+          "head": "26bab2c9369648924251c0ebb3dae012f5147707"
+        },
+        "manojbillionaire123/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-05-16T09:10:15.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "9c33c07dba13cd55e3d3cb7df0ed4ec452a7e2f9"
+        },
+        "matthewj-t6/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-10-03T21:54:07.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "05d1746dd8e721ba4ed1560ff0f42241867dce37"
+        },
+        "mradermacher/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-03T09:50:34.000Z",
+          "files": [
+            {
+              "blob_id": "04fce31d87030f17950ce9de76667570ae272f58",
+              "bytes": 527503680,
+              "path": "Qwen3.5-0.8B.Q4_K_M.gguf",
+              "sha256": "2c49cd8cb9c15a451dd6087b8ae9676f1fc2556501bb0717cc1ba3fcae413c27"
+            }
+          ],
+          "head": "78fc4c891ff7dee2e8286c3f4cdc8a26f7544a07"
+        },
+        "mradermacher/Qwen3.5-0.8B-i1-GGUF": {
+          "created_utc": "2026-03-03T10:05:17.000Z",
+          "files": [
+            {
+              "blob_id": "948641b6c3c0b20e6716da595f74b4fc5a505d8b",
+              "bytes": 527503936,
+              "path": "Qwen3.5-0.8B.i1-Q4_K_M.gguf",
+              "sha256": "d495586e4a85852951988a54dc87061ec5943b8d7233d899a94cf90c7169164d"
+            }
+          ],
+          "head": "f71c3f0f5cb66f9fe783521e600c7cb2cfc6c15c"
+        },
+        "msievers/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-03T15:38:03.000Z",
+          "files": [
+            {
+              "blob_id": "4e5e80b5787c8906710e0f620d98974cf640da7f",
+              "bytes": 607719616,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "eac14b824008070f6e2f2234d155a2f1c289c36d1bdc030bf836ee9b6ae0a13f"
+            }
+          ],
+          "head": "9f2854d51daa31d669ffde1ae3272550dd0d7837"
+        },
+        "newbeeforever/qwen3.5-0.8b-gguf": {
+          "created_utc": "2026-07-28T13:08:48.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "3b8f944f9c276a3aee11edcd7817bbf5e3f0335e"
+        },
+        "nile-academy/qwen3.5-0.8b-gguf": {
+          "created_utc": "2026-10-13T08:54:31.000Z",
+          "files": [
+            {
+              "blob_id": "9a60892809b842553059415d9b4b67f715675251",
+              "bytes": 541904128,
+              "path": "Qwen3.5-0.8B-Q4_K_M-llamacpp-4413a19.gguf",
+              "sha256": "53e1ddaae25b2327f2b9da8ff87666e5ad2f912d827adea0608a2f543015078a"
+            }
+          ],
+          "head": "69b9b29a5c10a4ca20018aca27b8af1856c0315b"
+        },
+        "notschmee/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-06-01T17:36:37.000Z",
+          "files": [
+            {
+              "blob_id": "9e508c8f8902a6662ed78fefff981fe26939f4f1",
+              "bytes": 590880672,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "be5b3cb8c2f3ebd791349c9c775ea38950f23a2b9e792ca2f0411597dd172988"
+            }
+          ],
+          "head": "1870603ac8ab59c7ddb9d94cccf3b297e379538f"
+        },
+        "nzyaltair/Qwen3.5-0.8B-Q4_K_M.gguf": {
+          "created_utc": "2026-04-25T12:44:56.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "5ebcf3967cb7e708ed3055119c455d6f4caabc2f"
+        },
+        "ofarook060/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-06-16T13:39:01.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "5a12966ba69a9263c3933c90d47527827cf3f620"
+        },
+        "oldcard-lab/Qwen3.5-0.8B-Kepler-GGUF": {
+          "created_utc": "2026-11-29T20:01:45.000Z",
+          "files": [
+            {
+              "blob_id": "e6c35b27c25f8c473f543b547e3b9be122ecfc71",
+              "bytes": 529297664,
+              "path": "Qwen3.5-0.8B-Q4_K_M-from-Q8_0.gguf",
+              "sha256": "de98950ab4327338d3026fa0b9de0a218ddcb3869b8aed1091e8ba730c9ab659"
+            }
+          ],
+          "head": "7f0ba86106d2602212b406a6dd388d00a3965862"
+        },
+        "prismindanalytics/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-27T21:31:35.000Z",
+          "files": [
+            {
+              "blob_id": "a1a87c6c774a9e07861530bd661604a3c91bcd2d",
+              "bytes": 529297312,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "eae8384b021563263ff2411abd10d5de250af63bbe1341925845cd482fefe17a"
+            }
+          ],
+          "head": "301e65e71f6c266ca016a25018dddd7bc4ee9c02"
+        },
+        "rdrgzlng/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-04-27T19:14:07.000Z",
+          "files": [
+            {
+              "blob_id": "a1a87c6c774a9e07861530bd661604a3c91bcd2d",
+              "bytes": 529297312,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "eae8384b021563263ff2411abd10d5de250af63bbe1341925845cd482fefe17a"
+            }
+          ],
+          "head": "9c93d1ff083c1cfea4632b4ecaa99e02d560e011"
+        },
+        "ryuma007/Qwen3.5-0.8B-Q4_K_M-GGUF": {
+          "created_utc": "2026-06-09T13:10:36.000Z",
+          "files": [
+            {
+              "blob_id": "7ef86ce68027f317979943a56dfa554946d3f2f7",
+              "bytes": 541903680,
+              "path": "qwen3.5-0.8b-q4_k_m.gguf",
+              "sha256": "cea41ad1eaabc347b806121ca9661e13559a307c1ad1bca62246851aa661264f"
+            }
+          ],
+          "head": "a27501a2af3c040df93a10518c07d247e9543541"
+        },
+        "szksh/qwen3.5-0.8b.gguf": {
+          "created_utc": "2026-07-05T09:47:37.000Z",
+          "files": [],
+          "head": "9b455ccbf31dbf2ed71d4e9214b9e47fa710e41b"
+        },
+        "tamerbaydag/Qwen3.5-0.8B-Q4_K_M-GGUF": {
+          "created_utc": "2026-06-11T00:53:28.000Z",
+          "files": [
+            {
+              "blob_id": "7ef86ce68027f317979943a56dfa554946d3f2f7",
+              "bytes": 541903680,
+              "path": "qwen3.5-0.8b-q4_k_m.gguf",
+              "sha256": "cea41ad1eaabc347b806121ca9661e13559a307c1ad1bca62246851aa661264f"
+            }
+          ],
+          "head": "802b2bfad4ab310cbf2a9be7b77298ec54bc7518"
+        },
+        "tatsuyaaaaaaa/Qwen3.5-0.8B-gguf": {
+          "created_utc": "2026-03-02T15:47:57.000Z",
+          "files": [
+            {
+              "blob_id": "741429d801fd0fbd3b0d28e0d4049e341468fc96",
+              "bytes": 527503264,
+              "path": "Qwen3.5-0.8B_Q4_K_M.gguf",
+              "sha256": "3dd650b523bc7813c872230293ccdcd31732cd0a59405d94a3095431acc47642"
+            }
+          ],
+          "head": "4e8eaf585c420e7372ede8c823acbdeb0066deeb"
+        },
+        "titan0115/Qwen3.5-0.8B": {
+          "created_utc": "2026-03-02T13:40:55.000Z",
+          "files": [
+            {
+              "blob_id": "868e4789db7e0df5585a9b0ecf0eff62ad54be1b",
+              "bytes": 527503264,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "865dbbaec30f7b3286b990f1f20b0ec0f93c42da906ee699123be5ac87c8540c"
+            }
+          ],
+          "head": "a096f6fb7016bbaef83aad7b659ab8f7a8cbceeb"
+        },
+        "unsloth/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-01T14:38:35.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "6ab461498e2023f6e3c1baea90a8f0fe38ab64d0"
+        },
+        "votal-ai/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-31T06:43:19.000Z",
+          "files": [
+            {
+              "blob_id": "e18ef50218fda5a4e098093a4a4cedba10329693",
+              "bytes": 532517120,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "bd258782e35f7f458f8aced1adc053e6e92e89bc735ba3be89d38a06121dc517"
+            }
+          ],
+          "head": "e9f8dfb5ac564ec8b139c91046c686f8482f91e3"
+        },
+        "vultr/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-10-27T17:14:43.000Z",
+          "files": [
+            {
+              "blob_id": "f9a9e7ef4f5a3f648a86e3312844e79fb8adeedb",
+              "bytes": 572722848,
+              "path": "Qwen3.5-0.8B-Q4_K_M.gguf",
+              "sha256": "ca176cffa36a0fcaeeff8e437c68761a67de40cbc0b2aa5c502a3158f4d4de94"
+            }
+          ],
+          "head": "198a3a5742f93cbef8b1eaf01c021e27119791a7"
+        },
+        "xvina/Qwen3.5-0.8B-GGUF": {
+          "created_utc": "2026-03-04T19:35:59.000Z",
+          "files": [
+            {
+              "blob_id": "b24506396923671eb23bdcf449922864b76b4f55",
+              "bytes": 527502944,
+              "path": "Qwen3.5-0.8B.Q4_K_M.gguf",
+              "sha256": "975e97f959195349ed5831cd1bfb548e092a450048906b295951938176369c74"
+            }
+          ],
+          "head": "cd47c4c8d0c942c5f7474093bf6481bc6d94be93"
+        }
+      },
+      "search_hits": 750,
+      "search_ids_sha256": "222856c246994286ec6e9c691cc7d9dbe10daaaedfd0ca353d32b56b704d012d"
+    }
+  },
+  "finished_utc": "2026-12-07T14:41:27Z",
+  "kind": "prepublication inventory, no future observations",
+  "started_utc": "2026-12-07T14:40:43Z",
+  "teacher_archive_sources_sha256": "bd9e88bb36d0a9c99ed530e0b358e4369ed22d560ed9de847b110cbea7fee5bf",
+  "teacher_packets": {
+    "packets/gpt2/all/manifest.json": "972f0028df670cd0faefc37cfc72a04c2c2d1376d03596285db3c139713e6a84",
+    "packets/gpt2/all/meta.json": "87cd0925d3bda28b2b31f5e02041e0111d5c7e1b74b7a3e48e6d1607ffea9ebd",
+    "packets/gpt2/all/native.bin": "401ad18664578a656feb7948ed5b156fa72f06bbea95c899bb022c7af3ad4233",
+    "packets/gpt2/all/prefix.bin": "7372c445945a1661bba0e20f7f6e29a49bbd27303d241f3bf9bb658cfb4275ad",
+    "packets/gpt2/all/qeval.bin": "b88d2032c5f6a271ef0935d473909e859d205d7a738febdfb490d57be045e585",
+    "packets/qwen/all/manifest.json": "f8eaa059d7b5603a46da4224368584ec873eb477eb8a4a209484652044fe0d4b",
+    "packets/qwen/all/meta.json": "90bd3a4e00d8b73618b341008358827f4fa3c236f656d4ad7951bb1bcbd36b75",
+    "packets/qwen/all/native.bin": "4a2d3faa0517b51b01850ca27e380c8d04663e0b268fcdf101cf53a4aaecebd3",
+    "packets/qwen/all/prefix.bin": "06973ebefa728087c823775c25e43ae3446caa7d466c92ca3dfde17a2c1d26cc",
+    "packets/qwen/all/qeval.bin": "2f57f9a3707d1f4129181b9f21cd2ea29d1fd3a458c5d0ad98a3ea3c0e94d976"
+  },
+  "teacher_rows_sha256": "b8ce8d4ada6b70d637ad0db93625e7e5861783be74566bc8fedf37ad8b45e53d",
+  "version": 1
+}
