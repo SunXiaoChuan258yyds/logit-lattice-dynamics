@@ -4,6 +4,7 @@ import hashlib
 import json
 from pathlib import Path
 import subprocess
+import tarfile
 from zipfile import ZipFile, ZipInfo, ZIP_DEFLATED, ZIP_STORED
 
 ROOT=Path(__file__).resolve().parents[3]
@@ -40,8 +41,19 @@ def main(commit,output,preflight):
         def put(name,data):
             write(pack,name,data)
             table[name]=sha(data)
-        for name in names:
-            put(name,data_at(commit,name))
+        # One Git process streams the selected blobs even on a busy, low-free-space drive.
+        # Keep just one compact member in memory at a time.
+        with subprocess.Popen(["git","archive","--format=tar",commit,"--",*paths],
+                              cwd=ROOT,stdout=subprocess.PIPE) as proc:
+            with tarfile.open(fileobj=proc.stdout,mode="r|") as source:
+                for member in source:
+                    if member.isfile():
+                        assert member.name in names
+                        put(member.name,source.extractfile(member).read())
+            proc.stdout.close()
+            if proc.wait()!=0:
+                raise RuntimeError("Git archive did not complete")
+        assert set(table)==set(names)
         assert table["paper/main.pdf"]==PAPER
         put("verify.py",data_at(commit,f"{S}/reviews/verify_forward_package.py"))
         previous=data_at("11659d0ea95e00eec0f69ba5dae49cab1d77d337","review-package.zip")
