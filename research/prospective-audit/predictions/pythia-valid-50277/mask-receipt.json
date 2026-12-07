@@ -1,0 +1,116 @@
+{
+  "family": "pythia-160m",
+  "variant": {
+    "name": "tokenizer-ids-50277",
+    "native_valid": 50304,
+    "retained_id_range": [
+      0,
+      50277
+    ],
+    "upper_endpoint_exclusive": true,
+    "native_meta_sha256": "7f5258ebaf404e6af5d12371fae5770f6580f426889419fb6df62682543e9d04",
+    "token_panel_sha256": "4be2e9cc5d43da72a102f41ae74ab3386a77c4fd6e5eb48603ae3d909f007d29",
+    "network_inference_reused": true
+  },
+  "masked_meta_sha256": "43573ae780837e4f0c5fa9b6ecb25be846eff900af7518a24c3cf4aeb55fe605",
+  "arrays": {
+    "teacher": {
+      "gguf": "d1306575e79199863b98bdd4d66c8d982893d20957452eef70185cd7b1d0d8a6",
+      "source_rows_sha256": "4be2e9cc5d43da72a102f41ae74ab3386a77c4fd6e5eb48603ae3d909f007d29",
+      "array_sha256": "5e8f1e6fa383ba2d532b03084d1725954e4ec728848bea7e47a3dbafa4cbdb16",
+      "operation": "exact FP32 column slice [0,50277), native forward pass reused",
+      "native_array_sha256": "a96fa649bdccf600eb2b51b917469d9bec2414376ae74969c9ba87250fd27689",
+      "native_inference_seconds": 13.547,
+      "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+      "shape": [
+        192,
+        50277
+      ],
+      "payload_bytes": 38612736,
+      "npy_bytes": 38612864
+    },
+    "amai-gsu-15e6f23f": {
+      "gguf": "a0cf0b14dc8a4857ba366594e2e21f89d2e5729b5993b79a022fbf3d16e22f89",
+      "source_rows_sha256": "4be2e9cc5d43da72a102f41ae74ab3386a77c4fd6e5eb48603ae3d909f007d29",
+      "array_sha256": "3f7504421bde1470b6967f6792d7b7b46b2bf508329fa067b50bc4d0553d0ff6",
+      "operation": "exact FP32 column slice [0,50277), native forward pass reused",
+      "native_array_sha256": "6e7e988e8f49adc446f60a5a9a7e1e45f0d641f949ea84e5525b07d42a1927eb",
+      "native_inference_seconds": 9.375,
+      "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+      "shape": [
+        192,
+        50277
+      ],
+      "payload_bytes": 38612736,
+      "npy_bytes": 38612864
+    },
+    "mradermacher-165563a1": {
+      "gguf": "26bd2e86231151bff3189042418f4ac3a071d190d6fb74647260ffbcdd1aa31a",
+      "source_rows_sha256": "4be2e9cc5d43da72a102f41ae74ab3386a77c4fd6e5eb48603ae3d909f007d29",
+      "array_sha256": "b42f3f545f51247820e25ddf752d7ea386e147b804135e17a06bf917e89681fd",
+      "operation": "exact FP32 column slice [0,50277), native forward pass reused",
+      "native_array_sha256": "664993495e8a11a9f13724f53efa1d3dc612eabe532460a81c218d5bc9e98c41",
+      "native_inference_seconds": 10.969,
+      "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+      "shape": [
+        192,
+        50277
+      ],
+      "payload_bytes": 38612736,
+      "npy_bytes": 38612864
+    },
+    "mradermacher-748ff7f8": {
+      "gguf": "d203ee230ba6dce85ab4411daf096af49302bff815cc6590e33ec0b498b7a904",
+      "source_rows_sha256": "4be2e9cc5d43da72a102f41ae74ab3386a77c4fd6e5eb48603ae3d909f007d29",
+      "array_sha256": "50f7fbf8e8831fe8e4281346ce1ebe50a37bf09a199c129e644e53b063a4db9f",
+      "operation": "exact FP32 column slice [0,50277), native forward pass reused",
+      "native_array_sha256": "633b0b87a6dc0c4e35b38bae78f53059ac8238be1345d0575facfd5ff714d68d",
+      "native_inference_seconds": 12.047,
+      "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+      "shape": [
+        192,
+        50277
+      ],
+      "payload_bytes": 38612736,
+      "npy_bytes": 38612864
+    },
+    "quantfactory-f7dde46f": {
+      "gguf": "5f55bef2787f1e4b0ce46d441f42e6f302dc92a60d9ef20b0e3972942545b2fe",
+      "source_rows_sha256": "4be2e9cc5d43da72a102f41ae74ab3386a77c4fd6e5eb48603ae3d909f007d29",
+      "array_sha256": "53bb84e2fcbe9b966490b8d1dda2c16d86b529a931e2babc53c85c64079b0558",
+      "operation": "exact FP32 column slice [0,50277), native forward pass reused",
+      "native_array_sha256": "cc3c38ec17bdf4469c03735d402cd44d3683e24f5fb01a96516f54008b663211",
+      "native_inference_seconds": 11.797,
+      "cpu": "Intel64 Family 6 Model 170 Stepping 4, GenuineIntel",
+      "shape": [
+        192,
+        50277
+      ],
+      "payload_bytes": 38612736,
+      "npy_bytes": 38612864
+    }
+  },
+  "strict_packet": {
+    "native_sha256": "504a74bea20b08f8b534d6ec5fed86042cdada05981171444710ddbc77eb3479",
+    "masked_sha256": "504a74bea20b08f8b534d6ec5fed86042cdada05981171444710ddbc77eb3479",
+    "rows_reencoded": 192,
+    "packet_bytes": 1179648,
+    "different_id_rows": 0,
+    "different_tick_rows": 0,
+    "different_packet_rows": 0,
+    "by_corpus": {
+      "gum-dev": {
+        "rows": 96,
+        "different_id_rows": 0,
+        "different_tick_rows": 0
+      },
+      "simplewiki": {
+        "rows": 96,
+        "different_id_rows": 0,
+        "different_tick_rows": 0
+      }
+    }
+  },
+  "new_forward_passes": 0,
+  "materializer_sha256": "c4663e403271c24e99d6027db36bab2e1c9522b6f67b6c47356ab87029e913f5"
+}
