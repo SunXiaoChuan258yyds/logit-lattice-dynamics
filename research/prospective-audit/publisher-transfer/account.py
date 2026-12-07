@@ -7,6 +7,8 @@ from study import BASE,DLL,HERE,INPUTS,QEV,WORK,catalog,read,save,sha
 def main():
     inv=read(INPUTS);items=catalog();transport=read(WORK/"transport.json")
     capture=read(WORK/"capture.json");prod=read(WORK/"production.json");pre=read(HERE/"preflight.json")
+    retries=[line for line in (WORK/"download.log").read_text(encoding="utf-8-sig",errors="replace").splitlines()
+             if line.strip() and " verified " not in line]
     files={}
     def add(f):
         k=f.relative_to(WORK).as_posix();files[k]=dict(bytes=f.stat().st_size,sha256=sha(f))
@@ -42,6 +44,8 @@ def main():
         packet_storage_bytes=bytes_for(lambda k:"/packets/" in k),attempts=len(attempts),
         acquisition_elapsed_seconds=max((WORK/"weights"/(k+".gguf")).stat().st_mtime for k in items)-transport["started_unix"],
         acquisition_chunk_bytes=transport["chunk"],source_download_bytes=sum(f["bytes"] for f in items.values()),
+        acquisition_accounting="Verified unique source-object payload; HTTP headers, transport retransmissions and incomplete failed requests were not metered.",
+        acquisition_retry_messages=retries,
         model_capture_seconds={n:r["seconds"] for n,r in capture["models"].items()},
         model_document_attempts={n:sum(k==n for k,i in attempts) for n in items},tokens=counts,
         named_tensor_content_groups=signature_groups,production=prod,
