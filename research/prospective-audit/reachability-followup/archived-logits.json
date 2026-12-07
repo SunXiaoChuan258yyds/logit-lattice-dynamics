@@ -1,0 +1,154 @@
+{
+  "source_row_sha256": "778913a7254d743c2d79ad5aa2f8cd44eb0a7413f9106f06c756a9308a492c59",
+  "torch": "2.6.0+cpu",
+  "threads": 2,
+  "archived_record_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+  "roots": [
+    [
+      {
+        "backend": "FP64 state and multiply, FP32 logits and log_softmax",
+        "operand_sha256": "a768a50131d8d035e764d34ada6257f7ab357d7290eb86ab263b39476f26a60e",
+        "ellipsoid": 560.3087646894126,
+        "observation": {
+          "record_sha256": "80395030951b44e883eb8aebdc347ddfd58a15c0d867d583775ea22dae95becc",
+          "same_full_bytes": false,
+          "same_ids": true,
+          "matched_top_words": 124,
+          "same_tail": false,
+          "same_raw_top": 128,
+          "contrast": 0.005390280438069097
+        },
+        "search_trace": []
+      },
+      {
+        "backend": "FP32 state, FP64 accumulation, FP32 logits and log_softmax",
+        "operand_sha256": "738804b5444d786c7ff251c6cbaf30997e3c1545a7a967c6c24e34d48c608c30",
+        "ellipsoid": 560.3087633863329,
+        "observation": {
+          "record_sha256": "80395030951b44e883eb8aebdc347ddfd58a15c0d867d583775ea22dae95becc",
+          "same_full_bytes": false,
+          "same_ids": true,
+          "matched_top_words": 124,
+          "same_tail": false,
+          "same_raw_top": 128,
+          "contrast": 0.005390281020231771
+        },
+        "search_trace": []
+      },
+      {
+        "backend": "FP32 state, multiply and log_softmax",
+        "operand_sha256": "4e6e6f0198de7928afeaeafd370c773fbfd5385b9b1ac2b5f3627877e5f79831",
+        "ellipsoid": 560.3087633989209,
+        "observation": {
+          "record_sha256": "fffbf2619d05952ac0c38db011c2c66503d77b645e30ebdf06c3cd5d6875ea41",
+          "same_full_bytes": false,
+          "same_ids": true,
+          "matched_top_words": 94,
+          "same_tail": false,
+          "same_raw_top": 96,
+          "contrast": 0.005390260034304038
+        },
+        "search_trace": [
+          [
+            0,
+            57,
+            57
+          ],
+          [
+            9,
+            68,
+            70
+          ],
+          [
+            29,
+            70,
+            72
+          ],
+          [
+            59,
+            74,
+            74
+          ],
+          [
+            98,
+            83,
+            86
+          ]
+        ]
+      }
+    ],
+    [
+      {
+        "backend": "FP64 state and multiply, FP32 logits and log_softmax",
+        "operand_sha256": "ccc175bc7278b9aa04f6140e955cf8905915bdda02286c1b3d1153ba81d4c2a5",
+        "ellipsoid": 563.9842274286999,
+        "observation": {
+          "record_sha256": "dd35953bd9a0416007d4a1abaaf35e2fb67334495a4cbfeded9bd34ea8df687e",
+          "same_full_bytes": false,
+          "same_ids": true,
+          "matched_top_words": 0,
+          "same_tail": false,
+          "same_raw_top": 128,
+          "contrast": -0.008241577054420489
+        },
+        "search_trace": []
+      },
+      {
+        "backend": "FP32 state, FP64 accumulation, FP32 logits and log_softmax",
+        "operand_sha256": "113fbc097be4a56584bf7554773d500995528cfc6d20b83b5daf0b0f26d0858b",
+        "ellipsoid": 563.984253001331,
+        "observation": {
+          "record_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+          "same_full_bytes": true,
+          "same_ids": true,
+          "matched_top_words": 128,
+          "same_tail": true,
+          "same_raw_top": 128,
+          "contrast": -0.00824157799135915
+        },
+        "search_trace": []
+      },
+      {
+        "backend": "FP32 state, multiply and log_softmax",
+        "operand_sha256": "4dc533d8cf8fa43891809792c0fcd53484aa8cd6b8b7a9dc736f1491e8feb513",
+        "ellipsoid": 563.984250850884,
+        "observation": {
+          "record_sha256": "845054438b37937a76f5cf99cf4025beaae74e5eec66d66df57d548967a33d9d",
+          "same_full_bytes": false,
+          "same_ids": true,
+          "matched_top_words": 94,
+          "same_tail": false,
+          "same_raw_top": 94,
+          "contrast": -0.008241571393676742
+        },
+        "search_trace": [
+          [
+            0,
+            47,
+            47
+          ],
+          [
+            9,
+            0,
+            69
+          ],
+          [
+            29,
+            0,
+            63
+          ],
+          [
+            59,
+            0,
+            67
+          ],
+          [
+            98,
+            0,
+            89
+          ]
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "control": {
+    "ggml_top": 16579,
+    "fp64_top": 16579,
+    "fp64_to_ggml_logit_rmse": 0.0011654033881243436,
+    "fp64_to_ggml_maxlogit": 0.0043847798518363845,
+    "original": {
+      "packet_sha256": "9169d99c666d65d3f45499294c578ab4c36478d3494b0d21228cb6b6a14eb65a",
+      "complete_match": false,
+      "equal_ids": false,
+      "equal_logps": 0,
+      "tail_equal": false,
+      "contrast": 0.005278641059681358,
+      "input_norm": 2.8023583355232855,
+      "distance_to_original": 0.0,
+      "nearest_vocabulary_id": 260,
+      "distance_to_nearest": 0.0,
+      "raw_dense_sha256": "7073fd8546684fe2bffe1a3e390341f596c88c83d986b1584aa6dc44d1e33d79"
+    },
+    "token_ids_sha256": "131a7138f6c023e36a25b9fc31a6dced26b845cb892cebdde1fb699c43b31edc",
+    "last_token_id": 260
+  },
+  "gradient_finite_difference_error": 1.3820114594387256e-08,
+  "prefix_length": 66,
+  "token_l2_range": [
+    1.7930844374814623,
+    7.494417922492069
+  ],
+  "stages": [
+    {
+      "packet_sha256": "d1cea8c5dd8bdee50a0e82aceffb39ae10ae9309fe514e0aeedf74d00537e425",
+      "complete_match": true,
+      "equal_ids": true,
+      "equal_logps": 128,
+      "tail_equal": true,
+      "contrast": 0.00014273959015875803,
+      "input_norm": 2.8651048043727636,
+      "distance_to_original": 0.4903715216399813,
+      "nearest_vocabulary_id": 260,
+      "distance_to_nearest": 0.4903715216399813,
+      "raw_dense_sha256": "9a5882b336a8ddf77ee9621e91e46bc685c825e671c2e83e612dc430226be340"
+    },
+    {
+      "packet_sha256": "d1cea8c5dd8bdee50a0e82aceffb39ae10ae9309fe514e0aeedf74d00537e425",
+      "complete_match": true,
+      "equal_ids": true,
+      "equal_logps": 128,
+      "tail_equal": true,
+      "contrast": -0.00013945205964577267,
+      "input_norm": 2.8702795687567257,
+      "distance_to_original": 0.5121831606541324,
+      "nearest_vocabulary_id": 260,
+      "distance_to_nearest": 0.5121831606541324,
+      "raw_dense_sha256": "7954b2b74989572c0b4b1465d5b84cb4fed6ef261428f6b893d4efbadfeee3ea"
+    }
+  ],
+  "iterations": [
+    {
+      "side": 1,
+      "step": 0,
+      "projected_gradient": 0.0003875184776590495,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": 4.6654980396316353e-05,
+      "complete_match": true
+    },
+    {
+      "side": 1,
+      "step": 1,
+      "projected_gradient": 0.00039090961851966446,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": 9.404517803635742e-05,
+      "complete_match": true
+    },
+    {
+      "side": 1,
+      "step": 2,
+      "projected_gradient": 0.00039951037649188135,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": 0.00014273959015875803,
+      "complete_match": true
+    },
+    {
+      "side": -1,
+      "step": 0,
+      "projected_gradient": 0.0003875184776590495,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": -4.62425105061566e-05,
+      "complete_match": true
+    },
+    {
+      "side": -1,
+      "step": 1,
+      "projected_gradient": 0.00038415511798173583,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": -9.247039868142196e-05,
+      "complete_match": true
+    },
+    {
+      "side": -1,
+      "step": 2,
+      "projected_gradient": 0.00038736698189797866,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": -0.00013945205964577267,
+      "complete_match": true
+    }
+  ],
+  "merit_contrast_weight": 1.0,
+  "original_gguf_sha256": "f535f83ec568d040f88ddc04a199fa6da90923bbb41d4dcaed02caa924d6ef57",
+  "source_sha256": "00896ec22cc74f90974b049dfd50fd69ccd371ed8c0833472cfe5232b9438f01",
+  "inputs_sha256": "e21df39127e1f1b3595a6cb838c8e89375abf0dc120b611f43e2ae97d9d29e30",
+  "roots": [
+    {
+      "packet_sha256": "d1cea8c5dd8bdee50a0e82aceffb39ae10ae9309fe514e0aeedf74d00537e425",
+      "complete_match": true,
+      "equal_ids": true,
+      "equal_logps": 128,
+      "tail_equal": true,
+      "contrast": 0.00014273959015875803,
+      "input_norm": 2.8651048043727636,
+      "distance_to_original": 0.4903715216399813,
+      "nearest_vocabulary_id": 260,
+      "distance_to_nearest": 0.4903715216399813,
+      "raw_dense_sha256": "9a5882b336a8ddf77ee9621e91e46bc685c825e671c2e83e612dc430226be340"
+    },
+    {
+      "packet_sha256": "d1cea8c5dd8bdee50a0e82aceffb39ae10ae9309fe514e0aeedf74d00537e425",
+      "complete_match": true,
+      "equal_ids": true,
+      "equal_logps": 128,
+      "tail_equal": true,
+      "contrast": -0.00013945205964577267,
+      "input_norm": 2.8702795687567257,
+      "distance_to_original": 0.5121831606541324,
+      "nearest_vocabulary_id": 260,
+      "distance_to_nearest": 0.5121831606541324,
+      "raw_dense_sha256": "7954b2b74989572c0b4b1465d5b84cb4fed6ef261428f6b893d4efbadfeee3ea"
+    }
+  ],
+  "same_input_reruns": [
+    {
+      "ggml_packet_sha256": "7f001c591011dd752c65d1b9930f614c825c40518238df7c6d7b214ff31f0274",
+      "ggml_matches_archived": false,
+      "ggml_teacher_and_both_rerun_candidates": 0.0016771198784364047,
+      "fp64_teacher_and_both_rerun_ggml_candidates": 0.0016519454280694273,
+      "candidate_logits_sha256": [
+        "d64acbbda9fdfb9a5e6283e4c5ba7dfbd947d101d01583254396b3fa0e14154c",
+        "1bf78cc25f6d760e9123a8f488ea2b5e68bb37d501f8805558a3105bda1fafa0"
+      ]
+    },
+    {
+      "ggml_packet_sha256": "ce6bdb0a5dde4bff2434c32466a8073ebaad48cec7e5faae19989687e33ad88f",
+      "ggml_matches_archived": false,
+      "ggml_teacher_and_both_rerun_candidates": 0.0012127528255794762,
+      "fp64_teacher_and_both_rerun_ggml_candidates": 0.001194042476694764,
+      "candidate_logits_sha256": [
+        "f674a0b5c4b93fe17112aa8094b1139b761ef720513e15be0b3191feda3b7bf0",
+        "d8514aa1b8695ddb97d8f445a104da20ae4489971f2a9055f2b8c0e5f73f4448"
+      ]
+    }
+  ],
+  "changed_target": {
+    "central": {
+      "packet_sha256": "d1cea8c5dd8bdee50a0e82aceffb39ae10ae9309fe514e0aeedf74d00537e425",
+      "complete_match": true,
+      "equal_ids": true,
+      "equal_logps": 128,
+      "tail_equal": true,
+      "contrast": -2.0816681711721685e-17,
+      "input_norm": 2.8449036663738485,
+      "distance_to_original": 0.3483635468891275,
+      "nearest_vocabulary_id": 260,
+      "distance_to_nearest": 0.3483635468891275,
+      "raw_dense_sha256": "b14e0600b82fdbe262cb3ffd23774ced551cfb21d2590403a9e7beaffb947d06"
+    },
+    "archived_packet_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+    "baseline_packet_sha256": "d1cea8c5dd8bdee50a0e82aceffb39ae10ae9309fe514e0aeedf74d00537e425",
+    "held_top_and_guard_count": 140
+  }
+}

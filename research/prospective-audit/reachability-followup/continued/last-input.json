@@ -1,0 +1,223 @@
+{
+  "control": {
+    "ggml_top": 16579,
+    "fp64_top": 16579,
+    "fp64_to_ggml_logit_rmse": 0.0011654033881243436,
+    "fp64_to_ggml_maxlogit": 0.0043847798518363845,
+    "original": {
+      "packet_sha256": "9169d99c666d65d3f45499294c578ab4c36478d3494b0d21228cb6b6a14eb65a",
+      "complete_match": false,
+      "equal_ids": false,
+      "equal_logps": 0,
+      "tail_equal": false,
+      "contrast": 0.005278641059681358,
+      "input_norm": 2.8023583355232855,
+      "distance_to_original": 0.0,
+      "nearest_vocabulary_id": 260,
+      "distance_to_nearest": 0.0,
+      "raw_dense_sha256": "7073fd8546684fe2bffe1a3e390341f596c88c83d986b1584aa6dc44d1e33d79"
+    },
+    "token_ids_sha256": "131a7138f6c023e36a25b9fc31a6dced26b845cb892cebdde1fb699c43b31edc",
+    "last_token_id": 260
+  },
+  "gradient_finite_difference_error": 1.3820114594387256e-08,
+  "prefix_length": 66,
+  "token_l2_range": [
+    1.7930844374814623,
+    7.494417922492069
+  ],
+  "stages": [
+    {
+      "packet_sha256": "d1cea8c5dd8bdee50a0e82aceffb39ae10ae9309fe514e0aeedf74d00537e425",
+      "complete_match": true,
+      "equal_ids": true,
+      "equal_logps": 128,
+      "tail_equal": true,
+      "contrast": 0.00042473729729471804,
+      "input_norm": 2.980808752988833,
+      "distance_to_original": 0.979858329483351,
+      "nearest_vocabulary_id": 260,
+      "distance_to_nearest": 0.979858329483351,
+      "raw_dense_sha256": "bf724234c5003176d9e407c59039d6164229649b541fa090f86cc99701f36442"
+    },
+    {
+      "packet_sha256": "d1cea8c5dd8bdee50a0e82aceffb39ae10ae9309fe514e0aeedf74d00537e425",
+      "complete_match": true,
+      "equal_ids": true,
+      "equal_logps": 128,
+      "tail_equal": true,
+      "contrast": -0.0004038661698461815,
+      "input_norm": 2.9911414780847734,
+      "distance_to_original": 1.0152543450631193,
+      "nearest_vocabulary_id": 260,
+      "distance_to_nearest": 1.0152543450631193,
+      "raw_dense_sha256": "c8829fa9ec79705f85b7c28153ea3d7488b56a4f4b9925496c35c814dfc25cd0"
+    }
+  ],
+  "iterations": [
+    {
+      "side": 1,
+      "step": 0,
+      "projected_gradient": 0.0004125027546390722,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": 0.0001932451041445453,
+      "complete_match": true
+    },
+    {
+      "side": 1,
+      "step": 1,
+      "projected_gradient": 0.00042978591317643125,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": 0.0002460991930868725,
+      "complete_match": true
+    },
+    {
+      "side": 1,
+      "step": 2,
+      "projected_gradient": 0.0004518520912505955,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": 0.00030190291515734893,
+      "complete_match": true
+    },
+    {
+      "side": 1,
+      "step": 3,
+      "projected_gradient": 0.00047906259418211566,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": 0.0003612679766447184,
+      "complete_match": true
+    },
+    {
+      "side": 1,
+      "step": 4,
+      "projected_gradient": 0.0005111489923898273,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": 0.00042473729729471804,
+      "complete_match": true
+    },
+    {
+      "side": -1,
+      "step": 0,
+      "projected_gradient": 0.0003965544252645626,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": -0.0001878313161306766,
+      "complete_match": true
+    },
+    {
+      "side": -1,
+      "step": 1,
+      "projected_gradient": 0.0004104370214510728,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": -0.000238102063159773,
+      "complete_match": true
+    },
+    {
+      "side": -1,
+      "step": 2,
+      "projected_gradient": 0.00042797142544536863,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": -0.00029066079820361246,
+      "complete_match": true
+    },
+    {
+      "side": -1,
+      "step": 3,
+      "projected_gradient": 0.0004485165922164989,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": -0.00034583448115364096,
+      "complete_match": true
+    },
+    {
+      "side": -1,
+      "step": 4,
+      "projected_gradient": 0.0004714577596163225,
+      "trial_size": 0.12,
+      "accepted": true,
+      "contrast": -0.0004038661698461815,
+      "complete_match": true
+    }
+  ],
+  "merit_contrast_weight": 1.0,
+  "original_gguf_sha256": "f535f83ec568d040f88ddc04a199fa6da90923bbb41d4dcaed02caa924d6ef57",
+  "source_sha256": "00896ec22cc74f90974b049dfd50fd69ccd371ed8c0833472cfe5232b9438f01",
+  "inputs_sha256": "a6f149608c68c40493614f44384cfe53fd11c4441f92f4bc796e401676408d23",
+  "roots": [
+    {
+      "packet_sha256": "d1cea8c5dd8bdee50a0e82aceffb39ae10ae9309fe514e0aeedf74d00537e425",
+      "complete_match": true,
+      "equal_ids": true,
+      "equal_logps": 128,
+      "tail_equal": true,
+      "contrast": 0.00042473729729471804,
+      "input_norm": 2.980808752988833,
+      "distance_to_original": 0.979858329483351,
+      "nearest_vocabulary_id": 260,
+      "distance_to_nearest": 0.979858329483351,
+      "raw_dense_sha256": "bf724234c5003176d9e407c59039d6164229649b541fa090f86cc99701f36442"
+    },
+    {
+      "packet_sha256": "d1cea8c5dd8bdee50a0e82aceffb39ae10ae9309fe514e0aeedf74d00537e425",
+      "complete_match": true,
+      "equal_ids": true,
+      "equal_logps": 128,
+      "tail_equal": true,
+      "contrast": -0.0004038661698461815,
+      "input_norm": 2.9911414780847734,
+      "distance_to_original": 1.0152543450631193,
+      "nearest_vocabulary_id": 260,
+      "distance_to_nearest": 1.0152543450631193,
+      "raw_dense_sha256": "c8829fa9ec79705f85b7c28153ea3d7488b56a4f4b9925496c35c814dfc25cd0"
+    }
+  ],
+  "same_input_reruns": [
+    {
+      "ggml_packet_sha256": "b3e8d1554e10a819befbcf56b53b99147c6a95dca45c3c6324356e1eeb97e12f",
+      "ggml_matches_archived": false,
+      "ggml_teacher_and_both_rerun_candidates": 0.003199991274222767,
+      "fp64_teacher_and_both_rerun_ggml_candidates": 0.0031656075285084076,
+      "candidate_logits_sha256": [
+        "759696e563f4587e52391d9f7112d72a6752ba279f57a056f1a5f969988fd5ec",
+        "70fe089837ca28fa6fc337409919d01dbfc2c93e93f25f904ec9067ec0ccd714"
+      ]
+    },
+    {
+      "ggml_packet_sha256": "0823cacbbd3545b8348ef5ba93223efec0b50d7efb05bf232a2f204067a7d12d",
+      "ggml_matches_archived": false,
+      "ggml_teacher_and_both_rerun_candidates": 0.011819502161250509,
+      "fp64_teacher_and_both_rerun_ggml_candidates": 0.011773806750963968,
+      "candidate_logits_sha256": [
+        "4fc9c81f33b22dadd330e7879114961f41866a8310123b67472146528055c616",
+        "bcbad4ce2154f737ad698f40a8685d745557a6e5c353a30ea9f72cdee65b2ceb"
+      ]
+    }
+  ],
+  "changed_target": {
+    "central": {
+      "packet_sha256": "d1cea8c5dd8bdee50a0e82aceffb39ae10ae9309fe514e0aeedf74d00537e425",
+      "complete_match": true,
+      "equal_ids": true,
+      "equal_logps": 128,
+      "tail_equal": true,
+      "contrast": -2.0816681711721685e-17,
+      "input_norm": 2.8449036663738485,
+      "distance_to_original": 0.3483635468891275,
+      "nearest_vocabulary_id": 260,
+      "distance_to_nearest": 0.3483635468891275,
+      "raw_dense_sha256": "b14e0600b82fdbe262cb3ffd23774ced551cfb21d2590403a9e7beaffb947d06"
+    },
+    "archived_packet_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+    "baseline_packet_sha256": "d1cea8c5dd8bdee50a0e82aceffb39ae10ae9309fe514e0aeedf74d00537e425",
+    "held_top_and_guard_count": 140,
+    "requested_margin": 0.0004,
+    "starting_inputs_sha256": "e21df39127e1f1b3595a6cb838c8e89375abf0dc120b611f43e2ae97d9d29e30"
+  }
+}

@@ -386,6 +386,7 @@ def main():
     transport = subprocess.check_output([sys.executable, "-B", ROOT/"transport-trial/report.py", ev])
     same(json.loads(transport), read(ev/"summary.json"), "paired HTTP transport")
     print("Paired HTTP transport: 140 batches, 35 calibrations; all five settings verified.")
+    subprocess.run([sys.executable, "-B", ROOT/"reachability-followup/check_receipts.py"], check=True)
     print("All prospective core tables verified.")
 
 

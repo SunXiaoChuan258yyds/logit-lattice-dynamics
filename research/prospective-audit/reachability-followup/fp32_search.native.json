@@ -1,0 +1,223 @@
+{
+  "backend": "PyTorch CPU FP32, torch.mv on contiguous 384/192 feature blocks then FP32 add",
+  "torch": "2.6.0+cpu",
+  "threads": 1,
+  "input_rows_sha256": [
+    "778913a7254d743c2d79ad5aa2f8cd44eb0a7413f9106f06c756a9308a492c59",
+    "73f2d0c6ae64fad3bd1fb2690a82a839affee932368910a0fdf5d9764ed407d2",
+    "c5bc0bfb8613641d4dc65f79be55a69b7519be4b104cdf8c24832ee8035f4c30"
+  ],
+  "observed_packet_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+  "results": [
+    {
+      "operand": {
+        "full_bytes_equal": false,
+        "packet_sha256": "50c34fbc04529288dcf872d58a9c172ea184d292262884c09fc24ecb76a2c613",
+        "ids_equal": false,
+        "probability_words": 0,
+        "tail_equal": false,
+        "raw_top": 128,
+        "contrast": 0.012386716772107493,
+        "kl_bartowski": 0.8919985874962971,
+        "kl_mradermacher": 0.8796118707241896,
+        "rms_radius_squared": 960.101732463452,
+        "logits_sha256": "171c6fc336ecc1d59a4dfb084273b5d63647b711601ce4742370eb520b175ca6",
+        "operand_sha256": "47deed190038f4dac88b63c72cb7573489bce6c70c60fe3c7b34c96e6b2e93a9"
+      },
+      "attempted_full_head_rows": 245,
+      "blend_trials": [
+        {
+          "blend": 1.0,
+          "observation": {
+            "full_bytes_equal": false,
+            "packet_sha256": "d088106341eeb02531e7cac65d01657d5ac68f6f4c867d7e869f01ac6616af58",
+            "ids_equal": false,
+            "probability_words": 0,
+            "tail_equal": false,
+            "raw_top": 128,
+            "contrast": 0.012386735732904705,
+            "kl_bartowski": 0.892000724120231,
+            "kl_mradermacher": 0.8796139883873255,
+            "rms_radius_squared": 960.1017307369341,
+            "logits_sha256": "97e0961b951cc942f6bc9492fe43624b8ecda9bc252af6285ff1a9afc89807f8",
+            "operand_sha256": "c5a6b492dd1cc35c7c573cdf24668bb3a3cd6343a04247fda08c8b69d9a34ca9"
+          }
+        },
+        {
+          "blend": 0.8,
+          "observation": {
+            "full_bytes_equal": false,
+            "packet_sha256": "be63d5af25cd9341e64968871a74c00489ffc4731694e146a2c2fa318f6180a0",
+            "ids_equal": false,
+            "probability_words": 0,
+            "tail_equal": false,
+            "raw_top": 128,
+            "contrast": 0.014286870295002072,
+            "kl_bartowski": 0.9102396091900491,
+            "kl_mradermacher": 0.8959527388950468,
+            "rms_radius_squared": 928.7967850276203,
+            "logits_sha256": "3aed45bdb881d6a27b22a2b2c6e4a87ebbcb18574ff8d847ad4fa99a5bbc5509",
+            "operand_sha256": "94ae312e6e231bb7d983f4430b0614b4c70fb7e05159542bb153a1ef058f3bc5"
+          }
+        },
+        {
+          "blend": 0.55,
+          "observation": {
+            "full_bytes_equal": false,
+            "packet_sha256": "0cfe6dc1f18408743ecf299ed7b7911b7b726701d496e8a4ac275372eef78011",
+            "ids_equal": false,
+            "probability_words": 0,
+            "tail_equal": false,
+            "raw_top": 128,
+            "contrast": 0.013437648813255262,
+            "kl_bartowski": 0.9194410795732356,
+            "kl_mradermacher": 0.9060034307599807,
+            "rms_radius_squared": 871.649951051266,
+            "logits_sha256": "db6bd3fce4e2bcb40ec07c13543fc5045e83db7ab58026881b8e7e56e72d7a33",
+            "operand_sha256": "2d3476ab215b93140afe51061e3ea77a4e335f7a21f3c6446cdfd89e789fb2cd"
+          }
+        },
+        {
+          "blend": 0.3,
+          "observation": {
+            "full_bytes_equal": false,
+            "packet_sha256": "8dd9e15944166e3987788f47588d5cee9acce4018b9d5ea82c0d4b104af3288e",
+            "ids_equal": false,
+            "probability_words": 0,
+            "tail_equal": false,
+            "raw_top": 128,
+            "contrast": 0.012213271575757849,
+            "kl_bartowski": 0.9200037167717061,
+            "kl_mradermacher": 0.9077904451959484,
+            "rms_radius_squared": 806.9713787450838,
+            "logits_sha256": "56115cf47afd849d42dedf360c3227808a1e757e41457304694e42e4497bcf0a",
+            "operand_sha256": "f907178c2097bec74f7d64f2127179184ee9965cafced3850cc0af1ef62652ce"
+          }
+        },
+        {
+          "blend": 0.0,
+          "observation": {
+            "full_bytes_equal": false,
+            "packet_sha256": "8eaba2390781b39ef71ad09cbb6137d64131e8eb965c523cd9b6eaa1731d654b",
+            "ids_equal": false,
+            "probability_words": 0,
+            "tail_equal": false,
+            "raw_top": 128,
+            "contrast": 0.011806366815699684,
+            "kl_bartowski": 0.9440556124295543,
+            "kl_mradermacher": 0.9322492456138549,
+            "rms_radius_squared": 811.3057187673385,
+            "logits_sha256": "e694db30e6f58d39abc10cfba77100c6b21db36204d7b66944ee262a3081ce6d",
+            "operand_sha256": "2690d37f061d844e0fc4d4c2d5bca46eaaefb860a2f506bc168710f9098c4c77"
+          }
+        }
+      ]
+    },
+    {
+      "operand": {
+        "full_bytes_equal": false,
+        "packet_sha256": "95b89a9dae2688e61e110c93b27de6b1cc335e9635308bfeb0292aa4ffc14a36",
+        "ids_equal": false,
+        "probability_words": 0,
+        "tail_equal": false,
+        "raw_top": 128,
+        "contrast": 0.00581078711382994,
+        "kl_bartowski": 0.8758554765566924,
+        "kl_mradermacher": 0.8700446894428626,
+        "rms_radius_squared": 1008.5633185457477,
+        "logits_sha256": "d87755439ac89cbc616821826fc2ca51b28ded866ea54f7f0ce73f7953bec0e4",
+        "operand_sha256": "8af7fda7bcd5f412c4a2d744607c1757f2654097a1577ab5026abd9554e9839b"
+      },
+      "attempted_full_head_rows": 245,
+      "blend_trials": [
+        {
+          "blend": 1.0,
+          "observation": {
+            "full_bytes_equal": false,
+            "packet_sha256": "8750b0119286a5a27e154ad99b8c8e50a86cd9862fcbeaa9c7db3fafdb095df3",
+            "ids_equal": false,
+            "probability_words": 0,
+            "tail_equal": false,
+            "raw_top": 128,
+            "contrast": 0.0058107870074203365,
+            "kl_bartowski": 0.8758574765853662,
+            "kl_mradermacher": 0.8700466895779455,
+            "rms_radius_squared": 1008.5633148684923,
+            "logits_sha256": "161fe3ace5797589ff22f6500362c142d94b2d91c28d2d4d4c05fe6a8381e1ea",
+            "operand_sha256": "63d8ae563a882565b9c3ebee935c835840bd8c8f04e3e4b9a6a4156fc2674715"
+          }
+        },
+        {
+          "blend": 0.8,
+          "observation": {
+            "full_bytes_equal": false,
+            "packet_sha256": "d23afe810c8f2c1c1b08c062c26c0deb37a9859956faf9154a3fff29666ad711",
+            "ids_equal": false,
+            "probability_words": 0,
+            "tail_equal": false,
+            "raw_top": 128,
+            "contrast": 0.006685825480775275,
+            "kl_bartowski": 0.886940169505638,
+            "kl_mradermacher": 0.8802543440248622,
+            "rms_radius_squared": 943.6957590573561,
+            "logits_sha256": "382ae273114096ab50e95f62f69a21df09664be7aede42de021d39b0ba2489ff",
+            "operand_sha256": "500b706cfd0eef66498369ff6f978f5f96218f823a331b1ddb56137120699ce2"
+          }
+        },
+        {
+          "blend": 0.55,
+          "observation": {
+            "full_bytes_equal": false,
+            "packet_sha256": "bd73a4481e5bdc1a9b90d4f5a6520e9ca2d8d58b6d4eb4a8739976000176d8cd",
+            "ids_equal": false,
+            "probability_words": 0,
+            "tail_equal": false,
+            "raw_top": 128,
+            "contrast": 0.007423807729602622,
+            "kl_bartowski": 0.9029608222367681,
+            "kl_mradermacher": 0.8955370145071662,
+            "rms_radius_squared": 893.2580897998588,
+            "logits_sha256": "032d3ac79707c58ee8578e38f5bd505d2341bef549aeb942a0ca83a7eb890572",
+            "operand_sha256": "68eeb40adadde506cbf3067bb9eb23066794c288dbec376f8464288403218ed8"
+          }
+        },
+        {
+          "blend": 0.3,
+          "observation": {
+            "full_bytes_equal": false,
+            "packet_sha256": "f7d1437b8d9d13c57698ceec2083ad7c8f7fda1e6f8689b536140525ce963ca1",
+            "ids_equal": false,
+            "probability_words": 0,
+            "tail_equal": false,
+            "raw_top": 128,
+            "contrast": 0.005349884962343385,
+            "kl_bartowski": 0.8975932493821437,
+            "kl_mradermacher": 0.8922433644198006,
+            "rms_radius_squared": 851.705762704179,
+            "logits_sha256": "b6ea4ed1c401e4e8ae92751fb7f8cba1bd4a92a32a595c84278146a49de1eba2",
+            "operand_sha256": "27fb8af61aa83b7eab8349a7df01a6dc0f205832d475a4822a802add09087d0c"
+          }
+        },
+        {
+          "blend": 0.0,
+          "observation": {
+            "full_bytes_equal": false,
+            "packet_sha256": "cfef9f96f2277e3e5863bb69214cefef9ab196f8bf13d42e75af85e429dafb4b",
+            "ids_equal": false,
+            "probability_words": 0,
+            "tail_equal": false,
+            "raw_top": 128,
+            "contrast": 0.005183556189839764,
+            "kl_bartowski": 0.9257017989969413,
+            "kl_mradermacher": 0.9205182428071021,
+            "rms_radius_squared": 849.2000734760043,
+            "logits_sha256": "fab1954792dfd2dde13723ea6d13ad77f07d8d7d7eac908b3ef3669bcc6f13a9",
+            "operand_sha256": "41bdcc4320a92a75a4e7687aaff54bf6aa0b66b5adb73838fa193100e09e85c9"
+          }
+        }
+      ]
+    }
+  ],
+  "head_tensor_sha256": "dbe321b43856cffd6920fc39ce1e9750556c3698aae47ca561652548d23dc2cd",
+  "whole_gguf_sha256": "f535f83ec568d040f88ddc04a199fa6da90923bbb41d4dcaed02caa924d6ef57"
+}

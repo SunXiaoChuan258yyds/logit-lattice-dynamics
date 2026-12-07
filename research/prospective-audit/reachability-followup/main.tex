@@ -1,0 +1,18 @@
+\paragraph{A sparse ambiguity inside one frozen teacher.}
+For SmolLM2-135M-Instruct on LAMBADA-1790, retain the Bartowski and mradermacher candidate rows. Can two inputs to the same teacher give the same sparse observation and opposite preferences? A real-arithmetic certificate using the released head gives two states matching the archived top-128 probabilities and a common log partition. Their KL contrasts exceed \(+0.00435\) and fall below \(-0.00720\) nat. Full binary64 CPU replays of all 30 layers reproduced the 1,540 archived bytes at two continuous single-position inputs. These first inputs had norms above 5,271; the largest vocabulary embedding has norm 7.495 when rounded upward.
+
+With the original first 66 tokens fixed, we next selected a soft input at the decision boundary and held its \emph{new} packet fixed. Two final embeddings at distances 0.980 and 1.015 from the original word still had that word as their nearest vocabulary item. The full decoder wrote identical packets and gave fixed-row gaps \(+0.000425\) and \(-0.000404\) nat. Every randomized rule using this observation has worst expected excess at least \(0.0002070>\gamma\). If both candidate models also read the changed inputs, both gaps become positive. The result depends on the input contract and numerical backend (Appendix~\ref{app:soft}).
+
+We then publicly registered four unused texts and predicted at least one fixed-head reversal before collecting their teacher or candidate rows. All trials used the same two quantizations, writer, tolerance and search limits. Table~\ref{tab:heldouthead} reports each native teacher's contrast and the extremes obtained under its complete archived sparse observation. The search found both material signs twice. For Wiki-1733 the retained probabilities alone exclude a negative contrast; for LAMBADA-1420 the finite search left the question open.
+
+\begin{table}[t]
+\caption{Four preregistered contexts, in nat/position. The last two columns are scores of actual terminal operands matching all 1,540 archived bytes on a common published head.}\label{tab:heldouthead}
+\centering\small\setlength{\tabcolsep}{3.8pt}
+\begin{tabular}{lrrr}\toprule
+Context & Original & Lowest found & Highest found\\ \midrule
+LAMBADA-5003 & .00216 & $-.00353$ & .01018\\
+LAMBADA-1420 & .01924 & .01455 & .02302\\
+Wiki-1733 & .01529 & .01459 & .01611\\
+Wiki-1087 & .00097 & $-.00684$ & .01478\\\bottomrule
+\end{tabular}
+\end{table}

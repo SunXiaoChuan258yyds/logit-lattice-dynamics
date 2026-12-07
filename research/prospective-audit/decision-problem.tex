@@ -10,6 +10,7 @@ A point reader fills in missing probabilities and ranks the resulting scores.
 A certificate answers a different operational question. If a second evaluator
 obtained the original teacher rows, could it demonstrate that the chosen file
 missed the tolerance? Here the tolerance is \(10^{-4}\) nat per predicted token.
+For the fixed-weight stress test we keep the candidate input and rows public and permit a hidden continuous change to the teacher's last input embedding. The byte reader receives the same observations under the two teacher inputs. A separate control recomputes all candidates on those inputs. The ordinary shared-token protocol fixes the prompt for all models and defines the empirical comparisons.
 
 The difference of two forward divergences has no teacher entropy term:
 \begin{equation}

@@ -1,0 +1,57 @@
+{
+  "torch": "2.6.0+cpu",
+  "threads": 2,
+  "source_sha256": "00896ec22cc74f90974b049dfd50fd69ccd371ed8c0833472cfe5232b9438f01",
+  "head_sha256": "dbe321b43856cffd6920fc39ce1e9750556c3698aae47ca561652548d23dc2cd",
+  "observed_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+  "trials": [
+    {
+      "dtype": "torch.float32",
+      "roots": [
+        {
+          "packet_sha256": "7111efdd6b9f6a58143c9eea43bae63550aef795b74e2356afc19456372fcdbe",
+          "equal_archived_bytes": false,
+          "equal_ids": true,
+          "equal_logps": 0,
+          "equal_tail": false,
+          "contrast": 0.0053901621489902815,
+          "logits_sha256": "c0f667beb0314ca2fd3ea9e7e118145d89dc363db17425dcde4028f8bf02d320"
+        },
+        {
+          "packet_sha256": "da398a71e21de3facde5fbf79bdc45fa941617e0fdaa4382ee139cf8b25cad5b",
+          "equal_archived_bytes": false,
+          "equal_ids": true,
+          "equal_logps": 0,
+          "equal_tail": false,
+          "contrast": -0.008241514185736685,
+          "logits_sha256": "7cf1ed5a7c30e3537ce24b9c76d1950830767003f715f8c2483ddbddca0c542f"
+        }
+      ],
+      "pair_bytes_equal": false
+    },
+    {
+      "dtype": "torch.float64",
+      "roots": [
+        {
+          "packet_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+          "equal_archived_bytes": true,
+          "equal_ids": true,
+          "equal_logps": 128,
+          "equal_tail": true,
+          "contrast": 0.005390151566506086,
+          "logits_sha256": "e064caa2a7e0eb1510592ce20f1c5e2ef7d420f200eda000f430db922d97b8ca"
+        },
+        {
+          "packet_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+          "equal_archived_bytes": true,
+          "equal_ids": true,
+          "equal_logps": 128,
+          "equal_tail": true,
+          "contrast": -0.008241465745449213,
+          "logits_sha256": "6d0c0409c3d3b207dcb3729a6180797739d25ef7082332a9bbec4079e7f1d3bf"
+        }
+      ],
+      "pair_bytes_equal": true
+    }
+  ]
+}

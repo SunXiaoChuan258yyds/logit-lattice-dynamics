@@ -1,0 +1,448 @@
+{
+  "torch": "2.6.0+cpu",
+  "threads": 2,
+  "checkpoint_sha256": "f535f83ec568d040f88ddc04a199fa6da90923bbb41d4dcaed02caa924d6ef57",
+  "head_sha256": "dbe321b43856cffd6920fc39ce1e9750556c3698aae47ca561652548d23dc2cd",
+  "all_tensor_count": 272,
+  "rms_epsilon": 9.999999747378752e-06,
+  "input_contract": "one externally supplied 576-dimensional binary64 embedding, no prefix or BOS, RoPE position zero",
+  "observed_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+  "inputs_sha256": "41fb8d957c5186cb29c594771564f5f07cfad538a9b4d8941d299a987ab3f30a",
+  "control": {
+    "token_id": 42,
+    "ggml_top": 198,
+    "fp64_top": 198,
+    "logit_rmse": 0.0027499289610856434,
+    "max_logit_difference": 0.004765497583679945,
+    "ggml_sha256": "5925f1bd6542c7b4877b1e082cd1422137d8e60bc4259226f13f6bc2fa2a8c5a",
+    "fp64_sha256": "2b346616d899f00b028bd63c0a4e5f4a651a09ace34cf54089ba17a0d7b26bed"
+  },
+  "attempts": [
+    {
+      "pre_final_rms_denominator": 2.0,
+      "inverse_steps": [
+        {
+          "layer": 29,
+          "sublayer": "ffn",
+          "iterations": 41,
+          "direct_residual": 2.7355895326763857e-12
+        },
+        {
+          "layer": 29,
+          "sublayer": "attn",
+          "iterations": 19,
+          "direct_residual": 3.097966327914037e-12
+        },
+        {
+          "layer": 28,
+          "sublayer": "ffn",
+          "iterations": 35,
+          "direct_residual": 4.831690603168681e-12
+        },
+        {
+          "layer": 28,
+          "sublayer": "attn",
+          "iterations": 34,
+          "direct_residual": 9.166001291305292e-12
+        },
+        {
+          "layer": 27,
+          "sublayer": "ffn",
+          "iterations": 22,
+          "direct_residual": 3.3928415632544784e-12
+        },
+        {
+          "layer": 27,
+          "sublayer": "attn",
+          "iterations": 20,
+          "direct_residual": 9.751310869887675e-12
+        },
+        {
+          "layer": 26,
+          "sublayer": "ffn",
+          "iterations": 14,
+          "direct_residual": 1.6979750938617144e-12
+        },
+        {
+          "layer": 26,
+          "sublayer": "attn",
+          "iterations": 21,
+          "direct_residual": 7.370104526671639e-12
+        },
+        {
+          "layer": 25,
+          "sublayer": "ffn",
+          "iterations": 25,
+          "direct_residual": 5.7411853049416095e-12
+        },
+        {
+          "layer": 25,
+          "sublayer": "attn",
+          "iterations": 13,
+          "direct_residual": 2.1445067943659524e-12
+        },
+        {
+          "layer": 24,
+          "sublayer": "ffn",
+          "iterations": 13,
+          "direct_residual": 8.091305403468141e-12
+        },
+        {
+          "layer": 24,
+          "sublayer": "attn",
+          "iterations": 15,
+          "direct_residual": 7.320810624378282e-12
+        },
+        {
+          "layer": 23,
+          "sublayer": "ffn",
+          "iterations": 13,
+          "direct_residual": 3.424815986363683e-12
+        },
+        {
+          "layer": 23,
+          "sublayer": "attn",
+          "iterations": 14,
+          "direct_residual": 1.4992451724538114e-12
+        },
+        {
+          "layer": 22,
+          "sublayer": "ffn",
+          "iterations": 13,
+          "direct_residual": 1.120881165661558e-12
+        },
+        {
+          "layer": 22,
+          "sublayer": "attn",
+          "iterations": 13,
+          "direct_residual": 7.0903283244661e-12
+        },
+        {
+          "layer": 21,
+          "sublayer": "ffn",
+          "iterations": 12,
+          "direct_residual": 1.6466827901240322e-12
+        },
+        {
+          "layer": 21,
+          "sublayer": "attn",
+          "iterations": 13,
+          "direct_residual": 1.0835776720341528e-12
+        },
+        {
+          "layer": 20,
+          "sublayer": "ffn",
+          "iterations": 11,
+          "direct_residual": 1.935340776526573e-12
+        },
+        {
+          "layer": 20,
+          "sublayer": "attn",
+          "iterations": 14,
+          "direct_residual": 8.611777957412414e-12
+        },
+        {
+          "layer": 19,
+          "sublayer": "ffn",
+          "iterations": 11,
+          "direct_residual": 8.929745831665059e-12
+        },
+        {
+          "layer": 19,
+          "sublayer": "attn",
+          "iterations": 14,
+          "direct_residual": 4.444444812179427e-12
+        },
+        {
+          "layer": 18,
+          "sublayer": "ffn",
+          "iterations": 13,
+          "direct_residual": 9.50350909079134e-13
+        },
+        {
+          "layer": 18,
+          "sublayer": "attn",
+          "iterations": 14,
+          "direct_residual": 6.17284001691587e-12
+        },
+        {
+          "layer": 17,
+          "sublayer": "ffn",
+          "iterations": 12,
+          "direct_residual": 5.6772364587232005e-12
+        },
+        {
+          "layer": 17,
+          "sublayer": "attn",
+          "iterations": 9,
+          "direct_residual": 6.0893512454640586e-12
+        },
+        {
+          "layer": 16,
+          "sublayer": "ffn",
+          "iterations": 11,
+          "direct_residual": 7.014833158791589e-12
+        },
+        {
+          "layer": 16,
+          "sublayer": "attn",
+          "iterations": 11,
+          "direct_residual": 6.235012506294879e-13
+        },
+        {
+          "layer": 15,
+          "sublayer": "ffn",
+          "iterations": 12,
+          "direct_residual": 9.659828492658562e-12
+        },
+        {
+          "layer": 15,
+          "sublayer": "attn",
+          "iterations": 11,
+          "direct_residual": 1.8038903704109543e-12
+        },
+        {
+          "layer": 14,
+          "sublayer": "ffn",
+          "iterations": 12,
+          "direct_residual": 4.298783551348606e-12
+        },
+        {
+          "layer": 14,
+          "sublayer": "attn",
+          "iterations": 11,
+          "direct_residual": 2.035704937952687e-12
+        },
+        {
+          "layer": 13,
+          "sublayer": "ffn",
+          "iterations": 12,
+          "direct_residual": 9.972467296393006e-12
+        },
+        {
+          "layer": 13,
+          "sublayer": "attn",
+          "iterations": 9,
+          "direct_residual": 7.110756428119203e-12
+        },
+        {
+          "layer": 12,
+          "sublayer": "ffn",
+          "iterations": 13,
+          "direct_residual": 2.3376856006507296e-12
+        },
+        {
+          "layer": 12,
+          "sublayer": "attn",
+          "iterations": 9,
+          "direct_residual": 5.820233184294921e-12
+        },
+        {
+          "layer": 11,
+          "sublayer": "ffn",
+          "iterations": 12,
+          "direct_residual": 1.3926637620897964e-12
+        },
+        {
+          "layer": 11,
+          "sublayer": "attn",
+          "iterations": 8,
+          "direct_residual": 1.857625164802812e-12
+        },
+        {
+          "layer": 10,
+          "sublayer": "ffn",
+          "iterations": 12,
+          "direct_residual": 7.123190925995004e-13
+        },
+        {
+          "layer": 10,
+          "sublayer": "attn",
+          "iterations": 8,
+          "direct_residual": 3.460787212361538e-12
+        },
+        {
+          "layer": 9,
+          "sublayer": "ffn",
+          "iterations": 11,
+          "direct_residual": 9.299228054260311e-13
+        },
+        {
+          "layer": 9,
+          "sublayer": "attn",
+          "iterations": 8,
+          "direct_residual": 4.734879155421368e-12
+        },
+        {
+          "layer": 8,
+          "sublayer": "ffn",
+          "iterations": 11,
+          "direct_residual": 4.106937012693379e-12
+        },
+        {
+          "layer": 8,
+          "sublayer": "attn",
+          "iterations": 8,
+          "direct_residual": 6.7266192615988984e-12
+        },
+        {
+          "layer": 7,
+          "sublayer": "ffn",
+          "iterations": 10,
+          "direct_residual": 2.7213786779611837e-12
+        },
+        {
+          "layer": 7,
+          "sublayer": "attn",
+          "iterations": 8,
+          "direct_residual": 5.075606601678828e-12
+        },
+        {
+          "layer": 6,
+          "sublayer": "ffn",
+          "iterations": 10,
+          "direct_residual": 7.963074644123935e-13
+        },
+        {
+          "layer": 6,
+          "sublayer": "attn",
+          "iterations": 8,
+          "direct_residual": 1.9468870959826745e-12
+        },
+        {
+          "layer": 5,
+          "sublayer": "ffn",
+          "iterations": 11,
+          "direct_residual": 4.487965554744733e-12
+        },
+        {
+          "layer": 5,
+          "sublayer": "attn",
+          "iterations": 8,
+          "direct_residual": 7.348788244598836e-12
+        },
+        {
+          "layer": 4,
+          "sublayer": "ffn",
+          "iterations": 11,
+          "direct_residual": 5.684341886080801e-13
+        },
+        {
+          "layer": 4,
+          "sublayer": "attn",
+          "iterations": 8,
+          "direct_residual": 9.681144774731365e-13
+        },
+        {
+          "layer": 3,
+          "sublayer": "ffn",
+          "iterations": 10,
+          "direct_residual": 4.947153797729698e-13
+        },
+        {
+          "layer": 3,
+          "sublayer": "attn",
+          "iterations": 8,
+          "direct_residual": 2.4229507289419416e-12
+        },
+        {
+          "layer": 2,
+          "sublayer": "ffn",
+          "iterations": 10,
+          "direct_residual": 3.0304647680168273e-12
+        },
+        {
+          "layer": 2,
+          "sublayer": "attn",
+          "iterations": 9,
+          "direct_residual": 2.8776980798284058e-12
+        },
+        {
+          "layer": 1,
+          "sublayer": "ffn",
+          "iterations": 11,
+          "direct_residual": 1.7763568394002505e-12
+        },
+        {
+          "layer": 1,
+          "sublayer": "attn",
+          "iterations": 7,
+          "direct_residual": 3.446132268436486e-13
+        },
+        {
+          "layer": 0,
+          "sublayer": "ffn",
+          "iterations": 7,
+          "direct_residual": 3.4166003359814567e-12
+        },
+        {
+          "layer": 0,
+          "sublayer": "attn",
+          "iterations": 5,
+          "direct_residual": 3.390621117205228e-13
+        }
+      ],
+      "inverse_finished": true,
+      "physical_roots": [
+        {
+          "complete_record_equal": true,
+          "physical_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+          "top_ids_equal": true,
+          "equal_logprob_count": 128,
+          "tail_equal": true,
+          "contrast": 0.005300350099525086,
+          "input_l2": 5271.7784225703645,
+          "max_pre_residual": 3.021405348135886e-11,
+          "max_hidden_residual": 2.656030950731747e-11,
+          "dense_sha256": "8b7de3333f8f32eed7d80939038a152f16afd993e8bd7571abd30e44a94e72c5"
+        },
+        {
+          "complete_record_equal": true,
+          "physical_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+          "top_ids_equal": true,
+          "equal_logprob_count": 128,
+          "tail_equal": true,
+          "contrast": -0.008423534335446927,
+          "input_l2": 5272.2810993485655,
+          "max_pre_residual": 3.113964641698885e-11,
+          "max_hidden_residual": 2.78415068777349e-11,
+          "dense_sha256": "3a329812d24ba9be2a7750d62b76109fc2702ee4333dd60eb4f387be3f7a255c"
+        }
+      ]
+    }
+  ],
+  "roots": [
+    {
+      "complete_record_equal": true,
+      "physical_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+      "top_ids_equal": true,
+      "equal_logprob_count": 128,
+      "tail_equal": true,
+      "contrast": 0.005300350099525086,
+      "input_l2": 5271.7784225703645,
+      "max_pre_residual": 3.021405348135886e-11,
+      "max_hidden_residual": 2.656030950731747e-11,
+      "dense_sha256": "8b7de3333f8f32eed7d80939038a152f16afd993e8bd7571abd30e44a94e72c5"
+    },
+    {
+      "complete_record_equal": true,
+      "physical_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+      "top_ids_equal": true,
+      "equal_logprob_count": 128,
+      "tail_equal": true,
+      "contrast": -0.008423534335446927,
+      "input_l2": 5272.2810993485655,
+      "max_pre_residual": 3.113964641698885e-11,
+      "max_hidden_residual": 2.78415068777349e-11,
+      "dense_sha256": "3a329812d24ba9be2a7750d62b76109fc2702ee4333dd60eb4f387be3f7a255c"
+    }
+  ],
+  "candidate_npy_sha256": [
+    "73f2d0c6ae64fad3bd1fb2690a82a839affee932368910a0fdf5d9764ed407d2",
+    "c5bc0bfb8613641d4dc65f79be55a69b7519be4b104cdf8c24832ee8035f4c30"
+  ],
+  "token_embedding_l2_range": [
+    1.7930844374814623,
+    7.494417922492069
+  ]
+}

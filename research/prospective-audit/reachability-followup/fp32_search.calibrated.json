@@ -1,0 +1,91 @@
+{
+  "backend": "PyTorch CPU FP32, two contiguous torch.mv calls then FP32 add",
+  "layout": "calibrated",
+  "cut": 432,
+  "order_sha256": "808b97d7db8151f0f588de3e52c8bfb7a6565c0eb227dabcc18230c0dfdeae44",
+  "anchor_sha256": "4ad63205c0b1a721d7ce2e3e25fcb969d57ae7cf432ecc4ef91dc658f378c0a7",
+  "torch": "2.6.0+cpu",
+  "threads": 1,
+  "input_rows_sha256": [
+    "778913a7254d743c2d79ad5aa2f8cd44eb0a7413f9106f06c756a9308a492c59",
+    "73f2d0c6ae64fad3bd1fb2690a82a839affee932368910a0fdf5d9764ed407d2",
+    "c5bc0bfb8613641d4dc65f79be55a69b7519be4b104cdf8c24832ee8035f4c30"
+  ],
+  "observed_packet_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+  "results": [
+    {
+      "operand": {
+        "full_bytes_equal": true,
+        "packet_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+        "ids_equal": true,
+        "probability_words": 128,
+        "tail_equal": true,
+        "raw_top": 128,
+        "contrast": 0.006448357858530089,
+        "kl_bartowski": 0.077168445461681,
+        "kl_mradermacher": 0.07072008760315088,
+        "rms_radius_squared": 560.8104746390454,
+        "logits_sha256": "e83991b6c1403040e55842ceac3303b5c8da1db4bedd1ac0389e7c2d713d9da1",
+        "operand_sha256": "c094372acbd70d56d085bfb1a64d30af18ee6fbe73a4e6810cb451a35acaad54"
+      },
+      "attempted_full_head_rows": 26,
+      "blend_trials": [
+        {
+          "blend": 1.0,
+          "observation": {
+            "full_bytes_equal": true,
+            "packet_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+            "ids_equal": true,
+            "probability_words": 128,
+            "tail_equal": true,
+            "raw_top": 128,
+            "contrast": 0.006448357858530089,
+            "kl_bartowski": 0.077168445461681,
+            "kl_mradermacher": 0.07072008760315088,
+            "rms_radius_squared": 560.8104746390454,
+            "logits_sha256": "e83991b6c1403040e55842ceac3303b5c8da1db4bedd1ac0389e7c2d713d9da1",
+            "operand_sha256": "c094372acbd70d56d085bfb1a64d30af18ee6fbe73a4e6810cb451a35acaad54"
+          }
+        }
+      ]
+    },
+    {
+      "operand": {
+        "full_bytes_equal": true,
+        "packet_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+        "ids_equal": true,
+        "probability_words": 128,
+        "tail_equal": true,
+        "raw_top": 128,
+        "contrast": -0.0034718785058427456,
+        "kl_bartowski": 0.07755905275660942,
+        "kl_mradermacher": 0.08103093126245212,
+        "rms_radius_squared": 564.7783148781687,
+        "logits_sha256": "3a2e05e38742a6cc0c7a4f5fcabe0c0392e5bd24687329bb74ddfefbdcc66c28",
+        "operand_sha256": "31c8b8e6671dc8f1f450eb12d63d035c6a56574ec6006174040caf89f301f619"
+      },
+      "attempted_full_head_rows": 24,
+      "blend_trials": [
+        {
+          "blend": 1.0,
+          "observation": {
+            "full_bytes_equal": true,
+            "packet_sha256": "d7cdd53e9f9092228b5775303ec36292fcb4056cd9040aba900fa9ec51f26030",
+            "ids_equal": true,
+            "probability_words": 128,
+            "tail_equal": true,
+            "raw_top": 128,
+            "contrast": -0.0034718785058427456,
+            "kl_bartowski": 0.07755905275660942,
+            "kl_mradermacher": 0.08103093126245212,
+            "rms_radius_squared": 564.7783148781687,
+            "logits_sha256": "3a2e05e38742a6cc0c7a4f5fcabe0c0392e5bd24687329bb74ddfefbdcc66c28",
+            "operand_sha256": "31c8b8e6671dc8f1f450eb12d63d035c6a56574ec6006174040caf89f301f619"
+          }
+        }
+      ]
+    }
+  ],
+  "head_tensor_sha256": "dbe321b43856cffd6920fc39ce1e9750556c3698aae47ca561652548d23dc2cd",
+  "whole_gguf_sha256": "f535f83ec568d040f88ddc04a199fa6da90923bbb41d4dcaed02caa924d6ef57"
+}
