@@ -1,0 +1,814 @@
+{
+  "checkpoints": [
+    "EleutherAI/pythia-160m",
+    "ibm-granite/granite-4.0-350m",
+    "ibm-granite/granite-4.0-h-350m"
+  ],
+  "coverage": {
+    "EleutherAI/pythia-160m": {
+      "base_metadata": {
+        "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+        "gated": false,
+        "private": false,
+        "bases": [],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "naming_frame": [
+        "QuantFactory/pythia-160m-GGUF",
+        "amai-gsu/pythia-160m-Q4_K_M-GGUF",
+        "itlwas/pythia-160m-Q4_K_M-GGUF",
+        "mradermacher/pythia-160m-GGUF",
+        "mradermacher/pythia-160m-i1-GGUF",
+        "tensorblock/pythia-160m-GGUF"
+      ],
+      "excluded_name": [
+        "Felladrin/gguf-Sheared-Pythia-160m-Platypus",
+        "RichardErkhov/Audreygyj_-_pythia-160m-online-dpo-SG-merge-gguf",
+        "RichardErkhov/Audreygyj_-_pythia-160m-online-dpo-SG_test-merge-gguf",
+        "RichardErkhov/Audreygyj_-_pythia-160m-online-dpo-ground-truth-lead-merge-gguf",
+        "RichardErkhov/Crataco_-_Pythia-160M-Deduped-Adventure-gguf",
+        "RichardErkhov/EleutherAI_-_pythia-160m-deduped-gguf",
+        "RichardErkhov/EleutherAI_-_pythia-160m-seed1-gguf",
+        "RichardErkhov/EleutherAI_-_pythia-160m-seed2-gguf",
+        "RichardErkhov/EleutherAI_-_pythia-160m-seed3-gguf",
+        "RichardErkhov/EleutherAI_-_pythia-160m-v0-gguf",
+        "RichardErkhov/Felladrin_-_Sheared-Pythia-160m-Platypus-gguf",
+        "RichardErkhov/XueyingJia_-_pythia-160m-merge-gguf",
+        "RichardErkhov/XueyingJia_-_pythia-160m-stage1-dpo-SG-merge-gguf",
+        "RichardErkhov/XueyingJia_-_pythia-160m-stage2-SG-base-HH-sft-merge-gguf",
+        "RichardErkhov/irodkin_-_pythia-160m-wiki103-gguf",
+        "RichardErkhov/lomahony_-_eleuther-pythia160m-hh-sft-gguf",
+        "RichardErkhov/mia-llm_-_autotrain-pythia-160m-sft-slm-gguf",
+        "RichardErkhov/mnoukhov_-_pythia160m-sft-tldr-gguf",
+        "RichardErkhov/onlineeric_-_pythia-160m_ft_CookingRecipes-gguf",
+        "RichardErkhov/postbot_-_pythia-160m-hq-emails-gguf",
+        "RichardErkhov/vandijklab_-_pythia-160m-c2s-gguf",
+        "RichardErkhov/zhaorui-nb_-_aicup-pythia-160m-gguf",
+        "amai-gsu/pythia-160m-Q4_0-GGUF",
+        "amai-gsu/pythia-160m-Q4_K_S-GGUF",
+        "mradermacher/Pythia-160M-Deduped-Adventure-GGUF",
+        "mradermacher/Pythia-160M-Deduped-Adventure-i1-GGUF",
+        "mradermacher/pythia-160m-c2s-GGUF",
+        "mradermacher/pythia-160m-c2s-i1-GGUF",
+        "mradermacher/pythia-160m-deduped-GGUF",
+        "mradermacher/pythia-160m-deduped-i1-GGUF",
+        "mradermacher/pythia-160m-deduped-v0-GGUF",
+        "mradermacher/pythia-160m-deduped-v0-i1-GGUF",
+        "mradermacher/pythia-160m-hq-emails-GGUF",
+        "mradermacher/pythia-160m-hq-emails-i1-GGUF",
+        "mradermacher/pythia-160m-seed1-GGUF",
+        "mradermacher/pythia-160m-seed1-i1-GGUF",
+        "mradermacher/pythia-160m-seed2-GGUF",
+        "mradermacher/pythia-160m-seed2-i1-GGUF",
+        "mradermacher/pythia-160m-seed3-GGUF",
+        "mradermacher/pythia-160m-seed3-i1-GGUF",
+        "mradermacher/pythia-160m-sft-HH-2-merge-GGUF",
+        "mradermacher/pythia-160m-sft-SG-merge-GGUF",
+        "mradermacher/pythia-160m-tulu-v2-mix-GGUF",
+        "mradermacher/pythia-160m-v0-GGUF",
+        "mradermacher/pythia-160m-v0-i1-GGUF",
+        "pranil00/ONIX-pythia-160m-GGUF",
+        "tensorblock/Sheared-Pythia-160m-GGUF",
+        "tensorblock/klosax_pythia-160m-deduped-step92k-193bt-GGUF",
+        "tensorblock/pythia-160m-c2s-GGUF",
+        "tensorblock/pythia-160m-deduped-GGUF",
+        "tensorblock/pythia-160m-dolphin-extended-GGUF",
+        "tensorblock/pythia-160m-seed1-GGUF",
+        "tensorblock/pythia-160m-seed2-GGUF",
+        "tensorblock/pythia-160m-seed3-GGUF"
+      ]
+    },
+    "ibm-granite/granite-4.0-350m": {
+      "base_metadata": {
+        "revision": "bd8a1497065c0d6ba1ef19af6b0d2b14bacf71c2",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "ibm-granite/granite-4.0-350m-base"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "naming_frame": [
+        "DevQuasar/ibm-granite.granite-4.0-350m-GGUF",
+        "Mungert/granite-4.0-350m-GGUF",
+        "ibm-granite/granite-4.0-350m-GGUF",
+        "jon7009/granite-4.0-350m-Q4_K_M-GGUF",
+        "mrutkows/granite-4.0-350m-GGUF",
+        "unsloth/granite-4.0-350m-GGUF"
+      ],
+      "excluded_name": [
+        "DevQuasar/ibm-granite.granite-4.0-h-350m-GGUF",
+        "Edge-Quant/granite-4.0-350m-Q8_0-GGUF",
+        "Felladrin/gguf-sharded-Q4_K_S-granite-4.0-350m",
+        "Felladrin/gguf-sharded-Q4_K_S-granite-4.0-h-350m",
+        "Himanshusanecha/granite-4.0-350m-Q5_K_M-GGUF",
+        "MAOZEDONG5567/granite-4.0-350m-por-16384-GGUF",
+        "MichielBuisman/granite-4.0-h-350m-dutch-calibrated-gguf",
+        "Mungert/granite-4.0-h-350m-GGUF",
+        "NikolayKozloff/granite-4.0-350m-Q8_0-GGUF",
+        "NikolayKozloff/granite-4.0-h-350m-Q8_0-GGUF",
+        "aibohphobia1/ScanAtlas-Granite-4.0-350M-Planner-GGUF",
+        "aixk/granite-4.0-h-350m-base-GGUF",
+        "apptonic/granite-4.0-350m-unsloth-bnb-4bit",
+        "gagni/granite-4.0-h-350m-GGUF",
+        "glogwa68/granite-4.0-h-350m-DISTILL-gemini-5M-CTX-GGUF",
+        "glogwa68/granite-4.0-h-350m-DISTILL-gemini-think-GGUF",
+        "ibm-granite/granite-4.0-350m-base-GGUF",
+        "ibm-granite/granite-4.0-h-350m-GGUF",
+        "ibm-granite/granite-4.0-h-350m-base-GGUF",
+        "loom-draft/unsloth-granite-4.0-350m-loom",
+        "lsmdx/steph-speak-granite-4.0-h-350M-v2-GGUF",
+        "magiccodingman/Granite-4.0-H-350M-Unsloth-MXFP4-Hybrid-GGUF",
+        "magiccodingman/Granite-4.0-H-350M-Unsloth-MagicQuant-Hybrid-GGUF",
+        "martinnavs/granite-4.0-h-350m-router-kd-web4-s0-GGUF",
+        "mradermacher/Granite-4.0-350m-gabliterated-GGUF",
+        "mradermacher/Granite-4.0-350m-gabliterated-i1-GGUF",
+        "mradermacher/granite-4.0-h-350m-urdu-merged-GGUF",
+        "mrutkows/granite-4.0-350m-base-GGUF",
+        "mrutkows/granite-4.0-h-350m-GGUF",
+        "mrutkows/granite-4.0-h-350m-base-GGUF",
+        "nchapman/granite-4.0-350m-summarization-lora",
+        "taronaeo/Granite-4.0-350M-BE-GGUF",
+        "taronaeo/Granite-4.0-H-350M-BE-GGUF",
+        "unsloth/granite-4.0-h-350m-GGUF"
+      ]
+    },
+    "ibm-granite/granite-4.0-h-350m": {
+      "base_metadata": {
+        "revision": "3b17b717b8f2f5d305b0a92c1491e239aeda19c8",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "ibm-granite/granite-4.0-h-350m-base"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "naming_frame": [
+        "DevQuasar/ibm-granite.granite-4.0-h-350m-GGUF",
+        "Mungert/granite-4.0-h-350m-GGUF",
+        "gagni/granite-4.0-h-350m-GGUF",
+        "ibm-granite/granite-4.0-h-350m-GGUF",
+        "mrutkows/granite-4.0-h-350m-GGUF",
+        "unsloth/granite-4.0-h-350m-GGUF"
+      ],
+      "excluded_name": [
+        "Felladrin/gguf-sharded-Q4_K_S-granite-4.0-h-350m",
+        "Himanshusanecha/granite-4.0-350m-Q5_K_M-GGUF",
+        "MichielBuisman/granite-4.0-h-350m-dutch-calibrated-gguf",
+        "NikolayKozloff/granite-4.0-h-350m-Q8_0-GGUF",
+        "aixk/granite-4.0-h-350m-base-GGUF",
+        "glogwa68/granite-4.0-h-350m-DISTILL-gemini-5M-CTX-GGUF",
+        "glogwa68/granite-4.0-h-350m-DISTILL-gemini-think-GGUF",
+        "ibm-granite/granite-4.0-h-350m-base-GGUF",
+        "lsmdx/steph-speak-granite-4.0-h-350M-v2-GGUF",
+        "magiccodingman/Granite-4.0-H-350M-Unsloth-MXFP4-Hybrid-GGUF",
+        "magiccodingman/Granite-4.0-H-350M-Unsloth-MagicQuant-Hybrid-GGUF",
+        "martinnavs/granite-4.0-h-350m-router-kd-web4-s0-GGUF",
+        "mradermacher/granite-4.0-h-350m-urdu-merged-GGUF",
+        "mrutkows/granite-4.0-h-350m-base-GGUF",
+        "taronaeo/Granite-4.0-H-350M-BE-GGUF"
+      ]
+    }
+  },
+  "source_repositories": [
+    {
+      "base": "EleutherAI/pythia-160m",
+      "repo": "QuantFactory/pythia-160m-GGUF",
+      "metadata": {
+        "revision": "498f1c9f4c3b090e477a96ad65854d92b65e239c",
+        "gated": false,
+        "private": false,
+        "bases": [],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "eligible": [
+        {
+          "base": "EleutherAI/pythia-160m",
+          "repo": "QuantFactory/pythia-160m-GGUF",
+          "revision": "498f1c9f4c3b090e477a96ad65854d92b65e239c",
+          "filename": "pythia-160m.Q4_K_M.gguf",
+          "size": 109764928,
+          "sha256": "5f55bef2787f1e4b0ce46d441f42e6f302dc92a60d9ef20b0e3972942545b2fe",
+          "url": "https://huggingface.co/QuantFactory/pythia-160m-GGUF/resolve/498f1c9f4c3b090e477a96ad65854d92b65e239c/pythia-160m.Q4_K_M.gguf",
+          "provenance": "https://huggingface.co/QuantFactory/pythia-160m-GGUF/raw/498f1c9f4c3b090e477a96ad65854d92b65e239c/README.md",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "references": [],
+      "exclusions": []
+    },
+    {
+      "base": "EleutherAI/pythia-160m",
+      "repo": "amai-gsu/pythia-160m-Q4_K_M-GGUF",
+      "metadata": {
+        "revision": "60fafa979668e0f4177e2e849ec89fefd3c92cc9",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "EleutherAI/pythia-160m"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "eligible": [
+        {
+          "base": "EleutherAI/pythia-160m",
+          "repo": "amai-gsu/pythia-160m-Q4_K_M-GGUF",
+          "revision": "60fafa979668e0f4177e2e849ec89fefd3c92cc9",
+          "filename": "pythia-160m-q4_k_m.gguf",
+          "size": 109765152,
+          "sha256": "a0cf0b14dc8a4857ba366594e2e21f89d2e5729b5993b79a022fbf3d16e22f89",
+          "url": "https://huggingface.co/amai-gsu/pythia-160m-Q4_K_M-GGUF/resolve/60fafa979668e0f4177e2e849ec89fefd3c92cc9/pythia-160m-q4_k_m.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "references": [],
+      "exclusions": []
+    },
+    {
+      "base": "EleutherAI/pythia-160m",
+      "repo": "itlwas/pythia-160m-Q4_K_M-GGUF",
+      "metadata": {
+        "revision": "8d8a3e436f9e7eb8dd0e9f811b529a4a535b132a",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "EleutherAI/pythia-160m"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "eligible": [
+        {
+          "base": "EleutherAI/pythia-160m",
+          "repo": "itlwas/pythia-160m-Q4_K_M-GGUF",
+          "revision": "8d8a3e436f9e7eb8dd0e9f811b529a4a535b132a",
+          "filename": "pythia-160m-q4_k_m.gguf",
+          "size": 109765152,
+          "sha256": "a0cf0b14dc8a4857ba366594e2e21f89d2e5729b5993b79a022fbf3d16e22f89",
+          "url": "https://huggingface.co/itlwas/pythia-160m-Q4_K_M-GGUF/resolve/8d8a3e436f9e7eb8dd0e9f811b529a4a535b132a/pythia-160m-q4_k_m.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "references": [],
+      "exclusions": []
+    },
+    {
+      "base": "EleutherAI/pythia-160m",
+      "repo": "mradermacher/pythia-160m-GGUF",
+      "metadata": {
+        "revision": "7a79d8f693376ce9f1ba21e2c0586c3bc874e68c",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "EleutherAI/pythia-160m"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "eligible": [
+        {
+          "base": "EleutherAI/pythia-160m",
+          "repo": "mradermacher/pythia-160m-GGUF",
+          "revision": "7a79d8f693376ce9f1ba21e2c0586c3bc874e68c",
+          "filename": "pythia-160m.Q4_K_M.gguf",
+          "size": 109765408,
+          "sha256": "d203ee230ba6dce85ab4411daf096af49302bff815cc6590e33ec0b498b7a904",
+          "url": "https://huggingface.co/mradermacher/pythia-160m-GGUF/resolve/7a79d8f693376ce9f1ba21e2c0586c3bc874e68c/pythia-160m.Q4_K_M.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "base": "EleutherAI/pythia-160m",
+          "repo": "mradermacher/pythia-160m-GGUF",
+          "revision": "7a79d8f693376ce9f1ba21e2c0586c3bc874e68c",
+          "filename": "pythia-160m.f16.gguf",
+          "size": 326666272,
+          "sha256": "d1306575e79199863b98bdd4d66c8d982893d20957452eef70185cd7b1d0d8a6",
+          "url": "https://huggingface.co/mradermacher/pythia-160m-GGUF/resolve/7a79d8f693376ce9f1ba21e2c0586c3bc874e68c/pythia-160m.f16.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "exclusions": []
+    },
+    {
+      "base": "EleutherAI/pythia-160m",
+      "repo": "mradermacher/pythia-160m-i1-GGUF",
+      "metadata": {
+        "revision": "8622463dff6c68e1b010bd2ff486aaa5c172fb57",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "EleutherAI/pythia-160m"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "eligible": [
+        {
+          "base": "EleutherAI/pythia-160m",
+          "repo": "mradermacher/pythia-160m-i1-GGUF",
+          "revision": "8622463dff6c68e1b010bd2ff486aaa5c172fb57",
+          "filename": "pythia-160m.i1-Q4_K_M.gguf",
+          "size": 109765664,
+          "sha256": "26bd2e86231151bff3189042418f4ac3a071d190d6fb74647260ffbcdd1aa31a",
+          "url": "https://huggingface.co/mradermacher/pythia-160m-i1-GGUF/resolve/8622463dff6c68e1b010bd2ff486aaa5c172fb57/pythia-160m.i1-Q4_K_M.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "references": [],
+      "exclusions": []
+    },
+    {
+      "base": "EleutherAI/pythia-160m",
+      "repo": "tensorblock/pythia-160m-GGUF",
+      "metadata": {
+        "revision": "13e6905b9fb5e3ea00c5c6b9a7ad641a7af5e3b5",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "EleutherAI/pythia-160m"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "eligible": [],
+      "references": [],
+      "exclusions": []
+    },
+    {
+      "base": "ibm-granite/granite-4.0-350m",
+      "repo": "DevQuasar/ibm-granite.granite-4.0-350m-GGUF",
+      "metadata": {
+        "revision": "240dd97bc2ed6692ca56c1d1d9f7c61634ceb15c",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "ibm-granite/granite-4.0-350m"
+        ],
+        "license": []
+      },
+      "eligible": [
+        {
+          "base": "ibm-granite/granite-4.0-350m",
+          "repo": "DevQuasar/ibm-granite.granite-4.0-350m-GGUF",
+          "revision": "240dd97bc2ed6692ca56c1d1d9f7c61634ceb15c",
+          "filename": "ibm-granite.granite-4.0-350m.Q4_K_M.gguf",
+          "size": 236985760,
+          "sha256": "e622658108a4c1082d7d136b0502762be41cb75052c4210520d12f675e5e33e4",
+          "url": "https://huggingface.co/DevQuasar/ibm-granite.granite-4.0-350m-GGUF/resolve/240dd97bc2ed6692ca56c1d1d9f7c61634ceb15c/ibm-granite.granite-4.0-350m.Q4_K_M.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "upstream Apache-2.0; derivative unspecified"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "base": "ibm-granite/granite-4.0-350m",
+          "repo": "DevQuasar/ibm-granite.granite-4.0-350m-GGUF",
+          "revision": "240dd97bc2ed6692ca56c1d1d9f7c61634ceb15c",
+          "filename": "ibm-granite.granite-4.0-350m.f16.gguf",
+          "size": 708439456,
+          "sha256": "39f2ce7b3f6130b6759726f537d5a7e2a5c6870165e818650852ec5cf9d434e6",
+          "url": "https://huggingface.co/DevQuasar/ibm-granite.granite-4.0-350m-GGUF/resolve/240dd97bc2ed6692ca56c1d1d9f7c61634ceb15c/ibm-granite.granite-4.0-350m.f16.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "upstream Apache-2.0; derivative unspecified"
+          ]
+        }
+      ],
+      "exclusions": []
+    },
+    {
+      "base": "ibm-granite/granite-4.0-350m",
+      "repo": "Mungert/granite-4.0-350m-GGUF",
+      "metadata": {
+        "revision": "b78b72d94300784cb2c9f29904112ab55e256243",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "ibm-granite/granite-4.0-350m-base"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "eligible": [],
+      "references": [],
+      "exclusions": [
+        {
+          "path": "granite-4.0-350m-bf16.gguf",
+          "reason": "upstream provenance unverified or conflicting"
+        },
+        {
+          "path": "granite-4.0-350m-f16_q8_0.gguf",
+          "reason": "upstream provenance unverified or conflicting"
+        },
+        {
+          "path": "granite-4.0-350m-q4_k_m.gguf",
+          "reason": "upstream provenance unverified or conflicting"
+        }
+      ]
+    },
+    {
+      "base": "ibm-granite/granite-4.0-350m",
+      "repo": "ibm-granite/granite-4.0-350m-GGUF",
+      "metadata": {
+        "revision": "e9eb7109c8415b16669bb0a2207c151babc4d18a",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "ibm-granite/granite-4.0-350m"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "eligible": [
+        {
+          "base": "ibm-granite/granite-4.0-350m",
+          "repo": "ibm-granite/granite-4.0-350m-GGUF",
+          "revision": "e9eb7109c8415b16669bb0a2207c151babc4d18a",
+          "filename": "granite-4.0-350m-Q4_K_M.gguf",
+          "size": 236985760,
+          "sha256": "771c588a49607f274a2bba3185733607ebe6f74b996ab90e2d6bee0d98bcec52",
+          "url": "https://huggingface.co/ibm-granite/granite-4.0-350m-GGUF/resolve/e9eb7109c8415b16669bb0a2207c151babc4d18a/granite-4.0-350m-Q4_K_M.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "base": "ibm-granite/granite-4.0-350m",
+          "repo": "ibm-granite/granite-4.0-350m-GGUF",
+          "revision": "e9eb7109c8415b16669bb0a2207c151babc4d18a",
+          "filename": "granite-4.0-350m-bf16.gguf",
+          "size": 708439456,
+          "sha256": "431e956cac90a7e4d36a9b37bb086c413491c598bb51f90ada8e0c75d0219645",
+          "url": "https://huggingface.co/ibm-granite/granite-4.0-350m-GGUF/resolve/e9eb7109c8415b16669bb0a2207c151babc4d18a/granite-4.0-350m-bf16.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "exclusions": []
+    },
+    {
+      "base": "ibm-granite/granite-4.0-350m",
+      "repo": "jon7009/granite-4.0-350m-Q4_K_M-GGUF",
+      "metadata": {
+        "revision": "b87b4db3e8e42d157bd28d61ce9584f3d13d7b3b",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "unsloth/granite-4.0-350m"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "eligible": [],
+      "references": [],
+      "exclusions": [
+        {
+          "path": "granite-4.0-350m-q4_k_m.gguf",
+          "reason": "upstream provenance unverified or conflicting"
+        }
+      ]
+    },
+    {
+      "base": "ibm-granite/granite-4.0-350m",
+      "repo": "mrutkows/granite-4.0-350m-GGUF",
+      "metadata": {
+        "revision": "a2c45e0e8c65cb4a7c6021f1904ac018c442cfa7",
+        "gated": false,
+        "private": false,
+        "bases": [],
+        "license": []
+      },
+      "eligible": [],
+      "references": [],
+      "exclusions": [
+        {
+          "path": "granite-4.0-350m-F16.gguf",
+          "reason": "upstream provenance unverified or conflicting"
+        },
+        {
+          "path": "granite-4.0-350m-Q4_K_M.gguf",
+          "reason": "upstream provenance unverified or conflicting"
+        },
+        {
+          "path": "granite-4.0-350m-bf16.gguf",
+          "reason": "upstream provenance unverified or conflicting"
+        }
+      ]
+    },
+    {
+      "base": "ibm-granite/granite-4.0-350m",
+      "repo": "unsloth/granite-4.0-350m-GGUF",
+      "metadata": {
+        "revision": "d6a88cd56438020200760fd8bc03670db0e13fa0",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "ibm-granite/granite-4.0-350m"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "eligible": [
+        {
+          "base": "ibm-granite/granite-4.0-350m",
+          "repo": "unsloth/granite-4.0-350m-GGUF",
+          "revision": "d6a88cd56438020200760fd8bc03670db0e13fa0",
+          "filename": "granite-4.0-350m-Q4_K_M.gguf",
+          "size": 236986144,
+          "sha256": "84f8ee2d191f49a26dee7928039ecbca7079403ccd6817652bd5e834ca40b6d5",
+          "url": "https://huggingface.co/unsloth/granite-4.0-350m-GGUF/resolve/d6a88cd56438020200760fd8bc03670db0e13fa0/granite-4.0-350m-Q4_K_M.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "base": "ibm-granite/granite-4.0-350m",
+          "repo": "unsloth/granite-4.0-350m-GGUF",
+          "revision": "d6a88cd56438020200760fd8bc03670db0e13fa0",
+          "filename": "granite-4.0-350m-BF16.gguf",
+          "size": 708439552,
+          "sha256": "6fabc4c52987044b385af182f99549bc861139e2e5da56dbfd8174f08ae52999",
+          "url": "https://huggingface.co/unsloth/granite-4.0-350m-GGUF/resolve/d6a88cd56438020200760fd8bc03670db0e13fa0/granite-4.0-350m-BF16.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "exclusions": []
+    },
+    {
+      "base": "ibm-granite/granite-4.0-h-350m",
+      "repo": "DevQuasar/ibm-granite.granite-4.0-h-350m-GGUF",
+      "metadata": {
+        "revision": "d372f1b8d440faa48cff881c1afd8c9e7721687b",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "ibm-granite/granite-4.0-h-350m"
+        ],
+        "license": []
+      },
+      "eligible": [
+        {
+          "base": "ibm-granite/granite-4.0-h-350m",
+          "repo": "DevQuasar/ibm-granite.granite-4.0-h-350m-GGUF",
+          "revision": "d372f1b8d440faa48cff881c1afd8c9e7721687b",
+          "filename": "ibm-granite.granite-4.0-h-350m.Q4_K_M.gguf",
+          "size": 222662560,
+          "sha256": "a68024b40ae9b39f7c901daa11a075b67d40fc06fa770154253f8c3ecbce9f70",
+          "url": "https://huggingface.co/DevQuasar/ibm-granite.granite-4.0-h-350m-GGUF/resolve/d372f1b8d440faa48cff881c1afd8c9e7721687b/ibm-granite.granite-4.0-h-350m.Q4_K_M.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "upstream Apache-2.0; derivative unspecified"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "base": "ibm-granite/granite-4.0-h-350m",
+          "repo": "DevQuasar/ibm-granite.granite-4.0-h-350m-GGUF",
+          "revision": "d372f1b8d440faa48cff881c1afd8c9e7721687b",
+          "filename": "ibm-granite.granite-4.0-h-350m.f16.gguf",
+          "size": 684931200,
+          "sha256": "e3c2e4c6278d98861e1ee1f435ab87221acf7c70192044d662f730ed1a069b37",
+          "url": "https://huggingface.co/DevQuasar/ibm-granite.granite-4.0-h-350m-GGUF/resolve/d372f1b8d440faa48cff881c1afd8c9e7721687b/ibm-granite.granite-4.0-h-350m.f16.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "upstream Apache-2.0; derivative unspecified"
+          ]
+        }
+      ],
+      "exclusions": []
+    },
+    {
+      "base": "ibm-granite/granite-4.0-h-350m",
+      "repo": "Mungert/granite-4.0-h-350m-GGUF",
+      "metadata": {
+        "revision": "0186b3d558fe110be738f6f6e11f2decfad57be4",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "ibm-granite/granite-4.0-h-350m-base"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "eligible": [],
+      "references": [],
+      "exclusions": [
+        {
+          "path": "granite-4.0-h-350m-bf16.gguf",
+          "reason": "upstream provenance unverified or conflicting"
+        },
+        {
+          "path": "granite-4.0-h-350m-f16_q8_0.gguf",
+          "reason": "upstream provenance unverified or conflicting"
+        },
+        {
+          "path": "granite-4.0-h-350m-q4_k_m.gguf",
+          "reason": "upstream provenance unverified or conflicting"
+        }
+      ]
+    },
+    {
+      "base": "ibm-granite/granite-4.0-h-350m",
+      "repo": "gagni/granite-4.0-h-350m-GGUF",
+      "metadata": {
+        "revision": "d66aff7289c148d9084ed6993db6ebcc910b930f",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "ibm-granite/granite-4.0-h-350m"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "eligible": [
+        {
+          "base": "ibm-granite/granite-4.0-h-350m",
+          "repo": "gagni/granite-4.0-h-350m-GGUF",
+          "revision": "d66aff7289c148d9084ed6993db6ebcc910b930f",
+          "filename": "granite-4.0-h-350m-Q4_K_M.gguf",
+          "size": 222662560,
+          "sha256": "0a8d6a7373602fadfba274a640ba784b86cc6847f1c67f1b0a90fa2ec266b7fb",
+          "url": "https://huggingface.co/gagni/granite-4.0-h-350m-GGUF/resolve/d66aff7289c148d9084ed6993db6ebcc910b930f/granite-4.0-h-350m-Q4_K_M.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "references": [],
+      "exclusions": []
+    },
+    {
+      "base": "ibm-granite/granite-4.0-h-350m",
+      "repo": "ibm-granite/granite-4.0-h-350m-GGUF",
+      "metadata": {
+        "revision": "ddc201ef6faff3b04a26f28055fe61cba9a8f9e7",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "ibm-granite/granite-4.0-h-350m"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "eligible": [
+        {
+          "base": "ibm-granite/granite-4.0-h-350m",
+          "repo": "ibm-granite/granite-4.0-h-350m-GGUF",
+          "revision": "ddc201ef6faff3b04a26f28055fe61cba9a8f9e7",
+          "filename": "granite-4.0-h-350m-Q4_K_M.gguf",
+          "size": 222662560,
+          "sha256": "0a8d6a7373602fadfba274a640ba784b86cc6847f1c67f1b0a90fa2ec266b7fb",
+          "url": "https://huggingface.co/ibm-granite/granite-4.0-h-350m-GGUF/resolve/ddc201ef6faff3b04a26f28055fe61cba9a8f9e7/granite-4.0-h-350m-Q4_K_M.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "base": "ibm-granite/granite-4.0-h-350m",
+          "repo": "ibm-granite/granite-4.0-h-350m-GGUF",
+          "revision": "ddc201ef6faff3b04a26f28055fe61cba9a8f9e7",
+          "filename": "granite-4.0-h-350m-bf16.gguf",
+          "size": 684931200,
+          "sha256": "2f7bf038df12c415ccfc450e0f55dd48208142ed3ec61ecbd229282fc753ddd1",
+          "url": "https://huggingface.co/ibm-granite/granite-4.0-h-350m-GGUF/resolve/ddc201ef6faff3b04a26f28055fe61cba9a8f9e7/granite-4.0-h-350m-bf16.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "exclusions": []
+    },
+    {
+      "base": "ibm-granite/granite-4.0-h-350m",
+      "repo": "mrutkows/granite-4.0-h-350m-GGUF",
+      "metadata": {
+        "revision": "a394fe612543ce14f987f409dc3f4449f99ca127",
+        "gated": false,
+        "private": false,
+        "bases": [],
+        "license": []
+      },
+      "eligible": [],
+      "references": [],
+      "exclusions": [
+        {
+          "path": "granite-4.0-h-350m-F16.gguf",
+          "reason": "upstream provenance unverified or conflicting"
+        },
+        {
+          "path": "granite-4.0-h-350m-Q4_K_M.gguf",
+          "reason": "upstream provenance unverified or conflicting"
+        },
+        {
+          "path": "granite-4.0-h-350m-bf16.gguf",
+          "reason": "upstream provenance unverified or conflicting"
+        }
+      ]
+    },
+    {
+      "base": "ibm-granite/granite-4.0-h-350m",
+      "repo": "unsloth/granite-4.0-h-350m-GGUF",
+      "metadata": {
+        "revision": "d55b26f2ef9b65cf9b95ebdde5a2e79d72a15990",
+        "gated": false,
+        "private": false,
+        "bases": [
+          "ibm-granite/granite-4.0-h-350m"
+        ],
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "eligible": [
+        {
+          "base": "ibm-granite/granite-4.0-h-350m",
+          "repo": "unsloth/granite-4.0-h-350m-GGUF",
+          "revision": "d55b26f2ef9b65cf9b95ebdde5a2e79d72a15990",
+          "filename": "granite-4.0-h-350m-Q4_K_M.gguf",
+          "size": 222662944,
+          "sha256": "d2f45a4d4abf5e62696e6a41ecf211a1663c9ebfc77311398b28f0528fc36d29",
+          "url": "https://huggingface.co/unsloth/granite-4.0-h-350m-GGUF/resolve/d55b26f2ef9b65cf9b95ebdde5a2e79d72a15990/granite-4.0-h-350m-Q4_K_M.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "references": [
+        {
+          "base": "ibm-granite/granite-4.0-h-350m",
+          "repo": "unsloth/granite-4.0-h-350m-GGUF",
+          "revision": "d55b26f2ef9b65cf9b95ebdde5a2e79d72a15990",
+          "filename": "granite-4.0-h-350m-BF16.gguf",
+          "size": 684931296,
+          "sha256": "289a51806a545d7f9ab719715a7f53cdbcfc0b6426c2a33bb25abfecf8c5af2e",
+          "url": "https://huggingface.co/unsloth/granite-4.0-h-350m-GGUF/resolve/d55b26f2ef9b65cf9b95ebdde5a2e79d72a15990/granite-4.0-h-350m-BF16.gguf",
+          "provenance": "hub-base-model",
+          "license": [
+            "apache-2.0"
+          ]
+        }
+      ],
+      "exclusions": []
+    }
+  ]
+}

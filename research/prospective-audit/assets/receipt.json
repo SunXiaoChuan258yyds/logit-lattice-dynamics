@@ -1,0 +1,204 @@
+{
+  "frozen_sha256": "06527fac53ee3a92eac4a045a316fa739a2a277f4d302155a211d0e5557dad64",
+  "families": [
+    {
+      "base": "EleutherAI/pythia-160m",
+      "candidate_file_count": 4,
+      "unique_weight_sets": 4,
+      "weight_sets": {
+        "15e6f23ff82992554b5faeeb2dd7679190bf9b6889014ea6079548029e3d069a": [
+          "amai-gsu/pythia-160m-Q4_K_M-GGUF"
+        ],
+        "748ff7f8d9bdd80236e74ef96f79a30b7bbf57969e953e568e67b3b143323b12": [
+          "mradermacher/pythia-160m-GGUF"
+        ],
+        "165563a133fe7bfbe2a8f14b1614eed036b79b7bf7f9fb30f6c665070866abe5": [
+          "mradermacher/pythia-160m-i1-GGUF"
+        ],
+        "f7dde46f819522344572548819c935c80382dde2340e4443c196ac79bb9d310c": [
+          "QuantFactory/pythia-160m-GGUF"
+        ]
+      },
+      "pairwise": [
+        {
+          "releases": [
+            "amai-gsu/pythia-160m-Q4_K_M-GGUF",
+            "mradermacher/pythia-160m-GGUF"
+          ],
+          "changed_tensors": 50,
+          "total": 148
+        },
+        {
+          "releases": [
+            "amai-gsu/pythia-160m-Q4_K_M-GGUF",
+            "mradermacher/pythia-160m-i1-GGUF"
+          ],
+          "changed_tensors": 50,
+          "total": 148
+        },
+        {
+          "releases": [
+            "amai-gsu/pythia-160m-Q4_K_M-GGUF",
+            "QuantFactory/pythia-160m-GGUF"
+          ],
+          "changed_tensors": 6,
+          "total": 148
+        },
+        {
+          "releases": [
+            "mradermacher/pythia-160m-GGUF",
+            "mradermacher/pythia-160m-i1-GGUF"
+          ],
+          "changed_tensors": 48,
+          "total": 148
+        },
+        {
+          "releases": [
+            "mradermacher/pythia-160m-GGUF",
+            "QuantFactory/pythia-160m-GGUF"
+          ],
+          "changed_tensors": 50,
+          "total": 148
+        },
+        {
+          "releases": [
+            "mradermacher/pythia-160m-i1-GGUF",
+            "QuantFactory/pythia-160m-GGUF"
+          ],
+          "changed_tensors": 50,
+          "total": 148
+        }
+      ],
+      "source": {
+        "base": "EleutherAI/pythia-160m",
+        "repo": "EleutherAI/pythia-160m",
+        "revision": "50f5173d932e8e61f858120bcb800b97af589f46",
+        "filename": "model.safetensors",
+        "size": 374998696,
+        "sha256": "29d2e457a664e41c12c735f20a36dc0956a665f614a54ce5db21a32e75965270",
+        "url": "https://huggingface.co/EleutherAI/pythia-160m/resolve/50f5173d932e8e61f858120bcb800b97af589f46/model.safetensors"
+      },
+      "teacher": {
+        "base": "EleutherAI/pythia-160m",
+        "repo": "mradermacher/pythia-160m-GGUF",
+        "revision": "7a79d8f693376ce9f1ba21e2c0586c3bc874e68c",
+        "filename": "pythia-160m.f16.gguf",
+        "size": 326666272,
+        "sha256": "d1306575e79199863b98bdd4d66c8d982893d20957452eef70185cd7b1d0d8a6",
+        "url": "https://huggingface.co/mradermacher/pythia-160m-GGUF/resolve/7a79d8f693376ce9f1ba21e2c0586c3bc874e68c/pythia-160m.f16.gguf",
+        "provenance": "hub-base-model",
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "all_trainable_tensor_matches": 148,
+      "source_dtype_histogram": {
+        "F16": 172,
+        "U8": 12
+      },
+      "explicit_source_buffers_omitted": 36,
+      "tokenizer_vocabulary": 50277,
+      "native_width": 50304,
+      "gguf_tokenizer_and_graph_fields_equal": true,
+      "full_lexical_and_merge_identity": true
+    },
+    {
+      "base": "ibm-granite/granite-4.0-350m",
+      "candidate_file_count": 4,
+      "unique_weight_sets": 3,
+      "weight_sets": {
+        "1d7d48eda3e8be2f4475aa6f77de2a935a969b1280802c553219fc1384aeb558": [
+          "DevQuasar/ibm-granite.granite-4.0-350m-GGUF",
+          "jon7009/granite-4.0-350m-Q4_K_M-GGUF"
+        ],
+        "99ed3dfe9fd06e3db1fbfe6eff320db286b159170b75512994dba5361f6d6252": [
+          "ibm-granite/granite-4.0-350m-GGUF"
+        ],
+        "9a5a78f498bda102944ff8c7dddb76fc281ebee172cbf7299a47785f14eb4040": [
+          "unsloth/granite-4.0-350m-GGUF"
+        ]
+      },
+      "pairwise": [
+        {
+          "releases": [
+            "DevQuasar/ibm-granite.granite-4.0-350m-GGUF",
+            "ibm-granite/granite-4.0-350m-GGUF"
+          ],
+          "changed_tensors": 197,
+          "total": 254
+        },
+        {
+          "releases": [
+            "DevQuasar/ibm-granite.granite-4.0-350m-GGUF",
+            "jon7009/granite-4.0-350m-Q4_K_M-GGUF"
+          ],
+          "changed_tensors": 0,
+          "total": 254
+        },
+        {
+          "releases": [
+            "DevQuasar/ibm-granite.granite-4.0-350m-GGUF",
+            "unsloth/granite-4.0-350m-GGUF"
+          ],
+          "changed_tensors": 196,
+          "total": 254
+        },
+        {
+          "releases": [
+            "ibm-granite/granite-4.0-350m-GGUF",
+            "jon7009/granite-4.0-350m-Q4_K_M-GGUF"
+          ],
+          "changed_tensors": 197,
+          "total": 254
+        },
+        {
+          "releases": [
+            "ibm-granite/granite-4.0-350m-GGUF",
+            "unsloth/granite-4.0-350m-GGUF"
+          ],
+          "changed_tensors": 197,
+          "total": 254
+        },
+        {
+          "releases": [
+            "jon7009/granite-4.0-350m-Q4_K_M-GGUF",
+            "unsloth/granite-4.0-350m-GGUF"
+          ],
+          "changed_tensors": 196,
+          "total": 254
+        }
+      ],
+      "source": {
+        "base": "ibm-granite/granite-4.0-350m",
+        "repo": "ibm-granite/granite-4.0-350m",
+        "revision": "bd8a1497065c0d6ba1ef19af6b0d2b14bacf71c2",
+        "filename": "model.safetensors",
+        "size": 704786224,
+        "sha256": "21bc1ccaf0eb6a8a503addd93cb7422df71129de0a641a5525e4a665813b6dfc",
+        "url": "https://huggingface.co/ibm-granite/granite-4.0-350m/resolve/bd8a1497065c0d6ba1ef19af6b0d2b14bacf71c2/model.safetensors"
+      },
+      "teacher": {
+        "base": "ibm-granite/granite-4.0-350m",
+        "repo": "ibm-granite/granite-4.0-350m-GGUF",
+        "revision": "e9eb7109c8415b16669bb0a2207c151babc4d18a",
+        "filename": "granite-4.0-350m-bf16.gguf",
+        "size": 708439456,
+        "sha256": "431e956cac90a7e4d36a9b37bb086c413491c598bb51f90ada8e0c75d0219645",
+        "url": "https://huggingface.co/ibm-granite/granite-4.0-350m-GGUF/resolve/e9eb7109c8415b16669bb0a2207c151babc4d18a/granite-4.0-350m-bf16.gguf",
+        "provenance": "hub-base-model",
+        "license": [
+          "apache-2.0"
+        ]
+      },
+      "all_trainable_tensor_matches": 254,
+      "source_dtype_histogram": {
+        "BF16": 226
+      },
+      "explicit_source_buffers_omitted": 0,
+      "tokenizer_vocabulary": 100352,
+      "native_width": 100352,
+      "gguf_tokenizer_and_graph_fields_equal": true,
+      "full_lexical_and_merge_identity": true
+    }
+  ]
+}

@@ -1,0 +1,2474 @@
+{
+  "usage": "Historical exploration, independent pilot redraws within each fixed public panel, no blind prediction.",
+  "alpha": 0.1,
+  "draws": 192,
+  "summaries": "10/50/90 percentiles of pilot redraws; coverage is a mean; N+1 denotes no fixed-incumbent certificate.",
+  "panels": [
+    {
+      "panel": "Qwen",
+      "n": 21,
+      "true_static": 8,
+      "packet_point": 9,
+      "midpoint_point": 9,
+      "results": [
+        {
+          "design": "uniform",
+          "policy": "static",
+          "m": 3,
+          "block": 21,
+          "forced": 0,
+          "max_unobserved_violations": 10,
+          "true": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "packet_point_error": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_HT_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_point_error": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_HT_error": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "logical_L": [
+            4.0,
+            4.0,
+            5.0
+          ],
+          "logical_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "logical_width": [
+            17.0,
+            18.0,
+            18.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            4.0,
+            4.0,
+            5.0
+          ],
+          "tolerance_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "tolerance_width": [
+            17.0,
+            18.0,
+            18.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.98958,
+          "packet_calibrated_error_mean": 0.4375,
+          "packet_half_error_mean": 0.71875,
+          "packet_shrunk_error_mean": 0.60938,
+          "packet_HT_error_mean": 0.89583,
+          "mid_point_error_mean": 0.98958,
+          "mid_calibrated_error_mean": 0.46875,
+          "mid_half_error_mean": 0.76042,
+          "mid_shrunk_error_mean": 0.61979,
+          "mid_HT_error_mean": 0.97917,
+          "logical_width_mean": 17.79688,
+          "tolerance_width_mean": 17.79688
+        },
+        {
+          "design": "uniform",
+          "policy": "pilot_first",
+          "m": 3,
+          "block": 21,
+          "forced": 0,
+          "max_unobserved_violations": 10,
+          "true": [
+            9.0,
+            9.0,
+            10.0
+          ],
+          "packet_point_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_point_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "logical_L": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "logical_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "logical_width": [
+            16.0,
+            16.0,
+            16.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "tolerance_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "tolerance_width": [
+            16.0,
+            16.0,
+            16.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.33854,
+          "packet_calibrated_error_mean": 0.16146,
+          "packet_half_error_mean": 0.16146,
+          "packet_shrunk_error_mean": 0.21354,
+          "mid_point_error_mean": 0.34896,
+          "mid_calibrated_error_mean": 0.20833,
+          "mid_half_error_mean": 0.20833,
+          "mid_shrunk_error_mean": 0.25,
+          "logical_width_mean": 16.04688,
+          "tolerance_width_mean": 16.04688
+        },
+        {
+          "design": "localized",
+          "policy": "static",
+          "m": 3,
+          "block": 14,
+          "forced": 0,
+          "max_unobserved_violations": 6,
+          "true": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "packet_point_error": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_point_error": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "logical_L": [
+            4.0,
+            4.0,
+            5.0
+          ],
+          "logical_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "logical_width": [
+            17.0,
+            18.0,
+            18.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            4.0,
+            4.0,
+            5.0
+          ],
+          "tolerance_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "tolerance_width": [
+            17.0,
+            18.0,
+            18.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.98958,
+          "packet_calibrated_error_mean": 0.40625,
+          "packet_half_error_mean": 0.65625,
+          "packet_shrunk_error_mean": 0.65104,
+          "mid_point_error_mean": 0.98958,
+          "mid_calibrated_error_mean": 0.52083,
+          "mid_half_error_mean": 0.68229,
+          "mid_shrunk_error_mean": 0.69271,
+          "logical_width_mean": 17.69271,
+          "tolerance_width_mean": 17.69271
+        },
+        {
+          "design": "localized",
+          "policy": "pilot_first",
+          "m": 3,
+          "block": 14,
+          "forced": 0,
+          "max_unobserved_violations": 6,
+          "true": [
+            8.0,
+            9.0,
+            9.0
+          ],
+          "packet_point_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_point_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "logical_L": [
+            5.0,
+            6.0,
+            6.0
+          ],
+          "logical_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "logical_width": [
+            16.0,
+            16.0,
+            17.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            5.0,
+            6.0,
+            6.0
+          ],
+          "tolerance_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "tolerance_width": [
+            16.0,
+            16.0,
+            17.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.29167,
+          "packet_calibrated_error_mean": 0.26562,
+          "packet_half_error_mean": 0.20312,
+          "packet_shrunk_error_mean": 0.28125,
+          "mid_point_error_mean": 0.31771,
+          "mid_calibrated_error_mean": 0.26042,
+          "mid_half_error_mean": 0.20312,
+          "mid_shrunk_error_mean": 0.31771,
+          "logical_width_mean": 16.16667,
+          "tolerance_width_mean": 16.16667
+        },
+        {
+          "design": "head_then_localized",
+          "policy": "static",
+          "m": 3,
+          "block": 14,
+          "forced": 1,
+          "max_unobserved_violations": 8,
+          "true": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "packet_point_error": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_point_error": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "logical_L": [
+            5.0,
+            5.0,
+            5.0
+          ],
+          "logical_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "logical_width": [
+            17.0,
+            17.0,
+            17.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            5.0,
+            5.0,
+            5.0
+          ],
+          "tolerance_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "tolerance_width": [
+            17.0,
+            17.0,
+            17.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.98958,
+          "packet_calibrated_error_mean": 0.42708,
+          "packet_half_error_mean": 0.67708,
+          "packet_shrunk_error_mean": 0.58333,
+          "mid_point_error_mean": 0.98958,
+          "mid_calibrated_error_mean": 0.47917,
+          "mid_half_error_mean": 0.75521,
+          "mid_shrunk_error_mean": 0.65625,
+          "logical_width_mean": 16.91146,
+          "tolerance_width_mean": 16.91146
+        },
+        {
+          "design": "head_then_localized",
+          "policy": "pilot_first",
+          "m": 3,
+          "block": 14,
+          "forced": 1,
+          "max_unobserved_violations": 8,
+          "true": [
+            8.0,
+            9.0,
+            9.0
+          ],
+          "packet_point_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_point_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "logical_L": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "logical_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "logical_width": [
+            16.0,
+            16.0,
+            16.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            6.0,
+            6.0,
+            6.0
+          ],
+          "tolerance_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "tolerance_width": [
+            16.0,
+            16.0,
+            16.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.38021,
+          "packet_calibrated_error_mean": 0.28125,
+          "packet_half_error_mean": 0.28125,
+          "packet_shrunk_error_mean": 0.375,
+          "mid_point_error_mean": 0.40104,
+          "mid_calibrated_error_mean": 0.28125,
+          "mid_half_error_mean": 0.30729,
+          "mid_shrunk_error_mean": 0.375,
+          "logical_width_mean": 16.0,
+          "tolerance_width_mean": 16.0
+        },
+        {
+          "design": "uniform",
+          "policy": "static",
+          "m": 6,
+          "block": 21,
+          "forced": 0,
+          "max_unobserved_violations": 5,
+          "true": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "packet_point_error": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_HT_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_point_error": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_HT_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "logical_L": [
+            4.0,
+            4.0,
+            5.0
+          ],
+          "logical_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "logical_width": [
+            17.0,
+            18.0,
+            18.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            4.0,
+            4.0,
+            5.0
+          ],
+          "tolerance_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "tolerance_width": [
+            17.0,
+            18.0,
+            18.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.91667,
+          "packet_calibrated_error_mean": 0.36979,
+          "packet_half_error_mean": 0.64062,
+          "packet_shrunk_error_mean": 0.46354,
+          "packet_HT_error_mean": 0.57292,
+          "mid_point_error_mean": 0.91667,
+          "mid_calibrated_error_mean": 0.38542,
+          "mid_half_error_mean": 0.625,
+          "mid_shrunk_error_mean": 0.48438,
+          "mid_HT_error_mean": 0.57812,
+          "logical_width_mean": 17.44792,
+          "tolerance_width_mean": 17.44792
+        },
+        {
+          "design": "uniform",
+          "policy": "pilot_first",
+          "m": 6,
+          "block": 21,
+          "forced": 0,
+          "max_unobserved_violations": 5,
+          "true": [
+            10.0,
+            10.0,
+            11.0
+          ],
+          "packet_point_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_point_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "logical_L": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "logical_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "logical_width": [
+            14.0,
+            14.0,
+            14.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "tolerance_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "tolerance_width": [
+            14.0,
+            14.0,
+            14.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.21875,
+          "packet_calibrated_error_mean": 0.17188,
+          "packet_half_error_mean": 0.18229,
+          "packet_shrunk_error_mean": 0.16667,
+          "mid_point_error_mean": 0.27604,
+          "mid_calibrated_error_mean": 0.16146,
+          "mid_half_error_mean": 0.20833,
+          "mid_shrunk_error_mean": 0.16146,
+          "logical_width_mean": 13.9375,
+          "tolerance_width_mean": 13.9375
+        },
+        {
+          "design": "localized",
+          "policy": "static",
+          "m": 6,
+          "block": 14,
+          "forced": 0,
+          "max_unobserved_violations": 3,
+          "true": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "packet_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "logical_L": [
+            4.0,
+            5.0,
+            6.0
+          ],
+          "logical_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "logical_width": [
+            16.0,
+            17.0,
+            18.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            4.0,
+            5.0,
+            6.0
+          ],
+          "tolerance_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "tolerance_width": [
+            16.0,
+            17.0,
+            18.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.84375,
+          "packet_calibrated_error_mean": 0.32292,
+          "packet_half_error_mean": 0.58854,
+          "packet_shrunk_error_mean": 0.39583,
+          "mid_point_error_mean": 0.84375,
+          "mid_calibrated_error_mean": 0.34375,
+          "mid_half_error_mean": 0.63542,
+          "mid_shrunk_error_mean": 0.46875,
+          "logical_width_mean": 17.03646,
+          "tolerance_width_mean": 17.03646
+        },
+        {
+          "design": "localized",
+          "policy": "pilot_first",
+          "m": 6,
+          "block": 14,
+          "forced": 0,
+          "max_unobserved_violations": 3,
+          "true": [
+            9.0,
+            9.0,
+            10.0
+          ],
+          "packet_point_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_point_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "logical_L": [
+            7.0,
+            8.0,
+            8.0
+          ],
+          "logical_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "logical_width": [
+            14.0,
+            14.0,
+            15.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            7.0,
+            8.0,
+            8.0
+          ],
+          "tolerance_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "tolerance_width": [
+            14.0,
+            14.0,
+            15.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.19271,
+          "packet_calibrated_error_mean": 0.15625,
+          "packet_half_error_mean": 0.16146,
+          "packet_shrunk_error_mean": 0.16667,
+          "mid_point_error_mean": 0.22396,
+          "mid_calibrated_error_mean": 0.17188,
+          "mid_half_error_mean": 0.17708,
+          "mid_shrunk_error_mean": 0.18229,
+          "logical_width_mean": 14.125,
+          "tolerance_width_mean": 14.125
+        },
+        {
+          "design": "head_then_localized",
+          "policy": "static",
+          "m": 6,
+          "block": 14,
+          "forced": 3,
+          "max_unobserved_violations": 5,
+          "true": [
+            8.0,
+            8.0,
+            8.0
+          ],
+          "packet_point_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mid_point_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mid_half_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "logical_L": [
+            6.0,
+            6.0,
+            7.0
+          ],
+          "logical_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "logical_width": [
+            15.0,
+            16.0,
+            16.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            6.0,
+            6.0,
+            7.0
+          ],
+          "tolerance_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "tolerance_width": [
+            15.0,
+            16.0,
+            16.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.03646,
+          "packet_calibrated_error_mean": 0.0625,
+          "packet_half_error_mean": 0.04688,
+          "packet_shrunk_error_mean": 0.03646,
+          "mid_point_error_mean": 0.0,
+          "mid_calibrated_error_mean": 0.03125,
+          "mid_half_error_mean": 0.03125,
+          "mid_shrunk_error_mean": 0.01042,
+          "logical_width_mean": 15.86979,
+          "tolerance_width_mean": 15.86979
+        },
+        {
+          "design": "head_then_localized",
+          "policy": "pilot_first",
+          "m": 6,
+          "block": 14,
+          "forced": 3,
+          "max_unobserved_violations": 5,
+          "true": [
+            8.0,
+            9.0,
+            9.0
+          ],
+          "packet_point_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mid_point_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mid_half_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "logical_L": [
+            7.0,
+            8.0,
+            8.0
+          ],
+          "logical_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "logical_width": [
+            14.0,
+            14.0,
+            15.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            7.0,
+            8.0,
+            8.0
+          ],
+          "tolerance_U": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "tolerance_width": [
+            14.0,
+            14.0,
+            15.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.0,
+          "packet_calibrated_error_mean": 0.03646,
+          "packet_half_error_mean": 0.02083,
+          "packet_shrunk_error_mean": 0.01042,
+          "mid_point_error_mean": 0.0,
+          "mid_calibrated_error_mean": 0.02604,
+          "mid_half_error_mean": 0.01042,
+          "mid_shrunk_error_mean": 0.0,
+          "logical_width_mean": 14.14583,
+          "tolerance_width_mean": 14.14583
+        }
+      ]
+    },
+    {
+      "panel": "LFM",
+      "n": 48,
+      "true_static": 35,
+      "packet_point": 36,
+      "midpoint_point": 36,
+      "results": [
+        {
+          "design": "uniform",
+          "policy": "static",
+          "m": 6,
+          "block": 48,
+          "forced": 0,
+          "max_unobserved_violations": 14,
+          "true": [
+            35.0,
+            35.0,
+            35.0
+          ],
+          "packet_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_HT_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "mid_point_error": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "mid_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_HT_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "logical_L": [
+            14.0,
+            14.0,
+            16.0
+          ],
+          "logical_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "logical_width": [
+            33.0,
+            35.0,
+            35.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            14.0,
+            14.0,
+            16.0
+          ],
+          "tolerance_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "tolerance_width": [
+            33.0,
+            35.0,
+            35.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.66146,
+          "packet_calibrated_error_mean": 0.85417,
+          "packet_half_error_mean": 0.43229,
+          "packet_shrunk_error_mean": 0.85417,
+          "packet_HT_error_mean": 0.96875,
+          "mid_point_error_mean": 0.97917,
+          "mid_calibrated_error_mean": 0.875,
+          "mid_half_error_mean": 0.58333,
+          "mid_shrunk_error_mean": 0.83854,
+          "mid_HT_error_mean": 1.13542,
+          "logical_width_mean": 34.375,
+          "tolerance_width_mean": 34.375
+        },
+        {
+          "design": "uniform",
+          "policy": "pilot_first",
+          "m": 6,
+          "block": 48,
+          "forced": 0,
+          "max_unobserved_violations": 14,
+          "true": [
+            35.0,
+            36.0,
+            36.0
+          ],
+          "packet_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "mid_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "logical_L": [
+            17.0,
+            18.0,
+            18.0
+          ],
+          "logical_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "logical_width": [
+            31.0,
+            31.0,
+            32.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            17.0,
+            18.0,
+            18.0
+          ],
+          "tolerance_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "tolerance_width": [
+            31.0,
+            31.0,
+            32.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.625,
+          "packet_calibrated_error_mean": 0.8125,
+          "packet_half_error_mean": 0.51042,
+          "packet_shrunk_error_mean": 0.73958,
+          "mid_point_error_mean": 0.89583,
+          "mid_calibrated_error_mean": 0.8125,
+          "mid_half_error_mean": 0.57812,
+          "mid_shrunk_error_mean": 0.83854,
+          "logical_width_mean": 31.33333,
+          "tolerance_width_mean": 31.33333
+        },
+        {
+          "design": "localized",
+          "policy": "static",
+          "m": 6,
+          "block": 46,
+          "forced": 0,
+          "max_unobserved_violations": 13,
+          "true": [
+            35.0,
+            35.0,
+            35.0
+          ],
+          "packet_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_point_error": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "mid_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "logical_L": [
+            14.0,
+            15.0,
+            16.0
+          ],
+          "logical_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "logical_width": [
+            33.0,
+            34.0,
+            35.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            14.0,
+            15.0,
+            16.0
+          ],
+          "tolerance_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "tolerance_width": [
+            33.0,
+            34.0,
+            35.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.60938,
+          "packet_calibrated_error_mean": 0.85938,
+          "packet_half_error_mean": 0.41667,
+          "packet_shrunk_error_mean": 0.84896,
+          "mid_point_error_mean": 0.96875,
+          "mid_calibrated_error_mean": 0.84896,
+          "mid_half_error_mean": 0.49479,
+          "mid_shrunk_error_mean": 0.77083,
+          "logical_width_mean": 34.32812,
+          "tolerance_width_mean": 34.32812
+        },
+        {
+          "design": "localized",
+          "policy": "pilot_first",
+          "m": 6,
+          "block": 46,
+          "forced": 0,
+          "max_unobserved_violations": 13,
+          "true": [
+            35.0,
+            35.0,
+            36.0
+          ],
+          "packet_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_point_error": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "mid_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "logical_L": [
+            17.0,
+            18.0,
+            18.0
+          ],
+          "logical_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "logical_width": [
+            31.0,
+            31.0,
+            32.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            17.0,
+            18.0,
+            18.0
+          ],
+          "tolerance_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "tolerance_width": [
+            31.0,
+            31.0,
+            32.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.69271,
+          "packet_calibrated_error_mean": 0.75,
+          "packet_half_error_mean": 0.47917,
+          "packet_shrunk_error_mean": 0.75521,
+          "mid_point_error_mean": 0.94792,
+          "mid_calibrated_error_mean": 0.77604,
+          "mid_half_error_mean": 0.60417,
+          "mid_shrunk_error_mean": 0.82292,
+          "logical_width_mean": 31.41146,
+          "tolerance_width_mean": 31.41146
+        },
+        {
+          "design": "head_then_localized",
+          "policy": "static",
+          "m": 6,
+          "block": 46,
+          "forced": 3,
+          "max_unobserved_violations": 22,
+          "true": [
+            35.0,
+            35.0,
+            35.0
+          ],
+          "packet_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            1.0,
+            3.0
+          ],
+          "packet_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "mid_point_error": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            1.0,
+            3.0
+          ],
+          "mid_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "logical_L": [
+            16.0,
+            16.0,
+            17.0
+          ],
+          "logical_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "logical_width": [
+            32.0,
+            33.0,
+            33.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            16.0,
+            16.0,
+            17.0
+          ],
+          "tolerance_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "tolerance_width": [
+            32.0,
+            33.0,
+            33.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.51042,
+          "packet_calibrated_error_mean": 1.20833,
+          "packet_half_error_mean": 0.60938,
+          "packet_shrunk_error_mean": 0.88542,
+          "mid_point_error_mean": 0.90625,
+          "mid_calibrated_error_mean": 1.16146,
+          "mid_half_error_mean": 0.66146,
+          "mid_shrunk_error_mean": 1.02083,
+          "logical_width_mean": 32.64062,
+          "tolerance_width_mean": 32.64062
+        },
+        {
+          "design": "head_then_localized",
+          "policy": "pilot_first",
+          "m": 6,
+          "block": 46,
+          "forced": 3,
+          "max_unobserved_violations": 22,
+          "true": [
+            35.0,
+            35.0,
+            36.0
+          ],
+          "packet_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "packet_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "mid_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "mid_half_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            1.0,
+            2.0
+          ],
+          "logical_L": [
+            18.0,
+            18.0,
+            18.0
+          ],
+          "logical_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "logical_width": [
+            31.0,
+            31.0,
+            31.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            18.0,
+            18.0,
+            18.0
+          ],
+          "tolerance_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "tolerance_width": [
+            31.0,
+            31.0,
+            31.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.64062,
+          "packet_calibrated_error_mean": 1.10417,
+          "packet_half_error_mean": 0.68229,
+          "packet_shrunk_error_mean": 0.95833,
+          "mid_point_error_mean": 0.89062,
+          "mid_calibrated_error_mean": 1.14062,
+          "mid_half_error_mean": 0.71875,
+          "mid_shrunk_error_mean": 1.0,
+          "logical_width_mean": 31.04167,
+          "tolerance_width_mean": 31.04167
+        },
+        {
+          "design": "uniform",
+          "policy": "static",
+          "m": 12,
+          "block": 48,
+          "forced": 0,
+          "max_unobserved_violations": 7,
+          "true": [
+            35.0,
+            35.0,
+            35.0
+          ],
+          "packet_point_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_HT_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_HT_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "logical_L": [
+            14.0,
+            16.0,
+            17.0
+          ],
+          "logical_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "logical_width": [
+            32.0,
+            33.0,
+            35.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            19.0,
+            20.0,
+            20.0
+          ],
+          "tolerance_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "tolerance_width": [
+            29.0,
+            29.0,
+            30.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            3.0,
+            4.0,
+            5.0
+          ],
+          "packet_point_error_mean": 0.45312,
+          "packet_calibrated_error_mean": 0.50521,
+          "packet_half_error_mean": 0.28125,
+          "packet_shrunk_error_mean": 0.55208,
+          "packet_HT_error_mean": 0.58854,
+          "mid_point_error_mean": 0.83854,
+          "mid_calibrated_error_mean": 0.51042,
+          "mid_half_error_mean": 0.35938,
+          "mid_shrunk_error_mean": 0.57292,
+          "mid_HT_error_mean": 0.67188,
+          "logical_width_mean": 33.22917,
+          "tolerance_width_mean": 29.22917
+        },
+        {
+          "design": "uniform",
+          "policy": "pilot_first",
+          "m": 12,
+          "block": 48,
+          "forced": 0,
+          "max_unobserved_violations": 7,
+          "true": [
+            35.0,
+            36.0,
+            37.0
+          ],
+          "packet_point_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "logical_L": [
+            21.0,
+            22.0,
+            22.0
+          ],
+          "logical_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "logical_width": [
+            27.0,
+            27.0,
+            28.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            23.0,
+            23.0,
+            24.0
+          ],
+          "tolerance_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "tolerance_width": [
+            25.0,
+            26.0,
+            26.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            1.0,
+            2.0,
+            2.0
+          ],
+          "packet_point_error_mean": 0.42188,
+          "packet_calibrated_error_mean": 0.46875,
+          "packet_half_error_mean": 0.32812,
+          "packet_shrunk_error_mean": 0.45833,
+          "mid_point_error_mean": 0.66667,
+          "mid_calibrated_error_mean": 0.46875,
+          "mid_half_error_mean": 0.40104,
+          "mid_shrunk_error_mean": 0.52604,
+          "logical_width_mean": 27.27083,
+          "tolerance_width_mean": 25.51562
+        },
+        {
+          "design": "localized",
+          "policy": "static",
+          "m": 12,
+          "block": 46,
+          "forced": 0,
+          "max_unobserved_violations": 7,
+          "true": [
+            35.0,
+            35.0,
+            35.0
+          ],
+          "packet_point_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "logical_L": [
+            15.0,
+            16.0,
+            17.0
+          ],
+          "logical_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "logical_width": [
+            32.0,
+            33.0,
+            34.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            19.0,
+            20.0,
+            21.0
+          ],
+          "tolerance_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "tolerance_width": [
+            28.0,
+            29.0,
+            30.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            3.0,
+            4.0,
+            5.0
+          ],
+          "packet_point_error_mean": 0.38021,
+          "packet_calibrated_error_mean": 0.57292,
+          "packet_half_error_mean": 0.26562,
+          "packet_shrunk_error_mean": 0.57292,
+          "mid_point_error_mean": 0.79688,
+          "mid_calibrated_error_mean": 0.51042,
+          "mid_half_error_mean": 0.30208,
+          "mid_shrunk_error_mean": 0.58854,
+          "logical_width_mean": 33.00521,
+          "tolerance_width_mean": 29.13542
+        },
+        {
+          "design": "localized",
+          "policy": "pilot_first",
+          "m": 12,
+          "block": 46,
+          "forced": 0,
+          "max_unobserved_violations": 7,
+          "true": [
+            35.0,
+            36.0,
+            37.0
+          ],
+          "packet_point_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "logical_L": [
+            21.0,
+            22.0,
+            22.0
+          ],
+          "logical_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "logical_width": [
+            27.0,
+            27.0,
+            28.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            22.0,
+            23.0,
+            24.0
+          ],
+          "tolerance_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "tolerance_width": [
+            25.0,
+            26.0,
+            27.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            1.0,
+            2.0,
+            2.0
+          ],
+          "packet_point_error_mean": 0.45312,
+          "packet_calibrated_error_mean": 0.46875,
+          "packet_half_error_mean": 0.31771,
+          "packet_shrunk_error_mean": 0.51562,
+          "mid_point_error_mean": 0.65625,
+          "mid_calibrated_error_mean": 0.43229,
+          "mid_half_error_mean": 0.38021,
+          "mid_shrunk_error_mean": 0.5,
+          "logical_width_mean": 27.44792,
+          "tolerance_width_mean": 25.72396
+        },
+        {
+          "design": "head_then_localized",
+          "policy": "static",
+          "m": 12,
+          "block": 46,
+          "forced": 6,
+          "max_unobserved_violations": 11,
+          "true": [
+            35.0,
+            35.0,
+            35.0
+          ],
+          "packet_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_point_error": [
+            1.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "logical_L": [
+            19.0,
+            19.0,
+            20.0
+          ],
+          "logical_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "logical_width": [
+            29.0,
+            30.0,
+            30.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            19.0,
+            19.0,
+            20.0
+          ],
+          "tolerance_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "tolerance_width": [
+            29.0,
+            30.0,
+            30.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.76042,
+          "packet_calibrated_error_mean": 0.57812,
+          "packet_half_error_mean": 0.31771,
+          "packet_shrunk_error_mean": 0.69792,
+          "mid_point_error_mean": 0.94271,
+          "mid_calibrated_error_mean": 0.54688,
+          "mid_half_error_mean": 0.31771,
+          "mid_shrunk_error_mean": 0.66146,
+          "logical_width_mean": 29.78125,
+          "tolerance_width_mean": 29.76562
+        },
+        {
+          "design": "head_then_localized",
+          "policy": "pilot_first",
+          "m": 12,
+          "block": 46,
+          "forced": 6,
+          "max_unobserved_violations": 11,
+          "true": [
+            35.0,
+            35.0,
+            36.0
+          ],
+          "packet_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_calibrated_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "packet_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "packet_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_point_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_calibrated_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "mid_half_error": [
+            0.0,
+            0.0,
+            1.0
+          ],
+          "mid_shrunk_error": [
+            0.0,
+            1.0,
+            1.0
+          ],
+          "logical_L": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "logical_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "logical_width": [
+            27.0,
+            27.0,
+            27.0
+          ],
+          "logical_coverage": 1.0,
+          "tolerance_L": [
+            22.0,
+            22.0,
+            22.0
+          ],
+          "tolerance_U": [
+            49.0,
+            49.0,
+            49.0
+          ],
+          "tolerance_width": [
+            27.0,
+            27.0,
+            27.0
+          ],
+          "tolerance_coverage": 1.0,
+          "width_reduction": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "packet_point_error_mean": 0.69792,
+          "packet_calibrated_error_mean": 0.55729,
+          "packet_half_error_mean": 0.4375,
+          "packet_shrunk_error_mean": 0.57292,
+          "mid_point_error_mean": 0.79167,
+          "mid_calibrated_error_mean": 0.55208,
+          "mid_half_error_mean": 0.45312,
+          "mid_shrunk_error_mean": 0.58333,
+          "logical_width_mean": 26.97917,
+          "tolerance_width_mean": 26.97917
+        }
+      ]
+    }
+  ]
+}

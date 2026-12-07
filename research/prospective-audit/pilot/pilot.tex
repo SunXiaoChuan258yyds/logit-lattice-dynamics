@@ -1,0 +1,106 @@
+% Standalone input fragment. Requires amsmath. This is retrospective methodology.
+\subsection{A random pilot for the cost of a fixed verification policy}
+\label{sec:random-pilot-verification}
+Let $a$ be the candidate chosen from the packet, let $j$ index its rivals,
+and let $[l_{ij},u_{ij}]$ enclose the contribution of article $i$ to the
+excess loss of $a$ over $j$. We include the article weights in these
+numbers. Opening $i$ replaces $u_{ij}$ by the actual upper endpoint
+$x_{ij}\in[l_{ij},u_{ij}]$. For a prefix $S_t$ of a specified order write
+\begin{align*}
+ A_j(S_t)&=\sum_{i\in S_t}x_{ij}+\sum_{i\notin S_t}u_{ij},\\
+ T&=\min\{t:\max_j A_j(S_t)\le \gamma\}.
+\end{align*}
+Use $N+1$ for noncertification of $a$ at census. Such an observation costs
+$N$ reads. All thresholds in the implementation use the integer grid
+of the corresponding certificate.
+
+Before observing a pilot, fix an article frame $F$ of size $M$, the
+packet predictions $p_{ij}\in[l_{ij},u_{ij}]$, and one uniform
+without-replacement pilot of preassigned size $1\le m\le M$ in $F$.
+Fix $0<\alpha<1$. The frame
+can depend on the packet. Additional articles can be purchased
+deterministically and kept outside $F$. For
+$d_{ij}=\max\{p_{ij}-l_{ij},u_{ij}-p_{ij}\}$ put
+\[
+ s_i=\max_{j:d_{ij}>0}\frac{|x_{ij}-p_{ij}|}{d_{ij}}.
+\]
+Take $s_i=0$ when every local width is zero. Let $s$ be the largest
+score among the random pilot articles, and let $k$ be the largest
+$h\in\{0,\ldots,M-m\}$ satisfying
+$\binom{M-h}{m}>\alpha\binom Mm$.
+
+\paragraph{Finite-population coverage.}
+With probability at least $1-\alpha$ over the pilot, at most $k$ elements of
+$F$ have $s_i>s$. Order $F$ by decreasing score, with fixed tie breaks.
+If $k+1$ scores strictly exceed $s$, the pilot missed the first $k+1$
+articles in this order. The probability of this event is at most
+$\binom{M-k-1}{m}/\binom Mm\le\alpha$, where an impossible count is zero.
+The article scores and their dependence across rivals or along the
+verification order can be arbitrary.
+
+For an unopened frame article define
+$l'_{ij}=\max(l_{ij},p_{ij}-s d_{ij})$ and
+$u'_{ij}=\min(u_{ij},p_{ij}+s d_{ij})$. For any proposed prefix $S$,
+let $G$ be its unopened frame articles. For the known part of $A_j(S)$
+use its exact terms on all pilot observations in $S$, and retain $u_{ij}$
+on every article outside $S$. For unpaid prefix articles outside $F$
+use $l_{ij}$ for the lower and $u_{ij}$ for the upper bound. To these
+two partial bounds add, respectively,
+\begin{gather*}
+ \sum_{i\in G}l'_{ij}
+ -\max_{\substack{B\subseteq G\\ |B|\le k}}
+       \sum_{i\in B}(l'_{ij}-l_{ij}),\\
+ \sum_{i\in G}u'_{ij}
+ +\max_{\substack{B\subseteq G\\ |B|\le k}}
+       \sum_{i\in B}(u_{ij}-u'_{ij}).
+\end{gather*}
+On the stated event the violating articles comprise one admissible
+set $B$, so the resulting $L_j(S)$ and $U_j(S)$ enclose $A_j(S)$
+simultaneously for every rival and every subset. Each maximization adds
+at most $k$ largest nonnegative costs. The first crossing of
+$\max_j L_j(S_t)$ and that of $\max_j U_j(S_t)$ therefore enclose $T$.
+The same event sandwiches each quantile under a specified random order
+by the corresponding quantiles of the two crossings. When the paid pilot
+is placed first and followed by the original relative order of the
+remaining articles, all $m$ batch reads count in each endpoint.
+
+\paragraph{When can the interval help?}
+For a stated budget range $[a,b]$, a sufficient condition is that at least
+one lower bound at $a-1$ exceeds tolerance and all upper bounds at $b$ are
+within tolerance. Each of these computed curves is decreasing along the
+order: for any fixed exceptional set, replacing an initial upper endpoint
+by any allowed reply only reduces the sum, and taking feasibility extrema
+preserves this property. If the uncertainty is concentrated in $k$ or fewer
+unknown articles, all of them may attain the original extreme in the bound.
+For two admissible teachers identical outside $d$ frame articles, the pilot
+misses every difference with probability $q=\binom{M-d}{m}/\binom Mm$.
+If their fixed-policy costs differ by $\Delta$, any interval that covers
+each teacher with probability $1-\alpha$ has width at least $\Delta$
+on a common transcript with probability at least $q-2\alpha$. Couple the
+draws and subtract the two possible noncoverage probabilities on the miss
+event. This argument also applies to a pilot-first policy if the two costs
+differ by at least $\Delta$ on the coupled miss event. Deterministic
+width-ordered prefixes provide no random inclusion probability on later
+articles.
+
+\paragraph{Checks on two previously disclosed panels.}
+At zero reads the interval midpoint predicted 9 cases for Qwen and 36
+articles for LFM2. The fixed-policy counts were 8 and 35. A new
+operating-system-random draw from the old panels paid for 3 of 21 and
+6 of 48 articles, respectively. We read the selected FP32 teacher rows
+and computed every selected rival-specific reply anew. Their outward
+integer endpoints matched the historical audit. With the pilot charged
+first, the realized costs were 9 and 36. The 90\% intervals were
+$[6,22]$ and $[18,49]$, equal to the same-pilot logical intervals;
+the upper endpoints both allowed noncertification. The midpoint after
+these paid observations predicted 10 and 37. On the two panels the paid
+teacher replies occupied 23,838,720 and 6,291,456 payload bytes. The
+LFM2 archive additionally required staging its 50,331,776-byte teacher
+NPY to support seeks. The known panels are used for a design check.
+
+Across 192 separate simulated uniform pilots of the same sizes on each
+fixed panel, the 90\% bounds covered all observed stopping costs and
+did not shorten the logical bounds. With 12 LFM2 pilot articles the mean
+width fell from 27.27 to 25.52. Its median upper endpoint still allowed
+noncertification. These redraws measure randomization within each panel.
+They do not measure out-of-family predictive coverage.

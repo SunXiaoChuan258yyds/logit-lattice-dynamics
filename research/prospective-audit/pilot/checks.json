@@ -1,0 +1,120 @@
+{
+  "tiny": {
+    "rank_tables": 42,
+    "enumerated_rank_subsets": 1009,
+    "minimum_coverage_distinct_scores": 0.9,
+    "enumerated_multi_rival_pilot_schedules": 420
+  },
+  "Qwen": {
+    "packet_midpoint_sensitivity": [
+      {
+        "eta": 0,
+        "lower": 9,
+        "upper": 9
+      },
+      {
+        "eta": 0.005,
+        "lower": 9,
+        "upper": 9
+      },
+      {
+        "eta": 0.01,
+        "lower": 9,
+        "upper": 9
+      },
+      {
+        "eta": 0.02,
+        "lower": 8,
+        "upper": 9
+      },
+      {
+        "eta": 0.05,
+        "lower": 8,
+        "upper": 10
+      },
+      {
+        "eta": 0.1,
+        "lower": 7,
+        "upper": 12
+      }
+    ],
+    "observed_max_normalized_midpoint_error": 0.18799527110175226,
+    "random_order_fixed_incumbent_025_50_975": {
+      "truth": [
+        11,
+        14,
+        16
+      ],
+      "midpoint": [
+        11,
+        14,
+        17
+      ],
+      "packet": [
+        11,
+        14,
+        17
+      ]
+    },
+    "matched_random_order_mean_absolute_error": {
+      "midpoint": 0.56,
+      "packet": 0.503
+    }
+  },
+  "LFM": {
+    "packet_midpoint_sensitivity": [
+      {
+        "eta": 0,
+        "lower": 36,
+        "upper": 36
+      },
+      {
+        "eta": 0.005,
+        "lower": 35,
+        "upper": 37
+      },
+      {
+        "eta": 0.01,
+        "lower": 35,
+        "upper": 38
+      },
+      {
+        "eta": 0.02,
+        "lower": 33,
+        "upper": 39
+      },
+      {
+        "eta": 0.05,
+        "lower": 31,
+        "upper": 48
+      },
+      {
+        "eta": 0.1,
+        "lower": 27,
+        "upper": 49
+      }
+    ],
+    "observed_max_normalized_midpoint_error": 0.07386746825458548,
+    "random_order_fixed_incumbent_025_50_975": {
+      "truth": [
+        40,
+        43,
+        45
+      ],
+      "midpoint": [
+        41,
+        44,
+        45
+      ],
+      "packet": [
+        41,
+        43,
+        45
+      ]
+    },
+    "matched_random_order_mean_absolute_error": {
+      "midpoint": 0.732,
+      "packet": 0.496
+    }
+  }
+}
