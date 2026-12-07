@@ -1,0 +1,56 @@
+\section{A prospective comparison on two architectures}
+\paragraph{Candidates and reference.}
+We searched the Hugging Face listing for monolithic Q4\_K\_M files of
+Pythia-160M and Granite-4.0-350M below 800 MB, using exact base names
+and published provenance. Two publishers can distribute the same tensors
+inside different GGUF files. We hashed the complete named tensors and
+checked architecture and tokenizer fields before inference. This left
+four Pythia actions and three Granite actions. In particular two Granite
+files with different whole-file hashes have all 254 tensors in common.
+The FP16 Pythia teacher and BF16 Granite teacher reproduce, after documented
+layout transformations, all 148 and 254 learned tensors of the respective
+upstream checkpoints. The principal target uses the full native output axis
+(50,304 and 100,352). A registered sensitivity analysis renormalizes Pythia
+over its 50,277 lexical IDs and rebuilds its top-512 cache.
+
+\paragraph{Positions and target.}
+Each family used the same 24 unredacted GUM development documents and 24
+Simple English Wikipedia articles from the November 2023 dump. We selected
+the articles by a fixed hash rule before scoring. Each contains at least 160
+whitespace words. The four predictor positions were 64, 80, 96 and 112,
+counting from zero, in the first 128 native tokens without added special
+tokens. All candidates and the reference used the same prefix and CPU runtime.
+An additional check tokenized the new texts with the earlier Qwen tokenizer:
+no new prefix shared a contiguous 32-token string with any of the 31
+historical Qwen or WikiText input records tested.
+The four prospective cells cross two text sources with two independently
+trained base architectures; the observations for competing files in a cell
+share the same texts. No model was retrained for this experiment.
+
+\paragraph{Predictions and controls.}
+The sparse policy chooses a provisional file and its runner-up using uniform
+tail reconstruction. It fixes a document order by the decreasing width of
+their gap intervals. At each possible read count, it substitutes forecast
+gaps on that prefix and bounds on the remaining documents. We compare its
+predicted crossing with the first measured prefix that certifies the original
+choice against \emph{all} alternatives. An uncertified choice at the end
+is coded as \(N+1\). The point forecasts include the interval midpoint,
+a grouped tail, a geometric or arithmetic pool of candidate tails, and a
+single candidate reference. The half-panel forecast uses no article-specific
+information. We also tested the released qeval top-128 formula and a portable
+replay of the mlx-kld default top-32,768 computation at their respective
+byte costs.
+
+We froze the primary margins, code, panel and numerical forecasts in separate
+public commits. Criterion 1 requires the midpoint to miss by at most three
+articles in each cell and beat the half-panel forecast in pooled mean absolute
+error. Criterion 2 requires the geometric pool to reduce pair-gap error by
+at least 20\% compared with the better of uniform and grouped in each
+family, with a positive paired document-bootstrap lower limit. Correcting
+a deployment choice additionally requires correcting a material error without
+introducing one. The production-format criterion requires an 8-bit or shorter
+certificate in at least three of the four cells, with a demonstrably inferior
+alternative in each family. We report all three tests and the outcomes for
+the masked vocabulary. Document-bootstrap intervals condition on the
+quantization library; four cells cannot supply a population of independently
+trained model families.

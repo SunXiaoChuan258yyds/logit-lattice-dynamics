@@ -1,0 +1,312 @@
+{
+  "source_ticks_sha256": "63be722e55971e5682fcebf3c4b1676355b41b797488e519fdb98c643e6525fd",
+  "incumbent": "mradermacher-165563a1",
+  "vocab": 50304,
+  "document_ids": [
+    "103304",
+    "124315",
+    "126436",
+    "133",
+    "142824",
+    "182644",
+    "190311",
+    "199748",
+    "205703",
+    "282691",
+    "286776",
+    "31486",
+    "349478",
+    "350936",
+    "433107",
+    "4448",
+    "47011",
+    "530212",
+    "636802",
+    "654119",
+    "667372",
+    "730042",
+    "906515",
+    "99736"
+  ],
+  "rivals": [
+    "amai-gsu-15e6f23f",
+    "mradermacher-748ff7f8",
+    "quantfactory-f7dde46f"
+  ],
+  "nrows": 96,
+  "initial_bytes": 2415404,
+  "price_per_unit": 50304,
+  "policy_runs": {
+    "stage": {
+      "added_bytes": {
+        "min": 1810944.0,
+        "median": 1961856.0,
+        "p90": 2012160.0,
+        "max": 2112768.0,
+        "mean": 1954411.008
+      },
+      "total_bytes": {
+        "min": 4226348.0,
+        "median": 4377260.0,
+        "p90": 4427564.0,
+        "max": 4528172.0,
+        "mean": 4369815.007999999
+      },
+      "mean_added_cost_to_oracle_ratio_bounds": [
+        1.1100571428571429,
+        1.1100571428571429
+      ],
+      "histogram_cost_units": {
+        "39": 347,
+        "41": 70,
+        "37": 109,
+        "38": 260,
+        "40": 205,
+        "36": 7,
+        "42": 2
+      },
+      "runs": 1000
+    },
+    "two_blocks": {
+      "added_bytes": {
+        "min": 2062464.0,
+        "median": 2263680.0,
+        "p90": 2263680.0,
+        "max": 2364288.0,
+        "mean": 2231787.264
+      },
+      "total_bytes": {
+        "min": 4477868.0,
+        "median": 4679084.0,
+        "p90": 4679084.0,
+        "max": 4779692.0,
+        "mean": 4647191.264
+      },
+      "mean_added_cost_to_oracle_ratio_bounds": [
+        1.2676,
+        1.2676
+      ],
+      "histogram_cost_units": {
+        "45": 454,
+        "43": 276,
+        "44": 162,
+        "47": 42,
+        "42": 15,
+        "46": 49,
+        "41": 2
+      },
+      "runs": 1000
+    },
+    "document": {
+      "added_bytes": {
+        "min": 5533440.0,
+        "median": 6086784.0,
+        "p90": 6438912.0,
+        "max": 6690432.0,
+        "mean": 6199867.392
+      },
+      "total_bytes": {
+        "min": 7948844.0,
+        "median": 8502188.0,
+        "p90": 8854316.0,
+        "max": 9105836.0,
+        "mean": 8615271.392
+      },
+      "mean_added_cost_to_oracle_ratio_bounds": [
+        3.521371428571429,
+        3.521371428571429
+      ],
+      "histogram_cost_units": {
+        "127": 244,
+        "121": 386,
+        "130": 4,
+        "122": 99,
+        "116": 57,
+        "124": 27,
+        "115": 46,
+        "133": 82,
+        "118": 25,
+        "128": 19,
+        "132": 9,
+        "110": 1,
+        "120": 1
+      },
+      "runs": 1000
+    },
+    "mixture": {
+      "added_bytes": {
+        "min": 1810944.0,
+        "median": 1961856.0,
+        "p90": 2313984.0,
+        "max": 6690432.0,
+        "mean": 2373443.328
+      },
+      "total_bytes": {
+        "min": 4226348.0,
+        "median": 4377260.0,
+        "p90": 4729388.0,
+        "max": 9105836.0,
+        "mean": 4788847.328
+      },
+      "mean_added_cost_to_oracle_ratio_bounds": [
+        1.3480571428571428,
+        1.3480571428571428
+      ],
+      "histogram_cost_units": {
+        "39": 259,
+        "41": 58,
+        "37": 87,
+        "38": 188,
+        "130": 1,
+        "43": 38,
+        "40": 168,
+        "122": 11,
+        "45": 66,
+        "115": 6,
+        "127": 17,
+        "36": 3,
+        "121": 38,
+        "133": 6,
+        "46": 10,
+        "44": 24,
+        "116": 5,
+        "128": 3,
+        "47": 7,
+        "124": 1,
+        "42": 3,
+        "132": 1
+      },
+      "runs": 1000
+    }
+  },
+  "mixture_realized_counts": [
+    765,
+    146,
+    89
+  ],
+  "uniform_stages": [
+    {
+      "bits": 4,
+      "added_bytes": 0,
+      "total_bytes": 2415404,
+      "passed": false,
+      "upper_ticks": [
+        13309381061638,
+        14181892021189,
+        14408555439525
+      ]
+    },
+    {
+      "bits": 6,
+      "added_bytes": 1207296,
+      "total_bytes": 3622700,
+      "passed": false,
+      "upper_ticks": [
+        58033551943,
+        980778271590,
+        1805192680467
+      ]
+    },
+    {
+      "bits": 8,
+      "added_bytes": 2414592,
+      "total_bytes": 4829996,
+      "passed": true,
+      "upper_ticks": [
+        -2977090972905,
+        -2130748409923,
+        -1180889146936
+      ]
+    },
+    {
+      "bits": 12,
+      "added_bytes": 4829184,
+      "total_bytes": 7244588,
+      "passed": true,
+      "upper_ticks": [
+        -3909755953066,
+        -3073356506803,
+        -2090068513808
+      ]
+    },
+    {
+      "bits": 16,
+      "added_bytes": 7243776,
+      "total_bytes": 9659180,
+      "passed": true,
+      "upper_ticks": [
+        -3969182881701,
+        -3132421788776,
+        -2147432233323
+      ]
+    }
+  ],
+  "uniform_stop": {
+    "bits": 8,
+    "added_bytes": 2414592,
+    "total_bytes": 4829996,
+    "passed": true,
+    "upper_ticks": [
+      -2977090972905,
+      -2130748409923,
+      -1180889146936
+    ]
+  },
+  "hindsight_oracle": {
+    "lower_units": 35,
+    "upper_units": 35,
+    "exact": true,
+    "assignment": [
+      2,
+      2,
+      1,
+      1,
+      1,
+      2,
+      1,
+      1,
+      1,
+      2,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      2,
+      1,
+      1,
+      2,
+      1,
+      2,
+      2,
+      1
+    ],
+    "final_upper_ticks": [
+      -1780525056743,
+      -872315497645,
+      -28980371291
+    ],
+    "integer_threshold": 10555311626,
+    "directional_lower_bound_witness": {
+      "budget": 34,
+      "weights": [
+        0,
+        0,
+        1
+      ],
+      "upper_weighted_gain": 14320161041531,
+      "required_weighted_gain": 14398000127899
+    },
+    "explicitly_rejected_budgets": [],
+    "nodes": 0,
+    "node_limit": 180000,
+    "interrupted": false,
+    "dp_directions": 91,
+    "lower_added_bytes": 1760640,
+    "upper_added_bytes": 1760640,
+    "lower_total_bytes": 4176044,
+    "upper_total_bytes": 4176044
+  },
+  "theoretical_mean_excess_ratio_bound": 19.0
+}

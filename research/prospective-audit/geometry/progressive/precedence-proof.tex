@@ -1,0 +1,38 @@
+% Standalone excerpt for inclusion after the statement of the common-price bound.
+\paragraph{Relation to classical scheduling.}
+The value follows from the completion-time polyhedron of Queyranne and Wang
+(1991, \emph{Mathematics of Operations Research} 16, 1--20).
+Their parallel-composition theorem is restated by Queyranne and Schulz
+in \emph{Polyhedral Approaches to Machine Scheduling},
+Theorem~2.11(a). Model each document as a chain of nonpreemptive jobs on
+one machine, with processing times \(a_j\). Its \(j\)th job represents the
+\(j\)th paid reply. The theorem describes the convex hull of feasible
+completion-time vectors, allowing idle time. Parallel composition keeps
+the component inequalities and adds a weighted completion-time inequality
+for each union of component ideals. An ideal in a chain is a prefix.
+
+Consider the candidate completion times \(C_{ij}=R D_j\).
+For \(R\ge1\), each chain by itself realizes these times by inserting
+idle time. Write \(d_i=D_{r_i}\), \(s_i=S_{r_i}\) for chosen prefix
+depths \(r_i\), taking \(D_0=S_0=0\). Since
+\(2\sum_{j\le r} a_jD_j=D_r^2+S_r\), the remaining inequalities are
+\[
+  R\sum_i(d_i^2+s_i)\ \ge\
+  \Bigl(\sum_i d_i\Bigr)^2+\sum_i s_i.
+\]
+Cauchy's inequality bounds the right side by \(N\sum_i d_i^2+\sum_i s_i\).
+Thus \(R=1+(N-1)\lambda\) satisfies every inequality, with equality
+when all documents use the same maximizing prefix. The polyhedron
+therefore supplies a distribution of legal orders with expected
+completion times at most \(R D_j\) after deleting idle time.
+The reverse inequality follows by hiding one decisive reply on that
+prefix with mass proportional to \(a_jD_j\), precisely the adversary of
+Angelopoulos, D\"urr and Lidbetter (2019, Lemma~1).
+
+The consecutive-block construction gives an explicit sampler for this
+classical bound. Its extension to a joint certificate uses the fact that
+the latest required arrival costs at most the sum of the required
+arrival times. To obtain equality for the encoded interface one must also
+exhibit legal writer inputs with indistinguishable initial headers,
+the prescribed first distinct replies and opposite certified loss
+decisions. The finite-logit construction supplies those inputs.

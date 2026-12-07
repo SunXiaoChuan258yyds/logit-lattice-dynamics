@@ -1,3 +1,17 @@
+# 教师缓存能否证明量化模型的选择可靠？
+
+本分支给出两个新家族、四个预注册面板和另取128篇文章的独立检验。8位教师缓存为四格首选都给出确定性容差保证。所有廉价点读者在这四格也选对了冠军。以24篇文档为例，经典调度上界与可产生相同初始字节的单精度反例共同给出最坏追加读取比19。先行工作、失败预报、真实字节与覆盖范围在正文分别列出。
+
+[新版论文](paper/main.pdf) · [中文结果与数据入口](research/prospective-audit/README.md) · [预先记录的预测](research/prospective-audit/predictions) · [128篇外部检验](research/prospective-audit/transfer/results)
+
+从仓库根目录复算核心表：
+
+~~~text
+python -B research/prospective-audit/verify.py
+~~~
+
+## 前一阶段研究记录
+
 # 压缩教师缓存能选对量化模型吗？
 
 在 Qwen3.5-0.8B 的五个公开量化文件中，四种缓存读法在外部 168 个位置与独立 GUM 的 24 篇文档上都选中稠密教师的首选 Artemis。外部面板上，top-512 均匀尾把 Romarchive 与 Static 的次序颠倒。只看 1,032,192 字节的缓存时，任一候选的最优性还缺少保证。按事先规定的顺序打开 21 个案例中的 8 个，即可保证所选文件的平均 KL 距最优不超过 0.0001 nat/词元，随机顺序的中位数为 14 个。对任意七案例组合，均能给出与所见字节完全相同的 FP32 教师使该选择超出容差；所以在逐行独立、只认缓存的条件下，8 个案例恰好必要且充分。[主文 PDF](paper/main.pdf) · [中文摘要](paper/decision-zh.pdf) · [五候选实验与证书](docs/MARKET_RESULTS.md) · [复算说明](docs/MARKET_REPRODUCTION.md)

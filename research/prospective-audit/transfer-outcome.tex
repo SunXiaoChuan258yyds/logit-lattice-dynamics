@@ -1,0 +1,18 @@
+\paragraph{Transfer to 128 separate articles.}
+After the first two libraries had supplied their recommendations, we
+registered both files, all five rivals and a second hash-based sample of
+128 distinct Simple English Wikipedia articles. We ran the two teachers
+and seven candidate weight sets on every article. Each article contributed
+four native positions to teacher KL and 127 observed next-token losses to
+the secondary text-NLL diagnostic. All comparisons are paired by article.
+For each rival the one-sided 99th percentile of 10,000 shared document
+bootstrap means supplied the prespecified Bonferroni upper limit
+(nominal simultaneous 95\% under document sampling).
+The greatest upper limit on chosen-file minus rival KL was
+\(-0.021886\) nat/token for Pythia and \(-0.052675\) for Granite.
+All five passed the registered \(10^{-4}\) threshold. The observed-token
+NLL differences also favored the selected file against all five rivals
+(range \(-0.16181\) to \(-0.03348\) nat/token). These measurements support
+the transfer of the two selected actions on this article source. Since
+simple point readers picked those actions too, this is evidence about the
+actions' quality, not a performance advantage of certification.

@@ -1,0 +1,495 @@
+{
+  "already_seen_uniform_eight_bit_result": true,
+  "cells": [
+    {
+      "cell": "granite-4.0-350m-gum-dev",
+      "first_replay": {
+        "additional": 1906688,
+        "choice_certified": true,
+        "component": "stage",
+        "counts_by_bits": {
+          "6": 19,
+          "8": 0,
+          "12": 0,
+          "16": 0
+        },
+        "ranges": 20,
+        "seconds": 12.318562600004952,
+        "total": 6724396
+      },
+      "full_file_bytes": 19268396,
+      "incumbent": "unsloth-9a5a78f4",
+      "initial_bytes": 4817708,
+      "mean_added_bytes": {
+        "document": 8649639.936,
+        "mixture": 2711410.6879999996,
+        "stage": 1944721.408,
+        "two_blocks": 3123355.648
+      },
+      "mean_added_divided_by_oracle": {
+        "document": [
+          5.070176470588235,
+          5.070176470588235
+        ],
+        "mixture": [
+          1.5893529411764704,
+          1.5893529411764704
+        ],
+        "stage": [
+          1.1399411764705882,
+          1.1399411764705882
+        ],
+        "two_blocks": [
+          1.8308235294117647,
+          1.8308235294117647
+        ]
+      },
+      "mean_total_bytes": {
+        "document": 13467347.936,
+        "mixture": 7529118.687999999,
+        "stage": 6762429.408,
+        "two_blocks": 7941063.648
+      },
+      "offline_lookup_prefix_bytes": 55398364,
+      "offline_row_rival_bounds": 960,
+      "oracle": {
+        "assignment": [
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1,
+          0,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0,
+          1,
+          1
+        ],
+        "directional_lower_bound_witness": {
+          "budget": 16,
+          "required_weighted_gain": 13240488042013,
+          "upper_weighted_gain": 12801228556409,
+          "weights": [
+            0,
+            1
+          ]
+        },
+        "dp_directions": 11,
+        "exact": true,
+        "explicitly_rejected_budgets": [],
+        "final_upper_ticks": [
+          -656051801014,
+          -132757156891
+        ],
+        "integer_threshold": 10555311626,
+        "interrupted": false,
+        "lower_added_bytes": 1705984,
+        "lower_total_bytes": 6523692,
+        "lower_units": 17,
+        "node_limit": 180000,
+        "nodes": 0,
+        "upper_added_bytes": 1705984,
+        "upper_total_bytes": 6523692,
+        "upper_units": 17
+      },
+      "uniform": {
+        "added_bytes": 2408448,
+        "bits": 6,
+        "passed": true,
+        "total_bytes": 7226156,
+        "upper_ticks": [
+          -4172925036122,
+          -3549026263106
+        ]
+      }
+    },
+    {
+      "cell": "granite-4.0-350m-simplewiki",
+      "first_replay": {
+        "additional": 2207744,
+        "choice_certified": true,
+        "component": "stage",
+        "counts_by_bits": {
+          "6": 22,
+          "8": 0,
+          "12": 0,
+          "16": 0
+        },
+        "ranges": 23,
+        "seconds": 16.099781700002495,
+        "total": 7025452
+      },
+      "full_file_bytes": 19268396,
+      "incumbent": "unsloth-9a5a78f4",
+      "initial_bytes": 4817708,
+      "mean_added_bytes": {
+        "document": 9470017.536,
+        "mixture": 2987780.096,
+        "stage": 2151546.8800000004,
+        "two_blocks": 3416885.248
+      },
+      "mean_added_divided_by_oracle": {
+        "document": [
+          4.7184,
+          4.7184
+        ],
+        "mixture": [
+          1.48865,
+          1.48865
+        ],
+        "stage": [
+          1.072,
+          1.072
+        ],
+        "two_blocks": [
+          1.70245,
+          1.70245
+        ]
+      },
+      "mean_total_bytes": {
+        "document": 14287725.536,
+        "mixture": 7805488.096,
+        "stage": 6969254.880000001,
+        "two_blocks": 8234593.248
+      },
+      "offline_lookup_prefix_bytes": 55398364,
+      "offline_row_rival_bounds": 960,
+      "oracle": {
+        "assignment": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          0,
+          0,
+          0,
+          1,
+          1,
+          1,
+          0
+        ],
+        "directional_lower_bound_witness": {
+          "budget": 19,
+          "required_weighted_gain": 14332701808534,
+          "upper_weighted_gain": 14321352014784,
+          "weights": [
+            0,
+            1
+          ]
+        },
+        "dp_directions": 11,
+        "exact": true,
+        "explicitly_rejected_budgets": [],
+        "final_upper_ticks": [
+          -1677803580742,
+          -123469425504
+        ],
+        "integer_threshold": 10555311626,
+        "interrupted": false,
+        "lower_added_bytes": 2007040,
+        "lower_total_bytes": 6824748,
+        "lower_units": 20,
+        "node_limit": 180000,
+        "nodes": 0,
+        "upper_added_bytes": 2007040,
+        "upper_total_bytes": 6824748,
+        "upper_units": 20
+      },
+      "uniform": {
+        "added_bytes": 2408448,
+        "bits": 6,
+        "passed": true,
+        "total_bytes": 7226156,
+        "upper_ticks": [
+          -3512562401340,
+          -2084418124400
+        ]
+      }
+    },
+    {
+      "cell": "pythia-160m-gum-dev",
+      "first_replay": {
+        "additional": 2364288,
+        "choice_certified": true,
+        "component": "stage",
+        "counts_by_bits": {
+          "6": 24,
+          "8": 23,
+          "12": 0,
+          "16": 0
+        },
+        "ranges": 48,
+        "seconds": 13.085505300026853,
+        "total": 4779692
+      },
+      "full_file_bytes": 9659180,
+      "incumbent": "mradermacher-165563a1",
+      "initial_bytes": 2415404,
+      "mean_added_bytes": {
+        "document": 6677202.0479999995,
+        "mixture": 2767223.04,
+        "stage": 2385667.1999999997,
+        "two_blocks": 2385063.5519999997
+      },
+      "mean_added_divided_by_oracle": {
+        "document": [
+          2.824191489361702,
+          2.824191489361702
+        ],
+        "mixture": [
+          1.1704255319148935,
+          1.1704255319148935
+        ],
+        "stage": [
+          1.0090425531914893,
+          1.0090425531914893
+        ],
+        "two_blocks": [
+          1.0087872340425532,
+          1.0087872340425532
+        ]
+      },
+      "mean_total_bytes": {
+        "document": 9092606.048,
+        "mixture": 5182627.04,
+        "stage": 4801071.199999999,
+        "two_blocks": 4800467.551999999
+      },
+      "offline_lookup_prefix_bytes": 27771868,
+      "offline_row_rival_bounds": 1440,
+      "oracle": {
+        "assignment": [
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          1,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2,
+          2
+        ],
+        "directional_lower_bound_witness": {
+          "budget": 46,
+          "required_weighted_gain": 13334834565228,
+          "upper_weighted_gain": 13298306415862,
+          "weights": [
+            1,
+            0,
+            0
+          ]
+        },
+        "dp_directions": 91,
+        "exact": true,
+        "explicitly_rejected_budgets": [],
+        "final_upper_ticks": [
+          -5599857475,
+          -176641764247,
+          -217029793147
+        ],
+        "integer_threshold": 10555311626,
+        "interrupted": false,
+        "lower_added_bytes": 2364288,
+        "lower_total_bytes": 4779692,
+        "lower_units": 47,
+        "node_limit": 180000,
+        "nodes": 0,
+        "upper_added_bytes": 2364288,
+        "upper_total_bytes": 4779692,
+        "upper_units": 47
+      },
+      "uniform": {
+        "added_bytes": 2414592,
+        "bits": 8,
+        "passed": true,
+        "total_bytes": 4829996,
+        "upper_ticks": [
+          -106395523022,
+          -278228869467,
+          -323738815779
+        ]
+      }
+    },
+    {
+      "cell": "pythia-160m-simplewiki",
+      "first_replay": {
+        "additional": 1961856,
+        "choice_certified": true,
+        "component": "stage",
+        "counts_by_bits": {
+          "6": 24,
+          "8": 15,
+          "12": 0,
+          "16": 0
+        },
+        "ranges": 40,
+        "seconds": 17.614539799978957,
+        "total": 4377260
+      },
+      "full_file_bytes": 9659180,
+      "incumbent": "mradermacher-165563a1",
+      "initial_bytes": 2415404,
+      "mean_added_bytes": {
+        "document": 6199867.392,
+        "mixture": 2373443.328,
+        "stage": 1954411.008,
+        "two_blocks": 2231787.264
+      },
+      "mean_added_divided_by_oracle": {
+        "document": [
+          3.521371428571429,
+          3.521371428571429
+        ],
+        "mixture": [
+          1.3480571428571428,
+          1.3480571428571428
+        ],
+        "stage": [
+          1.1100571428571429,
+          1.1100571428571429
+        ],
+        "two_blocks": [
+          1.2676,
+          1.2676
+        ]
+      },
+      "mean_total_bytes": {
+        "document": 8615271.392,
+        "mixture": 4788847.328,
+        "stage": 4369815.007999999,
+        "two_blocks": 4647191.264
+      },
+      "offline_lookup_prefix_bytes": 27771868,
+      "offline_row_rival_bounds": 1440,
+      "oracle": {
+        "assignment": [
+          2,
+          2,
+          1,
+          1,
+          1,
+          2,
+          1,
+          1,
+          1,
+          2,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          2,
+          1,
+          1,
+          2,
+          1,
+          2,
+          2,
+          1
+        ],
+        "directional_lower_bound_witness": {
+          "budget": 34,
+          "required_weighted_gain": 14398000127899,
+          "upper_weighted_gain": 14320161041531,
+          "weights": [
+            0,
+            0,
+            1
+          ]
+        },
+        "dp_directions": 91,
+        "exact": true,
+        "explicitly_rejected_budgets": [],
+        "final_upper_ticks": [
+          -1780525056743,
+          -872315497645,
+          -28980371291
+        ],
+        "integer_threshold": 10555311626,
+        "interrupted": false,
+        "lower_added_bytes": 1760640,
+        "lower_total_bytes": 4176044,
+        "lower_units": 35,
+        "node_limit": 180000,
+        "nodes": 0,
+        "upper_added_bytes": 1760640,
+        "upper_total_bytes": 4176044,
+        "upper_units": 35
+      },
+      "uniform": {
+        "added_bytes": 2414592,
+        "bits": 8,
+        "passed": true,
+        "total_bytes": 4829996,
+        "upper_ticks": [
+          -2977090972905,
+          -2130748409923,
+          -1180889146936
+        ]
+      }
+    }
+  ],
+  "dense_truth_used": false,
+  "files_sha256": {
+    "granite-4.0-350m-gum-dev-real-schedule.json": "0ed5943668fa3322a3bbbd3db05bdfc8d64d4647fe68dbda829d9e8afa5348ba",
+    "granite-4.0-350m-gum-dev-real.json": "5a6aa8081c20fd918682b55c4e01ba431708d561d56a1045c560d55d499e649e",
+    "granite-4.0-350m-gum-dev-simulated.json": "50483cdf6e3bdc3dedd28058811e5bdc0fc3f4874ea61885191180baf60d11c1",
+    "granite-4.0-350m-gum-dev-ticks.json": "60ccd99b42233d6dba4eae46b31f4eb656db859f7a0487ed5dcc56e34698291a",
+    "granite-4.0-350m-simplewiki-real-schedule.json": "a4b6ced8c4732397555d4993ce0d59b3ce4fd95f469e3200c25637e7f8f45509",
+    "granite-4.0-350m-simplewiki-real.json": "03bc9e622b9ecf828852a517c0889b690f52d26ebb42b9dec43407ea5a4e6c1d",
+    "granite-4.0-350m-simplewiki-simulated.json": "20bd9bb955faa74a8e1488764c15b0b0266e278e4dd8ca8ab66b8395ffc3f9d2",
+    "granite-4.0-350m-simplewiki-ticks.json": "448aa5a873d8df222c5216dd7756e8fbed05adaab2b5a9b9663b79ac6f8a0a9f",
+    "pythia-160m-gum-dev-real-schedule.json": "29d7386f34237643d1e6c58fb451b1063fbde279a229a9b077363c869c73afe4",
+    "pythia-160m-gum-dev-real.json": "36eeb2ff1af2eaf1c3501291f145ccc583c192a5d7fef49b813f7b37bbf1de9b",
+    "pythia-160m-gum-dev-simulated.json": "7a0e22c21e37d9801ddb7da5ebbd2cf9d3a3916142ff9759b0f6c028f4a89dfc",
+    "pythia-160m-gum-dev-ticks.json": "0968302340ad498ef873f656e3edd29759391eed59e0da2a83cc498f84ac52fc",
+    "pythia-160m-simplewiki-real-schedule.json": "1918cc806192259ec5997a769a4c8d555ea9304b8b92f6565d44b5404747c843",
+    "pythia-160m-simplewiki-real.json": "9f49f4212c7d02f2a2d3ee58c610ac9bb29d1d73be1870dfee4d94c93493a39e",
+    "pythia-160m-simplewiki-simulated.json": "b02707febaed6bf3b9370c5fae263f5aa604733a0c02e9bdf3a089856608982d",
+    "pythia-160m-simplewiki-ticks.json": "63be722e55971e5682fcebf3c4b1676355b41b797488e519fdb98c643e6525fd"
+  },
+  "protocol_sha256": "69148d250f139a29916395a4a5c5b10f62fb616bc200164c7c773da40bfadcfc"
+}

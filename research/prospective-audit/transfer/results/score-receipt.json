@@ -1,0 +1,84 @@
+{
+  "manifest_sha256": "4d01d936a9a25368898a166df22d19919ad9dede9a963896d6a3952636553c9e",
+  "git_seal": "8311d32",
+  "runtime_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+  "model_threads": 4,
+  "families": {
+    "pythia-160m": {
+      "full_vocab": 50304,
+      "locked_choice": "mradermacher-165563a1",
+      "models": {
+        "teacher": {
+          "gguf": "d1306575e79199863b98bdd4d66c8d982893d20957452eef70185cd7b1d0d8a6",
+          "articles": 128,
+          "teacher_positions": 512,
+          "next_token_terms": 16256,
+          "seconds": 1209.0654
+        },
+        "amai-gsu-15e6f23f": {
+          "gguf": "a0cf0b14dc8a4857ba366594e2e21f89d2e5729b5993b79a022fbf3d16e22f89",
+          "articles": 128,
+          "teacher_positions": 512,
+          "next_token_terms": 16256,
+          "seconds": 327.8937
+        },
+        "mradermacher-165563a1": {
+          "gguf": "26bd2e86231151bff3189042418f4ac3a071d190d6fb74647260ffbcdd1aa31a",
+          "articles": 128,
+          "teacher_positions": 512,
+          "next_token_terms": 16256,
+          "seconds": 76.6128
+        },
+        "mradermacher-748ff7f8": {
+          "gguf": "d203ee230ba6dce85ab4411daf096af49302bff815cc6590e33ec0b498b7a904",
+          "articles": 128,
+          "teacher_positions": 512,
+          "next_token_terms": 16256,
+          "seconds": 61.1589
+        },
+        "quantfactory-f7dde46f": {
+          "gguf": "5f55bef2787f1e4b0ce46d441f42e6f302dc92a60d9ef20b0e3972942545b2fe",
+          "articles": 128,
+          "teacher_positions": 512,
+          "next_token_terms": 16256,
+          "seconds": 55.3112
+        }
+      }
+    },
+    "granite-4.0-350m": {
+      "full_vocab": 100352,
+      "locked_choice": "unsloth-9a5a78f4",
+      "models": {
+        "teacher": {
+          "gguf": "431e956cac90a7e4d36a9b37bb086c413491c598bb51f90ada8e0c75d0219645",
+          "articles": 128,
+          "teacher_positions": 512,
+          "next_token_terms": 16256,
+          "seconds": 185.6357
+        },
+        "devquasar-1d7d48ed": {
+          "gguf": "e622658108a4c1082d7d136b0502762be41cb75052c4210520d12f675e5e33e4",
+          "articles": 128,
+          "teacher_positions": 512,
+          "next_token_terms": 16256,
+          "seconds": 129.8444
+        },
+        "ibm-granite-99ed3dfe": {
+          "gguf": "771c588a49607f274a2bba3185733607ebe6f74b996ab90e2d6bee0d98bcec52",
+          "articles": 128,
+          "teacher_positions": 512,
+          "next_token_terms": 16256,
+          "seconds": 108.7557
+        },
+        "unsloth-9a5a78f4": {
+          "gguf": "84f8ee2d191f49a26dee7928039ecbca7079403ccd6817652bd5e834ca40b6d5",
+          "articles": 128,
+          "teacher_positions": 512,
+          "next_token_terms": 16256,
+          "seconds": 118.946
+        }
+      }
+    }
+  },
+  "scores_sha256": "92dcef7c9e5c9c73d50ffd9e47e2926b0d59d3cd5db3cbf39bf2aa3a2933bdf2"
+}

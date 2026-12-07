@@ -6,17 +6,17 @@
 \makeatletter
 \renewcommand{\Notice@String}{Anonymous research manuscript.}
 \makeatother
-\hypersetup{pdftitle={When Does a Compressed Teacher Preserve Quantization Rankings?},pdfsubject={Research manuscript},pdfauthor={}}
+\hypersetup{pdftitle={How Many Teacher-Cache Bits Certify a Quantization Choice?},pdfsubject={Research manuscript},pdfauthor={}}
 \newtheorem{thm}{Theorem}
 \newtheorem{prop}[thm]{Proposition}
 \newcommand{\E}{\mathbb E}
 \newcommand{\one}{\mathbf 1}
 \newcommand{\sm}{\operatorname{softmax}}
 \newcommand{\Hh}{\mathcal H}
-\icmltitlerunning{Model Selection with a Compressed Teacher}
+\icmltitlerunning{Certifying Quantization Choices from Teacher Caches}
 \begin{document}
 \twocolumn[
-\icmltitle{When Does a Compressed Teacher Preserve Quantization Rankings?}
+\icmltitle{How Many Teacher-Cache Bits Certify a Quantization Choice?}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
@@ -29,31 +29,24 @@
 \vskip 0.3in
 ]
 \printAffiliationsAndNotice{}
-\input{strong-body}
+\input{../research/prospective-audit/manuscript}
 \section*{Impact Statement}
 Output precision can materially alter a reported language-model evaluation. The released measurements and checks can help an evaluator identify a change of quantization ranking caused by its scoring convention, inference backend or choice of positions. The text corpora contain historical and online language; the project releases numerical evidence and retrieval instructions. The experiments do not assess social performance, factual accuracy or individual users.
 \section*{AI Disclosure Statement}
 OpenAI Codex agents contributed to research ideation, mathematical derivations, literature search, experiment design, implementation, execution, numerical analysis, and manuscript drafting. Independent agent passes, deterministic calculations and held-out measurements were used to check the results. Model outputs were not used as training labels or as a scoring judge. No claim of human validation is made.
 \bibliographystyle{icml2027}
-\bibliography{../refs,../refs-conference,../refs-native,../refs-decision,../refs-strong,../refs-complexity,../refs-ranking,../refs-transfer,../refs-market,../research/verification-cost/signature/refs}
+\bibliography{../refs,../refs-conference,../refs-native,../refs-decision,../refs-strong,../refs-complexity,../refs-ranking,../refs-transfer,../refs-market,../research/verification-cost/signature/refs,../research/prospective-audit/refs}
 \clearpage
 \appendix
 \onecolumn
-\section{Additional candidate and backend comparisons}\label{app:panels}
-\input{rank-evidence}
-\input{transfer-results}
-\input{reference-budget}
-\input{rank-appendix}
-\input{transfer-appendix}
-\section{Queries and certification}
+\section{The classical scheduling value and its cache interpretation}
+\input{../research/prospective-audit/geometry/progressive/precedence-proof}
+\section{Earlier lower bounds for top-512 audits}
 \input{market-query-proof}
 \input{market-cover}
 \input{../research/verification-cost/forecast/forecast}
-\section{Candidate comparisons under a common output map}\label{app:shared-map}
+\section{Reading a subset of full records}
+\input{../research/prospective-audit/pilot/pilot}
+\section{A shared output map across positions}\label{app:shared-map}
 \input{../research/verification-cost/shared/shared}
-\input{../research/verification-cost/signature/signature}
-\input{transfer-method}
-\input{packet-results}
-\input{packet-interpretation}
-\input{variable-allocation}
 \end{document}

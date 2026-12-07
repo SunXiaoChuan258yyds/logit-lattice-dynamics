@@ -1,0 +1,306 @@
+{
+  "source_ticks_sha256": "60ccd99b42233d6dba4eae46b31f4eb656db859f7a0487ed5dcc56e34698291a",
+  "incumbent": "unsloth-9a5a78f4",
+  "vocab": 100352,
+  "document_ids": [
+    "GUM_academic_exposure",
+    "GUM_academic_librarians",
+    "GUM_bio_byron",
+    "GUM_bio_emperor",
+    "GUM_conversation_grounded",
+    "GUM_court_loan",
+    "GUM_essay_evolved",
+    "GUM_fiction_beast",
+    "GUM_fiction_lunre",
+    "GUM_interview_cyclone",
+    "GUM_interview_gaming",
+    "GUM_letter_arendt",
+    "GUM_news_homeopathic",
+    "GUM_news_iodine",
+    "GUM_podcast_wrestling",
+    "GUM_speech_impeachment",
+    "GUM_speech_inauguration",
+    "GUM_textbook_governments",
+    "GUM_textbook_labor",
+    "GUM_vlog_portland",
+    "GUM_vlog_radiology",
+    "GUM_voyage_athens",
+    "GUM_voyage_coron",
+    "GUM_whow_overalls"
+  ],
+  "rivals": [
+    "devquasar-1d7d48ed",
+    "ibm-granite-99ed3dfe"
+  ],
+  "nrows": 96,
+  "initial_bytes": 4817708,
+  "price_per_unit": 100352,
+  "policy_runs": {
+    "stage": {
+      "added_bytes": {
+        "min": 1806336.0,
+        "median": 1906688.0,
+        "p90": 2007040.0,
+        "max": 2107392.0,
+        "mean": 1944721.408
+      },
+      "total_bytes": {
+        "min": 6624044.0,
+        "median": 6724396.0,
+        "p90": 6824748.0,
+        "max": 6925100.0,
+        "mean": 6762429.408
+      },
+      "mean_added_cost_to_oracle_ratio_bounds": [
+        1.1399411764705882,
+        1.1399411764705882
+      ],
+      "histogram_cost_units": {
+        "19": 508,
+        "20": 389,
+        "18": 72,
+        "21": 31
+      },
+      "runs": 1000
+    },
+    "two_blocks": {
+      "added_bytes": {
+        "min": 2709504.0,
+        "median": 3110912.0,
+        "p90": 3311616.0,
+        "max": 3512320.0,
+        "mean": 3123355.648
+      },
+      "total_bytes": {
+        "min": 7527212.0,
+        "median": 7928620.0,
+        "p90": 8129324.0,
+        "max": 8330028.0,
+        "mean": 7941063.648
+      },
+      "mean_added_cost_to_oracle_ratio_bounds": [
+        1.8308235294117647,
+        1.8308235294117647
+      ],
+      "histogram_cost_units": {
+        "31": 424,
+        "34": 11,
+        "33": 197,
+        "29": 159,
+        "32": 97,
+        "30": 82,
+        "35": 14,
+        "28": 8,
+        "27": 8
+      },
+      "runs": 1000
+    },
+    "document": {
+      "added_bytes": {
+        "min": 7325696.0,
+        "median": 8529920.0,
+        "p90": 9132032.0,
+        "max": 10336256.0,
+        "mean": 8649639.936
+      },
+      "total_bytes": {
+        "min": 12143404.0,
+        "median": 13347628.0,
+        "p90": 13949740.0,
+        "max": 15153964.0,
+        "mean": 13467347.936
+      },
+      "mean_added_cost_to_oracle_ratio_bounds": [
+        5.070176470588235,
+        5.070176470588235
+      ],
+      "histogram_cost_units": {
+        "90": 2,
+        "88": 21,
+        "91": 274,
+        "86": 88,
+        "85": 384,
+        "79": 98,
+        "103": 1,
+        "80": 52,
+        "97": 12,
+        "76": 3,
+        "73": 4,
+        "92": 26,
+        "94": 6,
+        "82": 26,
+        "74": 2,
+        "98": 1
+      },
+      "runs": 1000
+    },
+    "mixture": {
+      "added_bytes": {
+        "min": 1806336.0,
+        "median": 2007040.0,
+        "p90": 3311616.0,
+        "max": 9834496.0,
+        "mean": 2711410.6879999996
+      },
+      "total_bytes": {
+        "min": 6624044.0,
+        "median": 6824748.0,
+        "p90": 8129324.0,
+        "max": 14652204.0,
+        "mean": 7529118.687999999
+      },
+      "mean_added_cost_to_oracle_ratio_bounds": [
+        1.5893529411764704,
+        1.5893529411764704
+      ],
+      "histogram_cost_units": {
+        "19": 395,
+        "20": 288,
+        "18": 60,
+        "85": 39,
+        "31": 60,
+        "21": 22,
+        "30": 14,
+        "80": 3,
+        "86": 10,
+        "29": 23,
+        "91": 19,
+        "33": 29,
+        "79": 5,
+        "32": 12,
+        "28": 4,
+        "34": 1,
+        "27": 2,
+        "82": 5,
+        "88": 3,
+        "35": 1,
+        "92": 2,
+        "98": 1,
+        "97": 2
+      },
+      "runs": 1000
+    }
+  },
+  "mixture_realized_counts": [
+    765,
+    146,
+    89
+  ],
+  "uniform_stages": [
+    {
+      "bits": 4,
+      "added_bytes": 0,
+      "total_bytes": 4817708,
+      "passed": false,
+      "upper_ticks": [
+        13528047643636,
+        13251043353639
+      ]
+    },
+    {
+      "bits": 6,
+      "added_bytes": 2408448,
+      "total_bytes": 7226156,
+      "passed": true,
+      "upper_ticks": [
+        -4172925036122,
+        -3549026263106
+      ]
+    },
+    {
+      "bits": 8,
+      "added_bytes": 4816896,
+      "total_bytes": 9634604,
+      "passed": true,
+      "upper_ticks": [
+        -8095000826396,
+        -7255579791946
+      ]
+    },
+    {
+      "bits": 12,
+      "added_bytes": 9633792,
+      "total_bytes": 14451500,
+      "passed": true,
+      "upper_ticks": [
+        -9330441594995,
+        -8403455336156
+      ]
+    },
+    {
+      "bits": 16,
+      "added_bytes": 14450688,
+      "total_bytes": 19268396,
+      "passed": true,
+      "upper_ticks": [
+        -9406109450776,
+        -8474822854519
+      ]
+    }
+  ],
+  "uniform_stop": {
+    "bits": 6,
+    "added_bytes": 2408448,
+    "total_bytes": 7226156,
+    "passed": true,
+    "upper_ticks": [
+      -4172925036122,
+      -3549026263106
+    ]
+  },
+  "hindsight_oracle": {
+    "lower_units": 17,
+    "upper_units": 17,
+    "exact": true,
+    "assignment": [
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1,
+      0,
+      1,
+      1,
+      1,
+      1,
+      0,
+      0,
+      1,
+      1,
+      1,
+      0,
+      1,
+      1
+    ],
+    "final_upper_ticks": [
+      -656051801014,
+      -132757156891
+    ],
+    "integer_threshold": 10555311626,
+    "directional_lower_bound_witness": {
+      "budget": 16,
+      "weights": [
+        0,
+        1
+      ],
+      "upper_weighted_gain": 12801228556409,
+      "required_weighted_gain": 13240488042013
+    },
+    "explicitly_rejected_budgets": [],
+    "nodes": 0,
+    "node_limit": 180000,
+    "interrupted": false,
+    "dp_directions": 11,
+    "lower_added_bytes": 1705984,
+    "upper_added_bytes": 1705984,
+    "lower_total_bytes": 6523692,
+    "upper_total_bytes": 6523692
+  },
+  "theoretical_mean_excess_ratio_bound": 19.0
+}

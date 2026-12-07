@@ -1,0 +1,307 @@
+{
+  "method": "mlx-kld",
+  "k": 512,
+  "family": "pythia-160m",
+  "vocab": 50304,
+  "execution": "NumPy 2.2.6",
+  "row_stream_bytes": 589824,
+  "packet_sha256": "1cfa85e17cdbde94359b076d25a4a8518d8ccd51a13c1f9b3078cfe8493a6544",
+  "cell_rows": {
+    "gum-dev": 96,
+    "simplewiki": 96
+  },
+  "per_doc_scores": {
+    "gum-dev": {
+      "GUM_podcast_wrestling": {
+        "amai-gsu-15e6f23f": 1.3494413197040558,
+        "mradermacher-165563a1": 1.3388444483280182,
+        "mradermacher-748ff7f8": 1.3755893856287003,
+        "quantfactory-f7dde46f": 1.3687329441308975
+      },
+      "GUM_speech_inauguration": {
+        "amai-gsu-15e6f23f": 1.4838492721319199,
+        "mradermacher-165563a1": 1.492355227470398,
+        "mradermacher-748ff7f8": 1.4879510700702667,
+        "quantfactory-f7dde46f": 1.4807533472776413
+      },
+      "GUM_bio_emperor": {
+        "amai-gsu-15e6f23f": 1.0625335797667503,
+        "mradermacher-165563a1": 1.0410218425095081,
+        "mradermacher-748ff7f8": 1.0372649244964123,
+        "quantfactory-f7dde46f": 1.0318966172635555
+      },
+      "GUM_interview_cyclone": {
+        "amai-gsu-15e6f23f": 0.8112563469912857,
+        "mradermacher-165563a1": 0.7706542947562411,
+        "mradermacher-748ff7f8": 0.782127893762663,
+        "quantfactory-f7dde46f": 0.828674481366761
+      },
+      "GUM_interview_gaming": {
+        "amai-gsu-15e6f23f": 2.6321455389261246,
+        "mradermacher-165563a1": 2.631599947810173,
+        "mradermacher-748ff7f8": 2.6563199013471603,
+        "quantfactory-f7dde46f": 2.6521343141794205
+      },
+      "GUM_court_loan": {
+        "amai-gsu-15e6f23f": 1.7364667430520058,
+        "mradermacher-165563a1": 1.7682800441980362,
+        "mradermacher-748ff7f8": 1.7484776377677917,
+        "quantfactory-f7dde46f": 1.7589068487286568
+      },
+      "GUM_academic_librarians": {
+        "amai-gsu-15e6f23f": 1.2888496965169907,
+        "mradermacher-165563a1": 1.2856246335431933,
+        "mradermacher-748ff7f8": 1.3325981479138136,
+        "quantfactory-f7dde46f": 1.3046236224472523
+      },
+      "GUM_conversation_grounded": {
+        "amai-gsu-15e6f23f": 0.9770894385874271,
+        "mradermacher-165563a1": 0.9855930395424366,
+        "mradermacher-748ff7f8": 0.9825446419417858,
+        "quantfactory-f7dde46f": 1.0000903345644474
+      },
+      "GUM_bio_byron": {
+        "amai-gsu-15e6f23f": 3.0130110196769238,
+        "mradermacher-165563a1": 3.014612153172493,
+        "mradermacher-748ff7f8": 3.014368489384651,
+        "quantfactory-f7dde46f": 2.994832530617714
+      },
+      "GUM_academic_exposure": {
+        "amai-gsu-15e6f23f": 2.5231880228966475,
+        "mradermacher-165563a1": 2.49627479352057,
+        "mradermacher-748ff7f8": 2.530667744576931,
+        "quantfactory-f7dde46f": 2.5216837264597416
+      },
+      "GUM_speech_impeachment": {
+        "amai-gsu-15e6f23f": 2.381343960762024,
+        "mradermacher-165563a1": 2.3527199029922485,
+        "mradermacher-748ff7f8": 2.3918122947216034,
+        "quantfactory-f7dde46f": 2.380660444498062
+      },
+      "GUM_textbook_governments": {
+        "amai-gsu-15e6f23f": 0.9716469645500183,
+        "mradermacher-165563a1": 0.9848797619342804,
+        "mradermacher-748ff7f8": 0.9694321602582932,
+        "quantfactory-f7dde46f": 0.9705203846096992
+      },
+      "GUM_textbook_labor": {
+        "amai-gsu-15e6f23f": 1.3451686203479767,
+        "mradermacher-165563a1": 1.3403056859970093,
+        "mradermacher-748ff7f8": 1.3548108786344528,
+        "quantfactory-f7dde46f": 1.3735096454620361
+      },
+      "GUM_vlog_radiology": {
+        "amai-gsu-15e6f23f": 1.3155513107776642,
+        "mradermacher-165563a1": 1.2928836047649384,
+        "mradermacher-748ff7f8": 1.3158268108963966,
+        "quantfactory-f7dde46f": 1.308764111250639
+      },
+      "GUM_news_iodine": {
+        "amai-gsu-15e6f23f": 0.7231586873531342,
+        "mradermacher-165563a1": 0.6842782720923424,
+        "mradermacher-748ff7f8": 0.7134576700627804,
+        "quantfactory-f7dde46f": 0.7045814692974091
+      },
+      "GUM_news_homeopathic": {
+        "amai-gsu-15e6f23f": 2.9536991715431213,
+        "mradermacher-165563a1": 2.983431965112686,
+        "mradermacher-748ff7f8": 2.9452586472034454,
+        "quantfactory-f7dde46f": 2.9193502366542816
+      },
+      "GUM_whow_overalls": {
+        "amai-gsu-15e6f23f": 1.1913227587938309,
+        "mradermacher-165563a1": 1.174214243888855,
+        "mradermacher-748ff7f8": 1.202842392027378,
+        "quantfactory-f7dde46f": 1.2065290287137032
+      },
+      "GUM_fiction_beast": {
+        "amai-gsu-15e6f23f": 1.6438470780849457,
+        "mradermacher-165563a1": 1.6324438154697418,
+        "mradermacher-748ff7f8": 1.6652858406305313,
+        "quantfactory-f7dde46f": 1.6675261557102203
+      },
+      "GUM_voyage_coron": {
+        "amai-gsu-15e6f23f": 1.3539987653493881,
+        "mradermacher-165563a1": 1.3510986268520355,
+        "mradermacher-748ff7f8": 1.388167679309845,
+        "quantfactory-f7dde46f": 1.3667998164892197
+      },
+      "GUM_letter_arendt": {
+        "amai-gsu-15e6f23f": 1.3083505481481552,
+        "mradermacher-165563a1": 1.2989795189350843,
+        "mradermacher-748ff7f8": 1.3147774040699005,
+        "quantfactory-f7dde46f": 1.3138361908495426
+      },
+      "GUM_fiction_lunre": {
+        "amai-gsu-15e6f23f": 2.436704620718956,
+        "mradermacher-165563a1": 2.424771372228861,
+        "mradermacher-748ff7f8": 2.4538909941911697,
+        "quantfactory-f7dde46f": 2.487550724297762
+      },
+      "GUM_essay_evolved": {
+        "amai-gsu-15e6f23f": 1.9957028436474502,
+        "mradermacher-165563a1": 1.9719300009310246,
+        "mradermacher-748ff7f8": 1.9763518371619284,
+        "quantfactory-f7dde46f": 1.9786577560007572
+      },
+      "GUM_vlog_portland": {
+        "amai-gsu-15e6f23f": 0.8694844841957092,
+        "mradermacher-165563a1": 0.8766871728003025,
+        "mradermacher-748ff7f8": 0.8605368956923485,
+        "quantfactory-f7dde46f": 0.865979041904211
+      },
+      "GUM_voyage_athens": {
+        "amai-gsu-15e6f23f": 1.0505733732134104,
+        "mradermacher-165563a1": 1.0917463917285204,
+        "mradermacher-748ff7f8": 1.0590837858617306,
+        "quantfactory-f7dde46f": 1.0770140085369349
+      }
+    },
+    "simplewiki": {
+      "730042": {
+        "amai-gsu-15e6f23f": 1.4181114733219147,
+        "mradermacher-165563a1": 1.4203902631998062,
+        "mradermacher-748ff7f8": 1.4192001968622208,
+        "quantfactory-f7dde46f": 1.4319018572568893
+      },
+      "667372": {
+        "amai-gsu-15e6f23f": 1.186977718025446,
+        "mradermacher-165563a1": 1.1996381655335426,
+        "mradermacher-748ff7f8": 1.177988886833191,
+        "quantfactory-f7dde46f": 1.1833775062114
+      },
+      "4448": {
+        "amai-gsu-15e6f23f": 0.4188260203227401,
+        "mradermacher-165563a1": 0.41625099442899227,
+        "mradermacher-748ff7f8": 0.42512753792107105,
+        "quantfactory-f7dde46f": 0.41373173892498016
+      },
+      "350936": {
+        "amai-gsu-15e6f23f": 2.271342098712921,
+        "mradermacher-165563a1": 2.2102310955524445,
+        "mradermacher-748ff7f8": 2.2838958501815796,
+        "quantfactory-f7dde46f": 2.2963177859783173
+      },
+      "286776": {
+        "amai-gsu-15e6f23f": 1.3301486298441887,
+        "mradermacher-165563a1": 1.1217400133609772,
+        "mradermacher-748ff7f8": 1.2783417254686356,
+        "quantfactory-f7dde46f": 1.2898785769939423
+      },
+      "433107": {
+        "amai-gsu-15e6f23f": 1.0390098989009857,
+        "mradermacher-165563a1": 1.0252994894981384,
+        "mradermacher-748ff7f8": 1.0771955102682114,
+        "quantfactory-f7dde46f": 1.01906618475914
+      },
+      "124315": {
+        "amai-gsu-15e6f23f": 1.2688873908482492,
+        "mradermacher-165563a1": 1.2976141243707389,
+        "mradermacher-748ff7f8": 1.270448991243029,
+        "quantfactory-f7dde46f": 1.276207147166133
+      },
+      "126436": {
+        "amai-gsu-15e6f23f": 0.9759468697011471,
+        "mradermacher-165563a1": 0.941569373011589,
+        "mradermacher-748ff7f8": 0.9669019393622875,
+        "quantfactory-f7dde46f": 0.9764479622244835
+      },
+      "530212": {
+        "amai-gsu-15e6f23f": 0.3638880548242014,
+        "mradermacher-165563a1": 0.36251390259712934,
+        "mradermacher-748ff7f8": 0.364246626093518,
+        "quantfactory-f7dde46f": 0.36057843249000143
+      },
+      "906515": {
+        "amai-gsu-15e6f23f": 1.0991800259798765,
+        "mradermacher-165563a1": 0.9938022997230291,
+        "mradermacher-748ff7f8": 1.1164004933089018,
+        "quantfactory-f7dde46f": 1.1099451668560505
+      },
+      "31486": {
+        "amai-gsu-15e6f23f": 0.8593517513945699,
+        "mradermacher-165563a1": 0.9230726379901171,
+        "mradermacher-748ff7f8": 0.8999864216893911,
+        "quantfactory-f7dde46f": 0.8806292442604899
+      },
+      "654119": {
+        "amai-gsu-15e6f23f": 1.5123043581843376,
+        "mradermacher-165563a1": 1.363930568099022,
+        "mradermacher-748ff7f8": 1.5073754787445068,
+        "quantfactory-f7dde46f": 1.48619943857193
+      },
+      "103304": {
+        "amai-gsu-15e6f23f": 1.1599691361188889,
+        "mradermacher-165563a1": 0.8268026933073997,
+        "mradermacher-748ff7f8": 1.028493493795395,
+        "quantfactory-f7dde46f": 0.9401661902666092
+      },
+      "142824": {
+        "amai-gsu-15e6f23f": 0.9302857238799334,
+        "mradermacher-165563a1": 0.9534278390929103,
+        "mradermacher-748ff7f8": 0.9460777286440134,
+        "quantfactory-f7dde46f": 0.9308535512536764
+      },
+      "349478": {
+        "amai-gsu-15e6f23f": 1.2351271957159042,
+        "mradermacher-165563a1": 1.3543172925710678,
+        "mradermacher-748ff7f8": 1.2320242375135422,
+        "quantfactory-f7dde46f": 1.246452435851097
+      },
+      "205703": {
+        "amai-gsu-15e6f23f": 0.4293506480753422,
+        "mradermacher-165563a1": 0.2966789985075593,
+        "mradermacher-748ff7f8": 0.3951295465230942,
+        "quantfactory-f7dde46f": 0.3824986517429352
+      },
+      "190311": {
+        "amai-gsu-15e6f23f": 1.380040816962719,
+        "mradermacher-165563a1": 1.3799495846033096,
+        "mradermacher-748ff7f8": 1.3839389719069004,
+        "quantfactory-f7dde46f": 1.377864234149456
+      },
+      "47011": {
+        "amai-gsu-15e6f23f": 0.7935783714056015,
+        "mradermacher-165563a1": 0.743866816163063,
+        "mradermacher-748ff7f8": 0.6849404168315232,
+        "quantfactory-f7dde46f": 0.7031296556815505
+      },
+      "182644": {
+        "amai-gsu-15e6f23f": 1.2413543611764908,
+        "mradermacher-165563a1": 1.1604351699352264,
+        "mradermacher-748ff7f8": 1.262345090508461,
+        "quantfactory-f7dde46f": 1.2463229149580002
+      },
+      "133": {
+        "amai-gsu-15e6f23f": 2.8716307058930397,
+        "mradermacher-165563a1": 2.919965386390686,
+        "mradermacher-748ff7f8": 2.902359716594219,
+        "quantfactory-f7dde46f": 2.879696026444435
+      },
+      "199748": {
+        "amai-gsu-15e6f23f": 1.217066578567028,
+        "mradermacher-165563a1": 1.2165437787771225,
+        "mradermacher-748ff7f8": 1.216902457177639,
+        "quantfactory-f7dde46f": 1.2158535867929459
+      },
+      "636802": {
+        "amai-gsu-15e6f23f": 0.9121015220880508,
+        "mradermacher-165563a1": 0.9055028259754181,
+        "mradermacher-748ff7f8": 0.9169797599315643,
+        "quantfactory-f7dde46f": 0.9106908440589905
+      },
+      "282691": {
+        "amai-gsu-15e6f23f": 1.6330786645412445,
+        "mradermacher-165563a1": 1.6950572729110718,
+        "mradermacher-748ff7f8": 1.6377964317798615,
+        "quantfactory-f7dde46f": 1.630377471446991
+      },
+      "99736": {
+        "amai-gsu-15e6f23f": 1.7019568383693695,
+        "mradermacher-165563a1": 1.6805724054574966,
+        "mradermacher-748ff7f8": 1.711194023489952,
+        "quantfactory-f7dde46f": 1.7112837880849838
+      }
+    }
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "teacher_header_hex": "0000003952f214c1",
+  "actual_fp32_logits_A_bits_le": [
+    "3c2aa4c2",
+    "9e19dfbf",
+    "9e19dfbf",
+    "9e19dfbf",
+    "9e19dfbf",
+    "9e19dfbf",
+    "921505c0"
+  ],
+  "actual_fp32_logits_B_bits_le": [
+    "384105c0",
+    "2b0ddfbf",
+    "2b0ddfbf",
+    "2b0ddfbf",
+    "2b0ddfbf",
+    "2b0ddfbf",
+    "1a6b4ac2"
+  ],
+  "max_abs_ideal_log_prob": "82.082485592578349464091747863470408083695542281648401368085456498630095126294287",
+  "exact_candidate_log_ratio_max_error": "0.000003451859976270150242012763003691548549631035922870790437287031803291587783",
+  "all_bad_gap_uniform_rounding_lower": "0.00032725455327893338212840584103532254325216840468701258191426628968087021685600",
+  "one_good_gap_uniform_rounding_upper": "-0.00013314360253749227019847762191402415617986926288558072043225861332894910074051986",
+  "base_codes": [
+    61439,
+    57344,
+    60416,
+    61184,
+    61424,
+    0,
+    65535
+  ],
+  "alternatives": [
+    {
+      "first_visible_bits": 6,
+      "max_target_code": 58367,
+      "raw_teacher_codes": [
+        57344,
+        61439,
+        60416,
+        61184,
+        61424,
+        0,
+        65535
+      ]
+    },
+    {
+      "first_visible_bits": 8,
+      "max_target_code": 60671,
+      "raw_teacher_codes": [
+        60416,
+        57344,
+        61439,
+        61184,
+        61424,
+        0,
+        65535
+      ]
+    },
+    {
+      "first_visible_bits": 12,
+      "max_target_code": 61199,
+      "raw_teacher_codes": [
+        61184,
+        57344,
+        60416,
+        61439,
+        61424,
+        0,
+        65535
+      ]
+    },
+    {
+      "first_visible_bits": 16,
+      "max_target_code": 61424,
+      "raw_teacher_codes": [
+        61424,
+        57344,
+        60416,
+        61184,
+        61439,
+        0,
+        65535
+      ]
+    }
+  ],
+  "examined_chain_orders": 320,
+  "N24_expected_ratio": 19,
+  "different_full_payload_hashes": 97
+}

@@ -1,0 +1,56 @@
+\section{Results on the registered panels}
+\paragraph{Evidence purchased at fixed byte cost.}
+For each 24-document cell the 8-bit Pythia reader transfers 4,829,996
+bytes and the Granite reader 9,634,604 bytes, approximately half their
+native 16-bit payload. All four cells have a tolerance-certified action.
+Granite first certifies its choice at six bits on both sources; Pythia
+needs eight. At eight bits the Pythia GUM cache proves the strict order of
+three of six pairs. Twelve bits prove all six. This difference is material
+to procurement: proving which file is adequate may cost less than publishing
+a complete leaderboard.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.91\textwidth]{../research/prospective-audit/frontier.pdf}
+\caption{Pairwise strict order identifiable from purchased teacher bytes.
+Each cell has 96 positions. There are six Pythia pairs and three Granite
+pairs. Points are the five tested budgets, with lines joining them for
+readability. Percentages use the actual reader bytes and that cell's full
+native file. Coincident marks correspond to equal fractions. A fixed-panel
+certificate carries no document-sampling error bar.}
+\label{fig:frontier}
+\end{figure*}
+
+At the eight-bit budget the full-row control can read 12 of 24 articles.
+It selects the same point winner in all four cells. The worst compatible
+scores on the unread positions still preclude a certificate in every cell.
+Thus the value of keeping every position in these four comparisons is a
+quantified guarantee on the recommendation.
+
+\paragraph{Document-specific precision.}
+After examining these bulk curves, we compared reading policies for the
+same fixed recommendation and bought the next group of bits for one
+document at a time. Each starts with all four-bit prefixes. Table~\ref{tab:oracle}
+gives additional cost in units of a two-bit upgrade for one article.
+The hindsight minima are established by feasible schedules and integer
+lower bounds that exclude one fewer unit. Across 1,000 random orders per
+cell, the equalizing mixture costs more than the stage-major policy on
+every cell. A disk replay of the first seeded mixture schedule on each
+cell reproduced its actions, bytes and signed bound. The refinement
+comparison is exploratory; the uniform-width test was registered.
+
+\begin{table}[t]
+\centering
+\caption{Extra two-bit article upgrades after the common four-bit purchase.
+The uniform column reads every article to its first certifying width.
+One unit costs 50,304 bytes on Pythia and 100,352 on Granite.}
+\label{tab:oracle}
+\begin{tabular}{llrr}
+\toprule Library & Source & Uniform & Minimum\\\midrule
+Pythia & GUM & 48 & 47\\
+Pythia & SimpleWiki & 48 & 35\\
+Granite & GUM & 24 & 17\\
+Granite & SimpleWiki & 24 & 20\\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,103 @@
+{
+  "input_reports": [
+    {
+      "file": "report.json",
+      "family": "pythia-160m",
+      "sha256": "6441e7c34cfbdfbd4d992e86b562b9733093370b48a2108c026233ec33298c62"
+    },
+    {
+      "file": "report.json",
+      "family": "granite-4.0-350m",
+      "sha256": "749ab2e8484622d587a346dfb65c4db70599ca047930e16a380b0847cb44c91c"
+    }
+  ],
+  "equally_weighted_four_cell_cost_mae": {
+    "uniform": 0.5,
+    "grouped": 0.25,
+    "geometric": 0.75,
+    "arithmetic": 0.75,
+    "single_by_id": 1.5,
+    "midpoint": 0.5,
+    "half_panel": 8.25
+  },
+  "best_cost_comparators_to_midpoint": [
+    "grouped"
+  ],
+  "midpoint_within_protocol_tolerance_all_four": true,
+  "midpoint_beats_half_panel_in_pooled_mae": true,
+  "family_accuracy_results": {
+    "pythia-160m": {
+      "accepted": false,
+      "paired": {
+        "estimate": -0.0012211054495418817,
+        "ci_95": [
+          -0.0013700858320799,
+          -0.0010321854753048707
+        ],
+        "relative_improvement": -1.3134067203201374
+      },
+      "per_corpus_best": {
+        "estimate": -0.0012211054495418817,
+        "ci_95": [
+          -0.0013795084830405533,
+          -0.0010337970544543836
+        ],
+        "relative_improvement": -1.3134067203201374
+      }
+    },
+    "granite-4.0-350m": {
+      "accepted": false,
+      "paired": {
+        "estimate": -0.0024074178159749827,
+        "ci_95": [
+          -0.0032168762366870975,
+          -0.0009901825529457819
+        ],
+        "relative_improvement": -4.3351765333816665
+      },
+      "per_corpus_best": {
+        "estimate": -0.0024074178159749827,
+        "ci_95": [
+          -0.0032168762366870975,
+          -0.0011036431927730914
+        ],
+        "relative_improvement": -4.3351765333816665
+      }
+    }
+  },
+  "geometric_accuracy_both_families": false,
+  "deployment_changes_versus_each_reader": {
+    "uniform": {
+      "corrected_material_errors": [],
+      "introduced_material_errors": [],
+      "improved": false
+    },
+    "grouped": {
+      "corrected_material_errors": [],
+      "introduced_material_errors": [],
+      "improved": false
+    },
+    "midpoint": {
+      "corrected_material_errors": [],
+      "introduced_material_errors": [],
+      "improved": false
+    },
+    "arithmetic": {
+      "corrected_material_errors": [],
+      "introduced_material_errors": [],
+      "improved": false
+    },
+    "single_by_id": {
+      "corrected_material_errors": [],
+      "introduced_material_errors": [],
+      "improved": false
+    }
+  },
+  "deployment_changes_versus_better_simple_in_each_cell": {
+    "corrected": [],
+    "introduced": [],
+    "supported": false
+  },
+  "all_simple_winners_within_tolerance": true,
+  "primary_midpoint_gate": true
+}

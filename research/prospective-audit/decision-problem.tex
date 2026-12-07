@@ -1,0 +1,61 @@
+\section{What the evaluator needs to decide}
+At a fixed context, let \(p=\mathrm{softmax}(z)\) be the teacher distribution
+and let \(q_a=\mathrm{softmax}(v_a)\) denote a deployed quantization.
+The evaluator has all candidate logits and a compressed teacher record.
+For a fixed panel of \(N\) articles, each with \(J\) measured positions,
+write \(L_a=(NJ)^{-1}\sum_{i,t}D(p_{it}\Vert q_{a,it})\).
+A file is adequate at tolerance \(\gamma\) when its excess
+\(L_a-\min_b L_b\) is at most \(\gamma\).
+A point reader fills in missing probabilities and ranks the resulting scores.
+A certificate answers a different operational question. If a second evaluator
+obtained the original teacher rows, could it demonstrate that the chosen file
+missed the tolerance? Here the tolerance is \(10^{-4}\) nat per predicted token.
+
+The difference of two forward divergences has no teacher entropy term:
+\begin{equation}
+ L_a-L_b=\frac{1}{NJ}\sum_{i,t}
+ \langle p_{it},\log q_{b,it}-\log q_{a,it}\rangle .
+ \label{eq:pros-gap}
+\end{equation}
+Even when two cached scores have large common errors, their order depends
+only on the projections in \eqref{eq:pros-gap}. Conversely, a small average
+reconstruction error says little about a pair whose margin is nearly zero.
+Let \(U_{ab}\) upper-bound \eqref{eq:pros-gap} over the teachers compatible
+with the disclosed records. The evaluator can stop with \(a\) as soon as
+\(\max_b U_{ab}\le\gamma\). The maximizing completion may differ by rival.
+When the calculation enlarges the feasible set, a failed test leaves a
+decision open. A reversal requires either an actual score or a compatible
+teacher exhibiting it.
+
+\paragraph{Two ways to spend bytes.}
+A top-\(K\) cache preserves selected token identities and probabilities.
+Reading one complete article can then remove uncertainty about its tail.
+The public \texttt{llama.cpp} KLD writer instead emits one 16-bit code per
+token and two floating-point fields per row. Keeping the most significant
+bits of every code covers every position at lower precision. Alternatively,
+the evaluator can spend the same bytes on fewer full-precision code rows.
+These purchases can lead to identical point choices and different guarantees.
+We measure each purchase on disk. Candidate inference and the one-time teacher
+pass precede these measurements. A 50\% reduction in teacher bytes read does
+not imply a 50\% reduction in total runtime.
+
+\section{Two limits on forecasting a sparse audit}
+In the top-512 study, each revealed article replaces its remaining pairwise
+upper bounds by measured differences. With the Qwen library, a specified set
+of eight of 21 cases certifies the chosen file; after any seven reads a
+compatible teacher can still make a competitor better by more than the
+tolerance. The corresponding optimum for a 16-file LFM2 library was 35 of 48.
+The forecast of at most 24 on LFM2 failed. The lower bounds here use a
+relaxation allowing independent unseen FP32 output rows. The counterexamples
+reproduce the stored packet bytes. They need not be outputs of the original
+network under another set of learned weights.
+
+Optimal hindsight cost also differs from the cost of a predeclared reading
+order. On Qwen, the same initial packet and the same first seven replies admit
+two teachers on which a fixed policy first obtains its certificate at reads
+8 and 20. A point forecast based on those seven replies incurs error at
+least 6 on one of the two inputs. Neither lower bound precludes a good point
+forecast for the teachers actually encountered. We therefore publish numerical
+cost predictions on previously unused libraries before reading any of their
+dense losses. This test retains the inexpensive interval midpoint, which
+predicted 9 and 36 reads on the two historical panels.

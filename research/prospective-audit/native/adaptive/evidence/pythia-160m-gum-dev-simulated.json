@@ -1,0 +1,278 @@
+{
+  "source_ticks_sha256": "0968302340ad498ef873f656e3edd29759391eed59e0da2a83cc498f84ac52fc",
+  "incumbent": "mradermacher-165563a1",
+  "vocab": 50304,
+  "document_ids": [
+    "GUM_academic_exposure",
+    "GUM_academic_librarians",
+    "GUM_bio_byron",
+    "GUM_bio_emperor",
+    "GUM_conversation_grounded",
+    "GUM_court_loan",
+    "GUM_essay_evolved",
+    "GUM_fiction_beast",
+    "GUM_fiction_lunre",
+    "GUM_interview_cyclone",
+    "GUM_interview_gaming",
+    "GUM_letter_arendt",
+    "GUM_news_homeopathic",
+    "GUM_news_iodine",
+    "GUM_podcast_wrestling",
+    "GUM_speech_impeachment",
+    "GUM_speech_inauguration",
+    "GUM_textbook_governments",
+    "GUM_textbook_labor",
+    "GUM_vlog_portland",
+    "GUM_vlog_radiology",
+    "GUM_voyage_athens",
+    "GUM_voyage_coron",
+    "GUM_whow_overalls"
+  ],
+  "rivals": [
+    "amai-gsu-15e6f23f",
+    "mradermacher-748ff7f8",
+    "quantfactory-f7dde46f"
+  ],
+  "nrows": 96,
+  "initial_bytes": 2415404,
+  "price_per_unit": 50304,
+  "policy_runs": {
+    "stage": {
+      "added_bytes": {
+        "min": 2364288.0,
+        "median": 2364288.0,
+        "p90": 2414592.0,
+        "max": 2414592.0,
+        "mean": 2385667.1999999997
+      },
+      "total_bytes": {
+        "min": 4779692.0,
+        "median": 4779692.0,
+        "p90": 4829996.0,
+        "max": 4829996.0,
+        "mean": 4801071.199999999
+      },
+      "mean_added_cost_to_oracle_ratio_bounds": [
+        1.0090425531914893,
+        1.0090425531914893
+      ],
+      "histogram_cost_units": {
+        "47": 575,
+        "48": 425
+      },
+      "runs": 1000
+    },
+    "two_blocks": {
+      "added_bytes": {
+        "min": 2364288.0,
+        "median": 2364288.0,
+        "p90": 2414592.0,
+        "max": 2414592.0,
+        "mean": 2385063.5519999997
+      },
+      "total_bytes": {
+        "min": 4779692.0,
+        "median": 4779692.0,
+        "p90": 4829996.0,
+        "max": 4829996.0,
+        "mean": 4800467.551999999
+      },
+      "mean_added_cost_to_oracle_ratio_bounds": [
+        1.0087872340425532,
+        1.0087872340425532
+      ],
+      "histogram_cost_units": {
+        "47": 587,
+        "48": 413
+      },
+      "runs": 1000
+    },
+    "document": {
+      "added_bytes": {
+        "min": 6388608.0,
+        "median": 6690432.0,
+        "p90": 6690432.0,
+        "max": 6740736.0,
+        "mean": 6677202.0479999995
+      },
+      "total_bytes": {
+        "min": 8804012.0,
+        "median": 9105836.0,
+        "p90": 9105836.0,
+        "max": 9156140.0,
+        "mean": 9092606.048
+      },
+      "mean_added_cost_to_oracle_ratio_bounds": [
+        2.824191489361702,
+        2.824191489361702
+      ],
+      "histogram_cost_units": {
+        "134": 80,
+        "128": 38,
+        "133": 839,
+        "130": 35,
+        "127": 8
+      },
+      "runs": 1000
+    },
+    "mixture": {
+      "added_bytes": {
+        "min": 2364288.0,
+        "median": 2364288.0,
+        "p90": 2414592.0,
+        "max": 6740736.0,
+        "mean": 2767223.04
+      },
+      "total_bytes": {
+        "min": 4779692.0,
+        "median": 4779692.0,
+        "p90": 4829996.0,
+        "max": 9156140.0,
+        "mean": 5182627.04
+      },
+      "mean_added_cost_to_oracle_ratio_bounds": [
+        1.1704255319148935,
+        1.1704255319148935
+      ],
+      "histogram_cost_units": {
+        "47": 520,
+        "48": 391,
+        "130": 3,
+        "133": 76,
+        "128": 6,
+        "134": 4
+      },
+      "runs": 1000
+    }
+  },
+  "mixture_realized_counts": [
+    765,
+    146,
+    89
+  ],
+  "uniform_stages": [
+    {
+      "bits": 4,
+      "added_bytes": 0,
+      "total_bytes": 2415404,
+      "passed": false,
+      "upper_ticks": [
+        13345389876854,
+        13278911532890,
+        13437273479582
+      ]
+    },
+    {
+      "bits": 6,
+      "added_bytes": 1207296,
+      "total_bytes": 3622700,
+      "passed": false,
+      "upper_ticks": [
+        2519076288392,
+        2339756364164,
+        2321051686646
+      ]
+    },
+    {
+      "bits": 8,
+      "added_bytes": 2414592,
+      "total_bytes": 4829996,
+      "passed": true,
+      "upper_ticks": [
+        -106395523022,
+        -278228869467,
+        -323738815779
+      ]
+    },
+    {
+      "bits": 12,
+      "added_bytes": 4829184,
+      "total_bytes": 7244588,
+      "passed": true,
+      "upper_ticks": [
+        -903637806674,
+        -1073582239240,
+        -1119843398994
+      ]
+    },
+    {
+      "bits": 16,
+      "added_bytes": 7243776,
+      "total_bytes": 9659180,
+      "passed": true,
+      "upper_ticks": [
+        -952448687233,
+        -1122158281104,
+        -1169060222232
+      ]
+    }
+  ],
+  "uniform_stop": {
+    "bits": 8,
+    "added_bytes": 2414592,
+    "total_bytes": 4829996,
+    "passed": true,
+    "upper_ticks": [
+      -106395523022,
+      -278228869467,
+      -323738815779
+    ]
+  },
+  "hindsight_oracle": {
+    "lower_units": 47,
+    "upper_units": 47,
+    "exact": true,
+    "assignment": [
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      1,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2,
+      2
+    ],
+    "final_upper_ticks": [
+      -5599857475,
+      -176641764247,
+      -217029793147
+    ],
+    "integer_threshold": 10555311626,
+    "directional_lower_bound_witness": {
+      "budget": 46,
+      "weights": [
+        1,
+        0,
+        0
+      ],
+      "upper_weighted_gain": 13298306415862,
+      "required_weighted_gain": 13334834565228
+    },
+    "explicitly_rejected_budgets": [],
+    "nodes": 0,
+    "node_limit": 180000,
+    "interrupted": false,
+    "dp_directions": 91,
+    "lower_added_bytes": 2364288,
+    "upper_added_bytes": 2364288,
+    "lower_total_bytes": 4779692,
+    "upper_total_bytes": 4779692
+  },
+  "theoretical_mean_excess_ratio_bound": 19.0
+}

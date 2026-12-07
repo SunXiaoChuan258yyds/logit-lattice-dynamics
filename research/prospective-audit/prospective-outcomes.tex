@@ -1,0 +1,41 @@
+\paragraph{Forecasts versus realized costs.}
+The midpoint predicted 21 and 14 additional articles on Pythia (GUM and
+SimpleWiki); the realized counts were 20 and 13. On Granite the initial
+top-512 packet already certified the winner on both sources. The predicted
+and observed counts there were zero. Across four cells the absolute
+forecast error averaged 0.50 articles, versus 8.25 for the half-panel
+rule. The grouped-tail forecast was slightly better at 0.25. Exactly
+two of the four cells require a positive number of reads, so this
+prospective result supports short-range accuracy on two nontrivial
+instances. It supplies no universal error guarantee. Eliminating the 27
+nonlexical Pythia outputs and independently recomputing all 192 packets
+preserved the bytes and the conclusions.
+
+The designated geometric pool failed its prediction test on both
+architectures. Relative to the better simple reader, its mean absolute
+pair-gap error was higher by 0.001221 nat/token in Pythia
+(paired 95\% bootstrap interval for the increase
+\([0.001032,0.001370]\)) and by 0.002407 in Granite
+(\([0.000990,0.003217]\)). None of the tested point readers exhibited a
+material winner error. The qeval top-128 scorer chose the dense winner
+in each cell using just 147,840 teacher bytes. It offered a point choice
+at lower cost than the robust readers. The full 16-bit point reader and
+the mlx-kld portable default also recovered the winners.
+All 18 distinct cell--candidate pairs had true absolute gap above the
+registered tolerance. Eight bits proved strict order for 15 of them;
+twelve bits proved all 18. The absence of a deployment-choice correction
+is a negative result of the prospective study.
+
+\paragraph{Choosing a representation for verification.}
+The two encodings offer complementary savings when both are available.
+A retrospective rule first buys top-512 and stops if it already certifies
+the provisional file. Otherwise it reads native bit groups through the
+first certificate. If the native cache is exhausted it can return to the
+sparse full-record audit. The four realized decisions used 12,019,288
+teacher bytes in total. Always using sparse records cost 28,919,808 bytes;
+always using the progressive native cache cost 24,112,304. Selecting the
+cheaper of those two routes separately for each cell after seeing its cost
+would require 10,839,640 bytes. Compared with that hindsight benchmark,
+the rule paid for two extra 589,824-byte sparse packets on Pythia. The
+producer must make both representations available. These reader-side totals
+exclude their construction, shared metadata and candidate inference.

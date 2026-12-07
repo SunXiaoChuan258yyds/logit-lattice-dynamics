@@ -1,5 +1,17 @@
 # Native and tokenizer-vocabulary replay
 
+## Verify the published tables from a fresh checkout
+
+From the repository root, run the following with Python 3 and NumPy installed.
+
+~~~text
+python -B research/prospective-audit/verify.py
+~~~
+
+The command uses only versioned files and writes its results to the terminal. It rebuilds the four-cell cost and point-error table from the sealed per-document forecasts, directed outward bounds and revealed per-document dense KLs. It repeats 1,000 random orders per cell and the paired 10,000-draw accuracy bootstrap. It checks the gates against the recalculated table, including the grouped and uniform comparators. For the external sample it checks every model/article KL from its four individual observations, all 640 paired KL and NLL differences, five one-sided KL limits and five two-sided diagnostic NLL intervals. For the progressive cache it checks the released per-pair enclosures, dense winners, eight-bit certificates and the four primary gate decisions. For each adaptive oracle it checks the integer feasibility of its depth assignment and excludes allocations costing one unit less with integer knapsack arithmetic. A failed comparison gives a nonzero exit status. The evidence required for each calculation lives with its experiment in [results](results/), [native/predictions](native/predictions/), [native/results](native/results/), [native/adaptive/evidence](native/adaptive/evidence/), and [transfer/results](transfer/results/).
+
+The raw capture instructions below are for regenerating the measurements. Running the table check above requires neither external text and weights nor logits, a GPU, a compiled llama.cpp runtime or a model service.
+
 The prospective design is in [PROTOCOL.md](PROTOCOL.md). Its first Git revision is `98da1e7`. The context positions, document selection and full-output-axis contract are in `ddd1639`, and the candidate census correction is in `188d913`. The native code-bit controls are in `10131da`. The sealed packet-only prediction and dense verification methods are in `26a308e9a67fa825cbcc66bb658259c10dc26b4e`. Git ancestry records the order of these files locally. The individual prediction digests identify the pre-reveal predictions actually scored.
 
 | Capture | Output coordinates used in all normalizations | Status in the study |
@@ -44,3 +56,52 @@ python -B research/prospective-audit/combine.py --reports <pythia-native-reveal>
 The source-equivalent b13032 16-bit evaluator and its 4/6/8/12/16-bit progressive controls have separate writer and reader scripts. They require their own v-specific output directories and byte accounting; the 50,277-token representation has odd-width padding. The directions and distinction from direct binary invocation are in the [native-cache replay instructions](native/README.md). The [historical random-pilot appendix](pilot/README.md) reuses the two earlier Qwen and LFM2 panels and supplies independent finite-population checks. Those historical panels are outside the prospective aggregate.
 
 The subsequent 128-article transfer test uses two fixed actions, the full native vocabularies, and a separately salted article ranking. Its [manifest and scoring instructions](transfer/README.md) are bound by commit `8311d32`. Its five one-sided tests and paired next-token NLL diagnostics are separate from the four original corpus cells.
+
+## Workload and measured cost
+
+The two native families processed the same 24 GUM and 24 SimpleWiki documents in the primary study. Each GGUF file processed a 128-token prefix per document. Pythia used one reference and four distinct candidate tensor sets. Granite used one reference and three distinct candidate tensor sets. An input-token evaluation counts one tokenizer-specific token in one model call. Summing across files measures repeated work on the same texts.
+
+| Measured workload | Original 48 articles | External 128 SimpleWiki articles |
+| --- | ---: | ---: |
+| Model files per article, including both teachers | 9 | 9 |
+| Model/article forward passes | 432 | 1,152 |
+| Input-token evaluations across all nine files | 55,296 | 147,456 |
+| Reference positions for dense KL across two teachers | 384 | 1,024 |
+| Candidate/position KLs across seven candidates | 1,344 | 3,584 |
+| Observed next-token NLL terms across nine files | — | 146,304 |
+| Summed Pythia model capture time, seconds | 57.735 | 1,730.0420 |
+| Summed Granite model capture time, seconds | 100.031 | 543.1818 |
+
+These runs made 202,752 input-token evaluations. Each external model/article score uses four KL positions and 127 actual next-token targets. The primary timings sum the per-GGUF capture receipts written by `capture.py`. The external timings sum the sealed [per-GGUF score receipt](transfer/results/score-receipt.json). The capture timers encompass different workloads and are elapsed times per file on the local four-thread CPU backend. They exclude corpus preparation, downloading, quantizing weights, subsequent score computation on stored arrays and bootstrap analysis. All forward passes used local weights. No model API charges were incurred. Electricity consumption and monetary hardware cost were unmetered. The Pythia 50,277-coordinate sensitivity reuses all prior forward passes.
+
+| Teacher data per 24-document corpus | Pythia native | Granite native |
+| --- | ---: | ---: |
+| Full FP32 logit payload | 19,316,736 B | 38,535,168 B |
+| Strict top-512 packet, 96 rows | 589,824 B | 589,824 B |
+| Physical progressive four-bit prefix | 2,415,404 B | 4,817,708 B |
+| Physical progressive eight-bit prefix | 4,829,996 B | 9,634,604 B |
+| Physical progressive sixteen-bit file | 9,659,180 B | 19,268,396 B |
+
+The nine primary FP32 arrays contain 501,448,704 payload bytes, of which 115,703,808 are teacher payloads. The two teachers' four top-512 cells total 2,359,296 bytes. On top of those packets, the fixed-incumbent top-512 rule read 20 and 13 complete Pythia documents on GUM and SimpleWiki respectively (16,097,280 and 10,463,232 B). It certified the two Granite cells before any complete record purchase. The progressive reader is a separate cache format. Its writer spent 3.12 s on native Pythia and 5.92 s on Granite. The eight-bit reader spent 32.01 s and 45.93 s respectively across both corpora. These figures come from the corresponding writer and prefix runtime receipts in [native/predictions](native/predictions/). Candidate arrays, metadata, one-time cache construction and reader data requests have distinct costs. The [adaptive results](native/adaptive/RESULTS.md) give initial bytes, logical read totals and measured lookup construction times for each cell. The [two-format accounting](native/two-format/RESULTS.md) gives cold-read totals including candidates and metadata.
+
+## Inputs visible to each computation
+
+| Entry point | Inputs the computation needs |
+| --- | --- |
+| `corpus.py`, `transfer/selection.py` | Pinned corpus, prior IDs and hashes. Transfer uses vocabulary-only tokenizer reads from both GGUF references and persists private token prefixes locally. |
+| `capture.py`, `mask_pythia.py` | Capture loads each model individually and writes the FP32 output. Its top-512 writer opens the teacher array. Masking is a producer operation with access to every original array, including the teacher. |
+| `predict.py` | Current candidate FP32 arrays, public metadata and the sealed strict top-512 packet. |
+| `reveal.py`, `combine.py` | Reveal needs the prediction-file seal and access to teacher and candidate arrays. Combine uses only the two native revealed reports. |
+| `native/panel_writer.py` | Dense teacher and public metadata. |
+| `native/panel_reader.py` | Candidate arrays, public metadata, and the allowed byte ranges of the published packet. The comparator using complete rows reads its own allowed ranges. |
+| `native/adaptive/compute.py`, `simulate.py` | Compute's offline mode uses all allowed progressive prefixes to derive a table. Simulation buys cells in that table. Physical replay uses candidate arrays, the sealed incumbent, a request schedule and actual byte ranges from the progressive file. |
+| `transfer/score.py`, `transfer/evaluate.py` | Score verifies the Git seal, private token matrix, runtime and all nine weights before running the models. Evaluate uses the public manifest and public model/article score table. |
+| `verify.py` | Frozen forecast summaries and receipts, document-level dense scores, paired native enclosures and transfer records, integer depth tables and witnesses. |
+
+To regenerate an adaptive cell, use the same `F`, `P` and `M` as the native writer/reader, a separate output directory `O`, the sealed sparse forecast file `S`, and either corpus ID for `C`. Use a stem such as `pythia-160m-gum-dev` for `STEM`. The first command constructs all possible replies, and the last command issues physical byte requests against the progressive file.
+
+~~~text
+python -B research/prospective-audit/native/adaptive/compute.py --meta M --candidates F --packets P --sealed S --corpus C --output O/STEM-ticks.json
+python -B research/prospective-audit/native/adaptive/simulate.py O/STEM-ticks.json O
+python -B research/prospective-audit/native/adaptive/compute.py --meta M --candidates F --packets P --sealed S --corpus C --real-schedule O/STEM-real-schedule.json --output O/STEM-real.json
+~~~

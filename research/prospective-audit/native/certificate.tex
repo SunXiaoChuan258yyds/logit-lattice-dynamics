@@ -1,0 +1,97 @@
+% Input within the paper's two-column body. Requires amsmath and hyperref.
+\subsection{Dense ranking from a llama.cpp cache}
+\label{sec:native-cache-certificate}
+
+The public \texttt{llama.cpp} b13032 perplexity writer stores two
+binary32 header values and one unsigned 16-bit code per vocabulary
+entry. For a teacher logit row \(z\), let \(M=\max_i z_i\) and
+\(m=\max\{\min_i z_i,\operatorname{fl}(M-16)\}\), where
+\(\operatorname{fl}\) denotes binary32 rounding to nearest. The
+stored scale \(s\) is the rounded value of
+\(\operatorname{fl}(M-m)/65535\). Logits at or below \(m\) receive
+code zero. The public KL reader imposes a second threshold. After
+reconstruction from the codes and headers, it sums only terms with
+absolute log probability strictly greater than \(-16\), using the
+surviving weights without renormalization. We seek the forward-KL
+order under the original normalized teacher. The release fixes both
+\href{https://github.com/ggml-org/llama.cpp/blob/845648f8a0a74c018feeb2209df046b16cb7522a/tools/perplexity/perplexity.cpp}{reader and writer}.
+
+Suppose the \(b\) most significant bits of a code have value \(g\).
+Its integer range is \([L,U]\), with \(L=g\,2^{16-b}\) and
+\(U=(g+1)2^{16-b}-1\). Write \(w_i=\exp(z_i-m-16)\). For
+\(\eta=1/32\), the stored bytes give the bounds
+\begin{align*}
+ u_i &= \exp\{s(U+1/2+\eta)-16\},\\
+ l_i &=
+ \begin{cases}
+  \exp\{s(L-1/2-\eta)-16\},& L>0,\\
+  0,&L=0 .
+ \end{cases}
+\end{align*}
+Indeed, the writer rounds the product of the binary32 reciprocal of
+\(s\) and the binary32 difference \(z_i-m\) to the nearest integer.
+For \(2^{-30}\le s\le32/65535\), put \(u=2^{-24}\).
+The exact positive quotient is at most \(65535/(1-u)^2\). The three
+operations perturb it by less than
+\(65535((1+u)^3-1)/(1-u)^2<0.012<\eta\); a subnormal difference or
+product is in the zero bin. Even the largest rounded product is below
+\(65535.5\). Both scalar and packed instructions in the pinned
+Windows CPU binary implement these operations separately. Other
+scales admit the full probability simplex in our verifier. No
+accuracy assumption about the writer's \(\exp\) or \(\log\) is needed
+because the contrast uses the normalized weights \(w_i/\sum_j w_j\).
+
+For candidate logits \(a,b'\), let \(d_i=b'_i-a_i\) and
+\(Z_a=\sum_i\exp(a_i)\), with \(Z_{b'}\) defined likewise. On each row,
+\[
+ D(p\Vert q_a)-D(p\Vert q_{b'})
+ =\log Z_a-\log Z_{b'}+\frac{\sum_i w_i d_i}{\sum_i w_i}.
+\]
+For any \(t\), the maximum of \(\sum_i w_i(d_i-t)\) over the weight
+intervals takes \(u_i\) when \(d_i\ge t\) and \(l_i\) otherwise.
+Interchanging the endpoints gives the minimum. A nonpositive upper
+residual proves that the weighted mean is at most \(t\); a
+nonnegative lower residual gives the reverse bound. Approximate
+root finding suffices. If the upper residual is bounded by \(r\)
+and \(S=\sum_i l_i>0\), then \(t+\max(0,r)/S\) is a valid upper
+bound. The lower bound uses the opposite residual and
+\(\min(0,r)/S\). When \(S=0\), the extreme candidate coefficients
+bound the mean. Our implementation encloses the residuals and the
+candidate log partitions with outward rounding. Averaging row
+endpoints yields a finite-panel guarantee.
+An upper bound below zero gives a strict pair order. Upper bounds at
+most \(\gamma\) against every rival certify excess risk at most
+\(\gamma\), allowing ties and positive excess. An interval crossing a
+threshold leaves that decision open under this test.
+
+\paragraph{Progressive reads.}
+The original file stores the token IDs once, the two header floats
+per row, and one padding word per row when the vocabulary size \(V\)
+is odd. Our lossless converter preserves these bytes and groups
+the code bits into stages of widths \(4,2,2,4,4\). A row uses
+\(\lceil Vh/8\rceil\) bytes in a stage of width \(h\). For \(R\)
+rows, retaining stages \(1,\ldots,k\) therefore requires the
+native token header plus four format bytes and
+\[
+ R\left(8+\sum_{j=1}^k\left\lceil Vh_j/8\right\rceil\right)
+\]
+bytes. The original odd-vocabulary padding follows the last stage for
+exact file restoration. A verifier can stop at any stage after
+checking the hash of the bytes it has read.
+
+\paragraph{Binary and byte checks.}
+The released executable wrote 885 rows on 59 previously measured
+WikiText articles for SmolLM2. At the archived 24-token prefix of
+each article, all 2,899,968 codes and both header fields on every row
+matched an independent replay. The layer-26 minus layer-8 mean gap
+was \(-8.7083\times10^{-5}\) nat/token. Eight bits left zero in the
+interval; twelve bits enclosed the gap in
+\([-1.4052\times10^{-4},-1.5781\times10^{-5}]\).
+The public writer emitted 87,014,852 bytes. Repacking all five bit
+groups produced 87,015,088 bytes and allowed byte-for-byte
+restoration. Reading every file sequentially through twelve bits
+transferred 65,265,328 bytes. Seeking only the 59 selected rows
+transferred 4,359,392 bytes in 354 contiguous ranges, versus
+5,809,140 bytes in 118 native ranges. These are reader byte counts.
+The initial writer still evaluates the teacher and writes all
+16 bits. The supplied converter scans all codes once per bit group.
