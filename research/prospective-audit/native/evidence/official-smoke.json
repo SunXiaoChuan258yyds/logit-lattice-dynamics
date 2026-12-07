@@ -1,0 +1,66 @@
+{
+  "inputs": {
+    "official_release": "04c1a3b5716e9b84843325049d6acca03e5a5ade3a8d2345f6e1546f155c1d68",
+    "executable": "b3dc45770dca7d0dbfe8439531cd0e753cca7df9f40b7dc9f75a70deb6d2f079",
+    "perplexity_impl": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+    "gguf": "9d00c56fe60a70659db0d905dfec6b95ea52b8d5f3f8c9b1229448b04402e6bf",
+    "source": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+    "text": "5d800e0c8e25b3cfb8abd97e32a391ce83c22c264c8bb7a544fc0000ec6975aa",
+    "teacher": "b4a8d31ecda129631317b988b17d297fae25a1429f580dede4c0919efbe31759"
+  },
+  "header_bytes": 148,
+  "ctx": 32,
+  "rows": 15,
+  "vocab": 49152,
+  "teacher_codes_checked": 737280,
+  "parity": {
+    "code_mismatches": 0,
+    "scale_mismatches": 0,
+    "minlp_mismatches": 0
+  },
+  "same_known_context_tokens": true,
+  "same_archived_f32_teacher_on_position24": true,
+  "known_position24_dense_gap": -0.002394314189478386,
+  "formats": {
+    "4": {
+      "bytes": 368913,
+      "sha256": "9a261fa8a9416fc2b8c50642bc5639e522e9763a71db6885303dc1645a84715f",
+      "known_position24_gap_interval": [
+        -0.015287613174950367,
+        0.03230932623812472
+      ]
+    },
+    "6": {
+      "bytes": 553233,
+      "sha256": "63c4f9149c6348b5fd83a3885354e39fb60cd7a393ac789e6050263d5d68f705",
+      "known_position24_gap_interval": [
+        -0.005474557421659505,
+        0.00802947901580424
+      ]
+    },
+    "8": {
+      "bytes": 737553,
+      "sha256": "dcb7e57de06ba7ffbf1051bdb8d7b34808a12c7b4805e5f79ea467f9ec9d263d",
+      "known_position24_gap_interval": [
+        -0.003179075374830393,
+        0.00027375523461770085
+      ]
+    },
+    "12": {
+      "bytes": 1106193,
+      "sha256": "367a243663c6d2a536c848261f5d882319a67abf9a02297ea9557f7b47bae338",
+      "known_position24_gap_interval": [
+        -0.0024631643462158103,
+        -0.002146913134634817
+      ]
+    },
+    "16": {
+      "bytes": 1474828,
+      "sha256": "d3455f0259073b7c759fd85e1ba37c6d3c091c59bdb58f2f058923d404b936c9",
+      "known_position24_gap_interval": [
+        -0.002429856502388112,
+        -0.002310256744189831
+      ]
+    }
+  }
+}
