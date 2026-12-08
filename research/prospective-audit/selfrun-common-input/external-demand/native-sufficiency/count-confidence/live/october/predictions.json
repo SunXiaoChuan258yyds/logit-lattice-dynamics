@@ -1,0 +1,193 @@
+{
+  "registration": "9f95008",
+  "secondary_seal": "cabf860",
+  "inputs": [
+    "forward-checkout/research/prospective-audit/selfrun-common-input/external-demand/cross-evaluator/forwards/unsloth.json",
+    "forward-checkout/research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/count-confidence/live/first.qcert",
+    "forward-checkout/research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/count-confidence/live/october/forward.json",
+    "forward-checkout/research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/count-confidence/live/october/raw/147.npy",
+    "forward-checkout/research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/count-confidence/live/october/secondary.qcert",
+    "public-bpw-replay/candidate-rows/unsloth/147.npy"
+  ],
+  "candidate_bindings": {
+    "A": {
+      "weight_sha256": "13c16f426047e2de38cd075bdade4a7bcbc8c774384876f677740cda65f8a983",
+      "array_sha256": "e34cbae4adfb0ab8d6c2b070f94e44f5f6bfcf155097b7350f50dd508b8592ce"
+    },
+    "B": {
+      "weight_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+      "array_sha256": "991a1d2fcf7de3d7fdfb9f229e47305d0e247fbb5b941ec7ee5242c418bf8f39"
+    }
+  },
+  "requests": {
+    "primary": {
+      "bytes": 917536,
+      "sha256": "82c41b300b200cf2547acd58eb7080133899c0c26f5723998c5452c5041165e5",
+      "rows": 383,
+      "point": {
+        "value": -0.0016377882042447698,
+        "numerator": "-7481687214818321317161375295455008909",
+        "denominator": "4568165282560658198015390015943606272000"
+      },
+      "point_winner": "A",
+      "machine_guard": {
+        "value": 1.1572214378874712e-05,
+        "numerator": "62647564335704454233502458923897265136403896591961943061864753851736185",
+        "denominator": "5413619406331489800128467691618029400387733108988009499050467174971556757504"
+      },
+      "sum_squared_coefficients": {
+        "value": 7003472.957576208,
+        "numerator": "68892943979224345762733561934007225362467",
+        "denominator": "9836968657771060155614416873717760"
+      },
+      "nominal95": {
+        "sampling_radius": {
+          "value": 3.023211113416682e-05,
+          "numerator": "2894724641096473",
+          "denominator": "95750000000000000000"
+        },
+        "lower": {
+          "value": -0.0016795925297578111,
+          "numerator": "-326358705071989194754712108843442045585114770761096143709803278015506504654846574945024081",
+          "denominator": "194308261849109602086672792474495081437103961267349935060752279851178655744000000000000000000"
+        },
+        "upper": {
+          "value": -0.0015959838787317283,
+          "numerator": "-310112853415562220182620530645026149021893936491442445084914722164842079281153425054975919",
+          "denominator": "194308261849109602086672792474495081437103961267349935060752279851178655744000000000000000000"
+        },
+        "strict_winner": "A",
+        "gamma_eligible": [
+          "A"
+        ],
+        "gamma_choice": "A"
+      },
+      "bonferroni975": {
+        "sampling_radius": {
+          "value": 3.295025273840933e-05,
+          "numerator": "504797871952431",
+          "denominator": "15320000000000000000"
+        },
+        "lower": {
+          "value": -0.0016823106713620536,
+          "numerator": "-13075474497702772323133028339179437791097199097246772128980138043451483260167836208963833",
+          "denominator": "7772330473964384083466911698979803257484158450693997402430091194047146229760000000000000000"
+        },
+        "upper": {
+          "value": -0.0015932657371274857,
+          "numerator": "-12383387841799284274360277240359289993183149192854771422808581963762460097272163791036167",
+          "denominator": "7772330473964384083466911698979803257484158450693997402430091194047146229760000000000000000"
+        },
+        "strict_winner": "A",
+        "gamma_eligible": [
+          "A"
+        ],
+        "gamma_choice": "A"
+      }
+    },
+    "secondary": {
+      "bytes": 918776,
+      "sha256": "ab76855dcd658d06eb70825f3e69db979354e2ee37f7c88a76d1b4ac4eb840c2",
+      "rows": 383,
+      "point": {
+        "value": -0.0016373297142103017,
+        "numerator": "-7479592756560464055740560503471249549",
+        "denominator": "4568165282560658198015390015943606272000"
+      },
+      "point_winner": "A",
+      "machine_guard": {
+        "value": 1.1572214378874712e-05,
+        "numerator": "62647564335704454233502458923897265136403896591961943061864753851736185",
+        "denominator": "5413619406331489800128467691618029400387733108988009499050467174971556757504"
+      },
+      "sum_squared_coefficients": {
+        "value": 7003472.957576208,
+        "numerator": "68892943979224345762733561934007225362467",
+        "denominator": "9836968657771060155614416873717760"
+      },
+      "nominal95": {
+        "sampling_radius": {
+          "value": 3.023211113416682e-05,
+          "numerator": "2894724641096473",
+          "denominator": "95750000000000000000"
+        },
+        "lower": {
+          "value": -0.0016791340397233432,
+          "numerator": "-326269616670316557873954127384352506471690801615497502397068223423324969934846574945024081",
+          "denominator": "194308261849109602086672792474495081437103961267349935060752279851178655744000000000000000000"
+        },
+        "upper": {
+          "value": -0.0015955253886972601,
+          "numerator": "-310023765013889583301862549185936609908469967345843803772179667572660544561153425054975919",
+          "denominator": "194308261849109602086672792474495081437103961267349935060752279851178655744000000000000000000"
+        },
+        "strict_winner": "A",
+        "gamma_eligible": [
+          "A"
+        ],
+        "gamma_choice": "A"
+      },
+      "bonferroni975": {
+        "sampling_radius": {
+          "value": 3.295025273840933e-05,
+          "numerator": "504797871952431",
+          "denominator": "15320000000000000000"
+        },
+        "lower": {
+          "value": -0.0016818521813275857,
+          "numerator": "-13071910961635866847902709080815856226560240331422826476470735859764221871367836208963833",
+          "denominator": "7772330473964384083466911698979803257484158450693997402430091194047146229760000000000000000"
+        },
+        "upper": {
+          "value": -0.0015928072470930176,
+          "numerator": "-12379824305732378799129957981995708428646190427030825770299179780075198708472163791036167",
+          "denominator": "7772330473964384083466911698979803257484158450693997402430091194047146229760000000000000000"
+        },
+        "strict_winner": "A",
+        "gamma_eligible": [
+          "A"
+        ],
+        "gamma_choice": "A"
+      }
+    }
+  },
+  "baselines": {
+    "external_mean_difference": "-0.004961",
+    "external_choice": "A",
+    "larger_weight_choice": "A"
+  },
+  "runtime": {
+    "upstream_sha256": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+    "ucrt_sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca",
+    "translation_unit_sha256": "78c890398f16f403f71e9e99f9dee7da993bd1db254145e80719007b413209ee",
+    "dll_sha256": "4bb46f5d9afcfd14830baa3c047f2dfb21a91cb95dda4538b64b3f73f2286212",
+    "compiler_version": "0.13.0",
+    "compile_args": [
+      "clang",
+      "-target",
+      "x86_64-pc-windows-msvc",
+      "-nostdinc",
+      "-ffreestanding",
+      "-fno-exceptions",
+      "-fno-rtti",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-O1",
+      "-c",
+      "extract.cpp",
+      "-o",
+      "extract.obj"
+    ],
+    "link_args": [
+      "lld-link",
+      "/dll",
+      "/noentry",
+      "/nodefaultlib",
+      "/timestamp:0",
+      "/export:weights",
+      "/export:normalizer",
+      "/out:extract.dll",
+      "extract.obj"
+    ]
+  }
+}
