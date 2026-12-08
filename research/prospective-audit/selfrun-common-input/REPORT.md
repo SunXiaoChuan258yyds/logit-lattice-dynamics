@@ -8,10 +8,11 @@
 | 同样的写入容量能否用简单抽样达到 | 多项抽样后按词项合并，同一逐块实际字节上限，点预测 64/64 | 加入同时区间后，简单计数选对 63/64，预注册坐标计数 64/64 | 简单计数为揭晓后登记的对照。唯一差别出在块 314，回退到榜单多损失 0.00048211 nat |
 | 返回两次不同的请求要多久 | 直接原生评分 2.869 s，预先保存活跃词项后 2.827 s | 缓存 3.232 s。教师读取量分别为 127.14、36.13、1.26 MB；三种方法都读 1.144 GB 候选数组 | 四个独立于计时开发的块，同机六种交错次序。原实现慢 23.56 s 的失败也保留 |
 | 十月名单上，从逐段选择改为全程只买一份 | 一份文件的最佳均值比逐段赢家高 0.00543350 nat | 最佳单一文件 Unsloth 仅比公开选择 Bartowski 好 0.00032144 nat。将第 96 块的 0.3383% 总权重移至第 82 块即可打平 | 第一批 16 块的事后问题。固定位置的评分区间随写入随机性变化，跨文本标准误为 0.005225 nat |
+| 下一批文本全程只买一个文件 | 免费榜单首选 Bartowski 是新样本均值最好的文件 | 冻结的 Unsloth 多损失 0.01235619 nat。跨文本 95% 近似区间对应 Bartowski 减 Unsloth 为 [−0.03093,+0.00622] | 另抽 32/354 块，三份候选、1,024 个新位置；24 块实质支持 Bartowski、7 块支持 Unsloth、1 块未达预定差值。冻结的随机购买策略也输给免费选择 |
 | 一个隐藏模型编码能否移用到新段 | 给出名称和准确校准表时，可直接查表 | 首段 4 条可能消息足够。旧读者在新抽 16 段上 0/16 达标，旧编码加知道新表的读者为 3/16；通用编码须分清 7 种身份 | 七份真实权重，相同输入分别做教师；新段有 25,088 个逐位置评分。公开评测已知教师身份 |
 | 公开发布是否还要求其他指标 | FastLocalExperts 的真实 88.87 GB 发布件同时接受 KLD 和首选词一致率检查，后用于三套基准 | 按其两个数值门槛复查本地 96 项对比，26 项从只看 KLD 的通过变为失败。两个条件合计 63 项通过、33 项失败 | 本地另存每段 156 字节（有效负载 72 字节），重现全部 4,096 个一致率标志。外部原始验收含内部文本，仅能核查其发布记录 |
 
-[封存的 64 项预测](external-demand/block-holdout/predictions.json) · [原生真值与逐项对照](external-demand/block-holdout/RESULTS.md) · [同容量多项计数](external-demand/block-holdout/count-control/scores.json) · [计时与字节数](external-demand/block-holdout/speed/RESULTS.md) · [改权半径与固定策略](external-demand/pooled-transfer/mixture/frozen.json) · [学习到的编码跨文本检验](external-demand/finite-menu-game/transfer.json) · [运营者原始需求](external-demand/sources/grouped-decisions/SOURCE-NOTE.md) · [联合验收的逐项复算](external-demand/joint-release/results.json)
+[32 个新块的独立检验](external-demand/pooled-transfer/RESULTS.md) · [封存的 64 项预测](external-demand/block-holdout/predictions.json) · [原生真值与逐项对照](external-demand/block-holdout/RESULTS.md) · [同容量多项计数](external-demand/block-holdout/count-control/scores.json) · [计时与字节数](external-demand/block-holdout/speed/RESULTS.md) · [改权半径与固定策略](external-demand/pooled-transfer/mixture/frozen.json) · [学习到的编码跨文本检验](external-demand/finite-menu-game/transfer.json) · [运营者原始需求](external-demand/sources/grouped-decisions/SOURCE-NOTE.md) · [联合验收的逐项复算](external-demand/joint-release/results.json)
 
 ## 完整归档的实测成本
 

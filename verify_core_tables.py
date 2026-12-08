@@ -20,6 +20,7 @@ FIRST_28 = "963b4c5ffd68f2069d2947fb7b1cf56bce18d40fd69faa4568973fdb3289b61e"
 FIRST_30 = "40f45997c1bcc6b16742b098bf6d7fee7e35ae92b104ce6f82817e9d90d16ccb"
 FIRST_32 = "76015948ca2ac406845df93441beaa64ad2951d72cc3eb562c8c5941eca822ea"
 FIRST_36 = "d47dce97a7eabe7a3f631ac9f93bc845caba4b6d2de4de7ce63c4e08dc87b4da"
+FIRST_42 = "7741fba3c822acb93b0536ee4b33001b7c584029516c5724cf8be96134486949"
 FIRST_41 = "e37f7e5bf324fffa20ae510b9266b4b03fd08e79be88abd54bea29af0cd0ba4e"
 FIRST_40 = "5b906561d12960d4aff22b5ec6b649e1586e3104cfb7e3b0588778ae788b46f0"
 FULL_34 = "64e1878a3f29080d3ab267da8a788dd3e2ed5440c05b0e8bfc98265717277307"
@@ -141,7 +142,7 @@ def verify(through=42):
     check(digest(b"".join(sections[:24])) == FIRST_24, "a registered table differs in the first 24")
     if menu and timing:
         check(digest(b"".join(sections[:26]))==FIRST_26, "the original 26-table output changed")
-        for n,expected in ((28,FIRST_28),(30,FIRST_30),(32,FIRST_32),(34,FULL_34),(36,FIRST_36),(40,FIRST_40),(41,FIRST_41)):
+        for n,expected in ((28,FIRST_28),(30,FIRST_30),(32,FIRST_32),(34,FULL_34),(36,FIRST_36),(40,FIRST_40),(41,FIRST_41),(42,FIRST_42)):
             if numbers[:n]==list(range(1,n+1)):
                 check(digest(b"".join(sections[:n]))==expected,f"the {n}-table output changed")
     details = []
