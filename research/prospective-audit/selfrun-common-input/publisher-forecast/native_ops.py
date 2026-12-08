@@ -102,7 +102,7 @@ def forward(rt, path, documents, context):
     return logits, dict(load_s=load_s, decode_s=times, total_s=time.perf_counter()-start)
 
 
-def capture_set(who, lock):
+def capture_set(who, lock, output=None):
     binding(HERE/"frame.json",lock)
     if who != "teacher":
         binding(HERE/"prediction.json",lock)
@@ -121,18 +121,19 @@ def capture_set(who, lock):
             else:
                 np.save(dest,z,allow_pickle=False)
             result[fam][name] = dict(shape=list(z.shape), sha256=digest(dest), native=timing)
-    save(HERE/(who+"-capture.json"),result)
+    save(output or HERE/(who+"-capture.json"),result)
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("stage", choices=["frame","teacher","candidates"])
     parser.add_argument("--lock")
+    parser.add_argument("--out",type=Path,help="Fresh capture receipt path for a replay")
     args = parser.parse_args()
     if args.stage == "frame":
         frame()
     else:
         if not args.lock:
             parser.error("Supply --lock for prior stage.")
-        capture_set(args.stage,args.lock)
+        capture_set(args.stage,args.lock,args.out)
 

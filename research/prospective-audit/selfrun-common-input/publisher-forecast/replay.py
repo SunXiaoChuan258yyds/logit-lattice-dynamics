@@ -67,7 +67,11 @@ def replay(include_time=True):
     out,allrows = {},[]
     for family, docs in pred.items():
         block = []
+        rank = sorted(docs,key=lambda d:(-docs[d]["score"],d))
         for d, info in docs.items():
+            widths = info["proxy_width"]
+            assert info["score"] == math.fsum(widths["pure"][k]-widths["mixed"][k] for k in widths["pure"])/4
+            assert info["predicted_strict"] == (d in rank[:3])
             ref = boxes[family]["documents"][d]
             row = dict(id=d,pred=info["predicted_strict"],score=info["score"],chrono=int(d[-2:])<=3,
                        pure=0,mixed=0,menus={})

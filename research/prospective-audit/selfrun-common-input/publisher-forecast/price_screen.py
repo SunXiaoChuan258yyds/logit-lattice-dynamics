@@ -58,6 +58,7 @@ def price(lock):
 if __name__=="__main__":
     parser=argparse.ArgumentParser()
     parser.add_argument("--lock",required=True)
+    parser.add_argument("--out",type=Path,default=HERE/"screen-cost.json")
     args=parser.parse_args()
-    save(HERE/"screen-cost.json",price(args.lock))
+    save(args.out,price(args.lock))
 

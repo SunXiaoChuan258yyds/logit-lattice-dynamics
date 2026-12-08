@@ -163,8 +163,9 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("stage",choices=["predict","blind","reveal"])
     parser.add_argument("--lock",required=True)
+    parser.add_argument("--out",type=Path,help="Fresh alternative record path for a replay")
     args = parser.parse_args()
     name,fn = {"predict":("prediction",predict),"blind":("decisions",blind),"reveal":("dense",reveal)}[args.stage]
     result = fn(args.lock)
-    save(HERE/(name+".json"),result)
+    save(args.out or HERE/(name+".json"),result)
 

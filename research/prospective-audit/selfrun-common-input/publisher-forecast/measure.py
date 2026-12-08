@@ -1,6 +1,7 @@
 """Measure fresh four-file batch requests, using one isolated native worker."""
 import argparse
 from contextlib import contextmanager
+from pathlib import Path
 import hashlib
 import multiprocessing
 import os
@@ -115,6 +116,7 @@ def measure(lock):
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     parser.add_argument("--lock",required=True)
+    parser.add_argument("--out",type=Path,default=HERE/"timings.json")
     args = parser.parse_args()
-    save(HERE/"timings.json",measure(args.lock))
+    save(args.out,measure(args.lock))
 
