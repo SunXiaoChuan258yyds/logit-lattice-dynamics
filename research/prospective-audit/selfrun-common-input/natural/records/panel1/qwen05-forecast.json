@@ -1,0 +1,5553 @@
+{
+  "candidate_sha256": {
+    "early": "5e71acce09311a4ad87563f9637ab0037d95f7cb0a50f7cbe0c2d1ee016e85bd",
+    "late": "eda60b9715edffa489f7bbfcb43fcaa4d9b6b93a786006e12a86bd491e4283d8",
+    "middle": "5906bfd49847bbe3273a88ffe96ba8c5c702611da5c287add26b761ad1131025"
+  },
+  "family": "qwen05",
+  "gamma": 0.0001,
+  "names": [
+    "early",
+    "late",
+    "middle"
+  ],
+  "packets_sha256": "9cddd7eb3022d7ae966ba7b54f8fdae85a96d206535acf7ccd052ef5b867b029",
+  "reader_sha256": "c18d91b1b52bdec952b2a59e58bdc445d69e112a04ab4d11ba4d18aa3b1d981b",
+  "rows_sha256": "8c5439d72ac4afa8695ad5b62f75cfb2df044e0177a3bb3ae731cde2416e87ee",
+  "scopes": {
+    "all": {
+      "rows": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        19,
+        20,
+        21,
+        22,
+        23
+      ],
+      "stops": {
+        "all": {
+          "anchored_midpoint": {
+            "bits": null,
+            "bytes": 3647184,
+            "pick": null
+          },
+          "paired": {
+            "bits": null,
+            "bytes": 3647184,
+            "pick": null
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 3647184,
+            "pick": null
+          }
+        },
+        "early/late": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 3647184,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 3647184,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 3647184,
+            "pick": null
+          }
+        },
+        "early/middle": {
+          "anchored_midpoint": {
+            "bits": null,
+            "bytes": 3647184,
+            "pick": null
+          },
+          "paired": {
+            "bits": null,
+            "bytes": 3647184,
+            "pick": null
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 3647184,
+            "pick": null
+          }
+        },
+        "late/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 3647184,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 3647184,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 3647184,
+            "pick": null
+          }
+        }
+      },
+      "tiers": {
+        "4": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.1079781924418369,
+                  "late": 0.1335371071918388,
+                  "middle": 0.11314222555859293
+                },
+                "separate": {
+                  "early": 1.4942975190623609,
+                  "late": 1.509979421409119,
+                  "middle": 1.503024360308456
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.09718739706877778,
+                  "late": 0.1335371071918388
+                },
+                "separate": {
+                  "early": 1.4682076994931317,
+                  "late": 1.509979421409119
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.1079781924418369,
+                  "middle": 0.11314222555859293
+                },
+                "separate": {
+                  "early": 1.4942975190623609,
+                  "middle": 1.503024360308456
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.12364688267438406,
+                  "middle": 0.09376755825692235
+                },
+                "separate": {
+                  "late": 1.5097220365801933,
+                  "middle": 1.4766771559103014
+                }
+              }
+            }
+          },
+          "n": 24,
+          "native_bytes": 1823952,
+          "paired": {
+            "early/late": [
+              -0.1335371071918388,
+              0.09718739706877778
+            ],
+            "early/middle": [
+              -0.11314222555859293,
+              0.1079781924418369
+            ],
+            "late/middle": [
+              -0.09376755825692235,
+              0.12364688267438406
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.1962689803508836,
+              "late": 0.21771389047444878,
+              "middle": 0.20033295386496294
+            },
+            "midpoint": {
+              "early": 3.532256067613879,
+              "late": 3.541688867329183,
+              "middle": 3.5300897243978677
+            },
+            "uniform_tail": {
+              "early": 3.0815942559340748,
+              "late": 3.1029523832563957,
+              "middle": 3.085674406135357
+            }
+          },
+          "separate": {
+            "early/late": [
+              -1.509979421409119,
+              1.4682076994931317
+            ],
+            "early/middle": [
+              -1.503024360308456,
+              1.4942975190623609
+            ],
+            "late/middle": [
+              -1.4766771559103014,
+              1.5097220365801933
+            ]
+          },
+          "single_ce": {
+            "early": [
+              2.6150260653168083,
+              4.1095809692080945
+            ],
+            "late": [
+              2.641373269714963,
+              4.125005486725927
+            ],
+            "middle": [
+              2.615283450145734,
+              4.118050425625264
+            ]
+          },
+          "topk_bytes": 1823952
+        },
+        "8": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0033331317117396672,
+                  "late": 0.028128595433032255,
+                  "middle": 0.010603881508110289
+                },
+                "separate": {
+                  "early": 0.1749039574162721,
+                  "late": 0.19872137813897164,
+                  "middle": 0.18245241463625653
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "late": 0.028128595433032255
+                },
+                "separate": {
+                  "early": 0.15721734700302029,
+                  "late": 0.19872137813897164
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0033331317117396672,
+                  "middle": 0.010603881508110289
+                },
+                "separate": {
+                  "early": 0.1749039574162721,
+                  "middle": 0.18245241463625653
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.023709293911135455,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "late": 0.19447177756996095,
+                  "middle": 0.16051620365399402
+                }
+              }
+            }
+          },
+          "n": 24,
+          "native_bytes": 3647184,
+          "paired": {
+            "early/late": [
+              -0.028128595433032255,
+              -0.013238103895273771
+            ],
+            "early/middle": [
+              -0.010603881508110289,
+              0.0033331317117396672
+            ],
+            "late/middle": [
+              0.010424004575462536,
+              0.023709293911135455
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.19660292768165347,
+              "late": 0.2180728552480327,
+              "middle": 0.20069829999833574
+            },
+            "midpoint": {
+              "early": 3.1451837132827176,
+              "late": 3.1654494288649886,
+              "middle": 3.1487567083215087
+            },
+            "uniform_tail": {
+              "early": 3.075915033050762,
+              "late": 3.0973752757184037,
+              "middle": 3.080029341378309
+            }
+          },
+          "separate": {
+            "early/late": [
+              -0.19872137813897164,
+              0.15721734700302029
+            ],
+            "early/middle": [
+              -0.18245241463625653,
+              0.1749039574162721
+            ],
+            "late/middle": [
+              -0.16051620365399402,
+              0.19447177756996095
+            ]
+          },
+          "single_ce": {
+            "early": [
+              3.037057170595048,
+              3.216210728580331
+            ],
+            "late": [
+              3.0589933815773107,
+              3.23577854873402
+            ],
+            "middle": [
+              3.041306771164059,
+              3.2195095852313047
+            ]
+          },
+          "topk_bytes": 3646992
+        }
+      }
+    },
+    "doc01": {
+      "rows": [
+        0,
+        1
+      ],
+      "stops": {
+        "all": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/late": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "late/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        }
+      },
+      "tiers": {
+        "4": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.036350570467292335,
+                  "late": 0.0829450005768008,
+                  "middle": 0.04317820505513691
+                },
+                "separate": {
+                  "early": 1.239709292632011,
+                  "late": 1.3178918757473481,
+                  "middle": 1.274642542263573
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.036350570467292335,
+                  "late": 0.0829450005768008
+                },
+                "separate": {
+                  "early": 1.233198447579849,
+                  "late": 1.3178918757473481
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.03059541080170693,
+                  "middle": 0.04317820505513691
+                },
+                "separate": {
+                  "early": 1.239709292632011,
+                  "middle": 1.274642542263573
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.06124282902599324,
+                  "middle": 0.02227642930600276
+                },
+                "separate": {
+                  "late": 1.2960411792725481,
+                  "middle": 1.246281000736611
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 151996,
+          "paired": {
+            "early/late": [
+              -0.0829450005768008,
+              0.036350570467292335
+            ],
+            "early/middle": [
+              -0.04317820505513691,
+              0.03059541080170693
+            ],
+            "late/middle": [
+              -0.02227642930600276,
+              0.06124282902599324
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.04303350576359552,
+              "late": 0.06421822672990331,
+              "middle": 0.05566201038900616
+            },
+            "midpoint": {
+              "early": 1.8553928860497826,
+              "late": 1.8786862635285293,
+              "middle": 1.8591440824232375
+            },
+            "uniform_tail": {
+              "early": 1.221885173360845,
+              "late": 1.243046479790568,
+              "middle": 1.2344973275335507
+            }
+          },
+          "separate": {
+            "early/late": [
+              -1.3178918757473481,
+              1.233198447579849
+            ],
+            "early/middle": [
+              -1.274642542263573,
+              1.239709292632011
+            ],
+            "late/middle": [
+              -1.246281000736611,
+              1.2960411792725481
+            ]
+          },
+          "single_ce": {
+            "early": [
+              0.9904287156225916,
+              2.2519887047294023
+            ],
+            "late": [
+              1.0187902571495535,
+              2.3083205913699394
+            ],
+            "middle": [
+              1.0122794120973915,
+              2.2650712578861643
+            ]
+          },
+          "topk_bytes": 151996
+        },
+        "8": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "late": 0.02624059959722137,
+                  "middle": 0.01588615641931196
+                },
+                "separate": {
+                  "early": 0.27500585752214907,
+                  "late": 0.30962761616011886,
+                  "middle": 0.2995608950282534
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "late": 0.02624059959722137
+                },
+                "separate": {
+                  "early": 0.26650883634537476,
+                  "late": 0.30962761616011886
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "middle": 0.01588615641931196
+                },
+                "separate": {
+                  "early": 0.27500585752214907,
+                  "middle": 0.2995608950282534
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.012664769246349147,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "late": 0.29610412349913023,
+                  "middle": 0.27754038119049046
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 303932,
+          "paired": {
+            "early/late": [
+              -0.02624059959722137,
+              -0.016491453709899368
+            ],
+            "early/middle": [
+              -0.01588615641931196,
+              -0.008311206158509105
+            ],
+            "late/middle": [
+              0.00587117667440674,
+              0.012664769246349147
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.043082351061033954,
+              "late": 0.0642705430357786,
+              "middle": 0.05571405280957084
+            },
+            "midpoint": {
+              "early": 1.3569583128939673,
+              "late": 1.3791250410457636,
+              "middle": 1.3690196083203632
+            },
+            "uniform_tail": {
+              "early": 1.221024322126322,
+              "late": 1.242201156744911,
+              "middle": 1.233653061067061
+            }
+          },
+          "separate": {
+            "early/late": [
+              -0.30962761616011886,
+              0.26650883634537476
+            ],
+            "early/middle": [
+              -0.2995608950282534,
+              0.27500585752214907
+            ],
+            "late/middle": [
+              -0.27754038119049046,
+              0.29610412349913023
+            ]
+          },
+          "single_ce": {
+            "early": [
+              1.1982625640952496,
+              1.4867919142783872
+            ],
+            "late": [
+              1.2202830779330125,
+              1.5078901802553684
+            ],
+            "middle": [
+              1.2117860567562382,
+              1.497823459123503
+            ]
+          },
+          "topk_bytes": 303916
+        }
+      }
+    },
+    "doc02": {
+      "rows": [
+        2,
+        3
+      ],
+      "stops": {
+        "all": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/late": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "late"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "late"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "late/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        }
+      },
+      "tiers": {
+        "4": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.12351878435624472,
+                  "late": 0.09612294286101881,
+                  "middle": 0.07362831078273935
+                },
+                "separate": {
+                  "early": 1.363707843313611,
+                  "late": 1.322599809794464,
+                  "middle": 1.2959807208196195
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.11362149236253971,
+                  "late": 0.06173040430479911
+                },
+                "separate": {
+                  "early": 1.363707843313611,
+                  "late": 1.322599809794464
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.12351878435624472,
+                  "middle": 0.04733659116372479
+                },
+                "separate": {
+                  "early": 1.3547521167574887,
+                  "middle": 1.288611485948252
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.09612294286101881,
+                  "middle": 0.07362831078273935
+                },
+                "separate": {
+                  "late": 1.3210133181097092,
+                  "middle": 1.2959807208196195
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 151996,
+          "paired": {
+            "early/late": [
+              -0.06173040430479911,
+              0.11362149236253971
+            ],
+            "early/middle": [
+              -0.04733659116372479,
+              0.12351878435624472
+            ],
+            "late/middle": [
+              -0.07362831078273935,
+              0.09612294286101881
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.2682755703512849,
+              "late": 0.25240787054870517,
+              "middle": 0.2433859067482716
+            },
+            "midpoint": {
+              "early": 3.333914629920724,
+              "late": 3.3038263875756444,
+              "middle": 3.2746040153848748
+            },
+            "uniform_tail": {
+              "early": 2.919632179976391,
+              "late": 2.903702179865968,
+              "middle": 2.8947014227006633
+            }
+          },
+          "separate": {
+            "early/late": [
+              -1.322599809794464,
+              1.363707843313611
+            ],
+            "early/middle": [
+              -1.288611485948252,
+              1.3547521167574887
+            ],
+            "late/middle": [
+              -1.2959807208196195,
+              1.3210133181097092
+            ]
+          },
+          "single_ce": {
+            "early": [
+              2.501308325198331,
+              3.857646933640574
+            ],
+            "late": [
+              2.4939390903269634,
+              3.8239081349927946
+            ],
+            "middle": [
+              2.5028948168830856,
+              3.7899198111465826
+            ]
+          },
+          "topk_bytes": 151996
+        },
+        "8": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.03149576816989857,
+                  "late": 0.013942487030436676,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "early": 0.16785426248103621,
+                  "late": 0.1502047860820648,
+                  "middle": 0.13332443684145104
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": "late",
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": "late",
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.023087023716215734,
+                  "late": 0.0
+                },
+                "separate": {
+                  "early": 0.16057369815387904,
+                  "late": 0.12658304269923185
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.03149576816989857,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "early": 0.16785426248103621,
+                  "middle": 0.11698325778577524
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.013942487030436676,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "late": 0.1502047860820648,
+                  "middle": 0.13332443684145104
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 303932,
+          "paired": {
+            "early/late": [
+              0.011332616952424927,
+              0.023087023716215734
+            ],
+            "early/middle": [
+              0.019955871966040914,
+              0.03149576816989857
+            ],
+            "late/middle": [
+              0.0030145859191105908,
+              0.013942487030436676
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.26839337404761715,
+              "late": 0.2525138393351592,
+              "middle": 0.243477049007218
+            },
+            "midpoint": {
+              "early": 2.978284968363452,
+              "late": 2.9602453212368283,
+              "middle": 2.9503117464483175
+            },
+            "uniform_tail": {
+              "early": 2.918092266760331,
+              "late": 2.902193760555038,
+              "middle": 2.893164977832463
+            }
+          },
+          "separate": {
+            "early/late": [
+              -0.12658304269923185,
+              0.16057369815387904
+            ],
+            "early/middle": [
+              -0.11698325778577524,
+              0.16785426248103621
+            ],
+            "late/middle": [
+              -0.13332443684145104,
+              0.1502047860820648
+            ]
+          },
+          "single_ce": {
+            "early": [
+              2.886734075678389,
+              3.0309665947765922
+            ],
+            "late": [
+              2.8703928966227132,
+              3.013317118377621
+            ],
+            "middle": [
+              2.863112332295556,
+              3.0037173334641643
+            ]
+          },
+          "topk_bytes": 303916
+        }
+      }
+    },
+    "doc03": {
+      "rows": [
+        4,
+        5
+      ],
+      "stops": {
+        "all": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/late": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "late/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "late"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "late"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        }
+      },
+      "tiers": {
+        "4": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "late",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.09699410052613607,
+                  "late": 0.10568496171796873,
+                  "middle": 0.1431677881357206
+                },
+                "separate": {
+                  "early": 1.3880355106462263,
+                  "late": 1.391713146614358,
+                  "middle": 1.493600862578783
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "late",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.09699410052613607,
+                  "late": 0.10568496171796873
+                },
+                "separate": {
+                  "early": 1.3880355106462263,
+                  "late": 1.391713146614358
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0038532411994709618,
+                  "middle": 0.11612982598146399
+                },
+                "separate": {
+                  "early": 1.3740979237021762,
+                  "middle": 1.493600862578783
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.044126387041312026,
+                  "middle": 0.1431677881357206
+                },
+                "separate": {
+                  "late": 1.3306451740559726,
+                  "middle": 1.4464704769644479
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 151996,
+          "paired": {
+            "early/late": [
+              -0.10568496171796873,
+              0.09699410052613607
+            ],
+            "early/middle": [
+              -0.11612982598146399,
+              0.0038532411994709618
+            ],
+            "late/middle": [
+              -0.1431677881357206,
+              0.044126387041312026
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.24292376214864753,
+              "late": 0.2595080199275027,
+              "middle": 0.29823575251787426
+            },
+            "midpoint": {
+              "early": 3.4511187527624405,
+              "late": 3.4436896517245845,
+              "middle": 3.4957582058993797
+            },
+            "uniform_tail": {
+              "early": 2.904888552371477,
+              "late": 2.921527186976534,
+              "middle": 2.960338627363339
+            }
+          },
+          "separate": {
+            "early/late": [
+              -1.391713146614358,
+              1.3880355106462263
+            ],
+            "early/middle": [
+              -1.493600862578783,
+              1.3740979237021762
+            ],
+            "late/middle": [
+              -1.4464704769644479,
+              1.3306451740559726
+            ]
+          },
+          "single_ce": {
+            "early": [
+              2.509954218155816,
+              3.9451201144163774
+            ],
+            "late": [
+              2.5570846037701513,
+              3.901667364770174
+            ],
+            "middle": [
+              2.5710221907142015,
+              4.003555080734599
+            ]
+          },
+          "topk_bytes": 151996
+        },
+        "8": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "late": 0.022399963930195395,
+                  "middle": 0.05897427451538718
+                },
+                "separate": {
+                  "early": 0.15535536394004626,
+                  "late": 0.18776978856274343,
+                  "middle": 0.2281746379013079
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "late": 0.022399963930195395
+                },
+                "separate": {
+                  "early": 0.15535536394004626,
+                  "late": 0.18776978856274343
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "middle": 0.05897427451538718
+                },
+                "separate": {
+                  "early": 0.11812675140576535,
+                  "middle": 0.2281746379013079
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "late",
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": "late",
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.0,
+                  "middle": 0.04458833283517651
+                },
+                "separate": {
+                  "late": 0.13198839044890412,
+                  "middle": 0.20962185232174949
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 303932,
+          "paired": {
+            "early/late": [
+              -0.022399963930195395,
+              -0.009753302696675913
+            ],
+            "early/middle": [
+              -0.05897427451538718,
+              -0.05101965097762535
+            ],
+            "late/middle": [
+              -0.04458833283517651,
+              -0.03328404046264384
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.2432753138244751,
+              "late": 0.2599105013903278,
+              "middle": 0.29863662187173257
+            },
+            "midpoint": {
+              "early": 2.967335600129254,
+              "late": 2.9818633329209887,
+              "middle": 3.021911472498564
+            },
+            "uniform_tail": {
+              "early": 2.8974842133269183,
+              "late": 2.914151215288067,
+              "middle": 2.9528913905944236
+            }
+          },
+          "separate": {
+            "early/late": [
+              -0.18776978856274343,
+              0.15535536394004626
+            ],
+            "early/middle": [
+              -0.2281746379013079,
+              0.11812675140576535
+            ],
+            "late/middle": [
+              -0.20962185232174949,
+              0.13198839044890412
+            ]
+          },
+          "single_ce": {
+            "early": [
+              2.858311241669132,
+              3.0322193911887365
+            ],
+            "late": [
+              2.8768640272486903,
+              3.0460810302318753
+            ],
+            "middle": [
+              2.914092639782971,
+              3.0864858795704397
+            ]
+          },
+          "topk_bytes": 303916
+        }
+      }
+    },
+    "doc04": {
+      "rows": [
+        6,
+        7
+      ],
+      "stops": {
+        "all": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/late": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "late/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        }
+      },
+      "tiers": {
+        "4": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.08159506358035702,
+                  "late": 0.1629716247073439,
+                  "middle": 0.14216861713487314
+                },
+                "separate": {
+                  "early": 1.5476129924797604,
+                  "late": 1.5975156268317858,
+                  "middle": 1.5810969901218905
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.06979832433131802,
+                  "late": 0.1629716247073439
+                },
+                "separate": {
+                  "early": 1.5028032321897926,
+                  "late": 1.5952568075443272
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.08159506358035702,
+                  "middle": 0.14216861713487314
+                },
+                "separate": {
+                  "early": 1.5476129924797604,
+                  "middle": 1.5810969901218905
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "late",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.1366727149618988,
+                  "middle": 0.11200848780661081
+                },
+                "separate": {
+                  "late": 1.5975156268317858,
+                  "middle": 1.5385460491193814
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 151996,
+          "paired": {
+            "early/late": [
+              -0.1629716247073439,
+              0.06979832433131802
+            ],
+            "early/middle": [
+              -0.14216861713487314,
+              0.08159506358035702
+            ],
+            "late/middle": [
+              -0.11200848780661081,
+              0.1366727149618988
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.15281423677752226,
+              "late": 0.20679604613971347,
+              "middle": 0.18449518600224363
+            },
+            "midpoint": {
+              "early": 4.420587539159742,
+              "late": 4.428954465317723,
+              "middle": 4.4699194424057485
+            },
+            "uniform_tail": {
+              "early": 4.045053353007204,
+              "late": 4.098067896358817,
+              "middle": 4.076683618466657
+            }
+          },
+          "separate": {
+            "early/late": [
+              -1.5952568075443272,
+              1.5028032321897926
+            ],
+            "early/middle": [
+              -1.5810969901218905,
+              1.5476129924797604
+            ],
+            "late/middle": [
+              -1.5385460491193814,
+              1.5975156268317858
+            ]
+          },
+          "single_ce": {
+            "early": [
+              3.466864955085358,
+              5.01221912827766
+            ],
+            "late": [
+              3.509415896087867,
+              5.062121762629685
+            ],
+            "middle": [
+              3.4646061357978994,
+              5.047961945207248
+            ]
+          },
+          "topk_bytes": 151996
+        },
+        "8": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "late": 0.061124980299357895,
+                  "middle": 0.039732216968654456
+                },
+                "separate": {
+                  "early": 0.14663511874493732,
+                  "late": 0.22984935046803792,
+                  "middle": 0.21094463462576798
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "late": 0.061124980299357895
+                },
+                "separate": {
+                  "early": 0.12370993797983589,
+                  "late": 0.22984935046803792
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "middle": 0.039732216968654456
+                },
+                "separate": {
+                  "early": 0.14663511874493732,
+                  "middle": 0.21094463462576798
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.02976196986395919,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "late": 0.1990402460561436,
+                  "middle": 0.15721034944877224
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 303932,
+          "paired": {
+            "early/late": [
+              -0.061124980299357895,
+              -0.04533509954420859
+            ],
+            "early/middle": [
+              -0.039732216968654456,
+              -0.024628282152401072
+            ],
+            "late/middle": [
+              0.01269446895379992,
+              0.02976196986395919
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.15379017253093935,
+              "late": 0.2077758915594648,
+              "middle": 0.18551436474017047
+            },
+            "midpoint": {
+              "early": 4.0763982075436,
+              "late": 4.12747286793871,
+              "middle": 4.1098754094768015
+            },
+            "uniform_tail": {
+              "early": 4.02077678486906,
+              "late": 4.074589017256005,
+              "middle": 4.052550092136894
+            }
+          },
+          "separate": {
+            "early/late": [
+              -0.22984935046803792,
+              0.12370993797983589
+            ],
+            "early/middle": [
+              -0.21094463462576798,
+              0.14663511874493732
+            ],
+            "late/middle": [
+              -0.15721034944877224,
+              0.1990402460561436
+            ]
+          },
+          "single_ce": {
+            "early": [
+              3.9718550423259846,
+              4.149299265482816
+            ],
+            "late": [
+              4.02558932750298,
+              4.2017043927940225
+            ],
+            "middle": [
+              4.002664146737879,
+              4.182799676951753
+            ]
+          },
+          "topk_bytes": 303916
+        }
+      }
+    },
+    "doc05": {
+      "rows": [
+        8,
+        9
+      ],
+      "stops": {
+        "all": {
+          "anchored_midpoint": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          },
+          "paired": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/late": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/middle": {
+          "anchored_midpoint": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          },
+          "paired": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "late/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        }
+      },
+      "tiers": {
+        "4": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.14058443270584053,
+                  "late": 0.24771907539121285,
+                  "middle": 0.16835201476983425
+                },
+                "separate": {
+                  "early": 1.500712827266949,
+                  "late": 1.5732531819399787,
+                  "middle": 1.494076272605534
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.06366587698726346,
+                  "late": 0.23002025103404722
+                },
+                "separate": {
+                  "early": 1.450093273717722,
+                  "late": 1.563938919739235
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.14058443270584053,
+                  "middle": 0.16835201476983425
+                },
+                "separate": {
+                  "early": 1.500712827266949,
+                  "middle": 1.494076272605534
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.24771907539121285,
+                  "middle": 0.11029301970261973
+                },
+                "separate": {
+                  "late": 1.5732531819399787,
+                  "middle": 1.4527709812570506
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 151996,
+          "paired": {
+            "early/late": [
+              -0.23002025103404722,
+              0.06366587698726346
+            ],
+            "early/middle": [
+              -0.16835201476983425,
+              0.14058443270584053
+            ],
+            "late/middle": [
+              -0.11029301970261973,
+              0.24771907539121285
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.1687781911582073,
+              "late": 0.24703031645507095,
+              "middle": 0.17239611718326295
+            },
+            "midpoint": {
+              "early": 3.4292427366717915,
+              "late": 3.5159056620448945,
+              "middle": 3.444570123470079
+            },
+            "uniform_tail": {
+              "early": 3.0935511510673908,
+              "late": 3.1717319330466243,
+              "middle": 3.097098532002005
+            }
+          },
+          "separate": {
+            "early/late": [
+              -1.563938919739235,
+              1.450093273717722
+            ],
+            "early/middle": [
+              -1.494076272605534,
+              1.500712827266949
+            ],
+            "late/middle": [
+              -1.4527709812570506,
+              1.5732531819399787
+            ]
+          },
+          "single_ce": {
+            "early": [
+              2.613787510661339,
+              4.105186075727544
+            ],
+            "late": [
+              2.6550928020098223,
+              4.177726430400574
+            ],
+            "middle": [
+              2.6044732484605952,
+              4.107863783266873
+            ]
+          },
+          "topk_bytes": 151996
+        },
+        "8": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.006354574405631889,
+                  "late": 0.08566098691585587,
+                  "middle": 0.012091155769395248
+                },
+                "separate": {
+                  "early": 0.14825009752892007,
+                  "late": 0.22737578962772712,
+                  "middle": 0.1538884412384345
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "late": 0.08566098691585587
+                },
+                "separate": {
+                  "early": 0.07527280418357486,
+                  "late": 0.22737578962772712
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.006354574405631889,
+                  "middle": 0.012091155769395248
+                },
+                "separate": {
+                  "early": 0.14825009752892007,
+                  "middle": 0.1538884412384345
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.08314751606245667,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "late": 0.22324623878712305,
+                  "middle": 0.07678159705248523
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 303932,
+          "paired": {
+            "early/late": [
+              -0.08566098691585587,
+              -0.06711217942765225
+            ],
+            "early/middle": [
+              -0.012091155769395248,
+              0.006354574405631889
+            ],
+            "late/middle": [
+              0.06393522515467324,
+              0.08314751606245667
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.16897809464067082,
+              "late": 0.24723699944259667,
+              "middle": 0.17259201948462716
+            },
+            "midpoint": {
+              "early": 3.136995695055667,
+              "late": 3.2137303892968054,
+              "middle": 3.1424131926140415
+            },
+            "uniform_tail": {
+              "early": 3.090275386313418,
+              "late": 3.1685239839950095,
+              "middle": 3.093877660169261
+            }
+          },
+          "separate": {
+            "early/late": [
+              -0.22737578962772712,
+              0.07527280418357486
+            ],
+            "early/middle": [
+              -0.1538884412384345,
+              0.14825009752892007
+            ],
+            "late/middle": [
+              -0.07678159705248523,
+              0.22324623878712305
+            ]
+          },
+          "single_ce": {
+            "early": [
+              3.050206420931896,
+              3.2025860693014203
+            ],
+            "late": [
+              3.1273132651178455,
+              3.2775822105596233
+            ],
+            "middle": [
+              3.0543359717725003,
+              3.2040948621703307
+            ]
+          },
+          "topk_bytes": 303916
+        }
+      }
+    },
+    "doc06": {
+      "rows": [
+        10,
+        11
+      ],
+      "stops": {
+        "all": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "late"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "late"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/late": {
+          "anchored_midpoint": {
+            "bits": 4,
+            "bytes": 151996,
+            "pick": "late"
+          },
+          "paired": {
+            "bits": 4,
+            "bytes": 151996,
+            "pick": "late"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "late/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "late"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "late"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        }
+      },
+      "tiers": {
+        "4": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.24831705934982912,
+                  "late": 0.017120146730000136,
+                  "middle": 0.21415344604105094
+                },
+                "separate": {
+                  "early": 1.7383653864961655,
+                  "late": 1.5178809357875565,
+                  "middle": 1.7176016513038952
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": "late",
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": "late",
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.24831705934982912,
+                  "late": 0.0
+                },
+                "separate": {
+                  "early": 1.7383653864961655,
+                  "late": 1.4804146100644402
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.15051888796022514,
+                  "middle": 0.05216837315470841
+                },
+                "separate": {
+                  "early": 1.7047303017341437,
+                  "middle": 1.6465002408187572
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.017120146730000136,
+                  "middle": 0.21415344604105094
+                },
+                "separate": {
+                  "late": 1.5178809357875565,
+                  "middle": 1.7176016513038952
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 151996,
+          "paired": {
+            "early/late": [
+              0.04089624143212681,
+              0.24831705934982912
+            ],
+            "early/middle": [
+              -0.05216837315470841,
+              0.15051888796022514
+            ],
+            "late/middle": [
+              -0.21415344604105094,
+              0.017120146730000136
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.266001657260002,
+              "late": 0.143688943188781,
+              "middle": 0.19511142183724078
+            },
+            "midpoint": {
+              "early": 3.1316511368176974,
+              "late": 2.95317245165243,
+              "middle": 3.0380252210024405
+            },
+            "uniform_tail": {
+              "early": 2.422904558447654,
+              "late": 2.300580529485604,
+              "middle": 2.3520484819211127
+            }
+          },
+          "separate": {
+            "early/late": [
+              -1.4804146100644402,
+              1.7383653864961655
+            ],
+            "early/middle": [
+              -1.6465002408187572,
+              1.7047303017341437
+            ],
+            "late/middle": [
+              -1.7176016513038952,
+              1.5178809357875565
+            ]
+          },
+          "single_ce": {
+            "early": [
+              1.9226720743093226,
+              3.58993605032035
+            ],
+            "late": [
+              1.8515706638241847,
+              3.4030866843737626
+            ],
+            "middle": [
+              1.8852057485862064,
+              3.5691723151280796
+            ]
+          },
+          "topk_bytes": 151996
+        },
+        "8": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "late",
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": "late",
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.12989843361279627,
+                  "late": 0.0,
+                  "middle": 0.05747137988484394
+                },
+                "separate": {
+                  "early": 0.3427185351056617,
+                  "late": 0.1671532965697873,
+                  "middle": 0.2691749569771967
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": "late",
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": "late",
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.12989843361279627,
+                  "late": 0.0
+                },
+                "separate": {
+                  "early": 0.3427185351056617,
+                  "late": 0.09731724680942745
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0781331397197219,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "early": 0.2905330294967508,
+                  "middle": 0.14715340160792592
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "late",
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": "late",
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.0,
+                  "middle": 0.05747137988484394
+                },
+                "separate": {
+                  "late": 0.1671532965697873,
+                  "middle": 0.2691749569771967
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 303932,
+          "paired": {
+            "early/late": [
+              0.11669361201414638,
+              0.12989843361279627
+            ],
+            "early/middle": [
+              0.06530475100639468,
+              0.0781331397197219
+            ],
+            "late/middle": [
+              -0.05747137988484394,
+              -0.04573361576676081
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.266157990114261,
+              "late": 0.14383050267384723,
+              "middle": 0.19528040692307935
+            },
+            "midpoint": {
+              "early": 2.5285078500689204,
+              "late": 2.401790210063844,
+              "middle": 2.454985062431426
+            },
+            "uniform_tail": {
+              "early": 2.419814769873506,
+              "late": 2.29748810127765,
+              "middle": 2.348962085372008
+            }
+          },
+          "separate": {
+            "early/late": [
+              -0.09731724680942745,
+              0.3427185351056617
+            ],
+            "early/middle": [
+              -0.14715340160792592,
+              0.2905330294967508
+            ],
+            "late/middle": [
+              -0.2691749569771967,
+              0.1671532965697873
+            ]
+          },
+          "single_ce": {
+            "early": [
+              2.3841535212112803,
+              2.6048505009476712
+            ],
+            "late": [
+              2.2621319658420096,
+              2.4814707680207078
+            ],
+            "middle": [
+              2.3143174714509205,
+              2.531306922819206
+            ]
+          },
+          "topk_bytes": 303916
+        }
+      }
+    },
+    "doc07": {
+      "rows": [
+        12,
+        13
+      ],
+      "stops": {
+        "all": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/late": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "late"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "late"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "late/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        }
+      },
+      "tiers": {
+        "4": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "late",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.1719959989545583,
+                  "late": 0.10782670593931845,
+                  "middle": 0.08686551530463066
+                },
+                "separate": {
+                  "early": 1.4124244154651382,
+                  "late": 1.4279630995151924,
+                  "middle": 1.3977948325855747
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.1490283714914324,
+                  "late": 0.10782670593931845
+                },
+                "separate": {
+                  "early": 1.4007734436199957,
+                  "late": 1.3559667472831423
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.1719959989545583,
+                  "middle": 0.08686551530463066
+                },
+                "separate": {
+                  "early": 1.4124244154651382,
+                  "middle": 1.337449452198667
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "late",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.10660871257753624,
+                  "middle": 0.07458724084514723
+                },
+                "separate": {
+                  "late": 1.4279630995151924,
+                  "middle": 1.3977948325855747
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 151996,
+          "paired": {
+            "early/late": [
+              -0.10782670593931845,
+              0.1490283714914324
+            ],
+            "early/middle": [
+              -0.08686551530463066,
+              0.1719959989545583
+            ],
+            "late/middle": [
+              -0.07458724084514723,
+              0.10660871257753624
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.16821879933424772,
+              "late": 0.11875103437436582,
+              "middle": 0.09546352384741702
+            },
+            "midpoint": {
+              "early": 3.4864441307077847,
+              "late": 3.4642048344118175,
+              "middle": 3.4715652831667017
+            },
+            "uniform_tail": {
+              "early": 3.1633011628763317,
+              "late": 3.1138406371213194,
+              "middle": 3.0905866457890383
+            }
+          },
+          "separate": {
+            "early/late": [
+              -1.3559667472831423,
+              1.4007734436199957
+            ],
+            "early/middle": [
+              -1.337449452198667,
+              1.4124244154651382
+            ],
+            "late/middle": [
+              -1.3977948325855747,
+              1.4279630995151924
+            ]
+          },
+          "single_ce": {
+            "early": [
+              2.721391046994919,
+              4.061819110228007
+            ],
+            "late": [
+              2.6610456666080116,
+              4.077357794278061
+            ],
+            "middle": [
+              2.649394694762869,
+              4.058840499193586
+            ]
+          },
+          "topk_bytes": 151996
+        },
+        "8": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0799081548123131,
+                  "late": 0.028964056554406918,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "early": 0.22211032950600898,
+                  "late": 0.17379463349496407,
+                  "middle": 0.1273911404273749
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": "late",
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": "late",
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.05657533223591833,
+                  "late": 0.0
+                },
+                "separate": {
+                  "early": 0.2001051240671812,
+                  "late": 0.10050349246406666
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0799081548123131,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "early": 0.22211032950600898,
+                  "middle": 0.07610520483530527
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.028964056554406918,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "late": 0.17379463349496407,
+                  "middle": 0.1273911404273749
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 303932,
+          "paired": {
+            "early/late": [
+              0.04287244172996102,
+              0.05657533223591833
+            ],
+            "early/middle": [
+              0.06601159833622088,
+              0.0799081548123131
+            ],
+            "late/middle": [
+              0.017475857222777866,
+              0.028964056554406918
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.16850348501499482,
+              "late": 0.11907897630714766,
+              "middle": 0.09579271663251426
+            },
+            "midpoint": {
+              "early": 3.204821746565188,
+              "late": 3.156939554807327,
+              "middle": 3.1358707939345103
+            },
+            "uniform_tail": {
+              "early": 3.1594094285759495,
+              "late": 3.1099808372303492,
+              "middle": 3.086718191493385
+            }
+          },
+          "separate": {
+            "early/late": [
+              -0.10050349246406666,
+              0.2001051240671812
+            ],
+            "early/middle": [
+              -0.07610520483530527,
+              0.22211032950600898
+            ],
+            "late/middle": [
+              -0.1273911404273749,
+              0.17379463349496407
+            ]
+          },
+          "single_ce": {
+            "early": [
+              3.1198776236763357,
+              3.2686968121514473
+            ],
+            "late": [
+              3.068591688084266,
+              3.2203811161404023
+            ],
+            "middle": [
+              3.0465864826454383,
+              3.195982828511641
+            ]
+          },
+          "topk_bytes": 303916
+        }
+      }
+    },
+    "doc08": {
+      "rows": [
+        14,
+        15
+      ],
+      "stops": {
+        "all": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/late": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "late/middle": {
+          "anchored_midpoint": {
+            "bits": 4,
+            "bytes": 151996,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 4,
+            "bytes": 151996,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          }
+        }
+      },
+      "tiers": {
+        "4": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.32934512251046016,
+                  "late": 0.38091856808733493,
+                  "middle": 0.014852006945226998
+                },
+                "separate": {
+                  "early": 1.9063302479688182,
+                  "late": 1.9810284763951118,
+                  "middle": 1.5937891493964338
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.10515952678328833,
+                  "late": 0.23030649674833276
+                },
+                "separate": {
+                  "early": 1.6804670230013874,
+                  "late": 1.85750557676881
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.32934512251046016,
+                  "middle": 0.014852006945226998
+                },
+                "separate": {
+                  "early": 1.9063302479688182,
+                  "middle": 1.5937891493964338
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.38091856808733493,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "late": 1.9810284763951118,
+                  "middle": 1.4914488240553048
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 151996,
+          "paired": {
+            "early/late": [
+              -0.23030649674833276,
+              0.10515952678328833
+            ],
+            "early/middle": [
+              -0.014852006945226998,
+              0.32934512251046016
+            ],
+            "late/middle": [
+              0.04937607810802881,
+              0.38091856808733493
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.38340642938549097,
+              "late": 0.4191496422387675,
+              "middle": 0.22528031474389443
+            },
+            "midpoint": {
+              "early": 3.865609061862103,
+              "late": 3.928482268007449,
+              "middle": 3.705639466650753
+            },
+            "uniform_tail": {
+              "early": 3.5156495060766124,
+              "late": 3.5512449482661372,
+              "middle": 3.357289679733561
+            }
+          },
+          "separate": {
+            "early/late": [
+              -1.85750557676881,
+              1.6804670230013874
+            ],
+            "early/middle": [
+              -1.5937891493964338,
+              1.9063302479688182
+            ],
+            "late/middle": [
+              -1.4914488240553048,
+              1.9810284763951118
+            ]
+          },
+          "single_ce": {
+            "early": [
+              2.8413501908607253,
+              4.6241575392032415
+            ],
+            "late": [
+              2.9436905162018543,
+              4.698855767629535
+            ],
+            "middle": [
+              2.7178272912344235,
+              4.435139340257159
+            ]
+          },
+          "topk_bytes": 151996
+        },
+        "8": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.1678062726663144,
+                  "late": 0.20279148476183675,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "early": 0.3371881981477243,
+                  "late": 0.36874549731164225,
+                  "middle": 0.02274886574333657
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "late": 0.046388744435281716
+                },
+                "separate": {
+                  "early": 0.14045191421260042,
+                  "late": 0.21214057448097193
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.1678062726663144,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "early": 0.3371881981477243,
+                  "middle": 0.02274886574333657
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": "middle",
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.20279148476183675,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "late": 0.36874549731164225,
+                  "middle": 0.0
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 303932,
+          "paired": {
+            "early/late": [
+              -0.046388744435281716,
+              -0.025078943313591468
+            ],
+            "early/middle": [
+              0.14711065894341543,
+              0.1678062726663144
+            ],
+            "late/middle": [
+              0.18363969783061662,
+              0.20279148476183675
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.38430847249493916,
+              "late": 0.4200264414803964,
+              "middle": 0.22599393798340367
+            },
+            "midpoint": {
+              "early": 3.563982134531154,
+              "late": 3.6008263461160985,
+              "middle": 3.4046139745201645
+            },
+            "uniform_tail": {
+              "early": 3.5071391869397655,
+              "late": 3.5428121335637823,
+              "middle": 3.3487448520456975
+            }
+          },
+          "separate": {
+            "early/late": [
+              -0.21214057448097193,
+              0.14045191421260042
+            ],
+            "early/middle": [
+              -0.02274886574333657,
+              0.3371881981477243
+            ],
+            "late/middle": [
+              0.01738249536111702,
+              0.36874549731164225
+            ]
+          },
+          "single_ce": {
+            "early": [
+              3.4549172926999887,
+              3.6355005680170427
+            ],
+            "late": [
+              3.4950486538044423,
+              3.6670578671809606
+            ],
+            "middle": [
+              3.2983123698693184,
+              3.4776661584433253
+            ]
+          },
+          "topk_bytes": 303916
+        }
+      }
+    },
+    "doc09": {
+      "rows": [
+        16,
+        17
+      ],
+      "stops": {
+        "all": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/late": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "late/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        }
+      },
+      "tiers": {
+        "4": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.062229805293915114,
+                  "late": 0.10232553122553545,
+                  "middle": 0.09398477239886635
+                },
+                "separate": {
+                  "early": 1.444451403954145,
+                  "late": 1.4829329974693153,
+                  "middle": 1.4782324434975458
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.05058636033502075,
+                  "late": 0.10232553122553545
+                },
+                "separate": {
+                  "early": 1.4315122829572744,
+                  "late": 1.4829329974693153
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.062229805293915114,
+                  "middle": 0.09398477239886635
+                },
+                "separate": {
+                  "early": 1.444451403954145,
+                  "middle": 1.4782324434975458
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.06811950745541094,
+                  "middle": 0.044533852199978116
+                },
+                "separate": {
+                  "late": 1.440311835690957,
+                  "middle": 1.422672160722317
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 151996,
+          "paired": {
+            "early/late": [
+              -0.10232553122553545,
+              0.05058636033502075
+            ],
+            "early/middle": [
+              -0.09398477239886635,
+              0.062229805293915114
+            ],
+            "late/middle": [
+              -0.044533852199978116,
+              0.06811950745541094
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.13399393348942484,
+              "late": 0.1894622724311297,
+              "middle": 0.18401188640633065
+            },
+            "midpoint": {
+              "early": 2.9197470230534535,
+              "late": 2.9411108533534893,
+              "middle": 2.9312120581124894
+            },
+            "uniform_tail": {
+              "early": 2.45708932319239,
+              "late": 2.5125792104372655,
+              "middle": 2.5071207506642548
+            }
+          },
+          "separate": {
+            "early/late": [
+              -1.4829329974693153,
+              1.4315122829572744
+            ],
+            "early/middle": [
+              -1.4782324434975458,
+              1.444451403954145
+            ],
+            "late/middle": [
+              -1.422672160722317,
+              1.440311835690957
+            ]
+          },
+          "single_ce": {
+            "early": [
+              2.044163885230367,
+              3.53123645096287
+            ],
+            "late": [
+              2.099724168005596,
+              3.527096882699682
+            ],
+            "middle": [
+              2.0867850470087252,
+              3.5223963287279125
+            ]
+          },
+          "topk_bytes": 151996
+        },
+        "8": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "late": 0.05981368726995043,
+                  "middle": 0.054279031103985416
+                },
+                "separate": {
+                  "early": 0.15280876694177528,
+                  "late": 0.2551740327359289,
+                  "middle": 0.251770144809405
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "late": 0.05981368726995043
+                },
+                "separate": {
+                  "early": 0.14690686333140504,
+                  "late": 0.2551740327359289
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "middle": 0.054279031103985416
+                },
+                "separate": {
+                  "early": 0.15280876694177528,
+                  "middle": 0.251770144809405
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.008237526167828068,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "late": 0.20441192362046492,
+                  "middle": 0.19510613208357078
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 303932,
+          "paired": {
+            "early/late": [
+              -0.05981368726995043,
+              -0.048507115362747516
+            ],
+            "early/middle": [
+              -0.054279031103985416,
+              -0.04480879179297792
+            ],
+            "late/middle": [
+              0.001041650675619055,
+              0.008237526167828068
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.13407021935885838,
+              "late": 0.18955837812795312,
+              "middle": 0.18411254818757608
+            },
+            "midpoint": {
+              "early": 2.5472005868972696,
+              "late": 2.5999186049014495,
+              "middle": 2.594979387432868
+            },
+            "uniform_tail": {
+              "early": 2.455980466414988,
+              "late": 2.5114859542026595,
+              "middle": 2.5060357825730897
+            }
+          },
+          "separate": {
+            "early/late": [
+              -0.2551740327359289,
+              0.14690686333140504
+            ],
+            "early/middle": [
+              -0.251770144809405,
+              0.15280876694177528
+            ],
+            "late/middle": [
+              -0.19510613208357078,
+              0.20441192362046492
+            ]
+          },
+          "single_ce": {
+            "early": [
+              2.4242565206387234,
+              2.6278273966959627
+            ],
+            "late": [
+              2.4809205333645576,
+              2.6794305533746523
+            ],
+            "middle": [
+              2.4750186297541874,
+              2.6760266654481284
+            ]
+          },
+          "topk_bytes": 303916
+        }
+      }
+    },
+    "doc10": {
+      "rows": [
+        18,
+        19
+      ],
+      "stops": {
+        "all": {
+          "anchored_midpoint": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          },
+          "paired": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/late": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/middle": {
+          "anchored_midpoint": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          },
+          "paired": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "late/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "middle"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        }
+      },
+      "tiers": {
+        "4": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.11825183038094064,
+                  "late": 0.11436582883861134,
+                  "middle": 0.07914718565117042
+                },
+                "separate": {
+                  "early": 1.6999625467325712,
+                  "late": 1.6960635549035847,
+                  "middle": 1.6648206423579006
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.08456404946243927,
+                  "late": 0.09910957280973667
+                },
+                "separate": {
+                  "early": 1.6515591037198936,
+                  "late": 1.673711403736968
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.11825183038094064,
+                  "middle": 0.07914718565117042
+                },
+                "separate": {
+                  "early": 1.6999625467325712,
+                  "middle": 1.6648206423579006
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.11436582883861134,
+                  "middle": 0.06097831979960919
+                },
+                "separate": {
+                  "late": 1.6960635549035847,
+                  "middle": 1.6387693505118397
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 151996,
+          "paired": {
+            "early/late": [
+              -0.09910957280973667,
+              0.08456404946243927
+            ],
+            "early/middle": [
+              -0.07914718565117042,
+              0.11825183038094064
+            ],
+            "late/middle": [
+              -0.06097831979960919,
+              0.11436582883861134
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.17553108148329566,
+              "late": 0.1916137390694404,
+              "middle": 0.1696765684484675
+            },
+            "midpoint": {
+              "early": 4.205830585910656,
+              "late": 4.210128873850032,
+              "middle": 4.189827816833958
+            },
+            "uniform_tail": {
+              "early": 3.55888919117497,
+              "late": 3.5749026171871563,
+              "middle": 3.5529965958157
+            }
+          },
+          "separate": {
+            "early/late": [
+              -1.673711403736968,
+              1.6515591037198936
+            ],
+            "early/middle": [
+              -1.6648206423579006,
+              1.6999625467325712
+            ],
+            "late/middle": [
+              -1.6387693505118397,
+              1.6960635549035847
+            ]
+          },
+          "single_ce": {
+            "early": [
+              2.998256452201139,
+              4.675866847767093
+            ],
+            "late": [
+              3.0243077440471997,
+              4.671967855938107
+            ],
+            "middle": [
+              2.975904301034522,
+              4.663077094559039
+            ]
+          },
+          "topk_bytes": 151996
+        },
+        "8": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.012933763525745497,
+                  "late": 0.026216149294947696,
+                  "middle": 0.000588727162330858
+                },
+                "separate": {
+                  "early": 0.18095495957874788,
+                  "late": 0.1930854741373578,
+                  "middle": 0.168580796975518
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "late": 0.02065980263097898
+                },
+                "separate": {
+                  "early": 0.15798778793692228,
+                  "late": 0.18691788768168485
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.012933763525745497,
+                  "middle": 0.000588727162330858
+                },
+                "separate": {
+                  "early": 0.18095495957874788,
+                  "middle": 0.168580796975518
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "middle",
+                "matched_qeval": "middle",
+                "midpoint": "middle",
+                "paired": "middle",
+                "separate": null,
+                "uniform_tail": "middle"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.026216149294947696,
+                  "middle": 0.0
+                },
+                "separate": {
+                  "late": 0.1930854741373578,
+                  "middle": 0.15178121178936535
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 303932,
+          "paired": {
+            "early/late": [
+              -0.02065980263097898,
+              -0.008104733421855937
+            ],
+            "early/middle": [
+              -0.000588727162330858,
+              0.012933763525745497
+            ],
+            "late/middle": [
+              0.01491854101371961,
+              0.026216149294947696
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.17574155466173802,
+              "late": 0.19184022411620166,
+              "middle": 0.16988970616432428
+            },
+            "midpoint": {
+              "early": 3.632135677546707,
+              "late": 3.6470089329266173,
+              "middle": 3.6263072263916083
+            },
+            "uniform_tail": {
+              "early": 3.5553613648177724,
+              "late": 3.5714500415651464,
+              "middle": 3.54950147675187
+            }
+          },
+          "separate": {
+            "early/late": [
+              -0.18691788768168485,
+              0.15798778793692228
+            ],
+            "early/middle": [
+              -0.168580796975518,
+              0.18095495957874788
+            ],
+            "late/middle": [
+              -0.15178121178936535,
+              0.1930854741373578
+            ]
+          },
+          "single_ce": {
+            "early": [
+              3.513611879753203,
+              3.688399252876278
+            ],
+            "late": [
+              3.530411464939356,
+              3.700529767434888
+            ],
+            "middle": [
+              3.5074442932975303,
+              3.682192676728721
+            ]
+          },
+          "topk_bytes": 303916
+        }
+      }
+    },
+    "doc11": {
+      "rows": [
+        20,
+        21
+      ],
+      "stops": {
+        "all": {
+          "anchored_midpoint": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          },
+          "paired": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/late": {
+          "anchored_midpoint": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          },
+          "paired": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "early/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        },
+        "late/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "late"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "late"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        }
+      },
+      "tiers": {
+        "4": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.10809918623520709,
+                  "late": 0.13075289967175419,
+                  "middle": 0.14419400127747123
+                },
+                "separate": {
+                  "early": 1.4201691041993072,
+                  "late": 1.4367797135125426,
+                  "middle": 1.4911476405981883
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.10809918623520709,
+                  "late": 0.13075289967175419
+                },
+                "separate": {
+                  "early": 1.4201691041993072,
+                  "late": 1.4367797135125426
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.08515071867643972,
+                  "middle": 0.14419400127747123
+                },
+                "separate": {
+                  "early": 1.4074455224536873,
+                  "middle": 1.4911476405981883
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.08048848537058452,
+                  "middle": 0.12391823247862402
+                },
+                "separate": {
+                  "late": 1.416050821334707,
+                  "middle": 1.4831423301659725
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 151996,
+          "paired": {
+            "early/late": [
+              -0.13075289967175419,
+              0.10809918623520709
+            ],
+            "early/middle": [
+              -0.14419400127747123,
+              0.08515071867643972
+            ],
+            "late/middle": [
+              -0.12391823247862402,
+              0.08048848537058452
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.11184622071477708,
+              "late": 0.11832553989037162,
+              "middle": 0.153613634217513
+            },
+            "midpoint": {
+              "early": 3.462879395655003,
+              "late": 3.47515887317467,
+              "middle": 3.4876248191305623
+            },
+            "uniform_tail": {
+              "early": 3.062845437796315,
+              "late": 3.0693224723387202,
+              "middle": 3.104563312519239
+            }
+          },
+          "separate": {
+            "early/late": [
+              -1.4367797135125426,
+              1.4201691041993072
+            ],
+            "early/middle": [
+              -1.4911476405981883,
+              1.4074455224536873
+            ],
+            "late/middle": [
+              -1.4831423301659725,
+              1.416050821334707
+            ]
+          },
+          "single_ce": {
+            "early": [
+              2.685466075470696,
+              4.1136404901022185
+            ],
+            "late": [
+              2.6934713859029116,
+              4.122245788983238
+            ],
+            "middle": [
+              2.7061949676485315,
+              4.176613716068884
+            ]
+          },
+          "topk_bytes": 151996
+        },
+        "8": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0021952784986103858,
+                  "late": 0.01314983649768398,
+                  "middle": 0.047058050554039776
+                },
+                "separate": {
+                  "early": 0.1685015407433266,
+                  "late": 0.1796697769858753,
+                  "middle": 0.21505139197609682
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0021952784986103858,
+                  "late": 0.01314983649768398
+                },
+                "separate": {
+                  "early": 0.1685015407433266,
+                  "late": 0.1796697769858753
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "middle": 0.047058050554039776
+                },
+                "separate": {
+                  "early": 0.1333578650884393,
+                  "middle": 0.21505139197609682
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "late",
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": "late",
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.0,
+                  "middle": 0.04096688109434594
+                },
+                "separate": {
+                  "late": 0.13781304112236373,
+                  "middle": 0.20833833176747255
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 303932,
+          "paired": {
+            "early/late": [
+              -0.01314983649768398,
+              0.0021952784986103858
+            ],
+            "early/middle": [
+              -0.047058050554039776,
+              -0.03205750295458362
+            ],
+            "late/middle": [
+              -0.04096688109434594,
+              -0.027200304045789065
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.11204408824438955,
+              "late": 0.1185205732906423,
+              "middle": 0.15379756335326938
+            },
+            "midpoint": {
+              "early": 3.130298894935393,
+              "late": 3.135872976693772,
+              "middle": 3.170179656376575
+            },
+            "uniform_tail": {
+              "early": 3.0601431044893133,
+              "late": 3.0666251172346293,
+              "middle": 3.101883046391862
+            }
+          },
+          "separate": {
+            "early/late": [
+              -0.1796697769858753,
+              0.1685015407433266
+            ],
+            "early/middle": [
+              -0.21505139197609682,
+              0.1333578650884393
+            ],
+            "late/middle": [
+              -0.20833833176747255,
+              0.13781304112236373
+            ]
+          },
+          "single_ce": {
+            "early": [
+              3.027235927927915,
+              3.202450528879866
+            ],
+            "late": [
+              3.0339489881365393,
+              3.2069057049137903
+            ],
+            "middle": [
+              3.0690926637914266,
+              3.242287319904012
+            ]
+          },
+          "topk_bytes": 303916
+        }
+      }
+    },
+    "doc12": {
+      "rows": [
+        22,
+        23
+      ],
+      "stops": {
+        "all": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          }
+        },
+        "early/late": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          }
+        },
+        "early/middle": {
+          "anchored_midpoint": {
+            "bits": 4,
+            "bytes": 151996,
+            "pick": "early"
+          },
+          "paired": {
+            "bits": 4,
+            "bytes": 151996,
+            "pick": "early"
+          },
+          "separate": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "early"
+          }
+        },
+        "late/middle": {
+          "anchored_midpoint": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "late"
+          },
+          "paired": {
+            "bits": 8,
+            "bytes": 303932,
+            "pick": "late"
+          },
+          "separate": {
+            "bits": null,
+            "bytes": 303932,
+            "pick": null
+          }
+        }
+      },
+      "tiers": {
+        "4": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.04006384649356672,
+                  "late": 0.3296680789985551,
+                  "middle": 0.3693295978660081
+                },
+                "separate": {
+                  "early": 1.3578077424763617,
+                  "late": 1.6410414486344724,
+                  "middle": 1.692324601315945
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.04006384649356672,
+                  "late": 0.3296680789985551
+                },
+                "separate": {
+                  "early": 1.3578077424763617,
+                  "late": 1.6410414486344724
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": null,
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "middle": 0.3693295978660081
+                },
+                "separate": {
+                  "early": 1.3393406376014474,
+                  "middle": 1.692324601315945
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": null,
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": null,
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.13025739375169493,
+                  "middle": 0.19504165009299407
+                },
+                "separate": {
+                  "late": 1.5188972351252128,
+                  "middle": 1.5886474926815997
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 151996,
+          "paired": {
+            "early/late": [
+              -0.3296680789985551,
+              0.04006384649356672
+            ],
+            "early/middle": [
+              -0.3693295978660081,
+              -0.0019009871181162592
+            ],
+            "late/middle": [
+              -0.19504165009299407,
+              0.13025739375169493
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.24040437634410777,
+              "late": 0.4016150346996338,
+              "middle": 0.4266631240380331
+            },
+            "midpoint": {
+              "early": 4.824654932795364,
+              "late": 4.95694582330893,
+              "middle": 4.9931861582941846
+            },
+            "uniform_tail": {
+              "early": 4.613441481861317,
+              "late": 4.774882508202033,
+              "middle": 4.800167879115161
+            }
+          },
+          "separate": {
+            "early/late": [
+              -1.6410414486344724,
+              1.3578077424763617
+            ],
+            "early/middle": [
+              -1.692324601315945,
+              1.3393406376014474
+            ],
+            "late/middle": [
+              -1.5886474926815997,
+              1.5188972351252128
+            ]
+          },
+          "single_ce": {
+            "early": [
+              4.084669334011096,
+              5.546154185121803
+            ],
+            "late": [
+              4.188346442645441,
+              5.725710782645568
+            ],
+            "middle": [
+              4.206813547520356,
+              5.776993935327041
+            ]
+          },
+          "topk_bytes": 151996
+        },
+        "8": {
+          "menus": {
+            "all": {
+              "all_pairs_required": 3,
+              "anchor_pairs_required": 2,
+              "names": [
+                "early",
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": "early",
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "late": 0.17300321431639384,
+                  "middle": 0.19701984585629068
+                },
+                "separate": {
+                  "early": 0.0,
+                  "late": 0.27172793899184194,
+                  "middle": 0.2984673031079535
+                }
+              }
+            },
+            "early/late": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "late"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": "early",
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "late": 0.17300321431639384
+                },
+                "separate": {
+                  "early": 0.0,
+                  "late": 0.27172793899184194
+                }
+              }
+            },
+            "early/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "early",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "early",
+                "matched_qeval": "early",
+                "midpoint": "early",
+                "paired": "early",
+                "separate": "early",
+                "uniform_tail": "early"
+              },
+              "upper_regret": {
+                "paired": {
+                  "early": 0.0,
+                  "middle": 0.19701984585629068
+                },
+                "separate": {
+                  "early": 0.0,
+                  "middle": 0.2984673031079535
+                }
+              }
+            },
+            "late/middle": {
+              "all_pairs_required": 1,
+              "anchor_pairs_required": 1,
+              "names": [
+                "late",
+                "middle"
+              ],
+              "picks": {
+                "anchored_midpoint": "late",
+                "matched_qeval": "late",
+                "midpoint": "late",
+                "paired": "late",
+                "separate": null,
+                "uniform_tail": "late"
+              },
+              "upper_regret": {
+                "paired": {
+                  "late": 0.0,
+                  "middle": 0.03447655472480693
+                },
+                "separate": {
+                  "late": 0.08807367970958958,
+                  "middle": 0.13730654930912148
+                }
+              }
+            }
+          },
+          "n": 2,
+          "native_bytes": 303932,
+          "paired": {
+            "early/late": [
+              -0.17300321431639384,
+              -0.15023048733019473
+            ],
+            "early/middle": [
+              -0.19701984585629068,
+              -0.17580865872265206
+            ],
+            "late/middle": [
+              -0.03447655472480693,
+              -0.014996471773401895
+            ]
+          },
+          "points": {
+            "matched_qeval": {
+              "early": 0.24089001618592437,
+              "late": 0.40231139221687684,
+              "middle": 0.4275786128225426
+            },
+            "midpoint": {
+              "early": 4.619284884862036,
+              "late": 4.7805995684316605,
+              "middle": 4.804612969412867
+            },
+            "uniform_tail": {
+              "early": 4.6054791021018,
+              "late": 4.767001989707598,
+              "middle": 4.792369480111689
+            }
+          },
+          "separate": {
+            "early/late": [
+              -0.27172793899184194,
+              -0.05148424196356504
+            ],
+            "early/middle": [
+              -0.2984673031079535,
+              -0.07397774744698536
+            ],
+            "late/middle": [
+              -0.13730654930912148,
+              0.08807367970958958
+            ]
+          },
+          "single_ce": {
+            "early": [
+              4.5552639365324845,
+              4.6649404483677515
+            ],
+            "late": [
+              4.7164246903313165,
+              4.826991875524326
+            ],
+            "middle": [
+              4.738918195814737,
+              4.853731239640438
+            ]
+          },
+          "topk_bytes": 303916
+        }
+      }
+    }
+  }
+}
