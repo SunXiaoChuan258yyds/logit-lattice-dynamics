@@ -1,7 +1,5 @@
 """Encode the registered public sample, commit byte counts, and verify physical files."""
 from collections import defaultdict
-from pathlib import Path
-import struct
 from time import perf_counter
 
 import numpy as np
@@ -31,12 +29,11 @@ def encode():
     m,tokens = load_frame()
     rowstats, groupmeta = [], []
     timings = defaultdict(float)
-    outs, indices = {}, {}
     raw_hash=m["native_hub_sha256"]
     for c,j,row in source_rows(m):
         t = int(tokens[c,j+1])
         start=perf_counter()
-        useful,n = retained(row,t)
+        useful,n = retained(row,t,m["vocabulary"])
         timings["canonicalization_s"] += perf_counter()-start
         start=perf_counter()
         full = pack(row)

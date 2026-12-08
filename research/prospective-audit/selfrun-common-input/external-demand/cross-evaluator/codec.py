@@ -6,8 +6,14 @@ import zlib
 import numpy as np
 
 
-def retained(row, target):
+def retained(row, target, v=None):
     words = np.frombuffer(row, dtype="<u2", offset=8)
+    if v is None:
+        v = len(words)
+    if len(words) != v + v % 2 or not (0 < v <= len(words)):
+        raise ValueError("Invalid padded vocabulary width")
+    padding = words[v:].tobytes()
+    words = words[:v]
     scale, minimum = struct.unpack_from("<ff", row)
     if not (np.isfinite(scale) and scale >= 0 and np.isfinite(minimum) and 0 <= target < len(words)):
         raise ValueError("Invalid native row or target")
@@ -21,7 +27,7 @@ def retained(row, target):
     keep[[target, int(np.argmax(unfused)), int(np.argmax(fused))]] = True
     out = words.copy()
     out[~keep] = 0
-    return row[:8] + out.tobytes(), active
+    return row[:8] + out.tobytes() + padding, active
 
 
 def pack(row):
@@ -43,6 +49,7 @@ def pack(row):
 def unpack(packet, v):
     if struct.unpack_from("<I", packet)[0] != len(packet)-4:
         raise ValueError("Invalid length")
+    v = v + v % 2
     mode, meta, payload = packet[4], packet[5:13], packet[13:]
     raw = payload if mode == 0 else zlib.decompress(payload)
     if mode == 2:

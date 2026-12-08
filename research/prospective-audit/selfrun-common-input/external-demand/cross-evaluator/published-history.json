@@ -1,0 +1,87 @@
+{
+  "native_commit": {
+    "date": "2026-04-10T08:07:49.000Z",
+    "id": "b2bf07dfbf3131e6e098a36bc2f4106bf8f9326a",
+    "title": "Generate base model logits"
+  },
+  "overlap": {
+    "bartowski": {
+      "april_gguf_dump_sha256": "15092870fe4f50e3696de30739f71381c62c84f947fc2b320164e7854fa52604",
+      "april_latest_before_score": {
+        "date": "2026-03-10T03:08:08.000Z",
+        "id": "46c186957c9958ec509a674dbb1326fff49f042b",
+        "title": "Update metadata with huggingface_hub"
+      },
+      "april_logged_tensor_counts": {
+        "f32": "225",
+        "q4_K": "136",
+        "q6_K": "53",
+        "q8_0": "12"
+      },
+      "april_pinned_file": {
+        "filename": "Qwen_Qwen3.5-4B-Q4_K_M.gguf",
+        "repo": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+        "revision": "46c186957c9958ec509a674dbb1326fff49f042b",
+        "sha256": "68c9c6bfeecee13dd3b3c1de7f73b2d86e5feadc100f0f50e5e11fd2388ca66d",
+        "size": 2871743520,
+        "url": "https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF/resolve/46c186957c9958ec509a674dbb1326fff49f042b/Qwen_Qwen3.5-4B-Q4_K_M.gguf"
+      },
+      "april_score_sha256": "4b8b67db443806ff0ab3fffedfe8c5b48d5232077f14cbfd454f0206a8cd49f7",
+      "october_file": {
+        "filename": "Qwen_Qwen3.5-4B-Q4_K_M.gguf",
+        "id": "qwen3.5-4b--bartowski--q4_k_m",
+        "model_id": "qwen3.5-4b",
+        "publisher": "bartowski",
+        "quant_type": "Q4_K_M",
+        "repo": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+        "revision": "4168f45a16a1290d65a4ec0fa312ae917a4c15d6",
+        "sha256": "13c16f426047e2de38cd075bdade4a7bcbc8c774384876f677740cda65f8a983",
+        "size_bytes": 3013027808
+      },
+      "reference_scope": "historical filename and references with matching model-loader tensor counts; April log omitted full candidate file digest",
+      "same_april_reconstruction_and_october_sha": false
+    },
+    "unsloth": {
+      "april_gguf_dump_sha256": "0c0fdf16624b3b0c1300736ddf960c6e41ae8adfd6adeb9f765c0d185528726e",
+      "april_latest_before_score": {
+        "date": "2026-03-02T14:08:17.000Z",
+        "id": "e87f176479d0855a907a41277aca2f8ee7a09523",
+        "title": "Update README.md"
+      },
+      "april_logged_tensor_counts": {
+        "f32": "177",
+        "q4_K": "131",
+        "q5_K": "48",
+        "q6_K": "22",
+        "q8_0": "48"
+      },
+      "april_pinned_file": {
+        "filename": "Qwen3.5-4B-Q4_K_M.gguf",
+        "repo": "unsloth/Qwen3.5-4B-GGUF",
+        "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+        "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+        "size": 2740937888,
+        "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_K_M.gguf"
+      },
+      "april_score_sha256": "f9942b68efeb3ac9416ffe6c65fd00b1b09f1a78dd061ef278790eca5454acd2",
+      "october_file": {
+        "filename": "Qwen3.5-4B-Q4_K_M.gguf",
+        "id": "qwen3.5-4b--unsloth--q4_k_m",
+        "model_id": "qwen3.5-4b",
+        "publisher": "unsloth",
+        "quant_type": "Q4_K_M",
+        "repo": "unsloth/Qwen3.5-4B-GGUF",
+        "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+        "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+        "size_bytes": 2740937888
+      },
+      "reference_scope": "historical filename and references with matching model-loader tensor counts; April log omitted full candidate file digest",
+      "same_april_reconstruction_and_october_sha": true
+    }
+  },
+  "score_commit": {
+    "date": "2026-04-10T11:50:06.000Z",
+    "id": "b1caf459452fdb7655529be3470630f87d838c72",
+    "title": "Generate Perplexity, KLD, ARC, HellaSwag, MMLU, Truthful QA and WinoGrande scores"
+  }
+}
