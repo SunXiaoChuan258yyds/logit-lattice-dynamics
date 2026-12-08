@@ -24,6 +24,19 @@ Each library had three mixed-cache slots among its twelve dated addresses. In bo
 
 The six purchased mixed files captured the sole extra release, giving 96 certified menus compared with 95 for the equal-capacity chronological purchase and always-pure. Always-mixed also certified 96. Every release was valid at the registered tolerance. The pooled success criterion failed on classification accuracy and the required true positive in each library. Counts, per-menu subgroups, baseline confusion matrices, exact scores and fallback calls are in the replay. [Teacher forecast](prediction.json) · [Blind release decisions](decisions.json) · [Independent dense bounds](dense.json)
 
+## Measured service
+
+Each entry is a sum over twelve document batches of the median of three paired repeats, in seconds. Candidate inference is charged to each policy. The same four candidate outputs and certified partitions were shared within a repeat. Each direct run used a fresh teacher. Each partial robust batch loaded the teacher once and scored the union of candidates from its unresolved menus. The Pythia false negative for pure incurred one such call in each repeat. Every other cache batch ran without a teacher. Direct used twelve calls per library per repeat.
+
+| Library | Direct | Always pure | Always mixed | Teacher selection | Chronological selection |
+|---|---:|---:|---:|---:|---:|
+| Pythia | 9.833 | 9.219 | 9.930 | 9.229 | 9.345 |
+| Smol | 16.122 | 13.711 | 14.221 | 13.862 | 13.830 |
+
+The forecast that direct beats mixed succeeded on Pythia and failed on Smol. Always-pure was faster than the teacher-based allocation on both, by 0.010 and 0.151 seconds respectively. These are observed wall times at the frozen workload and cache state. Each physical document cost exactly 100,668 bytes on Pythia and 98,364 on Smol under either purchase. The total reader-side deadline can favor a cached policy even when two available caches provide the same correct choice.
+
+The frozen screen required constructing both prospective packets and computing four proxy interval widths. A separate replay measured 2.639 seconds in total for that work on Pythia against 0.120 seconds to always encode pure. The corresponding figures on Smol were 2.775 and 0.125 seconds. The additional producer expense never broke even against always-pure at these observed reader costs. Against repeated *direct* service, the conditional warm-process break-even for the screened allocation is six complete twelve-batch uses on Pythia and two on Smol. These calculations charge the one-time live teacher (0.458 and 1.591 seconds), assume repeat medians persist, and exclude process setup. Across the supplemental screen replay, Torch initialization took 3.128 seconds and compiler setup took 0.560 seconds. [Three service repetitions and actual fallbacks](timings.json) · [Separate screen replay](screen-cost.json) · [Complete scores and costs](summary.json)
+
 ## Post-reveal physical check of the one mixed-only release
 
 The 1837 Pythia Q3_K_M contrast is KL(imatrix) minus KL(TensorBlock). Its reference interval is [0.02851805398, 0.02851805419] nat/position. The common-offset pure interval crosses zero at [−0.01386119, 0.04945648], and mixed certifies the TensorBlock release at [0.01440151, 0.04226515]. A targeted finite-FP32 construction changed every one of the 39,299 omitted logits in each row. The complete 100,668-byte pure record matched byte for byte and the mixed bytes changed. The alternate dense interval is [0.00865072135, 0.00865072393], still favoring TensorBlock. The two conditional tail distributions moved by total variation 0.85848 and 0.90363. Whole-vocabulary total variations were 0.003694 and 0.019585. The first and second rows have 0.004303 and 0.021674 reference tail probability respectively. The dense worlds are unconstrained finite-FP32 logits, only the reference world is supplied by the original model pipeline.

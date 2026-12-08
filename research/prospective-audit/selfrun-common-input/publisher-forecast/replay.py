@@ -134,6 +134,24 @@ def replay(include_time=True):
                                        teacher_calls=dict(fallback),documents=perdoc,
                                        direct_faster=family_time["direct"]<family_time["mixed"],
                                        pure_faster=family_time["pure"]<family_time["teacher"])
+        if (HERE/"screen-cost.json").exists():
+            survey = read("screen-cost")
+            result["screen_setup_s"] = {k:survey[k] for k in ("torch_setup_s","compiler_setup_s")}
+            for fam, docs in survey["documents"].items():
+                pure = sum(s["encode_s"]["pure"] for s in docs.values())
+                mixed = sum(s["encode_s"]["mixed"] for s in docs.values())
+                probe = sum(s["proxy_build_partition_s"]+sum(s["proxy_read_certify_s"].values()) for s in docs.values())
+                times = result["cost"][fam]["seconds"]
+                savings = times["pure"] - times["teacher"]
+                result["cost"][fam]["upfront_s"] = dict(pure_encode=pure,mixed_encode=mixed,
+                    proxy_build_and_certify=probe,screened_both_writes_and_proxy=pure+mixed+probe,
+                    warm_reuses_to_beat_always_pure=(math.floor((mixed+probe)/savings)+1 if savings>0 else None))
+                producer = read("teacher-capture")[fam]["teacher"]["native"]["total_s"]
+                result["cost"][fam]["upfront_s"]["shared_teacher_capture"] = producer
+                result["cost"][fam]["warm_reuses_to_beat_direct"] = {
+                    policy:(math.floor((producer+cost)/(times["direct"]-times[policy]))+1
+                            if times["direct"]>times[policy] else None)
+                    for policy,cost in [("pure",pure),("mixed",mixed),("teacher",pure+mixed+probe)]}
     return result
 
 
