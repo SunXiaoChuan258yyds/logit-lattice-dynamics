@@ -1,0 +1,102 @@
+{
+  "report_revision": "2508291a1b52057072111b2cc3e41f915553d1a7",
+  "reference_sha256": "ca42cdb0a114c9192e6f854279725ed74be09ea43d91fbdcf082574b2d70f641",
+  "reports": [
+    {
+      "path": "evals/2026-12-04/a3b-gdn-a3b-and-kld/README.txt",
+      "length": 1781,
+      "sha256": "1f1e09f2eb7ad3c6622035df53a7e79dd2324ff202ec4d8b21f328aa4f8b725f",
+      "git_blob": "fa650d638b4a30582bc428f25413f0a9bf6c9f6e",
+      "release_names": [
+        "0fc23975",
+        "42aa54a8"
+      ],
+      "runs": [
+        {
+          "candidate": "Q6",
+          "chunks": 100,
+          "timestamp": "2026-12-04T16:41:35-07:00"
+        },
+        {
+          "candidate": "IQ4",
+          "chunks": 100,
+          "timestamp": "2026-12-04T16:44:45-07:00"
+        }
+      ]
+    },
+    {
+      "path": "evals/2026-12-04/a3b-midada-q6kxl/README.txt",
+      "length": 1564,
+      "sha256": "fdef9c29ce3d1f1dcaa3f486bfe98704c99908ab2bed9f3f3fa96afe19485888",
+      "git_blob": "ae52a2067fe045926c77165032886d93be239f70",
+      "release_names": [
+        "0fc23975",
+        "5ac1e003"
+      ],
+      "runs": [
+        {
+          "candidate": "Q6",
+          "chunks": 100,
+          "timestamp": "2026-12-04T16:56:05-07:00"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "path": "src/program/bench_main.cpp",
+      "checked_commits": [
+        "0fc23975b3da6b066dcd43460bf5f8228827ed1b",
+        "42aa54a85e0d0d3d3af884f0bdc7c8ef8559ab51",
+        "5ac1e0034161fee3dbd01f131283abb4e5ad3bcc"
+      ],
+      "lines": [
+        [
+          625,
+          649
+        ],
+        [
+          1150,
+          1156
+        ],
+        [
+          1170,
+          1199
+        ]
+      ],
+      "length": 80593,
+      "sha256": "4a4dbf53e50aa3e9b39e8090cb514e54b26183c2f5cae2b1338a8d0494fb47e4",
+      "git_blob": "3df270adf9f51698125827c0b2bf575b76e7b354"
+    },
+    {
+      "path": "include/halo/program/ppl_gate.hpp",
+      "checked_commits": [
+        "0fc23975b3da6b066dcd43460bf5f8228827ed1b",
+        "42aa54a85e0d0d3d3af884f0bdc7c8ef8559ab51",
+        "5ac1e0034161fee3dbd01f131283abb4e5ad3bcc"
+      ],
+      "lines": [
+        [
+          42,
+          55
+        ],
+        [
+          71,
+          78
+        ],
+        [
+          95,
+          111
+        ],
+        [
+          137,
+          169
+        ]
+      ],
+      "length": 8228,
+      "sha256": "b52b70e8d2337722218a0809b4a52a558647d40e392f709bbfeccce29a98527a",
+      "git_blob": "2591f334f7fd0d8b0ee5acf127d12b2bc55f4799"
+    }
+  ],
+  "active_runs": 3
+}
