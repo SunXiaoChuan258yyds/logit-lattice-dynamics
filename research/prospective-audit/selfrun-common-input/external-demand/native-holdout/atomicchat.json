@@ -1,0 +1,105 @@
+{
+  "card_sha256": "cb3b7d77fa930e2dd100d74da53bea5a1cd2823422aafb2f3a59bad4902cdc6f",
+  "card_url": "https://huggingface.co/datasets/AtomicChat/Qwen3.8-27B-GGUF-metrics/blob/f4aebf9520a8cedbcf7939774a2a0b19ed71c8ba/README.md",
+  "historical": {
+    "a26e8bd0e8325cb4b2469720ccb829b3ae4eb3a6": {
+      "status": 404,
+      "url": "https://huggingface.co/api/datasets/AtomicChat/Qwen3.8-27B-GGUF-metrics/revision/a26e8bd0e8325cb4b2469720ccb829b3ae4eb3a6?blobs=true"
+    },
+    "a9fca6eba00d8f4afb03afc47599195d89163bb9": {
+      "status": 404,
+      "url": "https://huggingface.co/api/datasets/AtomicChat/Qwen3.8-27B-GGUF-metrics/revision/a9fca6eba00d8f4afb03afc47599195d89163bb9?blobs=true"
+    }
+  },
+  "history": [
+    {
+      "date": "2026-10-23T10:35:35.000Z",
+      "id": "f4aebf9520a8cedbcf7939774a2a0b19ed71c8ba",
+      "title": "squash history (storage cleanup 2026-10-23)"
+    }
+  ],
+  "instructions": {
+    "sha256": "5979e0901d930ba7c270fccde0c141493762bbf0d7c236c970d2a69a26fcf0e7",
+    "text": "# KL divergence reference logits\n\nProduced by `llama-perplexity --kl-divergence-base`. The file holds fp16\nlogits over the full vocabulary for every scored token, so any quantization of\nthis model can be measured against the same reference we used.\n\n- model    : bf16 weights of AtomicChat/Qwen3.8-27B-GGUF\n- corpus   : neutral held-out set from AtomicChat/calib-corpora\n- context  : 4096\n- llama.cpp: see logs/llama-commit.txt\n- hardware : see logs/env.txt\n\n## If the file is split\n\nParts are named `base-neutral.kld.NN.part`. Reassemble in order, then check\nthe hash:\n\n```bash\ncat base-neutral.kld.*.part > base-neutral.kld\nsha256sum -c base-neutral.kld.sha256\n```\n\n## Using it\n\n```bash\nllama-perplexity -m your-quant.gguf -f eval_neutral.txt \\\n  --kl-divergence-base base-neutral.kld --kl-divergence -c 4096 -ngl 99\n```\n\nYour corpus and context must match the ones above or the numbers mean nothing.\n",
+    "url": "https://huggingface.co/datasets/AtomicChat/Qwen3.8-27B-GGUF-metrics/raw/f4aebf9520a8cedbcf7939774a2a0b19ed71c8ba/kld/README.md"
+  },
+  "manifest": {
+    "sha256": "b302ef886fb817d4a343bc0e389ee25a4c22637d8d808e9ac138c71fa94d000c",
+    "text": "size_bytes 88448971100\ncontext 4096\neval_set neutral\n",
+    "url": "https://huggingface.co/datasets/AtomicChat/Qwen3.8-27B-GGUF-metrics/raw/f4aebf9520a8cedbcf7939774a2a0b19ed71c8ba/kld/base-neutral.manifest.txt"
+  },
+  "model_native_paths": [],
+  "model_repo": "AtomicChat/Qwen3.8-27B-GGUF",
+  "model_revision": "36fa9f758b3cd8b8ef1be3a5d99ff814dac5e462",
+  "native_directory": {
+    "kld/README.md": 903,
+    "kld/base-neutral.manifest.txt": 53
+  },
+  "public_measurements": [
+    "logs/kld-neutral--Qwen3.8-27B-AD-IQ1_M.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-IQ2_S-IQ2_XS.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-IQ2_S.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-IQ2_XS.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-IQ2_XXS.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-IQ3_S-IQ3_XXS.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-IQ3_S.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-IQ3_XXS-IQ2_S.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-IQ3_XXS.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-IQ4_XS-IQ3_S.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-IQ4_XS.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q4_K-A6.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q4_K-D5.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q4_K-E12.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q4_K-E8.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q4_K-G1.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q4_K-G2.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q4_K-H8.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q4_K-IQ4_XS.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q4_K-L0.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q4_K-W16.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q4_K.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q5_K-Q4_K.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q5_K.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q6_K-Q5_K.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q6_K.log",
+    "logs/kld-neutral--Qwen3.8-27B-AD-Q8_0.log",
+    "logs/kld-neutral--Qwen3.8-27B-BF16.log",
+    "logs/kld-neutral--Qwen3.8-27B-Q8_0.log",
+    "logs/kld-neutral--Qwen3.8-27B-UD-IQ3_XXS.log",
+    "logs/kld-neutral--Qwen3.8-27B-UD-Q3_K_XL.log",
+    "logs/kld-neutral--Qwen3.8-27B-UD-Q4_K_XL.log",
+    "logs/kld-neutral--Qwen3.8-27B-UD-Q5_K_XL.log",
+    "logs/kld-neutral--Qwen3.8-27B-UD-Q6_K_XL.log",
+    "logs/kld-neutral--Qwen3.8-27B-UD-Q8_K_XL.log",
+    "logs/kld-neutral--ggml-org--Qwen3.8-27B-Q4_K_M.log",
+    "logs/kld-neutral--lmstudio-community--Qwen3.8-27B-Q4_K_M.log",
+    "logs/kld-neutral--lmstudio-community--Qwen3.8-27B-Q6_K.log",
+    "logs/kld-neutral--unsloth--Qwen3.8-27B-IQ4_NL.log",
+    "logs/kld-neutral--unsloth--Qwen3.8-27B-IQ4_XS.log",
+    "logs/kld-neutral--unsloth--Qwen3.8-27B-Q3_K_M.log",
+    "logs/kld-neutral--unsloth--Qwen3.8-27B-Q3_K_S.log",
+    "logs/kld-neutral--unsloth--Qwen3.8-27B-Q4_K_S.log",
+    "logs/kld-neutral--unsloth--Qwen3.8-27B-Q5_K_M.log",
+    "logs/kld-neutral--unsloth--Qwen3.8-27B-Q5_K_S.log",
+    "logs/kld-neutral--unsloth--Qwen3.8-27B-Q8_0.log",
+    "logs/kld-neutral--unsloth--Qwen3.8-27B-UD-IQ2_M.log",
+    "logs/kld-neutral--unsloth--Qwen3.8-27B-UD-IQ2_XXS.log",
+    "logs/kld-neutral--unsloth--Qwen3.8-27B-UD-Q2_K_XL.log",
+    "logs/mlx-kld-Qwen3.8-27B-MLX-8bit.json",
+    "logs/mlx-kld-Qwen3.8-27B-MLX-8bit.log",
+    "logs/mlx-kld-Qwen3.8-27B-MLX-mixed_2_6.log"
+  ],
+  "refs": {
+    "branches": [
+      {
+        "name": "main",
+        "ref": "refs/heads/main",
+        "targetCommit": "f4aebf9520a8cedbcf7939774a2a0b19ed71c8ba"
+      }
+    ],
+    "converts": [],
+    "tags": []
+  },
+  "repo": "AtomicChat/Qwen3.8-27B-GGUF-metrics",
+  "revision": "f4aebf9520a8cedbcf7939774a2a0b19ed71c8ba"
+}
