@@ -1,0 +1,1543 @@
+{
+  "document": "doc07",
+  "family": "pythia",
+  "menu": [
+    "I1",
+    "P1"
+  ],
+  "mixed_changed": true,
+  "outcomes": {
+    "alternative": {
+      "dense": {
+        "bounds": {
+          "I1/P1": [
+            0.00865072135353073,
+            0.008650723928241845
+          ]
+        },
+        "eligible": {
+          "I1/P1": [
+            "P1"
+          ]
+        },
+        "row_kl": {
+          "I1": [
+            [
+              0.6412093495624852,
+              0.641209351146322
+            ],
+            [
+              0.8041345218367894,
+              0.8041345228270832
+            ]
+          ],
+          "P1": [
+            [
+              0.5340178064683614,
+              0.5340178080529285
+            ],
+            [
+              0.8940246196485611,
+              0.8940246206392837
+            ]
+          ]
+        }
+      },
+      "teacher_rows_sha256": "8d47080b258a091bc2ec7e0cef2c7e2b6d967e1a26e0af0aa095ae226b28c0a0",
+      "wire": {
+        "mixed": {
+          "bytes": 100668,
+          "k": 4716,
+          "sha256": "adaf7f0cb70b6e36d577c624993648000978c5080830e1ab99821e192c5f2767"
+        },
+        "pure": {
+          "bytes": 100668,
+          "k": 11005,
+          "sha256": "e8f1168c8e649eaf33a39f71318965aa2b0870adf178ee4139860820db83efbd"
+        }
+      }
+    },
+    "reference": {
+      "dense": {
+        "bounds": {
+          "I1/P1": [
+            0.02851805398525414,
+            0.02851805418149395
+          ]
+        },
+        "eligible": {
+          "I1/P1": [
+            "P1"
+          ]
+        },
+        "row_kl": {
+          "I1": [
+            [
+              0.6249799834499589,
+              0.6249799835454716
+            ],
+            [
+              0.4308454906039189,
+              0.4308454906983548
+            ]
+          ],
+          "P1": [
+            [
+              0.5124740733529731,
+              0.5124740734622821
+            ],
+            [
+              0.4863152925278661,
+              0.48631529262108664
+            ]
+          ]
+        }
+      },
+      "teacher_rows_sha256": "9076b852bc15430ca37fc548dac27a887a2508565d8c866f35f9d5adc2450db6",
+      "wire": {
+        "mixed": {
+          "bytes": 100668,
+          "k": 4716,
+          "sha256": "8e6c0592c62e5b8c0c340574e2369db09dd80ae0bdeacc1b348a926245eb5ae2"
+        },
+        "pure": {
+          "bytes": 100668,
+          "k": 11005,
+          "sha256": "e8f1168c8e649eaf33a39f71318965aa2b0870adf178ee4139860820db83efbd"
+        }
+      }
+    }
+  },
+  "recipe": [
+    {
+      "attempts": [
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.185513734817505,
+          "recipe": {
+            "bits": [
+              1153638080,
+              1153637045,
+              1153187528
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": 0.0,
+          "status": "paid peak differs",
+          "step": 0
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.185293674468994,
+          "recipe": {
+            "bits": [
+              1153637670,
+              1153636636,
+              1153187118
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.05,
+          "status": "paid peak differs",
+          "step": 1
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1853837966918945,
+          "recipe": {
+            "bits": [
+              1153637875,
+              1153636840,
+              1153187323
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.025,
+          "status": "paid peak differs",
+          "step": 2
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854472160339355,
+          "recipe": {
+            "bits": [
+              1153637977,
+              1153636943,
+              1153187426
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.0125,
+          "status": "paid peak differs",
+          "step": 3
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854701042175293,
+          "recipe": {
+            "bits": [
+              1153638029,
+              1153636994,
+              1153187477
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.00625,
+          "status": "paid peak differs",
+          "step": 4
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855103969573975,
+          "recipe": {
+            "bits": [
+              1153638054,
+              1153637020,
+              1153187502
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.003125,
+          "status": "paid peak differs",
+          "step": 5
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854703426361084,
+          "recipe": {
+            "bits": [
+              1153638041,
+              1153637007,
+              1153187490
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.004687500000000001,
+          "status": "paid peak differs",
+          "step": 6
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855103969573975,
+          "recipe": {
+            "bits": [
+              1153638048,
+              1153637013,
+              1153187496
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.00390625,
+          "status": "paid peak differs",
+          "step": 7
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855103969573975,
+          "recipe": {
+            "bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.004296875,
+          "status": "paid peak differs",
+          "step": 8
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854703426361084,
+          "recipe": {
+            "bits": [
+              1153638043,
+              1153637008,
+              1153187491
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.0044921875000000005,
+          "status": "paid peak differs",
+          "step": 9
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854703426361084,
+          "recipe": {
+            "bits": [
+              1153638044,
+              1153637009,
+              1153187492
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.00439453125,
+          "status": "paid peak differs",
+          "step": 10
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854703426361084,
+          "recipe": {
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187492
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.004345703125,
+          "status": "paid peak differs",
+          "step": 11
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854703426361084,
+          "recipe": {
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.004321289062500001,
+          "status": "paid peak differs",
+          "step": 12
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855103969573975,
+          "recipe": {
+            "bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.0043090820312500005,
+          "status": "paid peak differs",
+          "step": 13
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854703426361084,
+          "recipe": {
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.004315185546875001,
+          "status": "paid peak differs",
+          "step": 14
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854703426361084,
+          "recipe": {
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.0043121337890625,
+          "status": "paid peak differs",
+          "step": 15
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854703426361084,
+          "recipe": {
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.00431060791015625,
+          "status": "paid peak differs",
+          "step": 16
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854703426361084,
+          "recipe": {
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.004309844970703126,
+          "status": "paid peak differs",
+          "step": 17
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855103969573975,
+          "recipe": {
+            "bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.0043094635009765635,
+          "status": "paid peak differs",
+          "step": 18
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854703426361084,
+          "recipe": {
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.004309654235839845,
+          "status": "paid peak differs",
+          "step": 19
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854703426361084,
+          "recipe": {
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.0043095588684082045,
+          "status": "paid peak differs",
+          "step": 20
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855103969573975,
+          "recipe": {
+            "bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.004309511184692384,
+          "status": "paid peak differs",
+          "step": 21
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855103969573975,
+          "recipe": {
+            "bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.004309535026550295,
+          "status": "paid peak differs",
+          "step": 22
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855103969573975,
+          "recipe": {
+            "bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.00430954694747925,
+          "status": "paid peak differs",
+          "step": 23
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855103969573975,
+          "recipe": {
+            "bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.004309552907943727,
+          "status": "paid peak differs",
+          "step": 24
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855103969573975,
+          "recipe": {
+            "bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.004309555888175966,
+          "status": "paid peak differs",
+          "step": 25
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855103969573975,
+          "recipe": {
+            "bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.0043095573782920855,
+          "status": "paid peak differs",
+          "step": 26
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855103969573975,
+          "recipe": {
+            "bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.004309558123350145,
+          "status": "paid peak differs",
+          "step": 27
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854703426361084,
+          "recipe": {
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.004309558495879174,
+          "status": "paid peak differs",
+          "step": 28
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854703426361084,
+          "recipe": {
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.00430955830961466,
+          "status": "paid peak differs",
+          "step": 29
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855103969573975,
+          "recipe": {
+            "bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.004309558216482403,
+          "status": "paid peak differs",
+          "step": 30
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1854703426361084,
+          "recipe": {
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "fill"
+          },
+          "shift": -0.0043095582630485315,
+          "status": "paid peak differs",
+          "step": 31
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.185490369796753,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "split",
+            "prefix": 3229,
+            "residual_upper": false,
+            "upper_bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ]
+          },
+          "status": "paid peak differs",
+          "step": "split"
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.185500144958496,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "split",
+            "prefix": 4844,
+            "residual_upper": false,
+            "upper_bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ]
+          },
+          "status": "paid peak differs",
+          "step": "split"
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855056285858154,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "split",
+            "prefix": 5651,
+            "residual_upper": false,
+            "upper_bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ]
+          },
+          "status": "paid peak differs",
+          "step": "split"
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.185502767562866,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "split",
+            "prefix": 5247,
+            "residual_upper": false,
+            "upper_bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ]
+          },
+          "status": "paid peak differs",
+          "step": "split"
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855015754699707,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "split",
+            "prefix": 5045,
+            "residual_upper": false,
+            "upper_bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ]
+          },
+          "status": "paid peak differs",
+          "step": "split"
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855008602142334,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "split",
+            "prefix": 4944,
+            "residual_upper": false,
+            "upper_bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ]
+          },
+          "status": "paid peak differs",
+          "step": "split"
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -2.1855010986328125,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "split",
+            "prefix": 4994,
+            "residual_upper": false,
+            "upper_bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ]
+          },
+          "status": "paid peak differs",
+          "step": "split"
+        },
+        {
+          "cap": 0.999,
+          "gain": 0.005314366996328257,
+          "peak_logprob": -2.1855013370513916,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153638044,
+              1153637010,
+              1153187493
+            ],
+            "full": 6458,
+            "mode": "split",
+            "prefix": 5019,
+            "residual_upper": false,
+            "upper_bits": [
+              1153638045,
+              1153637010,
+              1153187493
+            ]
+          },
+          "status": "physical match",
+          "step": "split",
+          "wire_sha256": "ccf295a808c13334e73ecd74829e93094bf351d9e01daa2d8441a9be01d7b1a5"
+        }
+      ],
+      "cutoff": 1560.9619140625,
+      "gain": 0.005314366996328257,
+      "recipe": {
+        "arrangement": "objective",
+        "bits": [
+          1153638044,
+          1153637010,
+          1153187493
+        ],
+        "full": 6458,
+        "mode": "split",
+        "prefix": 5019,
+        "residual_upper": false,
+        "upper_bits": [
+          1153638045,
+          1153637010,
+          1153187493
+        ]
+      },
+      "reference_peak_logprob": -2.1855013370513916,
+      "relaxed_gain": 0.005344774051916242,
+      "sha256": "c4170731fec4a752f54c00ff51d2c245d4921befd15c21984a7857840f768b83",
+      "tail_in_cutoff_units": 6452.422484121169
+    },
+    {
+      "attempts": [
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341880321502686,
+          "recipe": {
+            "bits": [
+              1153685155,
+              1153675562,
+              1153234603
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": 0.0,
+          "status": "paid peak differs",
+          "step": 0
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5331268310546875,
+          "recipe": {
+            "bits": [
+              1153684745,
+              1153675152,
+              1153234193
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.05,
+          "status": "paid peak differs",
+          "step": 1
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5336599349975586,
+          "recipe": {
+            "bits": [
+              1153684950,
+              1153675357,
+              1153234398
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.025,
+          "status": "paid peak differs",
+          "step": 2
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5339207649230957,
+          "recipe": {
+            "bits": [
+              1153685052,
+              1153675459,
+              1153234501
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0125,
+          "status": "paid peak differs",
+          "step": 3
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5340447425842285,
+          "recipe": {
+            "bits": [
+              1153685104,
+              1153675510,
+              1153234552
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.00625,
+          "status": "paid peak differs",
+          "step": 4
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534115791320801,
+          "recipe": {
+            "bits": [
+              1153685129,
+              1153675536,
+              1153234577
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.003125,
+          "status": "paid peak differs",
+          "step": 5
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341646671295166,
+          "recipe": {
+            "bits": [
+              1153685142,
+              1153675549,
+              1153234590
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0015625,
+          "status": "paid peak differs",
+          "step": 6
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341861248016357,
+          "recipe": {
+            "bits": [
+              1153685148,
+              1153675555,
+              1153234597
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.00078125,
+          "status": "paid peak differs",
+          "step": 7
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534165859222412,
+          "recipe": {
+            "bits": [
+              1153685145,
+              1153675552,
+              1153234593
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0011718750000000002,
+          "status": "paid peak differs",
+          "step": 8
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534166097640991,
+          "recipe": {
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234595
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0009765625,
+          "status": "paid peak differs",
+          "step": 9
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341861248016357,
+          "recipe": {
+            "bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.00087890625,
+          "status": "paid peak differs",
+          "step": 10
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534166097640991,
+          "recipe": {
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234595
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.000927734375,
+          "status": "paid peak differs",
+          "step": 11
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534166097640991,
+          "recipe": {
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0009033203125,
+          "status": "paid peak differs",
+          "step": 12
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341861248016357,
+          "recipe": {
+            "bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008911132812500001,
+          "status": "paid peak differs",
+          "step": 13
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534166097640991,
+          "recipe": {
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008972167968750001,
+          "status": "paid peak differs",
+          "step": 14
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534166097640991,
+          "recipe": {
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008941650390625001,
+          "status": "paid peak differs",
+          "step": 15
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534166097640991,
+          "recipe": {
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008926391601562501,
+          "status": "paid peak differs",
+          "step": 16
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534166097640991,
+          "recipe": {
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.000891876220703125,
+          "status": "paid peak differs",
+          "step": 17
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341861248016357,
+          "recipe": {
+            "bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008914947509765626,
+          "status": "paid peak differs",
+          "step": 18
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534166097640991,
+          "recipe": {
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008916854858398438,
+          "status": "paid peak differs",
+          "step": 19
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534166097640991,
+          "recipe": {
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008915901184082032,
+          "status": "paid peak differs",
+          "step": 20
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341861248016357,
+          "recipe": {
+            "bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008915424346923829,
+          "status": "paid peak differs",
+          "step": 21
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341861248016357,
+          "recipe": {
+            "bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008915662765502931,
+          "status": "paid peak differs",
+          "step": 22
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341861248016357,
+          "recipe": {
+            "bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008915781974792481,
+          "status": "paid peak differs",
+          "step": 23
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341861248016357,
+          "recipe": {
+            "bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008915841579437257,
+          "status": "paid peak differs",
+          "step": 24
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341861248016357,
+          "recipe": {
+            "bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008915871381759645,
+          "status": "paid peak differs",
+          "step": 25
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341861248016357,
+          "recipe": {
+            "bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008915886282920838,
+          "status": "paid peak differs",
+          "step": 26
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341861248016357,
+          "recipe": {
+            "bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008915893733501435,
+          "status": "paid peak differs",
+          "step": 27
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534166097640991,
+          "recipe": {
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008915897458791733,
+          "status": "paid peak differs",
+          "step": 28
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534166097640991,
+          "recipe": {
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008915895596146584,
+          "status": "paid peak differs",
+          "step": 29
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341861248016357,
+          "recipe": {
+            "bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008915894664824009,
+          "status": "paid peak differs",
+          "step": 30
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534166097640991,
+          "recipe": {
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "fill"
+          },
+          "shift": -0.0008915895130485296,
+          "status": "paid peak differs",
+          "step": 31
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341761112213135,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "split",
+            "prefix": 2595,
+            "residual_upper": false,
+            "upper_bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ]
+          },
+          "status": "paid peak differs",
+          "step": "split"
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341811180114746,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "split",
+            "prefix": 3893,
+            "residual_upper": false,
+            "upper_bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ]
+          },
+          "status": "paid peak differs",
+          "step": "split"
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341837406158447,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "split",
+            "prefix": 4542,
+            "residual_upper": false,
+            "upper_bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ]
+          },
+          "status": "paid peak differs",
+          "step": "split"
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.5341851711273193,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "split",
+            "prefix": 4867,
+            "residual_upper": false,
+            "upper_bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ]
+          },
+          "status": "paid peak differs",
+          "step": "split"
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534184455871582,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "split",
+            "prefix": 4704,
+            "residual_upper": false,
+            "upper_bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ]
+          },
+          "status": "paid peak differs",
+          "step": "split"
+        },
+        {
+          "cap": 0.999,
+          "peak_logprob": -3.534184217453003,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "split",
+            "prefix": 4623,
+            "residual_upper": false,
+            "upper_bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ]
+          },
+          "status": "paid peak differs",
+          "step": "split"
+        },
+        {
+          "cap": 0.999,
+          "gain": 0.03442029588864631,
+          "peak_logprob": -3.534183979034424,
+          "recipe": {
+            "arrangement": "objective",
+            "bits": [
+              1153685147,
+              1153675554,
+              1153234596
+            ],
+            "full": 5191,
+            "mode": "split",
+            "prefix": 4582,
+            "residual_upper": false,
+            "upper_bits": [
+              1153685148,
+              1153675554,
+              1153234596
+            ]
+          },
+          "status": "physical match",
+          "step": "split",
+          "wire_sha256": "820834512ff05681346d771ea3b74122979718ea81a6f9332ac4d1e1e2b4e474"
+        }
+      ],
+      "cutoff": 1566.7083740234375,
+      "gain": 0.03442029588864631,
+      "recipe": {
+        "arrangement": "objective",
+        "bits": [
+          1153685147,
+          1153675554,
+          1153234596
+        ],
+        "full": 5191,
+        "mode": "split",
+        "prefix": 4582,
+        "residual_upper": false,
+        "upper_bits": [
+          1153685148,
+          1153675554,
+          1153234596
+        ]
+      },
+      "reference_peak_logprob": -3.534183979034424,
+      "relaxed_gain": 0.03446034110678155,
+      "sha256": "70b41a8e2db68e5b9c431a20d5f0467b58d043bbd4e54c37ecb8e0505b66a0d5",
+      "tail_in_cutoff_units": 5186.118730584963
+    }
+  ],
+  "search_sha256": "27af3dca96c3a38cdbde4c9f51354f2ca3b5005ec8bdb16ea4b6391806e4d7f7",
+  "stage": "post-reveal mechanism audit",
+  "strict_incompatible": false
+}

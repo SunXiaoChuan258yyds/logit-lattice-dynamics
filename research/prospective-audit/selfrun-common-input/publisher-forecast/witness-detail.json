@@ -1,0 +1,75 @@
+{
+  "conditional_document_bounds": {
+    "0.001": [
+      0.00748107977372185,
+      0.04399760456054871
+    ],
+    "0.004": [
+      0.0044529575634607976,
+      0.04500462166704002
+    ],
+    "0.016": [
+      -0.003171275500223129,
+      0.04766009511942936
+    ],
+    "0.064": [
+      -0.013692190429473308,
+      0.04945647404821043
+    ],
+    "0.125": [
+      -0.013861183008238045,
+      0.04945647404821043
+    ],
+    "0.25": [
+      -0.013861183008238045,
+      0.04945647404821043
+    ],
+    "0.5": [
+      -0.013861183008238045,
+      0.04945647404821043
+    ]
+  },
+  "note": "Conditional only: delta bounds the row's absolute log-normalizer error after max-centering. No new producer guarantee on V=50304 is asserted.",
+  "rows": [
+    {
+      "changed_tail_logit_coordinates": 39299,
+      "conditional_tail_tv": 0.8584790883708013,
+      "half_l1_over_source_tail": 0.8563553193319907,
+      "normalizer_minus_recorded_peak": [
+        [
+          7.121106573304559e-06,
+          7.121107947760663e-06
+        ],
+        [
+          -1.1238033950533577e-05,
+          -1.1238033653437896e-05
+        ]
+      ],
+      "omitted_coordinates": 39299,
+      "other_tail_mass": 0.004284672508281381,
+      "source_tail_mass": 0.004302952818630649,
+      "tail_half_l1": 0.003684856535068939,
+      "whole_tv": 0.0036939966902437517
+    },
+    {
+      "changed_tail_logit_coordinates": 39299,
+      "conditional_tail_tv": 0.9036269390800271,
+      "half_l1_over_source_tail": 0.9032138223624127,
+      "normalizer_minus_recorded_peak": [
+        [
+          5.90342915574027e-06,
+          5.903430530196374e-06
+        ],
+        [
+          -1.2400854321636956e-05,
+          -1.2400854140892648e-05
+        ]
+      ],
+      "omitted_coordinates": 39299,
+      "other_tail_mass": 0.021656018201212775,
+      "source_tail_mass": 0.021673925923483432,
+      "tail_half_l1": 0.019576189478949256,
+      "whole_tv": 0.019585143340084578
+    }
+  ]
+}
