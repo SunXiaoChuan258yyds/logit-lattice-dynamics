@@ -1,11 +1,12 @@
 \documentclass[UTF8,a4paper,11pt]{ctexart}
 \usepackage[left=1.9cm,right=1.9cm,top=1.55cm,bottom=1.55cm]{geometry}
 \usepackage{amsmath,amssymb,booktabs,tabularx,graphicx,hyperref}
-\hypersetup{hidelinks,pdftitle={量化候选公布以前，教师缓存应保存什么？}}
+\hypersetup{hidelinks,pdftitle={两两比较何时足以保证模型选择？}}
 \setlength{\parindent}{2em}
 \setlength{\parskip}{.06em}
 \begin{document}
-\begin{center}{\LARGE\bfseries 量化候选公布以前，教师缓存应保存什么？}\end{center}
+\begin{center}{\LARGE\bfseries 两两比较何时足以保证模型选择？}\end{center}
+\input{selfrun-common-input/external-demand/natural-menu-audit/current-zh}
 \input{selfrun-common-input/external-demand/block-holdout/current-zh}
 对七份真实权重逐一充当隐藏教师，383 个位置上，单查 KL 容差时最少要区分四类教师；同时检查首选词一致率时，七份教师两两都有一个给出不同答案的合法查询。参照文件预先固定为 Unsloth 时，六个可能教师的最少消息数从二增至四。这一差异在能直接查到教师身份和标定表时没有额外费用。若要求同一编码适用于全部十七段，KL 单项已需区分所有可用教师。
 

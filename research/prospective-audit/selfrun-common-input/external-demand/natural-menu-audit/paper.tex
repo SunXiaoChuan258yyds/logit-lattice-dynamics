@@ -1,0 +1,47 @@
+\section{A failure on released model files}\label{sec:natural-menus}
+
+The first public catalogue we tested gave a negative answer at every tolerance. On seven Qwen3.5-4B quantizations and seventeen WikiText passages, every one of the \(17(2^7-1)=2{,}159\) possible teacher cells attained its worst regret on a pair. We retained that census. We then registered exhaustive tests on two other existing six-file catalogues, followed by independent checks on a Gemma catalogue and a public Pythia benchmark. The old forward passes and benchmark rankings were available before these registrations. The new comparisons change which models may serve as the reference. They concern actual model outputs on common inputs; the ambiguous teacher cells describe possible records an evaluator could keep.
+
+\paragraph{Reading the first counterexample.}
+The six files in the GUM study are releases of Qwen3.5-0.8B. Three are available as candidate actions: Artemis Q4\_K\_M (\(A\)), mradermacher importance-matrix Q4\_K\_M (\(I\)), and mradermacher static Q4\_K\_M (\(S\)). Suppose a record identifies the reference only as one of the BF16 control, Romarchive Q4\_K\_M, or Unsloth Q4\_K\_M. All six files receive the same first 128 tokens of a speech in the GUM corpus. Table~\ref{tab:natural-three} gives their next-position scores after subtracting each reference's best score on the three files. A second run from all six original weight files reproduced all six 248,320-component output vectors byte for byte.
+
+\begin{table}[t]
+\centering\small
+\caption{Excess native forward-KL statistic on the GUM Austria speech, in nat per position. Each row has its own best available file. The excesses for a \emph{pair} must be recomputed against the better file in that pair.}\label{tab:natural-three}
+\begin{tabular}{lrrr}\toprule
+Reference & \(A\) & \(I\) & \(S\)\\\midrule
+BF16 & 0 & .013944 & .006052\\
+Romarchive & .012759 & .010030 & 0\\
+Unsloth & .005218 & 0 & .013610\\\bottomrule
+\end{tabular}
+\end{table}
+
+For the pair \(A,I\), choose \(A\): its worst excess is .005218. On \(A,S\), choose \(S\) (.008392). On \(I,S\), choose \(I\) (.010030). Each of these choices meets a tolerance of .0114. On the triple, Romarchive rejects \(A\), BF16 rejects \(I\), and Unsloth rejects \(S\). The best deterministic action is \(A\), with worst excess .012759. The same threshold passes \emph{all fifteen} two-file menus of the full six-name service. Its exact binary and unrestricted cutoffs are .010029651530 and .012758860650 nat to the displayed precision. If the record gives no identity information at all, all six references initially remain possible. All fifteen pairs still pass at .0114: the binary cutoff rises to .01103300 and the full cutoff stays .01275886. Repeating the calculation with dense forward KL on the valid 248,070-token axis also preserves the failure (Appendix~\ref{app:natural-catalogues}).
+
+The example separates the two decision rules on the same files and the same numbers. Draw \(A,I,S\) with probabilities \((.28530622,.32046601,.39422777)\), respectively. The worst expected excess is .00685435 nat to within \(10^{-8}\), below .0114. A matching distribution on the three reference rows certifies optimality of the unrounded probabilities. The draw must take place \emph{after} the menu arrives; a user requiring every installed file to meet the tolerance cannot use this relaxation.
+
+\paragraph{How often did the cutoffs separate?}
+For each full catalogue in Table~\ref{tab:natural-scale}, let \(B\) be the worst minimax excess over pairs and \(F\) its counterpart over all menus for the same text and cell. The interval \([B,F)\) contains precisely the tolerances for which every pair passes and some larger menu fails. We counted a text when this interval had positive width. A different test compares a triple only with its own three pairs; its denominator and answer can differ. We enumerate both in the supplement. None of the positive intervals in the table contained the registered \(10^{-4}\)-nat tolerance. The numerical tolerances used to illustrate individual witnesses were selected after measuring their endpoints.
+
+\begin{table*}[t]
+\centering\small
+\caption{Census on recorded language-model outputs. Column three counts units with \(F>B\) for the whole allowed file list. In the first four rows every nonempty message cell was tested; in the Pythia row one cell contains all eight identities. The reported interval is the widest on an individual unit in that row. A GUM document contributes one position, a Gemma document two and a TinyLlama document four. Pythia is conditional KL on the four answer letters, in nat per question.}\label{tab:natural-scale}
+\begin{tabular}{llrl}\toprule
+Model catalogue & Units of evaluation & Units with \(F>B\) & Example interval \([B,F)\), nat\\\midrule
+Qwen3.5-4B, 7 quantizations & WikiText passages & \(0/17\) & empty on every passage\\
+Qwen3.5-0.8B, 6 releases & GUM documents & \(1/24\) & \([.010030,.012759)\)\\
+TinyLlama-1.1B, 6 releases & SimpleWiki documents & \(1/96\) & \([.014636,.015712)\)\\
+Gemma-3-270m-it, 7 quantizations & Inaugural addresses & \(1/12\) & \([.628126,.632834)\)\\
+Pythia, 8 checkpoints & MMLU questions & \(113/13{,}002\) & \([.112223,.151862)\)\\\bottomrule
+\end{tabular}
+\end{table*}
+
+The Gemma example uses seven released quantizations, with no high-precision file in either role. On two registered predictions from Lincoln's second inaugural address, every one of the 21 pairs passes at .63 nat. In the menu IQ4\_NL, Q3\_K\_M, Q4\_K\_M, the rejecting references are Q4\_1, Q4\_K\_S, IQ4\_XS. Their excesses are .632834, 1.031383, and .695650 nat. All eight original Gemma files, including the separate BF16 control, were rerun from weights. In the TinyLlama examples the high-precision model is an available action; these examples answer a broader question than choosing only among low-bit files. The twelve-document TinyLlama batches gave one positive interval in eight. Pooling all original positions eliminated the gap in each of GUM, TinyLlama and Gemma. These denominators share evaluated positions and count computational cases, not independent deployments.
+
+\paragraph{Independent public evaluations.}
+The Pythia series trained by \citet{biderman2023pythia} supplies a catalogue whose models were evaluated independently of this study. We used the five-shot \href{https://openreview.net/forum?id=d7KBjmI3GmQ}{MMLU} records for all eight deduplicated model sizes, from 70M to 12B. Of 14,042 archived items, 13,002 passed the registered alignment rules: identical input-token prefixes across models and exactly one token for each of the same four letters. Each distribution is formed by conditioning the model's four published next-token scores on those letters. In particular, these scores measure neither accuracy on the correct letter nor full-vocabulary divergence.
+
+Across 13,002 questions, 533 had a triple that passed each of its own pairs over a nonempty tolerance interval. On 113 the worst value over the entire catalogue exceeded the worst pair. On the most separated item, in \emph{moral scenarios}, all 28 pairs pass at .13 nat. A 1.4B reference rejects the 1B file in favor of 6.9B, the 70M rejects 2.8B in favor of 1B, and the 160M rejects 6.9B in favor of 2.8B. The same calculation on each of the 57 subject means, or on the overall mean, found no positive interval. Hiding the identity mattered here: in a separate analysis fixing the public 12B reference and requiring one common choice across all 57 possible subjects, no triple or larger menu among the other seven files had a gap. The result remained zero with individual questions as the possible workloads.
+
+\paragraph{A prediction on another corpus.}
+After identifying the GUM triple, we froze its three actions, three possible references and .0114-nat tolerance. We predicted at least one binary-pass, triple-fail case on 24 different SimpleWiki documents for the same six weight files. We also predicted at least one positive interval at any tolerance. Both predictions failed: \(0/24\) documents, each scored at four positions; the 96 individual positions and the pooled table also had no gap for this cell. At .0114 nat the binary audit and the triple both passed on five documents, both failed on fifteen, and four had a passing triple with at least one failing pair. Removing an action can remove a compromise the decision maker needs. This last outcome is consistent with the definition of regret relative to the offered alternatives.

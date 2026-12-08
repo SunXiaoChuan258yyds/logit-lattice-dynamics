@@ -1,0 +1,12 @@
+\subsection{Averaging the documents can create a failure}\label{sec:menu-aggregation}
+The TinyLlama batch result in Table~\ref{tab:natural-scale} is more than an example that survived averaging. On each of the twelve documents in its second batch, every possible teacher cell had \(R_2=R_{\rm all}\) at every tolerance. On their equal-weight average, a cell with three possible teachers had \(R_2=.07369664\) and \(R_{\rm all}=.07436947\). Conversely the sole positive individual document in this catalogue belongs to the first batch, whose aggregate had no interval. Both changes took place with the same model weights, native scoring code and complete file list.
+
+For three candidate actions and a disjoint teacher set, the mechanism can be written in terms of observable score differences. Let \(d_j(t,a,b)=L_{j,t}(a)-L_{j,t}(b)\) on document \(j\), and let \(w\) be the text weights. For a particular orientation of a triangle, choose a teacher \(t_{ab}\) for each directed edge \(a\to b\). All three pairs pass and the triple fails in that orientation exactly when some such choice satisfies, on each edge,
+\[
+\begin{aligned}
+ \sum_j w_j d_j(t_{ab},a,b)&>\gamma,\\
+ \sum_j w_j d_j(t,b,a)&\le\gamma \quad(t\in C).
+\end{aligned}
+\]
+The first condition rejects each action on the triple. The second lets the opposite endpoint serve its pair. Conversely, if all pairs pass, at most one direction is possible on any pair; rejection of all three actions therefore forces one of the two directed triangles. For fixed witnesses the weights obey linear inequalities. The average can satisfy them even though no single document does. A population claim would require information about the population weights.
+At .074 nat, 20 of the 4,095 nonempty equal-weight subsets of this batch exhibit the failure for the same cell. None has fewer than five documents. There are three such five-document subsets out of 792. Only one of the twelve ways of leaving out a document retains the failure. These counts are an exhaustive description of the observed batch at a tolerance inside its measured interval. They do not estimate an occurrence rate on new documents. On all 96 articles pooled, every menu for this cell passes .074.
