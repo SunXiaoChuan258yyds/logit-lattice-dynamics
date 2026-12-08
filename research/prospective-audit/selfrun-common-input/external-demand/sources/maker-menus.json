@@ -1,0 +1,542 @@
+{
+  "export": {
+    "bytes": 1265789,
+    "sha256": "f958b9e857fc8b16db70ebc37bf2c18ac2673d351461b47ff0da3ca6ce58d9df",
+    "url": "https://quantdiff.com/data/export/quantdiff-full.json"
+  },
+  "export_date": "2026-11-07",
+  "external_group_count": 5,
+  "groups": {
+    "granite-4.2-8b-q4_k_m": [
+      {
+        "finished_at": "2026-10-21T06:59:02Z",
+        "kld_command": "C:\\quantdiff\\llama.cpp\\bin\\llama-perplexity.exe -m C:\\quantdiff\\hf-cache\\models--bartowski--granite-4.2-8b-GGUF\\snapshots\\a592100df8fe4931c7cffbac7b28e8176a1d52da\\granite-4.2-8b-Q4_K_M.gguf --kl-divergence-base C:\\quantdiff\\work\\reference\\granite-4.2-8b\\quantdiff-kld-v1.kld --kl-divergence -c 512 -b 512 -ngl 999",
+        "log_url": "https://quantdiff.com/logs/20261021T064958_granite-4.2-8b--bartowski--q4_k_m/kld.log",
+        "model": {
+          "base_repo": "ibm-granite/granite-4.2-8b",
+          "id": "granite-4.2-8b",
+          "license": "apache-2.0",
+          "reference_dtype": "BF16",
+          "reference_gguf": null
+        },
+        "quant": {
+          "filename": "granite-4.2-8b-Q4_K_M.gguf",
+          "id": "granite-4.2-8b--bartowski--q4_k_m",
+          "model_id": "granite-4.2-8b",
+          "publisher": "bartowski",
+          "quant_type": "Q4_K_M",
+          "repo": "bartowski/granite-4.2-8b-GGUF",
+          "revision": "a592100df8fe4931c7cffbac7b28e8176a1d52da",
+          "sha256": "142c0fe97ec32d9c9cbc66460761e1d3375ee679f60a6534ae0fd3189cc7f5ea",
+          "size_bytes": 5539283360
+        },
+        "run_id": "20261021T064958_granite-4.2-8b--bartowski--q4_k_m",
+        "run_url": "https://quantdiff.com/runs/20261021T064958_granite-4.2-8b--bartowski--q4_k_m/",
+        "setting": {
+          "kld_chunks": 100,
+          "kld_corpus": "quantdiff-kld-v1",
+          "kld_corpus_sha256": "ff19568db86d014569a44b6da4c5830fbcd26de59f57c9ece87b45c34d9c5782",
+          "kld_ctx": 512,
+          "kld_reference": "ibm-granite/granite-4.2-8b -> convert_hf_to_gguf.py --outtype bf16 (cached)"
+        },
+        "software": {
+          "harness_version": "0.1.1",
+          "llama_cpp_build": "b11770 (39da130fc)",
+          "lm_eval_version": "0.4.13",
+          "python": "3.12.10"
+        },
+        "started_at": "2026-10-21T06:49:58Z"
+      },
+      {
+        "finished_at": "2026-10-21T07:05:46Z",
+        "kld_command": "C:\\quantdiff\\llama.cpp\\bin\\llama-perplexity.exe -m C:\\quantdiff\\hf-cache\\models--mradermacher--granite-4.2-8b-i1-GGUF\\snapshots\\4e036f43e7e72a464093de36e41388a5b1d35076\\granite-4.2-8b.i1-Q4_K_M.gguf --kl-divergence-base C:\\quantdiff\\work\\reference\\granite-4.2-8b\\quantdiff-kld-v1.kld --kl-divergence -c 512 -b 512 -ngl 999",
+        "log_url": "https://quantdiff.com/logs/20261021T065903_granite-4.2-8b--mradermacher--i1-q4_k_m/kld.log",
+        "model": {
+          "base_repo": "ibm-granite/granite-4.2-8b",
+          "id": "granite-4.2-8b",
+          "license": "apache-2.0",
+          "reference_dtype": "BF16",
+          "reference_gguf": null
+        },
+        "quant": {
+          "filename": "granite-4.2-8b.i1-Q4_K_M.gguf",
+          "id": "granite-4.2-8b--mradermacher--i1-q4_k_m",
+          "model_id": "granite-4.2-8b",
+          "publisher": "mradermacher",
+          "quant_type": "i1-Q4_K_M",
+          "repo": "mradermacher/granite-4.2-8b-i1-GGUF",
+          "revision": "4e036f43e7e72a464093de36e41388a5b1d35076",
+          "sha256": "78174205d4ac501a1e79337c46cef73e1c9085d1b61cf41e74820d3214ee3a38",
+          "size_bytes": 5347918624
+        },
+        "run_id": "20261021T065903_granite-4.2-8b--mradermacher--i1-q4_k_m",
+        "run_url": "https://quantdiff.com/runs/20261021T065903_granite-4.2-8b--mradermacher--i1-q4_k_m/",
+        "setting": {
+          "kld_chunks": 100,
+          "kld_corpus": "quantdiff-kld-v1",
+          "kld_corpus_sha256": "ff19568db86d014569a44b6da4c5830fbcd26de59f57c9ece87b45c34d9c5782",
+          "kld_ctx": 512,
+          "kld_reference": "ibm-granite/granite-4.2-8b -> convert_hf_to_gguf.py --outtype bf16 (cached)"
+        },
+        "software": {
+          "harness_version": "0.1.1",
+          "llama_cpp_build": "b11770 (39da130fc)",
+          "lm_eval_version": "0.4.13",
+          "python": "3.12.10"
+        },
+        "started_at": "2026-10-21T06:59:03Z"
+      }
+    ],
+    "qwen3.5-4b-q4_k_m": [
+      {
+        "finished_at": "2026-10-21T08:17:56Z",
+        "kld_command": "C:\\quantdiff\\llama.cpp\\bin\\llama-perplexity.exe -m C:\\quantdiff\\hf-cache\\models--unsloth--Qwen3.5-4B-GGUF\\snapshots\\e87f176479d0855a907a41277aca2f8ee7a09523\\Qwen3.5-4B-Q4_K_M.gguf --kl-divergence-base C:\\quantdiff\\work\\reference\\qwen3.5-4b\\quantdiff-kld-v1.kld --kl-divergence -c 512 -b 512 -ngl 999",
+        "log_url": "https://quantdiff.com/logs/20261021T081235_qwen3.5-4b--unsloth--q4_k_m/kld.log",
+        "model": {
+          "base_repo": "Qwen/Qwen3.5-4B",
+          "id": "qwen3.5-4b",
+          "license": "apache-2.0",
+          "reference_dtype": "BF16",
+          "reference_gguf": null
+        },
+        "quant": {
+          "filename": "Qwen3.5-4B-Q4_K_M.gguf",
+          "id": "qwen3.5-4b--unsloth--q4_k_m",
+          "model_id": "qwen3.5-4b",
+          "publisher": "unsloth",
+          "quant_type": "Q4_K_M",
+          "repo": "unsloth/Qwen3.5-4B-GGUF",
+          "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+          "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+          "size_bytes": 2740937888
+        },
+        "run_id": "20261021T081235_qwen3.5-4b--unsloth--q4_k_m",
+        "run_url": "https://quantdiff.com/runs/20261021T081235_qwen3.5-4b--unsloth--q4_k_m/",
+        "setting": {
+          "kld_chunks": 100,
+          "kld_corpus": "quantdiff-kld-v1",
+          "kld_corpus_sha256": "ff19568db86d014569a44b6da4c5830fbcd26de59f57c9ece87b45c34d9c5782",
+          "kld_ctx": 512,
+          "kld_reference": "Qwen/Qwen3.5-4B -> convert_hf_to_gguf.py --outtype bf16 (cached)"
+        },
+        "software": {
+          "harness_version": "0.1.2",
+          "llama_cpp_build": "b11770 (39da130fc)",
+          "lm_eval_version": "0.4.13",
+          "python": "3.12.10"
+        },
+        "started_at": "2026-10-21T08:12:35Z"
+      },
+      {
+        "finished_at": "2026-10-21T08:22:13Z",
+        "kld_command": "C:\\quantdiff\\llama.cpp\\bin\\llama-perplexity.exe -m C:\\quantdiff\\hf-cache\\models--bartowski--Qwen_Qwen3.5-4B-GGUF\\snapshots\\4168f45a16a1290d65a4ec0fa312ae917a4c15d6\\Qwen_Qwen3.5-4B-Q4_K_M.gguf --kl-divergence-base C:\\quantdiff\\work\\reference\\qwen3.5-4b\\quantdiff-kld-v1.kld --kl-divergence -c 512 -b 512 -ngl 999",
+        "log_url": "https://quantdiff.com/logs/20261021T081756_qwen3.5-4b--bartowski--q4_k_m/kld.log",
+        "model": {
+          "base_repo": "Qwen/Qwen3.5-4B",
+          "id": "qwen3.5-4b",
+          "license": "apache-2.0",
+          "reference_dtype": "BF16",
+          "reference_gguf": null
+        },
+        "quant": {
+          "filename": "Qwen_Qwen3.5-4B-Q4_K_M.gguf",
+          "id": "qwen3.5-4b--bartowski--q4_k_m",
+          "model_id": "qwen3.5-4b",
+          "publisher": "bartowski",
+          "quant_type": "Q4_K_M",
+          "repo": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+          "revision": "4168f45a16a1290d65a4ec0fa312ae917a4c15d6",
+          "sha256": "13c16f426047e2de38cd075bdade4a7bcbc8c774384876f677740cda65f8a983",
+          "size_bytes": 3013027808
+        },
+        "run_id": "20261021T081756_qwen3.5-4b--bartowski--q4_k_m",
+        "run_url": "https://quantdiff.com/runs/20261021T081756_qwen3.5-4b--bartowski--q4_k_m/",
+        "setting": {
+          "kld_chunks": 100,
+          "kld_corpus": "quantdiff-kld-v1",
+          "kld_corpus_sha256": "ff19568db86d014569a44b6da4c5830fbcd26de59f57c9ece87b45c34d9c5782",
+          "kld_ctx": 512,
+          "kld_reference": "Qwen/Qwen3.5-4B -> convert_hf_to_gguf.py --outtype bf16 (cached)"
+        },
+        "software": {
+          "harness_version": "0.1.2",
+          "llama_cpp_build": "b11770 (39da130fc)",
+          "lm_eval_version": "0.4.13",
+          "python": "3.12.10"
+        },
+        "started_at": "2026-10-21T08:17:56Z"
+      },
+      {
+        "finished_at": "2026-10-21T08:27:23Z",
+        "kld_command": "C:\\quantdiff\\llama.cpp\\bin\\llama-perplexity.exe -m C:\\quantdiff\\hf-cache\\models--mradermacher--Qwen3.5-4B-i1-GGUF\\snapshots\\8501a8b9bf0a85a86e4abce7b17870bcfad5d128\\Qwen3.5-4B.i1-Q4_K_M.gguf --kl-divergence-base C:\\quantdiff\\work\\reference\\qwen3.5-4b\\quantdiff-kld-v1.kld --kl-divergence -c 512 -b 512 -ngl 999",
+        "log_url": "https://quantdiff.com/logs/20261021T082213_qwen3.5-4b--mradermacher--i1-q4_k_m/kld.log",
+        "model": {
+          "base_repo": "Qwen/Qwen3.5-4B",
+          "id": "qwen3.5-4b",
+          "license": "apache-2.0",
+          "reference_dtype": "BF16",
+          "reference_gguf": null
+        },
+        "quant": {
+          "filename": "Qwen3.5-4B.i1-Q4_K_M.gguf",
+          "id": "qwen3.5-4b--mradermacher--i1-q4_k_m",
+          "model_id": "qwen3.5-4b",
+          "publisher": "mradermacher",
+          "quant_type": "i1-Q4_K_M",
+          "repo": "mradermacher/Qwen3.5-4B-i1-GGUF",
+          "revision": "8501a8b9bf0a85a86e4abce7b17870bcfad5d128",
+          "sha256": "b373d4f4179d75d35a74170f058bc4d2136edbedd536e90b9aa01bda76ef96ef",
+          "size_bytes": 2708805056
+        },
+        "run_id": "20261021T082213_qwen3.5-4b--mradermacher--i1-q4_k_m",
+        "run_url": "https://quantdiff.com/runs/20261021T082213_qwen3.5-4b--mradermacher--i1-q4_k_m/",
+        "setting": {
+          "kld_chunks": 100,
+          "kld_corpus": "quantdiff-kld-v1",
+          "kld_corpus_sha256": "ff19568db86d014569a44b6da4c5830fbcd26de59f57c9ece87b45c34d9c5782",
+          "kld_ctx": 512,
+          "kld_reference": "Qwen/Qwen3.5-4B -> convert_hf_to_gguf.py --outtype bf16 (cached)"
+        },
+        "software": {
+          "harness_version": "0.1.2",
+          "llama_cpp_build": "b11770 (39da130fc)",
+          "lm_eval_version": "0.4.13",
+          "python": "3.12.10"
+        },
+        "started_at": "2026-10-21T08:22:13Z"
+      }
+    ],
+    "qwen3.5-9b-iq4_xs": [
+      {
+        "finished_at": "2026-10-21T06:07:16Z",
+        "kld_command": "C:\\quantdiff\\llama.cpp\\bin\\llama-perplexity.exe -m C:\\quantdiff\\hf-cache\\models--bartowski--Qwen_Qwen3.5-9B-GGUF\\snapshots\\182be2fd6c7bc44887d88a91cb03ff009cc9f549\\Qwen_Qwen3.5-9B-IQ4_XS.gguf --kl-divergence-base C:\\quantdiff\\work\\reference\\qwen3.5-9b\\quantdiff-kld-v1.kld --kl-divergence -c 512 -b 512 -ngl 999",
+        "log_url": "https://quantdiff.com/logs/20261021T060058_qwen3.5-9b--bartowski--iq4_xs/kld.log",
+        "model": {
+          "base_repo": "Qwen/Qwen3.5-9B",
+          "id": "qwen3.5-9b",
+          "license": "apache-2.0",
+          "reference_dtype": "BF16",
+          "reference_gguf": null
+        },
+        "quant": {
+          "filename": "Qwen_Qwen3.5-9B-IQ4_XS.gguf",
+          "id": "qwen3.5-9b--bartowski--iq4_xs",
+          "model_id": "qwen3.5-9b",
+          "publisher": "bartowski",
+          "quant_type": "IQ4_XS",
+          "repo": "bartowski/Qwen_Qwen3.5-9B-GGUF",
+          "revision": "182be2fd6c7bc44887d88a91cb03ff009cc9f549",
+          "sha256": "7d977cc96c2e08616016d967f232083e354691a8a16f345b26f7d782ee5c9601",
+          "size_bytes": 5501202464
+        },
+        "run_id": "20261021T060058_qwen3.5-9b--bartowski--iq4_xs",
+        "run_url": "https://quantdiff.com/runs/20261021T060058_qwen3.5-9b--bartowski--iq4_xs/",
+        "setting": {
+          "kld_chunks": 100,
+          "kld_corpus": "quantdiff-kld-v1",
+          "kld_corpus_sha256": "ff19568db86d014569a44b6da4c5830fbcd26de59f57c9ece87b45c34d9c5782",
+          "kld_ctx": 512,
+          "kld_reference": "Qwen/Qwen3.5-9B -> convert_hf_to_gguf.py --outtype bf16 (cached)"
+        },
+        "software": {
+          "harness_version": "0.1.1",
+          "llama_cpp_build": "b11770 (39da130fc)",
+          "lm_eval_version": "0.4.13",
+          "python": "3.12.10"
+        },
+        "started_at": "2026-10-21T06:00:58Z"
+      },
+      {
+        "finished_at": "2026-10-21T06:14:32Z",
+        "kld_command": "C:\\quantdiff\\llama.cpp\\bin\\llama-perplexity.exe -m C:\\quantdiff\\hf-cache\\models--mradermacher--Qwen3.5-9B-i1-GGUF\\snapshots\\c5044c600a7e15246d54d13e4532382bc44ef41b\\Qwen3.5-9B.i1-IQ4_XS.gguf --kl-divergence-base C:\\quantdiff\\work\\reference\\qwen3.5-9b\\quantdiff-kld-v1.kld --kl-divergence -c 512 -b 512 -ngl 999",
+        "log_url": "https://quantdiff.com/logs/20261021T060717_qwen3.5-9b--mradermacher--i1-iq4_xs/kld.log",
+        "model": {
+          "base_repo": "Qwen/Qwen3.5-9B",
+          "id": "qwen3.5-9b",
+          "license": "apache-2.0",
+          "reference_dtype": "BF16",
+          "reference_gguf": null
+        },
+        "quant": {
+          "filename": "Qwen3.5-9B.i1-IQ4_XS.gguf",
+          "id": "qwen3.5-9b--mradermacher--i1-iq4_xs",
+          "model_id": "qwen3.5-9b",
+          "publisher": "mradermacher",
+          "quant_type": "i1-IQ4_XS",
+          "repo": "mradermacher/Qwen3.5-9B-i1-GGUF",
+          "revision": "c5044c600a7e15246d54d13e4532382bc44ef41b",
+          "sha256": "95ed3f9b8c28571d3aa5c4a426bd16664f0f7bdc5ff14a1438c5e9dcace6979d",
+          "size_bytes": 5070611968
+        },
+        "run_id": "20261021T060717_qwen3.5-9b--mradermacher--i1-iq4_xs",
+        "run_url": "https://quantdiff.com/runs/20261021T060717_qwen3.5-9b--mradermacher--i1-iq4_xs/",
+        "setting": {
+          "kld_chunks": 100,
+          "kld_corpus": "quantdiff-kld-v1",
+          "kld_corpus_sha256": "ff19568db86d014569a44b6da4c5830fbcd26de59f57c9ece87b45c34d9c5782",
+          "kld_ctx": 512,
+          "kld_reference": "Qwen/Qwen3.5-9B -> convert_hf_to_gguf.py --outtype bf16 (cached)"
+        },
+        "software": {
+          "harness_version": "0.1.1",
+          "llama_cpp_build": "b11770 (39da130fc)",
+          "lm_eval_version": "0.4.13",
+          "python": "3.12.10"
+        },
+        "started_at": "2026-10-21T06:07:17Z"
+      }
+    ],
+    "qwen3.5-9b-q4_k_m": [
+      {
+        "finished_at": "2026-10-21T05:41:44Z",
+        "kld_command": "C:\\quantdiff\\llama.cpp\\bin\\llama-perplexity.exe -m C:\\quantdiff\\hf-cache\\models--unsloth--Qwen3.5-9B-GGUF\\snapshots\\3885219b6810b007914f3a7950a8d1b469d598a5\\Qwen3.5-9B-Q4_K_M.gguf --kl-divergence-base C:\\quantdiff\\work\\reference\\qwen3.5-9b\\quantdiff-kld-v1.kld --kl-divergence -c 512 -b 512 -ngl 999",
+        "log_url": "https://quantdiff.com/logs/20261021T053418_qwen3.5-9b--unsloth--q4_k_m/kld.log",
+        "model": {
+          "base_repo": "Qwen/Qwen3.5-9B",
+          "id": "qwen3.5-9b",
+          "license": "apache-2.0",
+          "reference_dtype": "BF16",
+          "reference_gguf": null
+        },
+        "quant": {
+          "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+          "id": "qwen3.5-9b--unsloth--q4_k_m",
+          "model_id": "qwen3.5-9b",
+          "publisher": "unsloth",
+          "quant_type": "Q4_K_M",
+          "repo": "unsloth/Qwen3.5-9B-GGUF",
+          "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+          "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+          "size_bytes": 5680522464
+        },
+        "run_id": "20261021T053418_qwen3.5-9b--unsloth--q4_k_m",
+        "run_url": "https://quantdiff.com/runs/20261021T053418_qwen3.5-9b--unsloth--q4_k_m/",
+        "setting": {
+          "kld_chunks": 100,
+          "kld_corpus": "quantdiff-kld-v1",
+          "kld_corpus_sha256": "ff19568db86d014569a44b6da4c5830fbcd26de59f57c9ece87b45c34d9c5782",
+          "kld_ctx": 512,
+          "kld_reference": "Qwen/Qwen3.5-9B -> convert_hf_to_gguf.py --outtype bf16 (cached)"
+        },
+        "software": {
+          "harness_version": "0.1.1",
+          "llama_cpp_build": "b11770 (39da130fc)",
+          "lm_eval_version": "0.4.13",
+          "python": "3.12.10"
+        },
+        "started_at": "2026-10-21T05:34:18Z"
+      },
+      {
+        "finished_at": "2026-10-21T05:48:26Z",
+        "kld_command": "C:\\quantdiff\\llama.cpp\\bin\\llama-perplexity.exe -m C:\\quantdiff\\hf-cache\\models--bartowski--Qwen_Qwen3.5-9B-GGUF\\snapshots\\182be2fd6c7bc44887d88a91cb03ff009cc9f549\\Qwen_Qwen3.5-9B-Q4_K_M.gguf --kl-divergence-base C:\\quantdiff\\work\\reference\\qwen3.5-9b\\quantdiff-kld-v1.kld --kl-divergence -c 512 -b 512 -ngl 999",
+        "log_url": "https://quantdiff.com/logs/20261021T054144_qwen3.5-9b--bartowski--q4_k_m/kld.log",
+        "model": {
+          "base_repo": "Qwen/Qwen3.5-9B",
+          "id": "qwen3.5-9b",
+          "license": "apache-2.0",
+          "reference_dtype": "BF16",
+          "reference_gguf": null
+        },
+        "quant": {
+          "filename": "Qwen_Qwen3.5-9B-Q4_K_M.gguf",
+          "id": "qwen3.5-9b--bartowski--q4_k_m",
+          "model_id": "qwen3.5-9b",
+          "publisher": "bartowski",
+          "quant_type": "Q4_K_M",
+          "repo": "bartowski/Qwen_Qwen3.5-9B-GGUF",
+          "revision": "182be2fd6c7bc44887d88a91cb03ff009cc9f549",
+          "sha256": "d784ce9eda1a5a7b51e8f705a9e6310844bf4f173654d115823c775fdea56d43",
+          "size_bytes": 6169341984
+        },
+        "run_id": "20261021T054144_qwen3.5-9b--bartowski--q4_k_m",
+        "run_url": "https://quantdiff.com/runs/20261021T054144_qwen3.5-9b--bartowski--q4_k_m/",
+        "setting": {
+          "kld_chunks": 100,
+          "kld_corpus": "quantdiff-kld-v1",
+          "kld_corpus_sha256": "ff19568db86d014569a44b6da4c5830fbcd26de59f57c9ece87b45c34d9c5782",
+          "kld_ctx": 512,
+          "kld_reference": "Qwen/Qwen3.5-9B -> convert_hf_to_gguf.py --outtype bf16 (cached)"
+        },
+        "software": {
+          "harness_version": "0.1.1",
+          "llama_cpp_build": "b11770 (39da130fc)",
+          "lm_eval_version": "0.4.13",
+          "python": "3.12.10"
+        },
+        "started_at": "2026-10-21T05:41:44Z"
+      },
+      {
+        "finished_at": "2026-10-21T05:54:15Z",
+        "kld_command": "C:\\quantdiff\\llama.cpp\\bin\\llama-perplexity.exe -m C:\\quantdiff\\hf-cache\\models--mradermacher--Qwen3.5-9B-i1-GGUF\\snapshots\\c5044c600a7e15246d54d13e4532382bc44ef41b\\Qwen3.5-9B.i1-Q4_K_M.gguf --kl-divergence-base C:\\quantdiff\\work\\reference\\qwen3.5-9b\\quantdiff-kld-v1.kld --kl-divergence -c 512 -b 512 -ngl 999",
+        "log_url": "https://quantdiff.com/logs/20261021T054826_qwen3.5-9b--mradermacher--i1-q4_k_m/kld.log",
+        "model": {
+          "base_repo": "Qwen/Qwen3.5-9B",
+          "id": "qwen3.5-9b",
+          "license": "apache-2.0",
+          "reference_dtype": "BF16",
+          "reference_gguf": null
+        },
+        "quant": {
+          "filename": "Qwen3.5-9B.i1-Q4_K_M.gguf",
+          "id": "qwen3.5-9b--mradermacher--i1-q4_k_m",
+          "model_id": "qwen3.5-9b",
+          "publisher": "mradermacher",
+          "quant_type": "i1-Q4_K_M",
+          "repo": "mradermacher/Qwen3.5-9B-i1-GGUF",
+          "revision": "c5044c600a7e15246d54d13e4532382bc44ef41b",
+          "sha256": "611d3302fc059d0f1d9b72e3e25e389aa8549d71e1081b50b3dc0c6b99314741",
+          "size_bytes": 5627045376
+        },
+        "run_id": "20261021T054826_qwen3.5-9b--mradermacher--i1-q4_k_m",
+        "run_url": "https://quantdiff.com/runs/20261021T054826_qwen3.5-9b--mradermacher--i1-q4_k_m/",
+        "setting": {
+          "kld_chunks": 100,
+          "kld_corpus": "quantdiff-kld-v1",
+          "kld_corpus_sha256": "ff19568db86d014569a44b6da4c5830fbcd26de59f57c9ece87b45c34d9c5782",
+          "kld_ctx": 512,
+          "kld_reference": "Qwen/Qwen3.5-9B -> convert_hf_to_gguf.py --outtype bf16 (cached)"
+        },
+        "software": {
+          "harness_version": "0.1.1",
+          "llama_cpp_build": "b11770 (39da130fc)",
+          "lm_eval_version": "0.4.13",
+          "python": "3.12.10"
+        },
+        "started_at": "2026-10-21T05:48:26Z"
+      }
+    ],
+    "spark-x2.6-4b-q4_k_m": [
+      {
+        "finished_at": "2026-10-25T01:25:21Z",
+        "kld_command": "/Users/minipro/quantdiff/llama.cpp/llama-b11770/llama-perplexity -m /Users/minipro/quantdiff/models/campaign/30b77e2ede85/Spark-X2.6-4B-Q4_K_M.gguf --kl-divergence-base /Users/minipro/quantdiff/work/reference/spark-x2.6-4b/quantdiff-kld-v1.kld --kl-divergence -c 512 -b 512 -ngl 999",
+        "log_url": "https://quantdiff.com/logs/20261025T011335_spark-x2.6-4b--bartowski--q4_k_m/kld.log",
+        "model": {
+          "base_repo": "XHToken/Spark-X2.6-4B",
+          "id": "spark-x2.6-4b",
+          "license": "apache-2.0",
+          "reference_dtype": "BF16",
+          "reference_gguf": null
+        },
+        "quant": {
+          "filename": "Spark-X2.6-4B-Q4_K_M.gguf",
+          "id": "spark-x2.6-4b--bartowski--q4_k_m",
+          "model_id": "spark-x2.6-4b",
+          "publisher": "bartowski",
+          "quant_type": "Q4_K_M",
+          "repo": "bartowski/Spark-X2.6-4B-GGUF",
+          "revision": "17682e38297a4510899b12a95ab3d8dcebc674e5",
+          "sha256": "30b77e2ede85c37da7071048c91fcf47c3e8cbfad51971640530f8ba9753301a",
+          "size_bytes": 2621104768
+        },
+        "run_id": "20261025T011335_spark-x2.6-4b--bartowski--q4_k_m",
+        "run_url": "https://quantdiff.com/runs/20261025T011335_spark-x2.6-4b--bartowski--q4_k_m/",
+        "setting": {
+          "kld_chunks": 100,
+          "kld_corpus": "quantdiff-kld-v1",
+          "kld_corpus_sha256": "ff19568db86d014569a44b6da4c5830fbcd26de59f57c9ece87b45c34d9c5782",
+          "kld_ctx": 512,
+          "kld_reference": "bartowski/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-bf16.gguf@17682e38297a4510899b12a95ab3d8dcebc674e5"
+        },
+        "software": {
+          "harness_version": "0.1.2",
+          "llama_cpp_build": "b11770 (39da130fc)",
+          "lm_eval_version": "0.4.13",
+          "python": "3.12.15"
+        },
+        "started_at": "2026-10-25T01:13:35Z"
+      },
+      {
+        "finished_at": "2026-10-25T04:43:11Z",
+        "kld_command": "/Users/minipro/quantdiff/llama.cpp/llama-b11770/llama-perplexity -m /Users/minipro/quantdiff/models/campaign/91cb2811aebb/Spark-X2.6-4B-Q4_K_M.gguf --kl-divergence-base /Users/minipro/quantdiff/work/reference/spark-x2.6-4b/quantdiff-kld-v1.kld --kl-divergence -c 512 -b 512 -ngl 999",
+        "log_url": "https://quantdiff.com/logs/20261025T043207_spark-x2.6-4b--xhtoken--q4_k_m/kld.log",
+        "model": {
+          "base_repo": "XHToken/Spark-X2.6-4B",
+          "id": "spark-x2.6-4b",
+          "license": "apache-2.0",
+          "reference_dtype": "BF16",
+          "reference_gguf": null
+        },
+        "quant": {
+          "filename": "Spark-X2.6-4B-Q4_K_M.gguf",
+          "id": "spark-x2.6-4b--xhtoken--q4_k_m",
+          "model_id": "spark-x2.6-4b",
+          "publisher": "XHToken",
+          "quant_type": "Q4_K_M",
+          "repo": "XHToken/Spark-X2.6-4B-GGUF",
+          "revision": "fe31f8d64890302cc3a1d365d700357b4b75ba77",
+          "sha256": "91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9",
+          "size_bytes": 3543441312
+        },
+        "run_id": "20261025T043207_spark-x2.6-4b--xhtoken--q4_k_m",
+        "run_url": "https://quantdiff.com/runs/20261025T043207_spark-x2.6-4b--xhtoken--q4_k_m/",
+        "setting": {
+          "kld_chunks": 100,
+          "kld_corpus": "quantdiff-kld-v1",
+          "kld_corpus_sha256": "ff19568db86d014569a44b6da4c5830fbcd26de59f57c9ece87b45c34d9c5782",
+          "kld_ctx": 512,
+          "kld_reference": "bartowski/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-bf16.gguf@17682e38297a4510899b12a95ab3d8dcebc674e5"
+        },
+        "software": {
+          "harness_version": "0.1.2",
+          "llama_cpp_build": "b11770 (39da130fc)",
+          "lm_eval_version": "0.4.13",
+          "python": "3.12.15"
+        },
+        "started_at": "2026-10-25T04:32:07Z"
+      },
+      {
+        "finished_at": "2026-10-25T05:06:22Z",
+        "kld_command": "/Users/minipro/quantdiff/llama.cpp/llama-b11770/llama-perplexity -m /Users/minipro/quantdiff/models/campaign/37455964b1ab/Spark-X2.6-4B.i1-Q4_K_M.gguf --kl-divergence-base /Users/minipro/quantdiff/work/reference/spark-x2.6-4b/quantdiff-kld-v1.kld --kl-divergence -c 512 -b 512 -ngl 999",
+        "log_url": "https://quantdiff.com/logs/20261025T045448_spark-x2.6-4b--mradermacher--i1-q4_k_m/kld.log",
+        "model": {
+          "base_repo": "XHToken/Spark-X2.6-4B",
+          "id": "spark-x2.6-4b",
+          "license": "apache-2.0",
+          "reference_dtype": "BF16",
+          "reference_gguf": null
+        },
+        "quant": {
+          "filename": "Spark-X2.6-4B.i1-Q4_K_M.gguf",
+          "id": "spark-x2.6-4b--mradermacher--i1-q4_k_m",
+          "model_id": "spark-x2.6-4b",
+          "publisher": "mradermacher",
+          "quant_type": "i1-Q4_K_M",
+          "repo": "mradermacher/Spark-X2.6-4B-i1-GGUF",
+          "revision": "953abbabe2328b85001e950fb3e521c5bcaf2853",
+          "sha256": "37455964b1ab77845f0f415e2fbefd67c71eee8e5e57f09ca60cd31b923cb471",
+          "size_bytes": 2600225824
+        },
+        "run_id": "20261025T045448_spark-x2.6-4b--mradermacher--i1-q4_k_m",
+        "run_url": "https://quantdiff.com/runs/20261025T045448_spark-x2.6-4b--mradermacher--i1-q4_k_m/",
+        "setting": {
+          "kld_chunks": 100,
+          "kld_corpus": "quantdiff-kld-v1",
+          "kld_corpus_sha256": "ff19568db86d014569a44b6da4c5830fbcd26de59f57c9ece87b45c34d9c5782",
+          "kld_ctx": 512,
+          "kld_reference": "bartowski/Spark-X2.6-4B-GGUF/Spark-X2.6-4B-bf16.gguf@17682e38297a4510899b12a95ab3d8dcebc674e5"
+        },
+        "software": {
+          "harness_version": "0.1.2",
+          "llama_cpp_build": "b11770 (39da130fc)",
+          "lm_eval_version": "0.4.13",
+          "python": "3.12.15"
+        },
+        "started_at": "2026-10-25T04:54:48Z"
+      }
+    ]
+  },
+  "independent_publishers_within": "same upstream checkpoints and often related quantizers",
+  "kld_corpus": {
+    "bytes": 402222,
+    "sha256": "ff19568db86d014569a44b6da4c5830fbcd26de59f57c9ece87b45c34d9c5782",
+    "url": "https://quantdiff.com/data/repro/quantdiff-kld-v1.txt"
+  },
+  "license": "CC-BY-4.0",
+  "manifest": {
+    "bytes": 897,
+    "sha256": "2a00c7d039d67dd8ea4d72f83305fd9cc0a315a3e74dbe14f6a4621fef75aa29",
+    "url": "https://quantdiff.com/data/export/manifest.json"
+  },
+  "website": "https://quantdiff.com/makers/",
+  "website_note": "Live page not content-addressed. Each externally displayed group bound to sorted exact run IDs from the checksummed export."
+}

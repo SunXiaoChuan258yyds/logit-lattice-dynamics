@@ -1,0 +1,431 @@
+{
+  "binary_schema_bytes_check": 619931604,
+  "code_commit": "7e061e6d0de295218f45dd65601acf947eafa666",
+  "code_license": "MIT",
+  "config_source": {
+    "bytes": 1745,
+    "sha256": "981f9c0bc4571e85fb9a111607f8c911335b3c81cafed873779d731d479b337e",
+    "url": "https://raw.githubusercontent.com/risingpresage/quant-quality-harness/7e061e6d0de295218f45dd65601acf947eafa666/configs/qwen2.5-3b.json"
+  },
+  "corpus": {
+    "bytes": 1290590,
+    "chunks": 8,
+    "context": 512,
+    "path": "/home/noorm/models/quant-lab/wiki.test.raw",
+    "sha256": "173c87a53759e0201f33e0ccf978e510c2042d7f2cb78229d9a50d79b9e7dd08",
+    "tokens_evaluated": 4096
+  },
+  "full_context_tokens": 4096,
+  "full_width": 151936,
+  "generated_at": "2026-11-01T23:46:00.933769+00:00",
+  "model_revision_for_matching_blobs": "f302c64a2269a69fb27b2f9473b362f5bb8e78d8",
+  "models": [
+    {
+      "bytes": 6178317216,
+      "commands": {
+        "bench": [
+          "/home/noorm/llama.cpp/llama-b11050/llama-bench",
+          "-m",
+          "/home/noorm/models/quant-lab/Qwen2.5-3B-Instruct-f16.gguf",
+          "-p",
+          "512",
+          "-n",
+          "128",
+          "-r",
+          "3",
+          "-ngl",
+          "99",
+          "-fa",
+          "on",
+          "-t",
+          "8",
+          "-o",
+          "json"
+        ],
+        "ppl": [
+          "/home/noorm/llama.cpp/llama-b11050/llama-perplexity",
+          "-m",
+          "/home/noorm/models/quant-lab/Qwen2.5-3B-Instruct-f16.gguf",
+          "-f",
+          "/home/noorm/models/quant-lab/wiki.test.raw",
+          "-c",
+          "512",
+          "--chunks",
+          "8",
+          "-b",
+          "512",
+          "-ngl",
+          "99",
+          "-fa",
+          "on",
+          "-t",
+          "8",
+          "--save-all-logits",
+          "results/reference-qwen2.5-3b-instruct-F16.logits"
+        ]
+      },
+      "filename": "Qwen2.5-3B-Instruct-f16.gguf",
+      "quality_fields": [
+        "kl_mean",
+        "kl_median",
+        "kl_p95",
+        "kl_p99",
+        "mean_delta_p_pct",
+        "ppl",
+        "ppl_base",
+        "ppl_ratio",
+        "ppl_standalone"
+      ],
+      "quant": "F16",
+      "sha256": "25908e409af8c952a17c8fda44b90e699565a90436431574f44c25d140aa5032",
+      "timing": {
+        "bench_seconds": 6.988,
+        "ppl_seconds": 5.745
+      },
+      "url": "https://huggingface.co/bartowski/Qwen2.5-3B-Instruct-GGUF/resolve/f302c64a2269a69fb27b2f9473b362f5bb8e78d8/Qwen2.5-3B-Instruct-f16.gguf"
+    },
+    {
+      "bytes": 3285476512,
+      "commands": {
+        "bench": [
+          "/home/noorm/llama.cpp/llama-b11050/llama-bench",
+          "-m",
+          "/home/noorm/models/quant-lab/Qwen2.5-3B-Instruct-Q8_0.gguf",
+          "-p",
+          "512",
+          "-n",
+          "128",
+          "-r",
+          "3",
+          "-ngl",
+          "99",
+          "-fa",
+          "on",
+          "-t",
+          "8",
+          "-o",
+          "json"
+        ],
+        "ppl": [
+          "/home/noorm/llama.cpp/llama-b11050/llama-perplexity",
+          "-m",
+          "/home/noorm/models/quant-lab/Qwen2.5-3B-Instruct-Q8_0.gguf",
+          "-f",
+          "/home/noorm/models/quant-lab/wiki.test.raw",
+          "-c",
+          "512",
+          "--chunks",
+          "8",
+          "-b",
+          "512",
+          "-ngl",
+          "99",
+          "-fa",
+          "on",
+          "-t",
+          "8",
+          "--kl-divergence",
+          "--kl-divergence-base",
+          "results/reference-qwen2.5-3b-instruct-F16.logits"
+        ]
+      },
+      "filename": "Qwen2.5-3B-Instruct-Q8_0.gguf",
+      "quality_fields": [
+        "kl_mean",
+        "kl_median",
+        "kl_p95",
+        "kl_p99",
+        "mean_delta_p_pct",
+        "ppl",
+        "ppl_base",
+        "ppl_ratio",
+        "ppl_standalone"
+      ],
+      "quant": "Q8_0",
+      "sha256": "12491ec9f03aab7f0b96cdb7742695e6583d17ee129de48332d04b9cf6acd960",
+      "timing": {
+        "bench_seconds": 4.36,
+        "ppl_seconds": 3.426
+      },
+      "url": "https://huggingface.co/bartowski/Qwen2.5-3B-Instruct-GGUF/resolve/f302c64a2269a69fb27b2f9473b362f5bb8e78d8/Qwen2.5-3B-Instruct-Q8_0.gguf"
+    },
+    {
+      "bytes": 2538159264,
+      "commands": {
+        "bench": [
+          "/home/noorm/llama.cpp/llama-b11050/llama-bench",
+          "-m",
+          "/home/noorm/models/quant-lab/Qwen2.5-3B-Instruct-Q6_K.gguf",
+          "-p",
+          "512",
+          "-n",
+          "128",
+          "-r",
+          "3",
+          "-ngl",
+          "99",
+          "-fa",
+          "on",
+          "-t",
+          "8",
+          "-o",
+          "json"
+        ],
+        "ppl": [
+          "/home/noorm/llama.cpp/llama-b11050/llama-perplexity",
+          "-m",
+          "/home/noorm/models/quant-lab/Qwen2.5-3B-Instruct-Q6_K.gguf",
+          "-f",
+          "/home/noorm/models/quant-lab/wiki.test.raw",
+          "-c",
+          "512",
+          "--chunks",
+          "8",
+          "-b",
+          "512",
+          "-ngl",
+          "99",
+          "-fa",
+          "on",
+          "-t",
+          "8",
+          "--kl-divergence",
+          "--kl-divergence-base",
+          "results/reference-qwen2.5-3b-instruct-F16.logits"
+        ]
+      },
+      "filename": "Qwen2.5-3B-Instruct-Q6_K.gguf",
+      "quality_fields": [
+        "kl_mean",
+        "kl_median",
+        "kl_p95",
+        "kl_p99",
+        "mean_delta_p_pct",
+        "ppl",
+        "ppl_base",
+        "ppl_ratio",
+        "ppl_standalone"
+      ],
+      "quant": "Q6_K",
+      "sha256": "97a1b3e9dbcc2053c3a2026a823b4a169ecd4095ca5b3fcc68ec109ea4501e93",
+      "timing": {
+        "bench_seconds": 3.604,
+        "ppl_seconds": 2.884
+      },
+      "url": "https://huggingface.co/bartowski/Qwen2.5-3B-Instruct-GGUF/resolve/f302c64a2269a69fb27b2f9473b362f5bb8e78d8/Qwen2.5-3B-Instruct-Q6_K.gguf"
+    },
+    {
+      "bytes": 2224815264,
+      "commands": {
+        "bench": [
+          "/home/noorm/llama.cpp/llama-b11050/llama-bench",
+          "-m",
+          "/home/noorm/models/quant-lab/Qwen2.5-3B-Instruct-Q5_K_M.gguf",
+          "-p",
+          "512",
+          "-n",
+          "128",
+          "-r",
+          "3",
+          "-ngl",
+          "99",
+          "-fa",
+          "on",
+          "-t",
+          "8",
+          "-o",
+          "json"
+        ],
+        "ppl": [
+          "/home/noorm/llama.cpp/llama-b11050/llama-perplexity",
+          "-m",
+          "/home/noorm/models/quant-lab/Qwen2.5-3B-Instruct-Q5_K_M.gguf",
+          "-f",
+          "/home/noorm/models/quant-lab/wiki.test.raw",
+          "-c",
+          "512",
+          "--chunks",
+          "8",
+          "-b",
+          "512",
+          "-ngl",
+          "99",
+          "-fa",
+          "on",
+          "-t",
+          "8",
+          "--kl-divergence",
+          "--kl-divergence-base",
+          "results/reference-qwen2.5-3b-instruct-F16.logits"
+        ]
+      },
+      "filename": "Qwen2.5-3B-Instruct-Q5_K_M.gguf",
+      "quality_fields": [
+        "kl_mean",
+        "kl_median",
+        "kl_p95",
+        "kl_p99",
+        "mean_delta_p_pct",
+        "ppl",
+        "ppl_base",
+        "ppl_ratio",
+        "ppl_standalone"
+      ],
+      "quant": "Q5_K_M",
+      "sha256": "e4180cbad78d8848bd10839e7fd07edd573c4a5b01148c2b3f7ce2763a2a0938",
+      "timing": {
+        "bench_seconds": 3.439,
+        "ppl_seconds": 2.7
+      },
+      "url": "https://huggingface.co/bartowski/Qwen2.5-3B-Instruct-GGUF/resolve/f302c64a2269a69fb27b2f9473b362f5bb8e78d8/Qwen2.5-3B-Instruct-Q5_K_M.gguf"
+    },
+    {
+      "bytes": 1929903264,
+      "commands": {
+        "bench": [
+          "/home/noorm/llama.cpp/llama-b11050/llama-bench",
+          "-m",
+          "/home/noorm/models/quant-lab/Qwen2.5-3B-Instruct-Q4_K_M.gguf",
+          "-p",
+          "512",
+          "-n",
+          "128",
+          "-r",
+          "3",
+          "-ngl",
+          "99",
+          "-fa",
+          "on",
+          "-t",
+          "8",
+          "-o",
+          "json"
+        ],
+        "ppl": [
+          "/home/noorm/llama.cpp/llama-b11050/llama-perplexity",
+          "-m",
+          "/home/noorm/models/quant-lab/Qwen2.5-3B-Instruct-Q4_K_M.gguf",
+          "-f",
+          "/home/noorm/models/quant-lab/wiki.test.raw",
+          "-c",
+          "512",
+          "--chunks",
+          "8",
+          "-b",
+          "512",
+          "-ngl",
+          "99",
+          "-fa",
+          "on",
+          "-t",
+          "8",
+          "--kl-divergence",
+          "--kl-divergence-base",
+          "results/reference-qwen2.5-3b-instruct-F16.logits"
+        ]
+      },
+      "filename": "Qwen2.5-3B-Instruct-Q4_K_M.gguf",
+      "quality_fields": [
+        "kl_mean",
+        "kl_median",
+        "kl_p95",
+        "kl_p99",
+        "mean_delta_p_pct",
+        "ppl",
+        "ppl_base",
+        "ppl_ratio",
+        "ppl_standalone"
+      ],
+      "quant": "Q4_K_M",
+      "sha256": "9c9f56a391a3abbd5b89d0245bf6106081bcc3173119d4229235dd9d23253f94",
+      "timing": {
+        "bench_seconds": 3.064,
+        "ppl_seconds": 2.392
+      },
+      "url": "https://huggingface.co/bartowski/Qwen2.5-3B-Instruct-GGUF/resolve/f302c64a2269a69fb27b2f9473b362f5bb8e78d8/Qwen2.5-3B-Instruct-Q4_K_M.gguf"
+    },
+    {
+      "bytes": 1739095200,
+      "commands": {
+        "bench": [
+          "/home/noorm/llama.cpp/llama-b11050/llama-bench",
+          "-m",
+          "/home/noorm/models/quant-lab/Qwen2.5-3B-Instruct-IQ4_XS.gguf",
+          "-p",
+          "512",
+          "-n",
+          "128",
+          "-r",
+          "3",
+          "-ngl",
+          "99",
+          "-fa",
+          "on",
+          "-t",
+          "8",
+          "-o",
+          "json"
+        ],
+        "ppl": [
+          "/home/noorm/llama.cpp/llama-b11050/llama-perplexity",
+          "-m",
+          "/home/noorm/models/quant-lab/Qwen2.5-3B-Instruct-IQ4_XS.gguf",
+          "-f",
+          "/home/noorm/models/quant-lab/wiki.test.raw",
+          "-c",
+          "512",
+          "--chunks",
+          "8",
+          "-b",
+          "512",
+          "-ngl",
+          "99",
+          "-fa",
+          "on",
+          "-t",
+          "8",
+          "--kl-divergence",
+          "--kl-divergence-base",
+          "results/reference-qwen2.5-3b-instruct-F16.logits"
+        ]
+      },
+      "filename": "Qwen2.5-3B-Instruct-IQ4_XS.gguf",
+      "quality_fields": [
+        "kl_mean",
+        "kl_median",
+        "kl_p95",
+        "kl_p99",
+        "mean_delta_p_pct",
+        "ppl",
+        "ppl_base",
+        "ppl_ratio",
+        "ppl_standalone"
+      ],
+      "quant": "IQ4_XS",
+      "sha256": "8b41568ef1a91510c8c2aa0dcc0f1a8142c70e036cd311f9a0f3d1f24e284c04",
+      "timing": {
+        "bench_seconds": 3.085,
+        "ppl_seconds": 2.618
+      },
+      "url": "https://huggingface.co/bartowski/Qwen2.5-3B-Instruct-GGUF/resolve/f302c64a2269a69fb27b2f9473b362f5bb8e78d8/Qwen2.5-3B-Instruct-IQ4_XS.gguf"
+    }
+  ],
+  "original_build": {
+    "bin_dir": "/home/noorm/llama.cpp/llama-b11050",
+    "build": "11050",
+    "commit": "60b06ab9a",
+    "version": "0.4.1-dev"
+  },
+  "report_source": {
+    "bytes": 13090,
+    "sha256": "47ed8d1749ee47af6a49c8a6e91c7c47164fcfd72cad5de703466b46f98ee7e1",
+    "url": "https://raw.githubusercontent.com/risingpresage/quant-quality-harness/7e061e6d0de295218f45dd65601acf947eafa666/results/quant_quality_qwen2.5-3b-instruct_20261101T234442Z.json"
+  },
+  "scored_positions": 2040,
+  "teacher_wire": {
+    "logits_bytes": 619931604,
+    "logits_path": "results/reference-qwen2.5-3b-instruct-F16.logits",
+    "quant": "F16"
+  },
+  "upstream_writer_url": "https://github.com/ggml-org/llama.cpp/blob/60b06ab9a/tools/perplexity/perplexity.cpp"
+}
