@@ -47,6 +47,16 @@ def reduce_receipts(recs,archives):
         errors[name]={"saving_absolute_error_pp":abs(estimate["saved_fraction"]-full["saved_fraction"])*100,
                       "compressed_threshold_error":estimate["compressed_conversion_threshold"]-full["compressed_conversion_threshold"],
                       "raw_threshold_error":estimate["raw_conversion_threshold"]-full["raw_conversion_threshold"]}
+    singles=[]
+    for old_row in pred["row_predictions"]:
+        estimate=old_row["prediction"]
+        singles.append(dict(chunk=old_row["chunk"],position=old_row["position"],
+                            saved_fraction_predicted=estimate["saved_fraction"],
+                            saving_error_pp=100*(estimate["saved_fraction"]-full["saved_fraction"]),
+                            threshold_error={name:estimate[name]-full[name] for name in
+                            ("compressed_conversion_threshold","raw_conversion_threshold")},
+                            compressed_conversion_error_bytes={k:cost["compressed_conversion"]-
+                            full["at_K"][k]["compressed_conversion"] for k,cost in estimate["at_K"].items()}))
     chunks=[]
     for c in recs:
         rows=c["rows"]
@@ -70,7 +80,8 @@ def reduce_receipts(recs,archives):
                 active=dict(total_unfused=sum(r[4] for _,r in all_rows),total_true_fma=sum(r[5] for _,r in all_rows),
                             total_surrogate=sum(r[6] for _,r in all_rows),
                             minimum=min(r[4] for _,r in all_rows),maximum=max(r[4] for _,r in all_rows)),
-                forecasts=errors,primary_within_five_pp=errors["all16"]["saving_absolute_error_pp"]<=5,
+                forecasts=errors,single_row_forecast_errors=singles,
+                primary_within_five_pp=errors["all16"]["saving_absolute_error_pp"]<=5,
                 row_manifest_sha256=digest(row_file))
 
 
