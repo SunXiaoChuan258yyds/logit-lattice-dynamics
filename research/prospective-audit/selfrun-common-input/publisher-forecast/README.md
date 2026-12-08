@@ -26,14 +26,14 @@ The six purchased mixed files captured the sole extra release, giving 96 certifi
 
 ## Measured service
 
-Each entry is a sum over twelve document batches of the median of three paired repeats, in seconds. Candidate inference is charged to each policy. The same four candidate outputs and certified partitions were shared within a repeat. Each direct run used a fresh teacher. Each partial robust batch loaded the teacher once and scored the union of candidates from its unresolved menus. The Pythia false negative for pure incurred one such call in each repeat. Every other cache batch ran without a teacher. Direct used twelve calls per library per repeat.
+Each entry is a sum over twelve document batches of the median of three paired repeats, in seconds. Candidate inference is charged to each policy. The same four candidate outputs and certified partitions were shared within a repeat. Each direct run used a fresh teacher. Each partial robust batch loaded the teacher once and scored the union of candidates from its unresolved menus. The 1837 Pythia batch under pure incurred one such call in each repeat. Every other cache batch ran without a teacher. Direct used twelve calls per library per repeat.
 
 | Library | Direct | Always pure | Always mixed | Teacher selection | Chronological selection |
 |---|---:|---:|---:|---:|---:|
 | Pythia | 9.833 | 9.219 | 9.930 | 9.229 | 9.345 |
 | Smol | 16.122 | 13.711 | 14.221 | 13.862 | 13.830 |
 
-The forecast that direct beats mixed succeeded on Pythia and failed on Smol. Always-pure was faster than the teacher-based allocation on both, by 0.010 and 0.151 seconds respectively. These are observed wall times at the frozen workload and cache state. Each physical document cost exactly 100,668 bytes on Pythia and 98,364 on Smol under either purchase. The total reader-side deadline can favor a cached policy even when two available caches provide the same correct choice.
+The forecast that direct beats mixed succeeded on Pythia and failed on Smol. Always-pure was faster than the teacher-based allocation on both, by 0.010 and 0.151 seconds respectively. These are observed wall times at the frozen workload and cache state. Each physical document cost exactly 100,668 bytes on Pythia and 98,364 on Smol under either purchase.
 
 The frozen screen required constructing both prospective packets and computing four proxy interval widths. A separate replay measured 2.639 seconds in total for that work on Pythia against 0.120 seconds to always encode pure. The corresponding figures on Smol were 2.775 and 0.125 seconds. The additional producer expense never broke even against always-pure at these observed reader costs. Against repeated *direct* service, the conditional warm-process break-even for the screened allocation is six complete twelve-batch uses on Pythia and two on Smol. These calculations charge the one-time live teacher (0.458 and 1.591 seconds), assume repeat medians persist, and exclude process setup. Across the supplemental screen replay, Torch initialization took 3.128 seconds and compiler setup took 0.560 seconds. [Three service repetitions and actual fallbacks](timings.json) · [Separate screen replay](screen-cost.json) · [Complete scores and costs](summary.json)
 
