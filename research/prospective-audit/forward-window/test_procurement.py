@@ -167,6 +167,40 @@ class Publication(unittest.TestCase):
             self.assertEqual(json.loads(p.read_bytes()), {"original": True})
             self.assertEqual(list(p.parent.iterdir()), [p])
 
+    def test_new_reveal_requires_archived_polls_before_opening_captures(self):
+        import enrollment
+        rev = "a" * 40
+        receipt = {"commit": "b" * 40, "path": watch.STUDY + "/records/roster.json",
+                   "blob_sha": "c" * 40, "sha256": "d" * 64}
+        locked = {"kind": "forward-window-locked-predictions", "activation": procurement.ACTIVATION,
+                  "source_commit": rev, "roster": receipt}
+        earlier = {"scan": 1}
+        later = {"scan": 2}
+        roster = {"evidence": {"polls": [earlier]}}
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            (d / "observation-000.json").write_text(json.dumps(earlier), encoding="utf8")
+            (d / "observation-001.json").write_text(json.dumps(later), encoding="utf8")
+            check = d / "check.json"
+            check.write_text(json.dumps({"evidence": {"polls": [earlier, later]}}), encoding="utf8")
+            args = Mock(prediction_commit=rev, prediction_file="records/predictions.json",
+                        proxy=None, reconciliation=None)
+            with patch.object(enrollment, "HERE", d), \
+                    patch.object(procurement, "published_json", return_value=(locked, {})), \
+                    patch.object(procurement, "source_revision", return_value=rev), \
+                    patch.object(procurement, "require_ancestor"), patch.object(procurement, "subprocess"), \
+                    patch.object(procurement, "get_roster", return_value=(roster, receipt)), \
+                    patch.object(procurement, "prepare_family", side_effect=RuntimeError("capture stage reached")) as read_capture, \
+                    patch.object(enrollment, "validate_reconciliation", side_effect=lambda check, *_: check) as replay:
+                with self.assertRaisesRegex(ValueError, "archiv"):
+                    procurement.reveal(args)
+                read_capture.assert_not_called()
+                args.reconciliation = check
+                with self.assertRaisesRegex(RuntimeError, "capture stage reached"):
+                    procurement.reveal(args)
+                replay.assert_called_once()
+                read_capture.assert_called_once()
+
     def test_unpublished_or_unrelated_forecast_never_opens_dense(self):
         args = Mock(prediction_commit="a"*40, prediction_file="records/predictions.json", proxy=None)
         with patch.object(procurement, "published_json", side_effect=ValueError("no such public forecast")), \

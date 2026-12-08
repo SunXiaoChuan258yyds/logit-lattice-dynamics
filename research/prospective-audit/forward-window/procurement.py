@@ -214,10 +214,12 @@ def reveal(args):
     subprocess.run(["git", "-C", str(ROOT), "diff", "--exit-code", "--quiet",
                     locked["source_commit"], rev, "--", ":(glob)research/prospective-audit/**/*.py",
                     "experiments"], check=True)
+    from enrollment import require_archived_polls, validate_reconciliation
+    latest = roster
     if args.reconciliation:
         check = watch.read(args.reconciliation)
-        from enrollment import validate_reconciliation
-        validate_reconciliation(check, roster, receipt["sha256"])
+        latest = validate_reconciliation(check, roster, receipt["sha256"])
+    require_archived_polls(latest["evidence"]["polls"])
     plans = {f: prepare_family(f, roster, receipt, args.capture_root, args.historical_work, Path("."))
              for f in FAMILIES}
     from truth import _registration

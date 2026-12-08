@@ -8,15 +8,16 @@
 
 ```powershell
 $d = 'research/prospective-audit/forward-window'
-python "$d/enrollment.py" seal --poll "$d/observation-000.json" scan-001.json scan-002.json --identities identities --evidence producers.json --source-dir source-blobs --out "$d/records/roster.json"
+$polls = @("$d/observation-000.json") + @(Get-ChildItem "$d/observations/*/observation.json" | Sort-Object FullName | ForEach-Object FullName)
+python -B "$d/enrollment.py" seal --poll @polls scan-001.json scan-002.json --identities identities --evidence producers.json --source-dir source-blobs --out "$d/records/roster.json"
 ```
 
-实际使用时按原始时间传入**全部完整扫描**。名册必须先在先前扫描达到两组各六名非重复控制主体，再由更晚 UTC 日期的独立完整扫描确认同样的前六名。扫描时的全部候选、排除理由、资格原件、数值身份和逐件摘要一并进入名册，可以在另一台机器复判。连续的 1–3、4–6 槽组成固定三元菜单。将该名册发布在激活提交之后的公开 Git 提交中，取得其完整 Git SHA。
+实际使用时按原始时间传入**全部完整扫描**。示例里的 `scan-001.json` 等指另行取得、尚未归档的后续扫描；已归档的文件只传一次。归档目录名使用 UTC 开始时间，若合并其他来源，按回执内的开始时间排序。封存与补查核对工作区已有的完整回执，重放公开名册时使用名册提交中已有的回执。更晚才归档的扫描进入补查记录。开始一次新的揭晓时，若工作区已有名册之后的完整扫描，传入覆盖这些扫描的 `--reconciliation`，再读取稠密教师输出。名册必须先在先前扫描达到两组各六名非重复控制主体，再由更晚 UTC 日期的独立完整扫描确认同样的前六名。扫描时的全部候选、排除理由、资格原件、数值身份和逐件摘要一并进入名册，可以在另一台机器复判。连续的 1–3、4–6 槽组成固定三元菜单。将该名册发布在激活提交之后的公开 Git 提交中，取得其完整 Git SHA。
 
 后来发现更早的遗漏对象时，将原来的全部扫描加上新扫描再次传入。已有名册保留原件，新的核对记录单独保存。若首批六人发生变化，或先前一种生产者归属、上游版本发生实质更改，记录受影响家族并撤销相应主分析。未决事件阻塞其后的入组；同一槽不会交给替代候选。[资格与补查代码](enrollment.py)
 
 ```powershell
-python "$d/enrollment.py" reconcile --roster-commit $rosterSHA --poll "$d/observation-000.json" scan-001.json scan-002.json scan-003.json --identities identities --evidence producers-later.json --source-dir source-blobs --out "$d/records/reconciliation-001.json"
+python -B "$d/enrollment.py" reconcile --roster-commit $rosterSHA --poll @polls scan-001.json scan-002.json scan-003.json --identities identities --evidence producers-later.json --source-dir source-blobs --out "$d/records/reconciliation-001.json"
 ```
 
 ## 捕获公开名单中的一个候选

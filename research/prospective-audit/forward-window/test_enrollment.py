@@ -2,6 +2,8 @@
 import base64
 import copy
 from pathlib import Path
+import json
+import subprocess
 import tempfile
 import unittest
 from unittest.mock import patch
@@ -38,6 +40,76 @@ def inputs():
                    fake_poll(entries,"2040-01-17")],{}, {})
     for ev in entries:add_record(m,ev)
     return m,entries
+
+
+class ArchivedPollTest(unittest.TestCase):
+    def test_seal_and_reconcile_require_a_known_earlier_poll(self):
+        m, _ = inputs()
+        initial = m["polls"][0]
+        earlier = f.event(1)
+        add_record(m, earlier)
+        missing = fake_poll([earlier], "2040-01-15")
+        roster = e.build_roster(m, initial)
+        self.assertEqual(len(roster["events"]), 12)
+        all_scans = dict(m, polls=[initial, missing, *m["polls"][1:]])
+        with self.assertRaisesRegex(ValueError, "same full roster"):
+            e.build_roster(all_scans, initial)
+        with tempfile.TemporaryDirectory() as tmp:
+            d = Path(tmp)
+            (d / "observation-000.json").write_text(json.dumps(initial), encoding="utf8")
+            archive = d / "observations" / "poll-20400115"
+            archive.mkdir(parents=True)
+            (archive / "observation.json").write_text(json.dumps(missing), encoding="utf8")
+            args = ["--poll", "synthetic.json", "--identities", "ids", "--evidence", "records",
+                    "--source-dir", "sources", "--out", str(d / "result.json")]
+            for stage in ("seal", "reconcile"):
+                cli = ["enrollment.py", stage, *args]
+                if stage == "reconcile":
+                    cli.extend(["--roster-commit", "a" * 40])
+                with self.subTest(stage=stage), patch.object(e, "HERE", d), \
+                        patch.object(e, "read_inputs", return_value=m), \
+                        patch.object(e, "verified_public", return_value=(roster, {"sha256": e.hash_obj(roster)})), \
+                        patch("sys.argv", cli):
+                    with self.assertRaisesRegex(ValueError, "archiv"):
+                        e.main()
+            self.assertFalse((d / "result.json").exists())
+
+    def test_public_replay_uses_only_observations_archived_at_roster_commit(self):
+        m, _ = inputs()
+        initial = m["polls"][0]
+        roster = e.build_roster(m, initial)
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            d = root / "research" / "prospective-audit" / "forward-window"
+            d.mkdir(parents=True)
+            def git(*args):
+                return subprocess.check_output(["git", "-C", str(root), *args],
+                                               text=True, stderr=subprocess.PIPE).strip()
+            def snapshot():
+                git("add", ".")
+                git("-c", "user.name=fixture", "-c", "user.email=fixture@example.invalid",
+                    "-c", "commit.gpgSign=false", "commit", "-qm", "record observation")
+                return git("rev-parse", "HEAD")
+            git("init", "-q")
+            (d / "known-identities.json").write_text('{"by_file_sha256": {}}', encoding="utf8")
+            (d / "observation-000.json").write_text(json.dumps(initial), encoding="utf8")
+            before = snapshot()
+            missing = fake_poll([], "2040-01-10")
+            archive = d / "observations" / "poll-20400110"
+            archive.mkdir(parents=True)
+            (archive / "observation.json").write_text(json.dumps(missing), encoding="utf8")
+            after = snapshot()
+            receipt = {"server_utc": "2040-01-18T00:00:00Z"}
+            with patch.object(e, "HERE", d), patch.object(e.publication, "require_ancestor"), \
+                    patch.object(e.publication, "published_json", return_value=(roster, receipt)):
+                self.assertEqual(e.verified_public(before, "records/roster.json", None)[0], roster)
+                with self.assertRaisesRegex(ValueError, "archiv"):
+                    e.verified_public(after, "records/roster.json", None)
+                e.require_archived_polls([*m["polls"], missing], revision=after)
+                changed = copy.deepcopy(missing)
+                changed["snapshot"]["families"]["qwen"]["search_hits"] += 1
+                with self.assertRaisesRegex(ValueError, "archiv"):
+                    e.require_archived_polls([*m["polls"], changed], revision=after)
 
 
 class EnrollmentTest(unittest.TestCase):

@@ -9,6 +9,7 @@ import math
 import os
 from pathlib import Path
 import re
+import subprocess
 import sys
 import time
 
@@ -28,6 +29,36 @@ DLL_SET_SHA = "4eb697e039b55cb34e6a2e37fdafb6f3d48a8c637c4a9b86929ab6cd0fd09b73"
 
 def hash_obj(obj):
     return watch.sha(watch.canonical(obj))
+
+
+def require_archived_polls(polls, revision=None):
+    """Require every archived receipt while allowing additional complete polls."""
+    supplied = {hash_obj(poll) for poll in polls}
+
+    def require(poll, path):
+        if hash_obj(poll) not in supplied:
+            raise ValueError(f"Missing or altered archived poll: {path}")
+
+    if revision is None:
+        for pattern in ("observation-*.json", "observations/*/observation.json"):
+            for path in sorted(HERE.glob(pattern)):
+                require(watch.read(path), path.relative_to(HERE))
+        # A checkout also binds committed scans hidden by local edits or deletions.
+        # An exported study directory has only its on-disk archive.
+        if not any((directory / ".git").exists() for directory in (HERE, *HERE.parents)):
+            return
+        revision = "HEAD"
+    else:
+        publication.check_commit(revision)
+
+    git = ["git", "-C", str(HERE)]
+    tree = subprocess.check_output([*git, "ls-tree", "-rz", revision, "--", "."])
+    for entry in tree.split(b"\0")[:-1]:
+        metadata, path = entry.split(b"\t", 1)
+        if re.fullmatch(rb"observation-[^/]*\.json|observations/[^/]+/observation\.json", path):
+            blob = metadata.split()[2].decode("ascii")
+            raw = subprocess.check_output([*git, "cat-file", "blob", blob])
+            require(json.loads(raw), os.fsdecode(path))
 
 
 def hash_file(path):
@@ -200,6 +231,7 @@ def verified_public(commit, path, proxy):
     roster, receipt = publication.published_json(commit, path, proxy)
     initial = watch.read(HERE/"observation-000.json")
     publication.require_ancestor(initial["activation_commit"],commit)
+    require_archived_polls(roster["evidence"]["polls"], commit)
     known=watch.read(HERE/"known-identities.json")["by_file_sha256"]
     if any(roster["evidence"]["identities"].get(key)!=v for key,v in known.items()):
         raise ValueError("Public roster omits or alters a registered historical numerical identity")
@@ -458,11 +490,13 @@ def main():
     args=p.parse_args()
     if args.action=="seal":
         m=read_inputs(args.poll,args.identities,args.evidence,args.source_dir)
+        require_archived_polls(m["polls"])
         publication.write_new(args.out,build_roster(m,watch.read(HERE/"observation-000.json")))
         return
     roster,receipt=verified_public(args.roster_commit,args.roster_path,args.proxy)
     if args.action=="reconcile":
         m=read_inputs(args.poll,args.identities,args.evidence,args.source_dir)
+        require_archived_polls(m["polls"])
         outcome=reconcile(roster,m,watch.read(HERE/"observation-000.json"))
         publication.write_new(args.out,dict(outcome,roster_commit=receipt["commit"],roster_sha256=receipt["sha256"]))
     else:
