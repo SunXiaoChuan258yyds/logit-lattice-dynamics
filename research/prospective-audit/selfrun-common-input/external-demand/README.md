@@ -1,0 +1,17 @@
+# Public records, numerical contracts and storage decisions
+
+The user selected public evaluation records. Distinct evidence here comes from the original external score tables, physical re-encoding of released numerical arrays, and local new candidate forwards. A frozen pilot can test a new decision using a previously known benchmark; prior public scores are valid free baselines. Historical exposure is documented for each workload.
+
+| Evidence | Claim it checks | Technical entry point |
+| --- | --- | --- |
+| Two independent operator collections | 5 nominal-format menus in QuantDiff and 29 named comparisons on 16 eaddario cards, with funding and actual subsequent reads unobserved | [QuantDiff public-source replay](sources/replay.py) and [eaddario source census](sources/eaddario/README.md) |
+| Qwen3.5-4B, real archived reference, pinned historical quantizations | Native KLD/PPL preservation, source bytes and measured costs at selected positions | [Registered design, acquisition, cores and commands](cross-evaluator/README.md) |
+| Shipped upstream executable, genuine complete 383-position chunk | A portable compact file can actually be restored and passed to the original evaluator | [Native archive CLI](native-archive/README.md) |
+| Six other public reference archives from three operators | Locked four-chunk predictions, separate read and conversion charges, transfer of a cheap threshold | [Forecast/reveal table](native-holdout/RESULTS.md) and [conditional public demand](native-holdout/DEMAND.md) |
+| Flash-Next dense KL on two named EXL3 models | Actual equality/precision of new readers and effect of scoring definition on the same known candidate outputs | [Window experiment](flash-next/README.md), [pre-existing exposure](flash-next/exposure-audit/README.md), [native scorer transfer](flash-next/scorer-transfer/README.md) |
+| Arbitrary future menus under a pinned scalar scorer | Sufficient and necessary record conditions for particular objects, capacity lower bounds, limits of ideal arithmetic | [Theorems and limitations](native-sufficiency/README.md), [independent numerical audit](native-sufficiency/independent-audit.md) |
+| Published 513-category competition and closest mathematical work | Prior sparse scoring methods, released/private data boundaries and valid novelty scope | [Prior-art audit](prior-art/README.md) |
+
+The storage lower bound varies the numerical teacher and the future pair. It is not a capacity bound for a single fixed publicly known model, nor for a writer informed of both future candidates. The sparse native records preserve the chosen scoring routine. Dense softmax KL and a top-512-plus-tail benchmark have different scoring contracts. On the Flash corpus, all 40 selected positions and both candidates had already been examined in the earlier complete 20,480-position study. The physical reader, file comparisons, candidate-cost measurements and exposure audit are new work on that material.
+
+With the public candidate count treated as a number of separate scans, the held-out byte ledger gives positive retrofit savings for four of six files when the starting archive is already losslessly compressed. Converting every time makes four correct decisions and keeping every time makes two. Both a pilot on the new source and a no-new-source threshold learned on the 4B archive make five correct decisions. With all candidates served from one shared scan, keeping the full archive wins all six. These conditional byte counts cannot establish the private billing history or demand of an external operator.

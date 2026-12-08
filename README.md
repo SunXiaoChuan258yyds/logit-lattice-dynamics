@@ -2,7 +2,7 @@
 
 同一份教师输出可以用来算全词表 KL、只算活跃词元的原生 KLD，或把头部以外的词元合成一类。三种分数对缓存的要求不同。固定原生评分程序后，把不会参与评分的词码改写成零，并保留目标词及首个最大值，可以让后来发布的候选复现原来的评分。Qwen3.5-4B 的 64 个预选位置实测占 1.54 MB，同一压缩器保留每个原词码需 2.62 MB。一次正式命令行核验覆盖了完整文本段的 383 个位置，两份文件产生相同的 35 行评分。[中文报告](research/prospective-audit/中文报告.pdf) · [英文论文](paper/main.pdf) · [压缩和还原工具](research/prospective-audit/selfrun-common-input/external-demand/native-archive/README.md)
 
-六份另外的公开档案在留出位置上每次读取少用 16.6% 至 53.3% 的字节。由四个短文本块预测已有完整压缩包能否在四次使用后收回转换成本，只判对三库。未来使用次数、是否共享一次读取，以及原有文件格式都会改变结论。理论方面，在与真实档案相同的词表宽度下，若要求对任意后来到达的两个数值候选控制最坏超额损失，即使每行的候选 logit 极差小于 71，固定存储量也须超过每个词表坐标 9.39 位。[事前预测和实测](research/prospective-audit/selfrun-common-input/external-demand/native-holdout/RESULTS.md) · [定理及适用条件](research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/README.md)
+六份另外的公开档案在留出位置上每次读取少用 16.6% 至 53.3% 的字节。由四个短文本块预测已有完整压缩包能否在四次使用后收回转换成本，只判对三库。未来使用次数、是否共享一次读取，以及原有文件格式都会改变结论。理论方面，在与真实档案相同的词表宽度下，若要求对任意后来到达的两个数值候选控制最坏超额损失，即使每行的候选 logit 极差小于 71，确定性写入的固定存储量须超过每个词表坐标 9.39 位。在包含全部有界反例的同一类上，使用私有随机数写入时，每个坐标 2.901 位就足以让每个事前固定候选对的期望超额低于 0.0001 nat，所用评估长度是 147,838 个位置。[事前预测和实测](research/prospective-audit/selfrun-common-input/external-demand/native-holdout/RESULTS.md) · [定理及适用条件](research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/README.md)
 
 从仓库根目录复算论文核心表只需要 Python 标准库。
 

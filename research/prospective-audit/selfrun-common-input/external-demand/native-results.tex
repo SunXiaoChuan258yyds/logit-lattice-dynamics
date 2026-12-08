@@ -1,0 +1,33 @@
+\section{Replaying an external native reference}\label{sec:native-trial}
+Before opening selected teacher rows, we registered a study on the April Qwen3.5-4B archive. The native header records 386 chunks of 768 WikiText tokens and 248,320 vocabulary entries. Each chunk contributes 383 scored positions. We selected 16 chunks by a fixed hash and four positions within each. We also selected all 383 positions of the first hash-ranked chunk. Four positions appear in both analyses. HTTP range and content checks recover the original evaluation IDs and 443 distinct native rows using 220.02 MB of row data. We verified the local segments' hashes and the pinned upstream object identity. We did not fetch the remaining reference or regenerate the historical Apple backend.
+
+\begin{table}[t]
+\centering\small
+\caption{Physical records for the published 4B reference. Decimal MB include position, target, source identity and format tags. The retained original and canonicalized rows use the same compressor and candidate-blind per-row choice of representation.}
+\label{tab:public-native}
+\setlength{\tabcolsep}{3pt}\begin{tabular}{@{}lrr@{}}
+\toprule
+Stored record & 64 positions & 383 positions\\
+\midrule
+Original native words & 31.787 & 190.219\\
+Original, compressed & 2.617 & 10.820\\
+Score-preserving, compressed & 1.539 & 6.000\\
+Direct sparse scoring & 3.634 & 14.496\\
+\bottomrule
+\end{tabular}
+\end{table}
+The score-preserving compressed record is smaller than the byte-faithful control on every sampled chunk, a pooled saving of 41.2\% (paired chunk-bootstrap 95\% interval 36.0--44.9\%). Adding Zstandard and XZ to the per-row lossless choices gives 2.576 versus 1.484 MB. This comparison pays the format choice and the same row directory. The compact record changes the underlying native file. Every value needed by the specified scoring program is retained. In particular, the raw source file, its per-position scoring record and an underlying full-precision teacher distribution are distinct reproduction targets.
+
+We also converted a complete native input including its 768 evaluation tokens, passed the restored result directly to the released Windows b13032 \texttt{llama-perplexity} binary, and ran the same 4B quantization twice. On the 383-position chunk, all 35 numerical score lines matched, including perplexity, KLD percentiles, and top-token agreement. Mean KLD was $0.021221$ and candidate PPL was $6.462114$ in both runs. The stand-alone effective archive occupied 5,999,815 bytes versus 10,820,003 for an otherwise identical full-lossless archive. Its file header includes the complete original token sequence. This test exercises the released binary in addition to our pinned scalar scoring oracle.
+
+\input{../research/prospective-audit/selfrun-common-input/external-demand/cross-evaluator/real-results}
+
+\paragraph{Can a short pilot tell an operator to convert?}
+We independently froze pilot forecasts on four other eaddario archives and two further operators' files. Each forecast used two positions from each of four original chunks and was frozen before acquiring the corresponding four held-out chunks. All six held-out score-preserving packets were smaller than the equally compressed complete records, by 16.6--53.3\%. Positive net byte savings also require amortizing the conversion. Write $F$ for the complete compressed size, $E$ for the effective compressed size, and $I$ for the input bytes that conversion must read. If the full packet already exists, $K$ future scans save $K(F-E)-I-E$ bytes in total. When the converter reads uncompressed input, predicted break-even counts range from 30 to 132 and observed counts from 20 to 322. At four reuses all six forecasts correctly reject conversion; always rejecting does equally well. Reading a precompressed input changes the threshold. Four of the pilot predictions favored keeping the old archive and two favored conversion. They classified two of four primary and one of two independent panels correctly. The raw and compressed-input accounting was fixed before observing any held-out row. Prices per byte and the operators' future reuse counts are unknown.
+The published logs identify 12, 8, 7 and 8 distinct candidates for the four primary archives, 2 for ttindall, and 14 with explicitly reported web results for devvexus. Treating each candidate as a separate cold scan makes conversion from a complete compressed input worthwhile on four of six held-out panels. Both the target-specific pilot and a rule transferring the four-scan threshold from the 4B archive choose correctly on five of six; always converting gets four. With one shared scan, all six should keep the original. This is a retrospective sensitivity analysis. Published candidate counts do not disclose the operators' storage traces. At first writing, when both formats pay their own write, all six smaller packets also save bytes on each subsequent scan. We also tested building the compact record during the first required scan. This served all eight original rows in each holdout unchanged and produced the exact effective file. This shared first pass saves an additional $E$ bytes. Gemma changed from a 53,996-byte loss to a 12,716-byte gain at its seven published candidates. With separate subsequent reads the same three-scan rule transferred from 4B chose correctly in all six cases, as did the target pilots. These last policies were evaluated after the original reveal.
+
+\begin{figure*}[t]
+\centering\includegraphics[width=.85\textwidth]{../research/prospective-audit/selfrun-common-input/external-demand/public-holdout.pdf}
+\caption{Four model archives from one evaluator and two archives from other operators (below the dashed line). Left, fewer bytes per future scan on held-out data with the score-preserving codec relative to its lossless control. Right, the number of future scans required to pay for reading the entire original sampled input and writing the new packet. Each hollow square was committed before reading the corresponding held-out data.}
+\label{fig:native-public-holdout}
+\end{figure*}

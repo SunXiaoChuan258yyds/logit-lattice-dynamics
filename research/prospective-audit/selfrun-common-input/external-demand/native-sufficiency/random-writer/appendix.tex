@@ -1,0 +1,18 @@
+\subsection{A randomized decision record}\label{app:private-writer}
+Fix a teacher panel and future candidate pair as in Proposition~\ref{prop:private-writer}. Write $p_{ij}$ for the scalar evaluator's actual binary32 value of $\operatorname{expf}(\ell_{ij})$ on the active set and zero elsewhere. With $Q=310400$, independently round $Qp_{ij}$ up with the probability given by its fractional part, and down otherwise. Denote the result by $y_{ij}$. Stochastic rounding for distributed estimation and enumerative source coding are standard (\href{https://proceedings.mlr.press/v70/suresh17a.html}{Suresh et al., 2017}, \S2.1; \href{https://doi.org/10.1109/TIT.1973.1054929}{Cover, 1973}). Here the counts on one row sum to at most $L=\lfloor 1.01Q\rfloor+V=561824$. Introducing a slack count shows that $\binom{V+L}{V}$ possible count vectors suffice. The exact integer requires 720,296 bits for its range of zero-based ranks. All nonzero weights are on the $2^{-47}$ grid, so 64 additional bits hold the exact mass $m_i=\sum_jp_{ij}$. The width is independent of the private coins and the candidate pair.
+
+Let $r_{ij}=z^B_{ij}-z^A_{ij}$ and $h_{ij}=r_{ij}-c_i$ for the midrange $c_i$ of $r_i$. Then $|h_{ij}|\le71$. The unrounded contrast corresponding to the actual expf values and native normalizers $C_i^A,C_i^B$ is
+\[
+ D=N^{-1}\sum_i\big[m_i(c_i+C^A_i-C^B_i)+\langle p_i,h_i\rangle\big].
+\]
+The reader substitutes $y_i/Q$ in the last term. Its centered error has variance at most $\sigma^2=71^2V/(4Q^2N)$. The sign can be evaluated with integer arithmetic because all inputs apart from the factor $1/(NQ)$ are dyadic.
+
+To compare with the actual native difference $G$, each addition before the FP32 product has absolute rounding error at most $2^{-18}$ on these inputs. The intermediate magnitudes are at most 71 and 84. A product contributes at most $84p\,2^{-24}+2^{-150}$ additional error. Put $g_k=k/(2^{53}-k)$. The sum of absolute rounded products on one row is less than 85. Standard binary64 summation and the final division give
+\begin{align*}
+ |G-D| \le 2\big[&1.01(2^{-17}+84\,2^{-24})+V2^{-150}\\
+                  &+85g_V+85(1+g_V)g_{N+2}\big]
+ < 0.000025532571 =:\epsilon .
+\end{align*}
+When $G$ and $D$ disagree in sign, $|G|\le\epsilon$. Otherwise, if $t=|D|>0$, choosing the worse file requires a one-sided error of at least $t$. Cantelli's inequality bounds its probability by $\sigma^2/(\sigma^2+t^2)$. Since $|G|\le t+\epsilon$, expected excess is at most $\epsilon+\sigma/2<0.000099645$. At $D=0$ the true gap is at most $\epsilon$. This uses the same loss and candidate timing as the deterministic lower bound. Directly maximizing $(t+\epsilon)\sigma^2/(t^2+\sigma^2)$ on $t\ge 0$ sharpens the excess upper bound to $(\epsilon+\sqrt{\epsilon^2+\sigma^2})/2$, or $0.0000879700$ here. Consequently a target $\gamma>\epsilon$ is met whenever $\sigma^2\le4\gamma(\gamma-\epsilon)$. Since $\sigma^2=71^2V/(4Q^2N)$, the guarantee gives an explicit trade between the number of stored positions and the grid resolution. A fixed list independent of the message inherits marginal guarantees. A guarantee for every choice after reading the message would change the order of the quantifiers.
+
+On the original 2,048-level permutations alone, common exact endpoint weights and a known row mass permit a simpler one-bit Bernoulli code. Centering each half-vocabulary witness gives coefficients $\pm48$. The same variance calculation bounds the expected native excess by $0.000082706$ for each fixed separating menu. This result explains why that adversarial packing cannot be applied unchanged to a privately randomized writer. The artifact gives the integer capacities, the UCRT conditions and a physical perturbation test.
