@@ -12,3 +12,5 @@ For the equal-weight 40-position mean, and separately for each prespecified four
 
 Apply exactly the same analytic summaries to the already computed Qwen3.5-4B three pooled menus if matching exact means/variance are in the existing receipts. Report denominators and source separately. Preserve unfavorable outcomes, conditional bounds looser than 0.0001 and failures. The locked 26/28 core table outputs stay as registered.
 
+Before encoding, clarify the conditioning on storage. The count writer fixes Q and has variable compressed length across coin draws, so its moment calculation averages over all independent rounding outcomes at that Q. Its first realized length sets a hard cap for the independent categorical arm. The categorical moment calculation uses its fixed K at that cap. A worst-case byte cap on every count realization is outside this physical comparison.
+
