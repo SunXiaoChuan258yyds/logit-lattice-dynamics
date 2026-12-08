@@ -1,0 +1,812 @@
+{
+  "meaning": {
+    "A": "certified count buyer",
+    "B": "exact native"
+  },
+  "prediction_commit": "9afa5f855c4908f1c2bd4aa50f98a5af62557b51",
+  "blocks": [
+    82,
+    328,
+    156,
+    96
+  ],
+  "native_input": "One contiguous 32-row literal native input per block, consolidated from eight original ranges. Both systems use the prebound token table and target IDs. Candidate arrays are hashed and fully read once per block/candidate/session by both systems.",
+  "charges": "Logical file payloads of actual Python reads/writes; warm operating-system caches. A positive difference B minus A is a saving by A.",
+  "environment": {
+    "host_os": "Windows 10",
+    "os_build": "10.0.26300",
+    "cpu": "Intel Core Ultra 9 185H",
+    "physical_cores": 16,
+    "logical_processors": 22,
+    "installed_memory_kib": 32945348,
+    "local_accelerator": "NVIDIA GeForce RTX 4060 Laptop (unused by these CPU forwards)",
+    "python": "3.10.10",
+    "numpy": "2.2.6",
+    "requests": "2.32.3",
+    "llama_cpp_build": "b13032",
+    "cuda_layers": 0,
+    "fwd_threads": 4,
+    "context": 768,
+    "seed": 20261208,
+    "model_order": [
+      "target",
+      "naive",
+      "target-B",
+      "bartowski",
+      "target-U",
+      "unsloth"
+    ],
+    "scores": "native scalar oracle and released CLI checked on the full registered block",
+    "resampling": "10,000 paired chunk resamples, 16 units; complete-block sensitivity has 383 positions",
+    "source_reference": "Hub native archive 73,424,632,836 bytes; source row payload 220,015,064 bytes, plus header and token table",
+    "run_cost": "Measured durations are in timings, no electricity or cloud compute tariff was observed."
+  },
+  "current_python": "3.10.10 (tags/v3.10.10:aad5f6a, Feb  7 2023, 17:20:36) [MSC v.1929 64 bit (AMD64)]",
+  "current_platform": "Windows-10-10.0.26300-SP0",
+  "setup": {
+    "wall": 0.9142752999978256,
+    "cpu": 0.28125
+  },
+  "staging": {
+    "read_bytes": 63570944,
+    "write_bytes": 63570944,
+    "read_calls": 32,
+    "write_calls": 4,
+    "wall": 0.2734917000052519,
+    "cpu": 0.265625
+  },
+  "warmup": {
+    "A": [
+      {
+        "session": "april",
+        "mode": "A",
+        "wall": 20.238595499999064,
+        "cpu": 18.6875,
+        "charge": {
+          "candidate_bytes": 762842112,
+          "candidate_opens": 24,
+          "teacher_bytes": 353488,
+          "teacher_opens": 4,
+          "response_bytes": 200,
+          "response_writes": 1
+        },
+        "answers": {
+          "82": {
+            "0": "naive",
+            "1": "target-B",
+            "2": "unsloth"
+          },
+          "328": {
+            "0": "target",
+            "1": "target-B",
+            "2": "target-U"
+          },
+          "156": {
+            "0": "target",
+            "1": "target-B",
+            "2": "target-U"
+          },
+          "96": {
+            "0": "naive",
+            "1": "target-B",
+            "2": "target-U"
+          }
+        },
+        "response_sha256": "f7ff375303ced93d00455c0f90996a85d9684714f8e317011776b55ef3315539"
+      },
+      {
+        "session": "october",
+        "mode": "A",
+        "wall": 15.608203700001468,
+        "cpu": 15.0625,
+        "charge": {
+          "candidate_bytes": 381421056,
+          "candidate_opens": 12,
+          "teacher_bytes": 353488,
+          "teacher_opens": 4,
+          "response_bytes": 94,
+          "response_writes": 1
+        },
+        "answers": {
+          "82": {
+            "3": "i1"
+          },
+          "328": {
+            "3": "oct-bartowski"
+          },
+          "156": {
+            "3": "oct-bartowski"
+          },
+          "96": {
+            "3": "unsloth"
+          }
+        },
+        "response_sha256": "75f453b482f17952c5f72781ee6cc95af2bade7c3464d2624b52d06aee0bc96d"
+      }
+    ],
+    "B": [
+      {
+        "session": "april",
+        "mode": "B",
+        "wall": 2.9991318000029423,
+        "cpu": 2.890625,
+        "charge": {
+          "candidate_bytes": 762842112,
+          "candidate_opens": 24,
+          "teacher_bytes": 63570944,
+          "teacher_opens": 4,
+          "response_bytes": 200,
+          "response_writes": 1
+        },
+        "answers": {
+          "82": {
+            "0": "naive",
+            "1": "target-B",
+            "2": "unsloth"
+          },
+          "328": {
+            "0": "target",
+            "1": "target-B",
+            "2": "target-U"
+          },
+          "156": {
+            "0": "target",
+            "1": "target-B",
+            "2": "target-U"
+          },
+          "96": {
+            "0": "naive",
+            "1": "target-B",
+            "2": "target-U"
+          }
+        },
+        "response_sha256": "f7ff375303ced93d00455c0f90996a85d9684714f8e317011776b55ef3315539"
+      },
+      {
+        "session": "october",
+        "mode": "B",
+        "wall": 1.2627449000065099,
+        "cpu": 1.25,
+        "charge": {
+          "candidate_bytes": 381421056,
+          "candidate_opens": 12,
+          "teacher_bytes": 63570944,
+          "teacher_opens": 4,
+          "response_bytes": 94,
+          "response_writes": 1
+        },
+        "answers": {
+          "82": {
+            "3": "i1"
+          },
+          "328": {
+            "3": "oct-bartowski"
+          },
+          "156": {
+            "3": "oct-bartowski"
+          },
+          "96": {
+            "3": "unsloth"
+          }
+        },
+        "response_sha256": "75f453b482f17952c5f72781ee6cc95af2bade7c3464d2624b52d06aee0bc96d"
+      }
+    ]
+  },
+  "trials": [
+    {
+      "repetition": 1,
+      "order": "BA",
+      "start_unix": 1796742037.7544785,
+      "host_before": {
+        "load": "unavailable"
+      },
+      "host_after": {
+        "load": "unavailable"
+      },
+      "runs": {
+        "B": [
+          {
+            "session": "april",
+            "mode": "B",
+            "wall": 2.752295900005265,
+            "cpu": 2.640625,
+            "charge": {
+              "candidate_bytes": 762842112,
+              "candidate_opens": 24,
+              "teacher_bytes": 63570944,
+              "teacher_opens": 4,
+              "response_bytes": 200,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "unsloth"
+              },
+              "328": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "156": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "96": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "target-U"
+              }
+            },
+            "response_sha256": "f7ff375303ced93d00455c0f90996a85d9684714f8e317011776b55ef3315539"
+          },
+          {
+            "session": "october",
+            "mode": "B",
+            "wall": 1.6241598999986309,
+            "cpu": 1.53125,
+            "charge": {
+              "candidate_bytes": 381421056,
+              "candidate_opens": 12,
+              "teacher_bytes": 63570944,
+              "teacher_opens": 4,
+              "response_bytes": 94,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "3": "i1"
+              },
+              "328": {
+                "3": "oct-bartowski"
+              },
+              "156": {
+                "3": "oct-bartowski"
+              },
+              "96": {
+                "3": "unsloth"
+              }
+            },
+            "response_sha256": "75f453b482f17952c5f72781ee6cc95af2bade7c3464d2624b52d06aee0bc96d"
+          }
+        ],
+        "A": [
+          {
+            "session": "april",
+            "mode": "A",
+            "wall": 14.316230300006282,
+            "cpu": 13.890625,
+            "charge": {
+              "candidate_bytes": 762842112,
+              "candidate_opens": 24,
+              "teacher_bytes": 353488,
+              "teacher_opens": 4,
+              "response_bytes": 200,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "unsloth"
+              },
+              "328": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "156": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "96": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "target-U"
+              }
+            },
+            "response_sha256": "f7ff375303ced93d00455c0f90996a85d9684714f8e317011776b55ef3315539"
+          },
+          {
+            "session": "october",
+            "mode": "A",
+            "wall": 13.34707470000285,
+            "cpu": 12.859375,
+            "charge": {
+              "candidate_bytes": 381421056,
+              "candidate_opens": 12,
+              "teacher_bytes": 353488,
+              "teacher_opens": 4,
+              "response_bytes": 94,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "3": "i1"
+              },
+              "328": {
+                "3": "oct-bartowski"
+              },
+              "156": {
+                "3": "oct-bartowski"
+              },
+              "96": {
+                "3": "unsloth"
+              }
+            },
+            "response_sha256": "75f453b482f17952c5f72781ee6cc95af2bade7c3464d2624b52d06aee0bc96d"
+          }
+        ]
+      }
+    },
+    {
+      "repetition": 2,
+      "order": "AB",
+      "start_unix": 1796742069.8344314,
+      "host_before": {
+        "load": "unavailable"
+      },
+      "host_after": {
+        "load": "unavailable"
+      },
+      "runs": {
+        "A": [
+          {
+            "session": "april",
+            "mode": "A",
+            "wall": 13.711376100000052,
+            "cpu": 13.3125,
+            "charge": {
+              "candidate_bytes": 762842112,
+              "candidate_opens": 24,
+              "teacher_bytes": 353488,
+              "teacher_opens": 4,
+              "response_bytes": 200,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "unsloth"
+              },
+              "328": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "156": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "96": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "target-U"
+              }
+            },
+            "response_sha256": "f7ff375303ced93d00455c0f90996a85d9684714f8e317011776b55ef3315539"
+          },
+          {
+            "session": "october",
+            "mode": "A",
+            "wall": 15.102932400004647,
+            "cpu": 14.59375,
+            "charge": {
+              "candidate_bytes": 381421056,
+              "candidate_opens": 12,
+              "teacher_bytes": 353488,
+              "teacher_opens": 4,
+              "response_bytes": 94,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "3": "i1"
+              },
+              "328": {
+                "3": "oct-bartowski"
+              },
+              "156": {
+                "3": "oct-bartowski"
+              },
+              "96": {
+                "3": "unsloth"
+              }
+            },
+            "response_sha256": "75f453b482f17952c5f72781ee6cc95af2bade7c3464d2624b52d06aee0bc96d"
+          }
+        ],
+        "B": [
+          {
+            "session": "april",
+            "mode": "B",
+            "wall": 3.4763700000039535,
+            "cpu": 3.28125,
+            "charge": {
+              "candidate_bytes": 762842112,
+              "candidate_opens": 24,
+              "teacher_bytes": 63570944,
+              "teacher_opens": 4,
+              "response_bytes": 200,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "unsloth"
+              },
+              "328": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "156": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "96": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "target-U"
+              }
+            },
+            "response_sha256": "f7ff375303ced93d00455c0f90996a85d9684714f8e317011776b55ef3315539"
+          },
+          {
+            "session": "october",
+            "mode": "B",
+            "wall": 1.646274100006849,
+            "cpu": 1.5,
+            "charge": {
+              "candidate_bytes": 381421056,
+              "candidate_opens": 12,
+              "teacher_bytes": 63570944,
+              "teacher_opens": 4,
+              "response_bytes": 94,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "3": "i1"
+              },
+              "328": {
+                "3": "oct-bartowski"
+              },
+              "156": {
+                "3": "oct-bartowski"
+              },
+              "96": {
+                "3": "unsloth"
+              }
+            },
+            "response_sha256": "75f453b482f17952c5f72781ee6cc95af2bade7c3464d2624b52d06aee0bc96d"
+          }
+        ]
+      }
+    },
+    {
+      "repetition": 3,
+      "order": "AB",
+      "start_unix": 1796742109.5482712,
+      "host_before": {
+        "load": "unavailable"
+      },
+      "host_after": {
+        "load": "unavailable"
+      },
+      "runs": {
+        "A": [
+          {
+            "session": "april",
+            "mode": "A",
+            "wall": 14.162402200003271,
+            "cpu": 13.875,
+            "charge": {
+              "candidate_bytes": 762842112,
+              "candidate_opens": 24,
+              "teacher_bytes": 353488,
+              "teacher_opens": 4,
+              "response_bytes": 200,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "unsloth"
+              },
+              "328": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "156": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "96": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "target-U"
+              }
+            },
+            "response_sha256": "f7ff375303ced93d00455c0f90996a85d9684714f8e317011776b55ef3315539"
+          },
+          {
+            "session": "october",
+            "mode": "A",
+            "wall": 16.400932399999874,
+            "cpu": 15.84375,
+            "charge": {
+              "candidate_bytes": 381421056,
+              "candidate_opens": 12,
+              "teacher_bytes": 353488,
+              "teacher_opens": 4,
+              "response_bytes": 94,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "3": "i1"
+              },
+              "328": {
+                "3": "oct-bartowski"
+              },
+              "156": {
+                "3": "oct-bartowski"
+              },
+              "96": {
+                "3": "unsloth"
+              }
+            },
+            "response_sha256": "75f453b482f17952c5f72781ee6cc95af2bade7c3464d2624b52d06aee0bc96d"
+          }
+        ],
+        "B": [
+          {
+            "session": "april",
+            "mode": "B",
+            "wall": 3.181523400002334,
+            "cpu": 3.125,
+            "charge": {
+              "candidate_bytes": 762842112,
+              "candidate_opens": 24,
+              "teacher_bytes": 63570944,
+              "teacher_opens": 4,
+              "response_bytes": 200,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "unsloth"
+              },
+              "328": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "156": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "96": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "target-U"
+              }
+            },
+            "response_sha256": "f7ff375303ced93d00455c0f90996a85d9684714f8e317011776b55ef3315539"
+          },
+          {
+            "session": "october",
+            "mode": "B",
+            "wall": 1.5325692000042181,
+            "cpu": 1.546875,
+            "charge": {
+              "candidate_bytes": 381421056,
+              "candidate_opens": 12,
+              "teacher_bytes": 63570944,
+              "teacher_opens": 4,
+              "response_bytes": 94,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "3": "i1"
+              },
+              "328": {
+                "3": "oct-bartowski"
+              },
+              "156": {
+                "3": "oct-bartowski"
+              },
+              "96": {
+                "3": "unsloth"
+              }
+            },
+            "response_sha256": "75f453b482f17952c5f72781ee6cc95af2bade7c3464d2624b52d06aee0bc96d"
+          }
+        ]
+      }
+    },
+    {
+      "repetition": 4,
+      "order": "BA",
+      "start_unix": 1796742144.8780024,
+      "host_before": {
+        "load": "unavailable"
+      },
+      "host_after": {
+        "load": "unavailable"
+      },
+      "runs": {
+        "B": [
+          {
+            "session": "april",
+            "mode": "B",
+            "wall": 3.152258400004939,
+            "cpu": 3.125,
+            "charge": {
+              "candidate_bytes": 762842112,
+              "candidate_opens": 24,
+              "teacher_bytes": 63570944,
+              "teacher_opens": 4,
+              "response_bytes": 200,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "unsloth"
+              },
+              "328": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "156": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "96": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "target-U"
+              }
+            },
+            "response_sha256": "f7ff375303ced93d00455c0f90996a85d9684714f8e317011776b55ef3315539"
+          },
+          {
+            "session": "october",
+            "mode": "B",
+            "wall": 1.9644068999987212,
+            "cpu": 1.828125,
+            "charge": {
+              "candidate_bytes": 381421056,
+              "candidate_opens": 12,
+              "teacher_bytes": 63570944,
+              "teacher_opens": 4,
+              "response_bytes": 94,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "3": "i1"
+              },
+              "328": {
+                "3": "oct-bartowski"
+              },
+              "156": {
+                "3": "oct-bartowski"
+              },
+              "96": {
+                "3": "unsloth"
+              }
+            },
+            "response_sha256": "75f453b482f17952c5f72781ee6cc95af2bade7c3464d2624b52d06aee0bc96d"
+          }
+        ],
+        "A": [
+          {
+            "session": "april",
+            "mode": "A",
+            "wall": 15.65417460000026,
+            "cpu": 15.375,
+            "charge": {
+              "candidate_bytes": 762842112,
+              "candidate_opens": 24,
+              "teacher_bytes": 353488,
+              "teacher_opens": 4,
+              "response_bytes": 200,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "unsloth"
+              },
+              "328": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "156": {
+                "0": "target",
+                "1": "target-B",
+                "2": "target-U"
+              },
+              "96": {
+                "0": "naive",
+                "1": "target-B",
+                "2": "target-U"
+              }
+            },
+            "response_sha256": "f7ff375303ced93d00455c0f90996a85d9684714f8e317011776b55ef3315539"
+          },
+          {
+            "session": "october",
+            "mode": "A",
+            "wall": 12.884892000001855,
+            "cpu": 12.71875,
+            "charge": {
+              "candidate_bytes": 381421056,
+              "candidate_opens": 12,
+              "teacher_bytes": 353488,
+              "teacher_opens": 4,
+              "response_bytes": 94,
+              "response_writes": 1
+            },
+            "answers": {
+              "82": {
+                "3": "i1"
+              },
+              "328": {
+                "3": "oct-bartowski"
+              },
+              "156": {
+                "3": "oct-bartowski"
+              },
+              "96": {
+                "3": "unsloth"
+              }
+            },
+            "response_sha256": "75f453b482f17952c5f72781ee6cc95af2bade7c3464d2624b52d06aee0bc96d"
+          }
+        ]
+      }
+    }
+  ],
+  "paired_differences": {
+    "wall": [
+      -23.286849200005236,
+      -23.691664399993897,
+      -25.849241999996593,
+      -23.422401299998455
+    ],
+    "cpu": [
+      -22.578125,
+      -23.125,
+      -25.046875,
+      -23.140625
+    ]
+  },
+  "median_difference": {
+    "wall": -23.557032849996176,
+    "cpu": -23.1328125
+  }
+}
