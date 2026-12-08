@@ -1,5 +1,7 @@
 # 两两比较何时足以保证模型选择？
 
+**本地同稿双评为 6/6（强接收）与 5/6（接收），两人置信度均为 4/5。** 英文论文受审提交为 \`a4260b50f94aabf9379f4742df30e3cae7e21aac\`。49 张核心表共 39,941 字节，标准 UTF-8/LF SHA-256 为 \`804f9a1afe6335954518de761a7c6dd357e6eceed44b20271c124e652f1d23f0\`。[强接收原评](research/prospective-audit/reviews/46b260c-returning-decision.md) · [接收原评](research/prospective-audit/reviews/46b260c-returning-menu.md)
+
 一个真实 Qwen 量化目录给出了可逐文件复查的反例。在同一段文本和 0.0114 nat 容差下，全部十五对文件各自都有合格选择，一个三元菜单却没有。按三项已算出的概率随机选文件，最坏期望超额仅 0.00685435 nat。另一个真实运营者的公开数表则允许严格证明，在任意容差及全部 65,535 个菜单上，两两测试都足够。两项外推到 24 篇新文档的预测均失败。 [新实验、证明与复算](research/prospective-audit/selfrun-common-input/external-demand/natural-menu-audit/README.md) · [当前英文论文](paper/main.pdf) · [中文报告](research/prospective-audit/中文报告.pdf)
 
 ## 教师缓存、实际成本与早期检验
