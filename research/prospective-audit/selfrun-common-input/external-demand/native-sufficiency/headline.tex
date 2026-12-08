@@ -1,0 +1,11 @@
+\begin{thm}[A storage threshold for future native comparisons]\label{thm:native-storage}
+Let \(V=248320\) and \(N=147838\), the dimensions of the public Qwen cache. Suppose a deterministic writer sees the teacher and a reader must choose between two subsequent candidate tables using the saved bits. Measure excess by the mean double-precision KLD reported by the pinned scalar evaluator. If every teacher row has at most \(108810\) active coordinates, \(8V+64\) bits per row suffice for exact scoring. Over all physically writable teacher rows, guaranteeing expected excess at most \(10^{-4}\) requires more than \(9.3916\,NV\) bits in total, even if each future candidate row has only two logit values less than 71 apart.
+\end{thm}
+
+\begin{proof}[Proof sketch]
+On a sparse row the writer encodes the active subset by its rank among subsets of that size, followed by the corresponding 16-bit words. Charging for the native header, subset size and target word gives the stated threshold. All 64 sampled public rows satisfy it; their largest active set has 46,689 entries.
+
+For the lower bound, permute 2,048 teacher logit levels on each row, keeping the multiplicities fixed. Every permutation passes through the original writer with the same header. A Hamming packing gives more than \(2^{9.3916NV}\) panels differing on over a tenth of all coordinates. For any two panels with the same message, construct a common two-action menu. On each row assign the two logit levels using the half of the vocabulary with the largest signed teacher-weight differences. The candidates have the same rounded normalizer, and their scores favor opposite actions in the two panels by more than \(0.00029079\). Any reader lottery incurs at least half that excess in one panel. The arithmetic certificate and packing argument are in Appendix~\ref{app:native-limits}.
+\end{proof}
+
+The separating menu may depend on the colliding teacher panels. A pair fixed before writing would need only its winner bit. The bound concerns a reader required to act without another teacher evaluation and allows independently varying teacher and candidate rows. Its proof makes no frequency or reachability assumption for trained checkpoints.

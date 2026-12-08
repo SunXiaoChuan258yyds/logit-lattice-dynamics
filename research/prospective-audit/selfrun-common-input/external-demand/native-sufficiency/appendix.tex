@@ -1,0 +1,90 @@
+\section{Information needed by the native evaluator}\label{app:native-limits}
+
+\subsection{Orders, numerical differences and labeled losses}
+Let \(N\) be the number of positions and \(V\ge2\) the vocabulary size. Decode a native row to log values \(\ell_{ij}\), and put
+\(w_{ij}=\exp(\ell_{ij})\mathbf1_{\{\ell_{ij}>-16\}}\), \(m_i=\sum_j w_{ij}\).
+With \(0\log0=0\), the real-valued score and its difference on two candidates are
+\[
+ K_w(q)=\frac1N\sum_{i,j}\bigl(w_{ij}\log w_{ij}-w_{ij}\log q_{ij}\bigr),
+ \qquad
+ D_w(A,B)=K_w(A)-K_w(B)=\frac1N\sum_i\langle w_i,d_i\rangle,\quad
+ d_i=\log(q_i^B/q_i^A).
+\]
+Here division and logarithms act coordinatewise. Each candidate may choose any strictly positive probability row at each position independently. The logarithmic scoring rule is classical
+(\href{https://doi.org/10.1198/016214506000001437}{Gneiting and Raftery, 2007}).
+The native cutoff leaves the mass \(m_i\) unnormalized.
+
+\begin{prop}\label{prop:native-orders}
+Two panels have the same weak order on all candidates, including ties, exactly when \(w'=cw\) for a single \(c>0\). All numerical differences agree exactly when \(w'=w\). For fixed \(\gamma>0\), the sets of actions within \(\gamma\) of optimal agree on every finite menu exactly when \(w'=w\).
+\end{prop}
+\begin{proof}
+A vector \(d\) is a feasible row of log ratios exactly when it is zero or \(\min_j d_j<0<\max_j d_j\). Indeed, \(q^A>0\) must give \(\sum_jq^A_j e^{d_j}=1\), and such weights exist whenever 1 lies strictly between the extreme values. Then \(q^B_j=q^A_j e^{d_j}\). Either sign and every positive multiple of a feasible vector remain feasible.
+
+Vary a single row. Zero mass gives only ties. Every positive-mass row admits a strict comparison: take mixed-sign \(d\) positive on a positive-weight coordinate and sufficiently close to zero on the rest. Thus two panels with identical orders have the same positive-mass positions. At such a position write \(P=w_i/m_i\), \(P'=w'_i/m'_i\). If \(P(S)\ne P'(S)\) for some set \(S\), then \(d=\mathbf1_S-(P(S)+P'(S))/2\) is feasible and gives opposite strict comparisons. Hence \(P=P'\). By scaling a strict comparison, its expectation under \(P\) can be any prescribed real \(a_i\). Independence of positions yields the linear forms \(\sum_i m_i a_i\) and \(\sum_i m_i'a_i\) on all real vectors on the positive-mass positions. Equality of their weak orders gives the same kernel and orientation, hence a common positive multiplier. Conversely that multiplier preserves every difference's sign; a zero panel has only ties.
+
+A strict difference determines the multiplier when numerical differences agree. If two numerical differences disagree, scaling the feasible contrasts also makes their discrepancy exceed any fixed additive error. For acceptable sets, enlarge any comparison on which the signs differ until every strict gap exceeds \(\gamma\). If the signs agree but \(c\ne1\), scale a strict gap until \(\gamma\) is strictly between its two magnitudes. In either case the two-action acceptable sets differ. Selecting one acceptable action poses a weaker question: the same optimizer works for all positive multiples.
+\end{proof}
+
+For absolute \(K_w\), its candidate-independent term is already determined by \(w\). There is also a sharp bounded-query error statement. If \(\widehat w\) has the same mass as \(w\) on each row and \(\max d_i-\min d_i\le B\), then
+\[
+ \sup_{A,B'\,:\,\operatorname{osc}(\log(q_i^{B'}/q_i^A))\le B\;\forall i}
+ \left|D_w(A,B')-D_{\widehat w}(A,B')\right|
+ =\frac{B}{2N}\sum_i\|w_i-\widehat w_i\|_1 .
+\]
+Subtract the midrange of \(d_i\) against each zero-sum residual to get the upper bound. Equality follows by taking \(+B/2\) and \(-B/2\) on positive and negative residual entries, respectively, and a zero vector on unchanged rows. Each nonzero residual has both signs, so these log ratios are feasible. The writer can retain one scalar, the summed residual norm, to certify every allowed comparison.
+
+\paragraph{Perplexity and its correlation.}
+For fixed next-token labels \(y_i\), let \(u_i=-\log q_{i,y_i}\), \(b_i=-\ell_{i,y_i}\).
+Candidate and base perplexities are \(e^{\bar u}\) and \(e^{\bar b}\). For nonconstant \(u,b\), their per-token log-loss correlation is the inner product of their centered unit vectors. Every centered direction is attainable by adding a constant to give \(u_i>0\), setting \(q_{i,y_i}=e^{-u_i}\), and distributing the remaining probability. Thus knowing the correlation for every such candidate identifies \(b\) exactly up to \(b'=a b+t\mathbf1\), \(a>0\). A constant vector has undefined correlation. The native program forms products in binary32, estimates uncertainties only for counts greater than ten and uses their product as the correlation denominator. These finite-arithmetic diagnostics require the decoded value at the target, including an inactive target.
+See the \href{https://github.com/ggml-org/llama.cpp/blob/845648f8a0a74c018feeb2209df046b16cb7522a/tools/perplexity/perplexity.cpp\#L1752-L1769}{moment calculation} and \href{https://github.com/ggml-org/llama.cpp/blob/845648f8a0a74c018feeb2209df046b16cb7522a/tools/perplexity/perplexity.cpp\#L1902-L1917}{reported correlation}.
+
+\subsection{Two exact representations of the executed truncation}
+The \href{https://github.com/ggml-org/llama.cpp/blob/845648f8a0a74c018feeb2209df046b16cb7522a/tools/perplexity/perplexity.cpp\#L78-L106}{b13032 writer} clips raw logits at 16 below their maximum and quantizes onto 16-bit words. The \href{https://github.com/ggml-org/llama.cpp/blob/845648f8a0a74c018feeb2209df046b16cb7522a/tools/perplexity/perplexity.cpp\#L195-L247}{reader} decodes a word \(h_j\) to \(\ell_j=\operatorname{fl}(b+\operatorname{fl}(s h_j))\) on the scalar backend, where \(s,b\) are the row header. It adds a term only for \(\ell_j>-16\). It computes the candidate normalizer \(C\) on the full vocabulary and accumulates the rounded terms
+\(\operatorname{fl}(\operatorname{expf}(\ell_j)\operatorname{fl}(\operatorname{fl}(\ell_j-z_j)+C))\) in binary64. Here \(\operatorname{fl}\) rounds to binary32.
+
+One representation stores the active IDs and their decoded values, the target value and the first teacher maximum. Traversal in the original vocabulary order reproduces each addition. The second keeps the header, active words, target and first maximum and sets any discarded word to zero. Because \(s\ge0\), replacing a word by zero can only lower its decoded value. Discarded words stay inactive, and the earliest maximum and target survive. Our implementation also retains a one-ulp guard around the cutoff for fused and unfused decoding. Both paths agree with the original routine on the tested backend, including the float history cast and per-token diagnostic moments. The source, compiler, math library and contraction settings are fixed for this statement. The historical producer's compiler is unknown.
+
+Real rank equivalence can fail for the executable. At \(V=1024\) let the teacher have one zero logit and all others \(-17\), or all others \(-18\). Both genuine files have just the first coordinate active, with different positive mass. Two constant candidate rows at \(-1024\) and \(-430.538970947265625\) have identical real probabilities. Their executed KLD differences are \(-2^{-15}\) and \(+2^{-15}\) on the two files. The unrounded ray in Proposition~\ref{prop:native-orders} therefore cannot characterize machine order. The certificate \texttt{oracle-check.json} records both score pairs.
+
+\subsection{Fixed-width coding on sparse and dense rows}
+Use the \href{https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/blob/f2fa3acba8fd6dafdf49195117753b1eb789bd29/logits/Qwen3.5-4B.logits}{public archive}'s \(V=248320,\ N=386\cdot383=147838\). Labels and row identities are shared. On a row with \(k\) active words, enumerating their subset
+(\href{https://doi.org/10.1109/TIT.1973.1054929}{Cover, 1973}) gives a sufficient length in bits of
+\[
+ 64+18+\left\lceil\log_2\binom{V}{k}\right\rceil+16k+16+18\,\mathbf1_{\{k=0\}} .
+\]
+This pays for the header, count, subset, active values and target word. When \(k>0\), the earliest maximum is available on the support. The lengths at \(k=108810,108811\) are \(1,986,624\) and \(1,986,641\). The formula increases up to \(V/2\) for \(k\ge1\); above \(V/2\) the words alone exceed the payload. Thus \(k\le108810\) suffices for \(8V+64\). Our 64 sampled rows ranged from 57 to 46,689 active words. The count bounds a representation's size; the implemented packets have their own framing and measured sizes.
+
+For one physical family an exact minimum is available. Give \(k\) teacher logits value zero and all others \(-128\), with \(1\le k<V\). The source exponentials are one and zero. The two decoded words straddle the active cutoff (equality on the inactive side is allowed), as checked for every \(k\). Suppress a single candidate coordinate first to \(-2^{45}\), then to \(-2^{46}\), keeping the others at zero. The partition is identical. An inactive coordinate gives a bitwise tie. On an active coordinate its rounded term grows by \(2^{45}p>3.5\times10^6\), where \(p\) is its rounded exponential. The two binary64 summation errors together are below 12,000 using \(p<3\) and ordinary summands bounded by 60. Hence the weak order identifies every active ID. Conversely the subset reconstructs the entire input to the writer. The exact cost on this known family is \(\lceil\log_2\binom Vk\rceil\) bits.
+
+\begin{proof}[Proof of the lower bound in Theorem~\ref{thm:native-storage}]
+A deterministic writer sends a fixed-length message. A reader receiving the message and a later two-action menu must choose an action without another teacher lookup. The objective is expected excess over the smaller mean of the per-token binary64 KLD values. We allow arbitrary source rows and construct a common menu for each pair of colliding panels.
+
+\emph{Number of panels.}
+Take \(m=2048\) teacher levels \(\operatorname{fl}(s/(m-1))\), \(0\le s<m\), with multiplicities \(c_s\) equal to \(\lfloor V/m\rfloor\) or \(\lceil V/m\rceil\), the larger counts first. Source exponentials after maximum subtraction lie in \([1/4,1]\) on the \(2^{-25}\) grid. Their integer sum in grid units is below \(2^{53}\). Every permutation thus gives the same header. All decoded levels survive the strict cutoff. Write \(p_j=\operatorname{expf}(\ell_j)\); enumeration verifies a smallest adjacent gap \(\delta>1.14550857\cdot10^{-9}\) and fixed row mass \(M=0.9999997677675765\) to the digits shown. There are \(T=V!/\prod_s c_s!\) assignments per row, with \(\lfloor\log_2 T\rfloor=2721722\).
+
+In \(T^N\) greedily retain one panel and remove its Hamming ball of radius \(\lfloor\rho NV\rfloor\), \(\rho=0.1\). By the binomial entropy bound, each ball has at most \(2^{NV[H_2(\rho)+\rho\log_2(m-1)]}\) assignments, where \(H_2\) is binary entropy in bits. This is \href{https://doi.org/10.1002/j.1538-7305.1952.tb01393.x}{Gilbert's packing argument}. The log cardinality per coordinate exceeds
+\[
+ R=\lfloor\log_2 T\rfloor/V-H_2(\rho)-\rho\log_2(m-1)>9.3916177156 .
+\]
+Distinct retained panels differ on more than \(\rho NV\) coordinates.
+
+\emph{One menu for two panels.}
+On each row of two such panels take the set \(S\) of the largest \(V/2\) values of \(p-p'\). Then \(p(S)-p'(S)\ge\|p-p'\|_1/4\): if at least half the coordinates are positive the top half captures at least half the positive mass, and otherwise the bottom half captures at least half the negative mass in magnitude. Set \(t=(p(S)+p'(S))/(2M)\) and round \(96t\) to the nearest \(u\) on the \(2^{-14}\) grid. Candidate A takes logits \(-(96-u)\) on \(S\) and zero elsewhere; candidate B takes zero on \(S\) and \(-u\) elsewhere. The extrema of the 2048 weights give \(25.8183<96t,96(1-t)<70.1817\), so both raw oscillations are below 71. Their logit difference is \(96\mathbf1_S-u\). With a common normalizer, the two contrasts have opposite signs before rounding the scores, with mean margins at least
+\[
+ 96\rho V\delta/8-M2^{-15}.
+\]
+Indeed the midpoint \(t\) gives half the difference of the set masses with opposite signs, and every changed coordinate contributes at least \(\delta\) to the summed absolute difference.
+
+\emph{Finite arithmetic.}
+Fix Windows x64 UCRT, round-to-nearest, separate binary32 multiply and add, and binary64 accumulation. Each candidate partition has \(V/2\) unit exponentials and \(V/2\) small ones. The largest \(\operatorname{expf}(-u)\) on all 753,665 grid inputs in \([25,71]\) is below \(1.388795\cdot10^{-11}\). Monotonicity of addition bounds the partition below by \(V/2\). The positive-sum bound gives an upper endpoint no larger than \(124160.000005148\), using the unrounded maximum in the computation. Across all 353,722 binary64 numbers in the resulting interval, the rounded log has one binary32 value, \(C=11.729326248168945\). This covers every permutation and makes the two normalizers equal.
+
+For each summand \(|\ell-z|<64\) and \(|\ell-z+C|<72\). The first addition, second addition and product together contribute at most \(p(2^{-19}+2^{-18}+72\cdot2^{-24})\) absolute error. Put \(\gamma_j=j/(2^{53}-j)\). Row summation costs at most \(73M\gamma_V\), and aggregation including division costs at most \(73M(1+\gamma_V)\gamma_{N+2}\) on the mean. Per action these bounds give less than \(1.002\cdot10^{-5}\) for expression and row errors and \(1.199\cdot10^{-9}\) for aggregate error. Deducting both actions' errors from the preceding margin gives a gap greater than \(0.00029079\). Identical messages induce the same lottery on the common menu; one panel incurs expected excess above \(0.00014539\). Every packed panel therefore needs a distinct message. The numerical certificates \texttt{bounded-machine.json} and \texttt{bounded-packing.json} are reproduced by the artifact's \texttt{bounded\_machine.py} and \texttt{bounded.py}; \texttt{independent\_check.py} recomputes the rate, grid bounds and margin.
+\end{proof}
+
+\paragraph{A narrower range for the real score.}
+For real weights \(w_j=e^{\ell_j}\), take \(S=\{j:w_j>w'_j\}\) on differing rows and \(t=(w(S)+w'(S))/(2M)\) for their common mass \(M\). The log ratio \(16(\mathbf1_S-t)\) gives opposite margins \(4\|w-w'\|_1\). Raw logits \(a\mathbf1_S,(a+16)\mathbf1_S\) realize it for \(e^a=(V-k)(e^{16t}-1)/[k(e^{16}-e^{16t})]\), \(k=|S|\). The quotient \((e^{16t}-1)/(e^{16}-e^{16t})\) divided by \(t/(1-t)\) is a ratio of mean exponential slopes in \([e^{-16},1]\). The teacher weight ratio bounds \((V-k)t/[k(1-t)]\) between \(e^{-1.01}\) and \(e^{1.01}\). Thus both raw oscillations are at most 17.01. Real weight spacing above \(1.14539718\cdot10^{-9}\) gives mean margin above \(0.00011377\) at \(\rho=0.1\).
+
+\paragraph{Allowing arbitrarily large candidate logits.}
+Taking \(m=65536\) instead gives 51,712 levels repeated four times and 13,824 repeated three times. Distinct permutations reverse at least one strict pair of coordinate levels: a common sorted list split at the fixed tier sizes would give identical assignments. Compare suppressing either of these two coordinates to \(-2^{45}\) with all other logits zero. The candidate normalizer is the same in both actions. Replacing the ordinary rounded term by its suppressed term increases the score by a quantity whose adjacent-level spacings all exceed \(1287.9999\). The row summation error is below \(0.006330\) per action. Using identical candidates on all other rows leaves a panel gap above \(0.0087121\), including reduction error. Thus the unrestricted row family requires \(\lceil\log_2(V!/((4!)^{51712}(3!)^{13824}))\rceil=3,819,280\) fixed bits, over 15.38 bits per coordinate. The finite enumeration and one physical adjacent-swap check are in \texttt{count.py} and \texttt{machine-bound.json}.
+
+The packing allows independently varying rows; observed checkpoint frequencies and recovery from a known output head require their own assumptions. Prior analyses treat bias in top-\(k\) supervision (\href{https://aclanthology.org/2025.acl-long.885/}{Anshumann et al., 2025}), identification under censored access (\href{https://arxiv.org/abs/2605.10407v1}{Nie et al., 2026}), and recovery with a shared low-dimensional head (\href{https://arxiv.org/abs/2610.15589v1}{Khanbayov and Kurban, 2026}).
