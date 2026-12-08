@@ -10,8 +10,6 @@ import sys
 from threading import Lock
 import time
 
-import requests
-
 HERE=Path(__file__).resolve().parent
 ROOT=next(p for p in HERE.parents if (p/"paper/main.tex").is_file())
 DATA=ROOT.parent/"native-holdout-paid-pilot"/"devvexus"
@@ -74,6 +72,7 @@ def cpu_guard():
 
 
 def retrieve(first,last,path,kind):
+    import requests
     size=last-first+1
     if path.exists():
         if path.stat().st_size!=size:

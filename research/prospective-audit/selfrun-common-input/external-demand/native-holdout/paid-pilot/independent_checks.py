@@ -9,7 +9,6 @@ import sys
 
 from decision import crossing,value
 from input import HERE,ROOT
-from pilot_eval import archive,bind
 
 
 def small():
@@ -50,6 +49,7 @@ def small():
 
 def fixture():
     import numpy as np
+    from pilot_eval import archive
     sys.path.insert(0,str(HERE.parents[1]/"native-sufficiency"))
     from native_oracle import SOURCE,ZIG,subset
     sys.path.insert(0,str(ROOT/"research/prospective-audit/native/orbits"))
@@ -90,6 +90,10 @@ def fixture():
 
 
 if __name__=="__main__":
+    if "--small-only" in sys.argv:
+        print(json.dumps(small(),indent=2))
+        raise SystemExit(0)
+    from pilot_eval import bind
     bind()
     result=dict(small=small(),native=fixture())
     print(json.dumps(result,indent=2))
