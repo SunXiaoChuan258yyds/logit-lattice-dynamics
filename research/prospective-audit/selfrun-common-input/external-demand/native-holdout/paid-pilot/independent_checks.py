@@ -44,7 +44,26 @@ def small():
                 lag=value("wait",q,e,k)
                 for c in (0,1,8,13,1000):
                     assert ((g-c>lag)==(q-e>max(F(c),F(q+c,k))))
-    return dict(exact_products_checked=reference,true_total_ever_crossed=exact_events)
+    n,h=18,5
+    def enumerate_paths(used,high,left,right):
+        remaining=n-used
+        hi=h-high
+        if max(left,right)>=40:return math.comb(remaining,hi)
+        if not remaining:return 0
+        mu=F(hi*30+(remaining-hi)*13,remaining)
+        hit_count=0
+        for x,count in ((13,remaining-hi),(30,hi)):
+            if count==0:continue
+            a=1 if mu==30 else F(1,10)+F(9,10)*(30-x)/(30-mu)
+            b=F(1,10)+F(9,10)*x/mu
+            hit_count+=enumerate_paths(used+1,high+int(x==30),left*a,right*b)
+        return hit_count
+    paths=math.comb(n,h)
+    rare=enumerate_paths(0,0,F(1),F(1))
+    assert 0<rare and F(rare,paths)<=F(1,20)
+    return dict(exact_products_checked=reference,first_small_cases_ever_crossed=exact_events,
+                rare_crossing_example=dict(N=n,high=h,distinct_orders=paths,ever_crossed=rare,
+                exact_two_direction_false_crossing_rate=str(F(rare,paths))))
 
 
 def fixture(v=8192,context=4,chunks=1000):
