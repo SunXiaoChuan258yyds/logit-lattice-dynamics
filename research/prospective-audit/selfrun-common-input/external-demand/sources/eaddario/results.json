@@ -1,0 +1,4161 @@
+{
+  "census": {
+    "cards": 36,
+    "classes": {
+      "primary named comparison": 16,
+      "quality ladder without a named quality-table comparator": 15,
+      "separate quantizer-method evidence": 5
+    },
+    "files": 492
+  },
+  "comparator": {
+    "bartowski": {
+      "KL_and_PPL": {
+        "both comparator": 6,
+        "both optimized": 5,
+        "incomparable": 4
+      },
+      "KL_and_rho": {
+        "both comparator": 6,
+        "both optimized": 9
+      },
+      "cards": 15,
+      "larger_kld": {
+        "metric_ties": 0,
+        "predictions": 14,
+        "strict_hits": 7
+      },
+      "larger_ppl": {
+        "metric_ties": 0,
+        "predictions": 14,
+        "strict_hits": 11
+      },
+      "larger_rho": {
+        "metric_ties": 0,
+        "predictions": 14,
+        "strict_hits": 7
+      },
+      "optimized_kld": {
+        "comparator": 6,
+        "optimized": 9
+      },
+      "optimized_ppl": {
+        "comparator": 10,
+        "optimized": 5
+      },
+      "optimized_rho": {
+        "comparator": 6,
+        "optimized": 9
+      },
+      "pairs": 15,
+      "size_comparison": {
+        "comparator": 13,
+        "optimized": 1,
+        "tie": 1
+      }
+    },
+    "naive": {
+      "KL_and_PPL": {
+        "both comparator": 1,
+        "both optimized": 1,
+        "incomparable": 1
+      },
+      "KL_and_rho": {
+        "both comparator": 1,
+        "both optimized": 2
+      },
+      "cards": 3,
+      "larger_kld": {
+        "metric_ties": 0,
+        "predictions": 2,
+        "strict_hits": 1
+      },
+      "larger_ppl": {
+        "metric_ties": 0,
+        "predictions": 2,
+        "strict_hits": 0
+      },
+      "larger_rho": {
+        "metric_ties": 0,
+        "predictions": 2,
+        "strict_hits": 1
+      },
+      "optimized_kld": {
+        "comparator": 1,
+        "optimized": 2
+      },
+      "optimized_ppl": {
+        "comparator": 2,
+        "optimized": 1
+      },
+      "optimized_rho": {
+        "comparator": 1,
+        "optimized": 2
+      },
+      "pairs": 3,
+      "size_comparison": {
+        "comparator": 1,
+        "optimized": 1,
+        "unresolved": 1
+      }
+    },
+    "unsloth": {
+      "KL_and_PPL": {
+        "both comparator": 4,
+        "both optimized": 6,
+        "incomparable": 1
+      },
+      "KL_and_rho": {
+        "both comparator": 4,
+        "both optimized": 7
+      },
+      "cards": 11,
+      "larger_kld": {
+        "metric_ties": 0,
+        "predictions": 11,
+        "strict_hits": 5
+      },
+      "larger_ppl": {
+        "metric_ties": 0,
+        "predictions": 11,
+        "strict_hits": 6
+      },
+      "larger_rho": {
+        "metric_ties": 0,
+        "predictions": 11,
+        "strict_hits": 5
+      },
+      "optimized_kld": {
+        "comparator": 4,
+        "optimized": 7
+      },
+      "optimized_ppl": {
+        "comparator": 5,
+        "optimized": 6
+      },
+      "optimized_rho": {
+        "comparator": 4,
+        "optimized": 7
+      },
+      "pairs": 11,
+      "size_comparison": {
+        "comparator": 10,
+        "optimized": 1
+      }
+    }
+  },
+  "first_complete_periods": {
+    "annual": {
+      "2025": {
+        "KL_and_PPL": {
+          "both comparator": 11,
+          "both optimized": 2,
+          "incomparable": 3
+        },
+        "KL_and_rho": {
+          "both comparator": 11,
+          "both optimized": 5
+        },
+        "cards": 10,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 15,
+          "strict_hits": 10
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 15,
+          "strict_hits": 13
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 15,
+          "strict_hits": 10
+        },
+        "optimized_kld": {
+          "comparator": 11,
+          "optimized": 5
+        },
+        "optimized_ppl": {
+          "comparator": 14,
+          "optimized": 2
+        },
+        "optimized_rho": {
+          "comparator": 11,
+          "optimized": 5
+        },
+        "pairs": 16,
+        "size_comparison": {
+          "comparator": 15,
+          "unresolved": 1
+        }
+      },
+      "2026": {
+        "KL_and_PPL": {
+          "both optimized": 10,
+          "incomparable": 3
+        },
+        "KL_and_rho": {
+          "both optimized": 13
+        },
+        "cards": 6,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 12,
+          "strict_hits": 3
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 12,
+          "strict_hits": 4
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 12,
+          "strict_hits": 3
+        },
+        "optimized_kld": {
+          "optimized": 13
+        },
+        "optimized_ppl": {
+          "comparator": 3,
+          "optimized": 10
+        },
+        "optimized_rho": {
+          "optimized": 13
+        },
+        "pairs": 13,
+        "size_comparison": {
+          "comparator": 9,
+          "optimized": 3,
+          "tie": 1
+        }
+      }
+    },
+    "earlier": {
+      "KL_and_PPL": {
+        "both comparator": 7,
+        "incomparable": 1
+      },
+      "KL_and_rho": {
+        "both comparator": 7,
+        "both optimized": 1
+      },
+      "cards": 6,
+      "larger_kld": {
+        "metric_ties": 0,
+        "predictions": 7,
+        "strict_hits": 6
+      },
+      "larger_ppl": {
+        "metric_ties": 0,
+        "predictions": 7,
+        "strict_hits": 7
+      },
+      "larger_rho": {
+        "metric_ties": 0,
+        "predictions": 7,
+        "strict_hits": 6
+      },
+      "optimized_kld": {
+        "comparator": 7,
+        "optimized": 1
+      },
+      "optimized_ppl": {
+        "comparator": 8
+      },
+      "optimized_rho": {
+        "comparator": 7,
+        "optimized": 1
+      },
+      "pairs": 8,
+      "size_comparison": {
+        "comparator": 7,
+        "unresolved": 1
+      }
+    },
+    "early_inclusive": "2025-06-29",
+    "later": {
+      "KL_and_PPL": {
+        "both comparator": 4,
+        "both optimized": 12,
+        "incomparable": 5
+      },
+      "KL_and_rho": {
+        "both comparator": 4,
+        "both optimized": 17
+      },
+      "cards": 10,
+      "larger_kld": {
+        "metric_ties": 0,
+        "predictions": 20,
+        "strict_hits": 7
+      },
+      "larger_ppl": {
+        "metric_ties": 0,
+        "predictions": 20,
+        "strict_hits": 10
+      },
+      "larger_rho": {
+        "metric_ties": 0,
+        "predictions": 20,
+        "strict_hits": 7
+      },
+      "optimized_kld": {
+        "comparator": 4,
+        "optimized": 17
+      },
+      "optimized_ppl": {
+        "comparator": 9,
+        "optimized": 12
+      },
+      "optimized_rho": {
+        "comparator": 4,
+        "optimized": 17
+      },
+      "pairs": 21,
+      "size_comparison": {
+        "comparator": 17,
+        "optimized": 3,
+        "tie": 1
+      }
+    },
+    "monthly": {
+      "2025-04": {
+        "KL_and_PPL": {
+          "both comparator": 3
+        },
+        "KL_and_rho": {
+          "both comparator": 3
+        },
+        "cards": 2,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 2,
+          "strict_hits": 2
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 2,
+          "strict_hits": 2
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 2,
+          "strict_hits": 2
+        },
+        "optimized_kld": {
+          "comparator": 3
+        },
+        "optimized_ppl": {
+          "comparator": 3
+        },
+        "optimized_rho": {
+          "comparator": 3
+        },
+        "pairs": 3,
+        "size_comparison": {
+          "comparator": 2,
+          "unresolved": 1
+        }
+      },
+      "2025-05": {
+        "KL_and_PPL": {
+          "both comparator": 1,
+          "incomparable": 1
+        },
+        "KL_and_rho": {
+          "both comparator": 1,
+          "both optimized": 1
+        },
+        "cards": 2,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 2,
+          "strict_hits": 1
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 2,
+          "strict_hits": 2
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 2,
+          "strict_hits": 1
+        },
+        "optimized_kld": {
+          "comparator": 1,
+          "optimized": 1
+        },
+        "optimized_ppl": {
+          "comparator": 2
+        },
+        "optimized_rho": {
+          "comparator": 1,
+          "optimized": 1
+        },
+        "pairs": 2,
+        "size_comparison": {
+          "comparator": 2
+        }
+      },
+      "2025-06": {
+        "KL_and_PPL": {
+          "both comparator": 3
+        },
+        "KL_and_rho": {
+          "both comparator": 3
+        },
+        "cards": 2,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 3,
+          "strict_hits": 3
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 3,
+          "strict_hits": 3
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 3,
+          "strict_hits": 3
+        },
+        "optimized_kld": {
+          "comparator": 3
+        },
+        "optimized_ppl": {
+          "comparator": 3
+        },
+        "optimized_rho": {
+          "comparator": 3
+        },
+        "pairs": 3,
+        "size_comparison": {
+          "comparator": 3
+        }
+      },
+      "2025-07": {
+        "KL_and_PPL": {
+          "both comparator": 4
+        },
+        "KL_and_rho": {
+          "both comparator": 4
+        },
+        "cards": 2,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 4,
+          "strict_hits": 4
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 4,
+          "strict_hits": 4
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 4,
+          "strict_hits": 4
+        },
+        "optimized_kld": {
+          "comparator": 4
+        },
+        "optimized_ppl": {
+          "comparator": 4
+        },
+        "optimized_rho": {
+          "comparator": 4
+        },
+        "pairs": 4,
+        "size_comparison": {
+          "comparator": 4
+        }
+      },
+      "2025-12": {
+        "KL_and_PPL": {
+          "both optimized": 2,
+          "incomparable": 2
+        },
+        "KL_and_rho": {
+          "both optimized": 4
+        },
+        "cards": 2,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 4,
+          "strict_hits": 0
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 4,
+          "strict_hits": 2
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 4,
+          "strict_hits": 0
+        },
+        "optimized_kld": {
+          "optimized": 4
+        },
+        "optimized_ppl": {
+          "comparator": 2,
+          "optimized": 2
+        },
+        "optimized_rho": {
+          "optimized": 4
+        },
+        "pairs": 4,
+        "size_comparison": {
+          "comparator": 4
+        }
+      },
+      "2026-01": {
+        "KL_and_PPL": {
+          "both optimized": 2,
+          "incomparable": 1
+        },
+        "KL_and_rho": {
+          "both optimized": 3
+        },
+        "cards": 2,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 3,
+          "strict_hits": 0
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 3,
+          "strict_hits": 1
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 3,
+          "strict_hits": 0
+        },
+        "optimized_kld": {
+          "optimized": 3
+        },
+        "optimized_ppl": {
+          "comparator": 1,
+          "optimized": 2
+        },
+        "optimized_rho": {
+          "optimized": 3
+        },
+        "pairs": 3,
+        "size_comparison": {
+          "comparator": 3
+        }
+      },
+      "2026-02": {
+        "KL_and_PPL": {
+          "both optimized": 4
+        },
+        "KL_and_rho": {
+          "both optimized": 4
+        },
+        "cards": 2,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 4,
+          "strict_hits": 2
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 4,
+          "strict_hits": 2
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 4,
+          "strict_hits": 2
+        },
+        "optimized_kld": {
+          "optimized": 4
+        },
+        "optimized_ppl": {
+          "optimized": 4
+        },
+        "optimized_rho": {
+          "optimized": 4
+        },
+        "pairs": 4,
+        "size_comparison": {
+          "comparator": 2,
+          "optimized": 2
+        }
+      },
+      "2026-04": {
+        "KL_and_PPL": {
+          "both optimized": 4,
+          "incomparable": 2
+        },
+        "KL_and_rho": {
+          "both optimized": 6
+        },
+        "cards": 2,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 5,
+          "strict_hits": 1
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 5,
+          "strict_hits": 1
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 5,
+          "strict_hits": 1
+        },
+        "optimized_kld": {
+          "optimized": 6
+        },
+        "optimized_ppl": {
+          "comparator": 2,
+          "optimized": 4
+        },
+        "optimized_rho": {
+          "optimized": 6
+        },
+        "pairs": 6,
+        "size_comparison": {
+          "comparator": 4,
+          "optimized": 1,
+          "tie": 1
+        }
+      }
+    },
+    "unique_dates": [
+      "2025-04-27",
+      "2025-04-30",
+      "2025-05-03",
+      "2025-05-31",
+      "2025-06-06",
+      "2025-06-29",
+      "2025-07-17",
+      "2025-07-18",
+      "2025-12-28",
+      "2026-01-01",
+      "2026-02-01",
+      "2026-04-10"
+    ]
+  },
+  "last_card_edit_periods": {
+    "annual": {
+      "2025": {
+        "KL_and_PPL": {
+          "both comparator": 11,
+          "incomparable": 1
+        },
+        "KL_and_rho": {
+          "both comparator": 11,
+          "both optimized": 1
+        },
+        "cards": 8,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 11,
+          "strict_hits": 10
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 11,
+          "strict_hits": 11
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 11,
+          "strict_hits": 10
+        },
+        "optimized_kld": {
+          "comparator": 11,
+          "optimized": 1
+        },
+        "optimized_ppl": {
+          "comparator": 12
+        },
+        "optimized_rho": {
+          "comparator": 11,
+          "optimized": 1
+        },
+        "pairs": 12,
+        "size_comparison": {
+          "comparator": 11,
+          "unresolved": 1
+        }
+      },
+      "2026": {
+        "KL_and_PPL": {
+          "both optimized": 12,
+          "incomparable": 5
+        },
+        "KL_and_rho": {
+          "both optimized": 17
+        },
+        "cards": 8,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 16,
+          "strict_hits": 3
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 16,
+          "strict_hits": 6
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 16,
+          "strict_hits": 3
+        },
+        "optimized_kld": {
+          "optimized": 17
+        },
+        "optimized_ppl": {
+          "comparator": 5,
+          "optimized": 12
+        },
+        "optimized_rho": {
+          "optimized": 17
+        },
+        "pairs": 17,
+        "size_comparison": {
+          "comparator": 13,
+          "optimized": 3,
+          "tie": 1
+        }
+      }
+    },
+    "earlier": {
+      "KL_and_PPL": {
+        "both comparator": 9,
+        "incomparable": 1
+      },
+      "KL_and_rho": {
+        "both comparator": 9,
+        "both optimized": 1
+      },
+      "cards": 7,
+      "larger_kld": {
+        "metric_ties": 0,
+        "predictions": 9,
+        "strict_hits": 8
+      },
+      "larger_ppl": {
+        "metric_ties": 0,
+        "predictions": 9,
+        "strict_hits": 9
+      },
+      "larger_rho": {
+        "metric_ties": 0,
+        "predictions": 9,
+        "strict_hits": 8
+      },
+      "optimized_kld": {
+        "comparator": 9,
+        "optimized": 1
+      },
+      "optimized_ppl": {
+        "comparator": 10
+      },
+      "optimized_rho": {
+        "comparator": 9,
+        "optimized": 1
+      },
+      "pairs": 10,
+      "size_comparison": {
+        "comparator": 9,
+        "unresolved": 1
+      }
+    },
+    "early_inclusive": "2025-07-17",
+    "later": {
+      "KL_and_PPL": {
+        "both comparator": 2,
+        "both optimized": 12,
+        "incomparable": 5
+      },
+      "KL_and_rho": {
+        "both comparator": 2,
+        "both optimized": 17
+      },
+      "cards": 9,
+      "larger_kld": {
+        "metric_ties": 0,
+        "predictions": 18,
+        "strict_hits": 5
+      },
+      "larger_ppl": {
+        "metric_ties": 0,
+        "predictions": 18,
+        "strict_hits": 8
+      },
+      "larger_rho": {
+        "metric_ties": 0,
+        "predictions": 18,
+        "strict_hits": 5
+      },
+      "optimized_kld": {
+        "comparator": 2,
+        "optimized": 17
+      },
+      "optimized_ppl": {
+        "comparator": 7,
+        "optimized": 12
+      },
+      "optimized_rho": {
+        "comparator": 2,
+        "optimized": 17
+      },
+      "pairs": 19,
+      "size_comparison": {
+        "comparator": 15,
+        "optimized": 3,
+        "tie": 1
+      }
+    },
+    "monthly": {
+      "2025-04": {
+        "KL_and_PPL": {
+          "both comparator": 3
+        },
+        "KL_and_rho": {
+          "both comparator": 3
+        },
+        "cards": 2,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 2,
+          "strict_hits": 2
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 2,
+          "strict_hits": 2
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 2,
+          "strict_hits": 2
+        },
+        "optimized_kld": {
+          "comparator": 3
+        },
+        "optimized_ppl": {
+          "comparator": 3
+        },
+        "optimized_rho": {
+          "comparator": 3
+        },
+        "pairs": 3,
+        "size_comparison": {
+          "comparator": 2,
+          "unresolved": 1
+        }
+      },
+      "2025-05": {
+        "KL_and_PPL": {
+          "incomparable": 1
+        },
+        "KL_and_rho": {
+          "both optimized": 1
+        },
+        "cards": 1,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 1,
+          "strict_hits": 0
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 1,
+          "strict_hits": 1
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 1,
+          "strict_hits": 0
+        },
+        "optimized_kld": {
+          "optimized": 1
+        },
+        "optimized_ppl": {
+          "comparator": 1
+        },
+        "optimized_rho": {
+          "optimized": 1
+        },
+        "pairs": 1,
+        "size_comparison": {
+          "comparator": 1
+        }
+      },
+      "2025-07": {
+        "KL_and_PPL": {
+          "both comparator": 8
+        },
+        "KL_and_rho": {
+          "both comparator": 8
+        },
+        "cards": 5,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 8,
+          "strict_hits": 8
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 8,
+          "strict_hits": 8
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 8,
+          "strict_hits": 8
+        },
+        "optimized_kld": {
+          "comparator": 8
+        },
+        "optimized_ppl": {
+          "comparator": 8
+        },
+        "optimized_rho": {
+          "comparator": 8
+        },
+        "pairs": 8,
+        "size_comparison": {
+          "comparator": 8
+        }
+      },
+      "2026-01": {
+        "KL_and_PPL": {
+          "both optimized": 4,
+          "incomparable": 3
+        },
+        "KL_and_rho": {
+          "both optimized": 7
+        },
+        "cards": 4,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 7,
+          "strict_hits": 0
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 7,
+          "strict_hits": 3
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 7,
+          "strict_hits": 0
+        },
+        "optimized_kld": {
+          "optimized": 7
+        },
+        "optimized_ppl": {
+          "comparator": 3,
+          "optimized": 4
+        },
+        "optimized_rho": {
+          "optimized": 7
+        },
+        "pairs": 7,
+        "size_comparison": {
+          "comparator": 7
+        }
+      },
+      "2026-02": {
+        "KL_and_PPL": {
+          "both optimized": 4
+        },
+        "KL_and_rho": {
+          "both optimized": 4
+        },
+        "cards": 2,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 4,
+          "strict_hits": 2
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 4,
+          "strict_hits": 2
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 4,
+          "strict_hits": 2
+        },
+        "optimized_kld": {
+          "optimized": 4
+        },
+        "optimized_ppl": {
+          "optimized": 4
+        },
+        "optimized_rho": {
+          "optimized": 4
+        },
+        "pairs": 4,
+        "size_comparison": {
+          "comparator": 2,
+          "optimized": 2
+        }
+      },
+      "2026-05": {
+        "KL_and_PPL": {
+          "both optimized": 4,
+          "incomparable": 2
+        },
+        "KL_and_rho": {
+          "both optimized": 6
+        },
+        "cards": 2,
+        "larger_kld": {
+          "metric_ties": 0,
+          "predictions": 5,
+          "strict_hits": 1
+        },
+        "larger_ppl": {
+          "metric_ties": 0,
+          "predictions": 5,
+          "strict_hits": 1
+        },
+        "larger_rho": {
+          "metric_ties": 0,
+          "predictions": 5,
+          "strict_hits": 1
+        },
+        "optimized_kld": {
+          "optimized": 6
+        },
+        "optimized_ppl": {
+          "comparator": 2,
+          "optimized": 4
+        },
+        "optimized_rho": {
+          "optimized": 6
+        },
+        "pairs": 6,
+        "size_comparison": {
+          "comparator": 4,
+          "optimized": 1,
+          "tie": 1
+        }
+      }
+    },
+    "unique_dates": [
+      "2025-04-27",
+      "2025-04-30",
+      "2025-05-03",
+      "2025-07-01",
+      "2025-07-17",
+      "2025-07-19",
+      "2026-01-02",
+      "2026-02-01",
+      "2026-05-13"
+    ]
+  },
+  "native_check": {
+    "descriptive_nonoverlap_of_two_marginal_95pct_SE_bands": {
+      "kld": 29,
+      "ppl": 6
+    },
+    "matching_scalars": 147,
+    "primary_pairs_with_same_reported_teacher_PPL": 29,
+    "unique_rows": 49
+  },
+  "other_method_pairs": [
+    {
+      "comparator": {
+        "bpw": "4.3600",
+        "kld": "0.129217",
+        "label": "IQ1_M",
+        "line": 130,
+        "ppl": "8.6505",
+        "size_GiB_reported": "4.52"
+      },
+      "comparison": "3. Comparative Performance Tables",
+      "optimized": {
+        "bpw": "3.0416",
+        "kld": "0.463744",
+        "label": "IQ1_M",
+        "line": 130,
+        "ppl": "11.8810",
+        "size_GiB_reported": "3.15"
+      },
+      "provenance": "author-aligned fork and standard method-table row",
+      "repo": "eaddario/IQ2_NL-IQ3_NL-Test-Models",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.5000",
+        "kld": "0.052257",
+        "label": "Q2_K",
+        "line": 131,
+        "ppl": "8.0878",
+        "size_GiB_reported": "4.66"
+      },
+      "comparison": "3. Comparative Performance Tables",
+      "optimized": {
+        "bpw": "2.8046",
+        "kld": "0.432011",
+        "label": "IQ2_NL",
+        "line": 131,
+        "ppl": "11.6323",
+        "size_GiB_reported": "2.91"
+      },
+      "provenance": "author-aligned fork and standard method-table row",
+      "repo": "eaddario/IQ2_NL-IQ3_NL-Test-Models",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8400",
+        "kld": "0.025244",
+        "label": "Q3_K",
+        "line": 132,
+        "ppl": "7.8840",
+        "size_GiB_reported": "5.01"
+      },
+      "comparison": "3. Comparative Performance Tables",
+      "optimized": {
+        "bpw": "3.6722",
+        "kld": "0.078364",
+        "label": "IQ3_NL",
+        "line": 132,
+        "ppl": "8.3177",
+        "size_GiB_reported": "3.81"
+      },
+      "provenance": "author-aligned fork and standard method-table row",
+      "repo": "eaddario/IQ2_NL-IQ3_NL-Test-Models",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.8664",
+        "kld": "0.006809",
+        "label": "Q4_K",
+        "line": 133,
+        "ppl": "7.8034",
+        "size_GiB_reported": "6.08"
+      },
+      "comparison": "3. Comparative Performance Tables",
+      "optimized": {
+        "bpw": "5.8664",
+        "kld": "0.006809",
+        "label": "Q4_K",
+        "line": 133,
+        "ppl": "7.8034",
+        "size_GiB_reported": "6.08"
+      },
+      "provenance": "author reports bit-identical fork and standard",
+      "repo": "eaddario/IQ2_NL-IQ3_NL-Test-Models",
+      "winner": {
+        "kld": "tie",
+        "ppl": "tie",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "6.3562",
+        "kld": "0.003110",
+        "label": "Q5_K",
+        "line": 134,
+        "ppl": "7.7752",
+        "size_GiB_reported": "6.58"
+      },
+      "comparison": "3. Comparative Performance Tables",
+      "optimized": {
+        "bpw": "6.3562",
+        "kld": "0.003110",
+        "label": "Q5_K",
+        "line": 134,
+        "ppl": "7.7752",
+        "size_GiB_reported": "6.58"
+      },
+      "provenance": "author reports bit-identical fork and standard",
+      "repo": "eaddario/IQ2_NL-IQ3_NL-Test-Models",
+      "winner": {
+        "kld": "tie",
+        "ppl": "tie",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "8.2158",
+        "kld": "0.000528",
+        "label": "Q6_K",
+        "line": 135,
+        "ppl": "7.7488",
+        "size_GiB_reported": "8.51"
+      },
+      "comparison": "3. Comparative Performance Tables",
+      "optimized": {
+        "bpw": "8.2158",
+        "kld": "0.000528",
+        "label": "Q6_K",
+        "line": 135,
+        "ppl": "7.7488",
+        "size_GiB_reported": "8.51"
+      },
+      "provenance": "author reports bit-identical fork and standard",
+      "repo": "eaddario/IQ2_NL-IQ3_NL-Test-Models",
+      "winner": {
+        "kld": "tie",
+        "ppl": "tie",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "8.5058",
+        "kld": "0.000388",
+        "label": "Q8_0",
+        "line": 136,
+        "ppl": "7.7471",
+        "size_GiB_reported": "8.81"
+      },
+      "comparison": "3. Comparative Performance Tables",
+      "optimized": {
+        "bpw": "8.5058",
+        "kld": "0.000388",
+        "label": "Q8_0",
+        "line": 136,
+        "ppl": "7.7471",
+        "size_GiB_reported": "8.81"
+      },
+      "provenance": "author reports bit-identical fork and standard",
+      "repo": "eaddario/IQ2_NL-IQ3_NL-Test-Models",
+      "winner": {
+        "kld": "tie",
+        "ppl": "tie",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "3.3300",
+        "kld": "0.097774",
+        "label": "Inkling-2-Mini-Q2_K",
+        "line": 120,
+        "ppl": "6.782317",
+        "rho": "97.72",
+        "size_reported": "10.11"
+      },
+      "comparison": "standard llama.cpp",
+      "optimized": {
+        "bpw": "3.3300",
+        "kld": "0.050783",
+        "label": "Inkling-2-Mini-Q2_K",
+        "line": 131,
+        "ppl": "6.488647",
+        "rho": "98.82",
+        "size_reported": "10.11"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-DKL",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.2074",
+        "kld": "0.028538",
+        "label": "Inkling-2-Mini-Q3_K",
+        "line": 121,
+        "ppl": "6.371006",
+        "rho": "99.28",
+        "size_reported": "12.77"
+      },
+      "comparison": "standard llama.cpp",
+      "optimized": {
+        "bpw": "4.2074",
+        "kld": "0.018365",
+        "label": "Inkling-2-Mini-Q3_K",
+        "line": 132,
+        "ppl": "6.323176",
+        "rho": "99.55",
+        "size_reported": "12.77"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-DKL",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.3597",
+        "kld": "0.013069",
+        "label": "Inkling-2-Mini-Q4_K",
+        "line": 122,
+        "ppl": "6.292605",
+        "rho": "99.66",
+        "size_reported": "16.27"
+      },
+      "comparison": "standard llama.cpp",
+      "optimized": {
+        "bpw": "5.3597",
+        "kld": "0.007193",
+        "label": "Inkling-2-Mini-Q4_K",
+        "line": 133,
+        "ppl": "6.258863",
+        "rho": "99.81",
+        "size_reported": "16.27"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-DKL",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "6.1048",
+        "kld": "0.006329",
+        "label": "Inkling-2-Mini-Q5_K",
+        "line": 123,
+        "ppl": "6.260107",
+        "rho": "99.83",
+        "size_reported": "18.53"
+      },
+      "comparison": "standard llama.cpp",
+      "optimized": {
+        "bpw": "6.1048",
+        "kld": "0.004986",
+        "label": "Inkling-2-Mini-Q5_K",
+        "line": 134,
+        "ppl": "6.255444",
+        "rho": "99.87",
+        "size_reported": "18.53"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-DKL",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "7.2045",
+        "kld": "0.003933",
+        "label": "Inkling-2-Mini-Q6_K",
+        "line": 124,
+        "ppl": "6.250098",
+        "rho": "99.89",
+        "size_reported": "21.87"
+      },
+      "comparison": "standard llama.cpp",
+      "optimized": {
+        "bpw": "7.2045",
+        "kld": "0.003077",
+        "label": "Inkling-2-Mini-Q6_K",
+        "line": 135,
+        "ppl": "6.248459",
+        "rho": "99.91",
+        "size_reported": "21.87"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-DKL",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "8.5332",
+        "kld": "0.002854",
+        "label": "Inkling-2-Mini-Q8_0",
+        "line": 125,
+        "ppl": "6.242937",
+        "rho": "99.92",
+        "size_reported": "25.90"
+      },
+      "comparison": "standard llama.cpp",
+      "optimized": {
+        "bpw": "8.5332",
+        "kld": "0.002440",
+        "label": "Inkling-2-Mini-Q8_0",
+        "line": 136,
+        "ppl": "6.245382",
+        "rho": "99.93",
+        "size_reported": "25.90"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-DKL",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "comparator",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "2.7507",
+        "kld": "0.115053",
+        "label": "Inkling-2-Mini-GSQ-RCO-IQ2_S",
+        "line": 124,
+        "ppl": "6.890550",
+        "rho": "97.13",
+        "size_reported": "8.35"
+      },
+      "comparison": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "optimized": {
+        "bpw": "2.7507",
+        "kld": "0.116643",
+        "label": "Inkling-2-Mini-IQ2_S",
+        "line": 133,
+        "ppl": "6.882056",
+        "rho": "97.13",
+        "size_reported": "8.35"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-JQK",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "optimized",
+        "rho": "tie"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "3.0013",
+        "kld": "0.073957",
+        "label": "Inkling-2-Mini-GSQ-RCO-Q2_K_XL",
+        "line": 125,
+        "ppl": "6.616505",
+        "rho": "98.16",
+        "size_reported": "9.11"
+      },
+      "comparison": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "optimized": {
+        "bpw": "3.0013",
+        "kld": "0.094936",
+        "label": "Inkling-2-Mini-Q2_K_XL",
+        "line": 134,
+        "ppl": "6.743587",
+        "rho": "97.68",
+        "size_reported": "9.11"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-JQK",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "3.2516",
+        "kld": "0.051132",
+        "label": "Inkling-2-Mini-GSQ-RCO-IQ3_XXS",
+        "line": 126,
+        "ppl": "6.478450",
+        "rho": "98.71",
+        "size_reported": "9.87"
+      },
+      "comparison": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "optimized": {
+        "bpw": "3.2516",
+        "kld": "0.058237",
+        "label": "Inkling-2-Mini-IQ3_XXS",
+        "line": 135,
+        "ppl": "6.526041",
+        "rho": "98.62",
+        "size_reported": "9.87"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-JQK",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "3.5023",
+        "kld": "0.035235",
+        "label": "Inkling-2-Mini-GSQ-RCO-IQ3_S",
+        "line": 127,
+        "ppl": "6.396388",
+        "rho": "99.10",
+        "size_reported": "10.63"
+      },
+      "comparison": "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF",
+      "optimized": {
+        "bpw": "3.5023",
+        "kld": "0.041261",
+        "label": "Inkling-2-Mini-IQ3_S",
+        "line": 136,
+        "ppl": "6.441247",
+        "rho": "99.04",
+        "size_reported": "10.63"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-JQK",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "2.6004",
+        "kld": "0.080216",
+        "label": "Inkling-2-Mini-UD-IQ2_XXS",
+        "line": 142,
+        "ppl": "6.648914",
+        "rho": "98.07",
+        "size_reported": "7.89"
+      },
+      "comparison": "unsloth/Inkling-2-Mini-GGUF",
+      "optimized": {
+        "bpw": "2.6004",
+        "kld": "0.147363",
+        "label": "Inkling-2-Mini-IQ2_XXS",
+        "line": 155,
+        "ppl": "7.092380",
+        "rho": "96.41",
+        "size_reported": "7.89"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-JQK",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "2.8006",
+        "kld": "0.064508",
+        "label": "Inkling-2-Mini-UD-Q2_K_XL",
+        "line": 143,
+        "ppl": "6.546292",
+        "rho": "98.46",
+        "size_reported": "8.50"
+      },
+      "comparison": "unsloth/Inkling-2-Mini-GGUF",
+      "optimized": {
+        "bpw": "2.8006",
+        "kld": "0.113516",
+        "label": "Inkling-2-Mini-Q2_K_XL",
+        "line": 156,
+        "ppl": "6.862018",
+        "rho": "97.21",
+        "size_reported": "8.50"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-JQK",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "3.5753",
+        "kld": "0.024612",
+        "label": "Inkling-2-Mini-UD-IQ3_XXS",
+        "line": 144,
+        "ppl": "6.335901",
+        "rho": "99.39",
+        "size_reported": "10.85"
+      },
+      "comparison": "unsloth/Inkling-2-Mini-GGUF",
+      "optimized": {
+        "bpw": "3.5753",
+        "kld": "0.035430",
+        "label": "Inkling-2-Mini-IQ3_XXS",
+        "line": 157,
+        "ppl": "6.400502",
+        "rho": "99.16",
+        "size_reported": "10.85"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-JQK",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.1794",
+        "kld": "0.015690",
+        "label": "Inkling-2-Mini-UD-Q3_K_XL",
+        "line": 145,
+        "ppl": "6.287091",
+        "rho": "99.61",
+        "size_reported": "12.68"
+      },
+      "comparison": "unsloth/Inkling-2-Mini-GGUF",
+      "optimized": {
+        "bpw": "4.1794",
+        "kld": "0.015985",
+        "label": "Inkling-2-Mini-Q3_K_XL",
+        "line": 158,
+        "ppl": "6.297897",
+        "rho": "99.61",
+        "size_reported": "12.68"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-JQK",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "tie"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8244",
+        "kld": "0.009455",
+        "label": "Inkling-2-Mini-UD-IQ4_XS",
+        "line": 146,
+        "ppl": "6.263295",
+        "rho": "99.75",
+        "size_reported": "14.64"
+      },
+      "comparison": "unsloth/Inkling-2-Mini-GGUF",
+      "optimized": {
+        "bpw": "4.8244",
+        "kld": "0.008813",
+        "label": "Inkling-2-Mini-IQ4_XS",
+        "line": 159,
+        "ppl": "6.268416",
+        "rho": "99.78",
+        "size_reported": "14.64"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-JQK",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "comparator",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.0935",
+        "kld": "0.008919",
+        "label": "Inkling-2-Mini-UD-Q4_K_M",
+        "line": 147,
+        "ppl": "6.260322",
+        "rho": "99.77",
+        "size_reported": "15.46"
+      },
+      "comparison": "unsloth/Inkling-2-Mini-GGUF",
+      "optimized": {
+        "bpw": "5.0935",
+        "kld": "0.007070",
+        "label": "Inkling-2-Mini-Q4_K_M",
+        "line": 160,
+        "ppl": "6.258530",
+        "rho": "99.82",
+        "size_reported": "15.46"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-JQK",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.4062",
+        "kld": "0.008729",
+        "label": "Inkling-2-Mini-UD-Q4_K_XL",
+        "line": 148,
+        "ppl": "6.258787",
+        "rho": "99.77",
+        "size_reported": "16.41"
+      },
+      "comparison": "unsloth/Inkling-2-Mini-GGUF",
+      "optimized": {
+        "bpw": "5.4062",
+        "kld": "0.006221",
+        "label": "Inkling-2-Mini-Q4_K_XL",
+        "line": 161,
+        "ppl": "6.256880",
+        "rho": "99.84",
+        "size_reported": "16.41"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-JQK",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "7.0135",
+        "kld": "0.008602",
+        "label": "Inkling-2-Mini-UD-Q8_K_XL",
+        "line": 149,
+        "ppl": "6.258336",
+        "rho": "99.77",
+        "size_reported": "21.29"
+      },
+      "comparison": "unsloth/Inkling-2-Mini-GGUF",
+      "optimized": {
+        "bpw": "7.0135",
+        "kld": "0.003227",
+        "label": "Inkling-2-Mini-Q8_K_XL",
+        "line": 162,
+        "ppl": "6.245288",
+        "rho": "99.91",
+        "size_reported": "21.29"
+      },
+      "provenance": "explicit size-matched Delta-KL variants outside repository",
+      "repo": "eaddario/Inkling-2-Mini-JQK",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "3.9663",
+        "kld": "0.375191",
+        "label": "Q2_K",
+        "line": 147,
+        "ppl": "12.3359",
+        "size_GiB_reported": "4.16"
+      },
+      "comparison": "K2-Horizon-7B",
+      "optimized": {
+        "bpw": "3.7734",
+        "kld": "0.473375",
+        "label": "JQ2_K",
+        "line": 147,
+        "ppl": "13.5032",
+        "size_GiB_reported": "3.95"
+      },
+      "provenance": "author-aligned fork and standard method-table row",
+      "repo": "eaddario/JQ2_K-JQ6_K-Test-Models",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.5934",
+        "kld": "0.179783",
+        "label": "Q3_K",
+        "line": 148,
+        "ppl": "10.4854",
+        "size_GiB_reported": "4.81"
+      },
+      "comparison": "K2-Horizon-7B",
+      "optimized": {
+        "bpw": "4.5934",
+        "kld": "0.076225",
+        "label": "JQ3_K",
+        "line": 148,
+        "ppl": "9.4972",
+        "size_GiB_reported": "4.81"
+      },
+      "provenance": "author-aligned fork and standard method-table row",
+      "repo": "eaddario/JQ2_K-JQ6_K-Test-Models",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.4135",
+        "kld": "0.023664",
+        "label": "Q4_K",
+        "line": 149,
+        "ppl": "9.0934",
+        "size_GiB_reported": "5.67"
+      },
+      "comparison": "K2-Horizon-7B",
+      "optimized": {
+        "bpw": "5.4135",
+        "kld": "0.018340",
+        "label": "JQ4_K",
+        "line": 149,
+        "ppl": "9.0896",
+        "size_GiB_reported": "5.67"
+      },
+      "provenance": "author-aligned fork and standard method-table row",
+      "repo": "eaddario/JQ2_K-JQ6_K-Test-Models",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "6.1853",
+        "kld": "0.007991",
+        "label": "Q5_K",
+        "line": 150,
+        "ppl": "8.9841",
+        "size_GiB_reported": "6.48"
+      },
+      "comparison": "K2-Horizon-7B",
+      "optimized": {
+        "bpw": "6.1853",
+        "kld": "0.006262",
+        "label": "JQ5_K",
+        "line": 150,
+        "ppl": "8.9927",
+        "size_GiB_reported": "6.48"
+      },
+      "provenance": "author-aligned fork and standard method-table row",
+      "repo": "eaddario/JQ2_K-JQ6_K-Test-Models",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "comparator",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "7.0054",
+        "kld": "0.004711",
+        "label": "Q6_K",
+        "line": 151,
+        "ppl": "8.9868",
+        "size_GiB_reported": "7.34"
+      },
+      "comparison": "K2-Horizon-7B",
+      "optimized": {
+        "bpw": "7.0536",
+        "kld": "0.001876",
+        "label": "JQ6_K",
+        "line": 151,
+        "ppl": "8.9498",
+        "size_GiB_reported": "7.39"
+      },
+      "provenance": "author-aligned fork and standard method-table row",
+      "repo": "eaddario/JQ2_K-JQ6_K-Test-Models",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "2.8126",
+        "kld": "1.053805",
+        "label": "Q2_K",
+        "line": 167,
+        "ppl": "68.4498",
+        "size_GiB_reported": "2.77"
+      },
+      "comparison": "LFM2.5-8B-A1B",
+      "optimized": {
+        "bpw": "2.5704",
+        "kld": "1.105977",
+        "label": "JQ2_K",
+        "line": 167,
+        "ppl": "66.7061",
+        "size_GiB_reported": "2.53"
+      },
+      "provenance": "author-aligned fork and standard method-table row",
+      "repo": "eaddario/JQ2_K-JQ6_K-Test-Models",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "optimized",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "3.5998",
+        "kld": "0.459857",
+        "label": "Q3_K",
+        "line": 168,
+        "ppl": "37.3621",
+        "size_GiB_reported": "3.55"
+      },
+      "comparison": "LFM2.5-8B-A1B",
+      "optimized": {
+        "bpw": "3.5998",
+        "kld": "0.355572",
+        "label": "JQ3_K",
+        "line": 168,
+        "ppl": "35.3257",
+        "size_GiB_reported": "3.55"
+      },
+      "provenance": "author-aligned fork and standard method-table row",
+      "repo": "eaddario/JQ2_K-JQ6_K-Test-Models",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.6292",
+        "kld": "0.179660",
+        "label": "Q4_K",
+        "line": 169,
+        "ppl": "33.3155",
+        "size_GiB_reported": "4.56"
+      },
+      "comparison": "LFM2.5-8B-A1B",
+      "optimized": {
+        "bpw": "4.6292",
+        "kld": "0.153322",
+        "label": "JQ4_K",
+        "line": 169,
+        "ppl": "33.3791",
+        "size_GiB_reported": "4.56"
+      },
+      "provenance": "author-aligned fork and standard method-table row",
+      "repo": "eaddario/JQ2_K-JQ6_K-Test-Models",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "comparator",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.5980",
+        "kld": "0.100963",
+        "label": "Q5_K",
+        "line": 170,
+        "ppl": "33.4581",
+        "size_GiB_reported": "5.52"
+      },
+      "comparison": "LFM2.5-8B-A1B",
+      "optimized": {
+        "bpw": "5.5980",
+        "kld": "0.084535",
+        "label": "JQ5_K",
+        "line": 170,
+        "ppl": "32.5311",
+        "size_GiB_reported": "5.52"
+      },
+      "provenance": "author-aligned fork and standard method-table row",
+      "repo": "eaddario/JQ2_K-JQ6_K-Test-Models",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "6.6274",
+        "kld": "0.063226",
+        "label": "Q6_K",
+        "line": 171,
+        "ppl": "32.2674",
+        "size_GiB_reported": "6.53"
+      },
+      "comparison": "LFM2.5-8B-A1B",
+      "optimized": {
+        "bpw": "6.6880",
+        "kld": "0.044528",
+        "label": "JQ6_K",
+        "line": 171,
+        "ppl": "32.3966",
+        "size_GiB_reported": "6.59"
+      },
+      "provenance": "author-aligned fork and standard method-table row",
+      "repo": "eaddario/JQ2_K-JQ6_K-Test-Models",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "comparator",
+        "rho": null
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "3.0564",
+        "file": {
+          "kind": "own-pinned",
+          "path": "naive-quants/Nanbeige4.3-33B-Q2_K.gguf",
+          "ref": "ced0e470a57e56de95857fa0d1a4c6bb78481846",
+          "repo": "eaddario/Nanbeige4.3-33B-JQK"
+        },
+        "kld": "0.416241",
+        "label": "Nanbeige4.3-33B-Q2_K",
+        "line": 116,
+        "ppl": "25.456473",
+        "rho": "94.76",
+        "size_reported": "11.78"
+      },
+      "comparison": "JQ versus Q same nominal number",
+      "optimized": {
+        "bpw": "3.0564",
+        "file": {
+          "kind": "own-pinned",
+          "path": "jqk-quants/Nanbeige4.3-33B-JQ2_K.gguf",
+          "ref": "ced0e470a57e56de95857fa0d1a4c6bb78481846",
+          "repo": "eaddario/Nanbeige4.3-33B-JQK"
+        },
+        "kld": "0.389655",
+        "label": "Nanbeige4.3-33B-JQ2_K",
+        "line": 117,
+        "ppl": "23.799018",
+        "rho": "95.01",
+        "size_reported": "11.78"
+      },
+      "provenance": "both linked in card; no exact-size claim",
+      "repo": "eaddario/Nanbeige4.3-33B-JQK",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "3.9270",
+        "file": {
+          "kind": "own-pinned",
+          "path": "naive-quants/Nanbeige4.3-33B-Q3_K.gguf",
+          "ref": "ced0e470a57e56de95857fa0d1a4c6bb78481846",
+          "repo": "eaddario/Nanbeige4.3-33B-JQK"
+        },
+        "kld": "0.172589",
+        "label": "Nanbeige4.3-33B-Q3_K",
+        "line": 118,
+        "ppl": "23.811927",
+        "rho": "97.74",
+        "size_reported": "15.14"
+      },
+      "comparison": "JQ versus Q same nominal number",
+      "optimized": {
+        "bpw": "3.9270",
+        "file": {
+          "kind": "own-pinned",
+          "path": "jqk-quants/Nanbeige4.3-33B-JQ3_K.gguf",
+          "ref": "ced0e470a57e56de95857fa0d1a4c6bb78481846",
+          "repo": "eaddario/Nanbeige4.3-33B-JQK"
+        },
+        "kld": "0.149090",
+        "label": "Nanbeige4.3-33B-JQ3_K",
+        "line": 119,
+        "ppl": "24.334109",
+        "rho": "98.00",
+        "size_reported": "15.14"
+      },
+      "provenance": "both linked in card; no exact-size claim",
+      "repo": "eaddario/Nanbeige4.3-33B-JQK",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "comparator",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8425",
+        "file": {
+          "kind": "own-pinned",
+          "path": "naive-quants/Nanbeige4.3-33B-Q4_K.gguf",
+          "ref": "ced0e470a57e56de95857fa0d1a4c6bb78481846",
+          "repo": "eaddario/Nanbeige4.3-33B-JQK"
+        },
+        "kld": "0.070468",
+        "label": "Nanbeige4.3-33B-Q4_K",
+        "line": 120,
+        "ppl": "23.971208",
+        "rho": "98.95",
+        "size_reported": "18.67"
+      },
+      "comparison": "JQ versus Q same nominal number",
+      "optimized": {
+        "bpw": "4.8425",
+        "file": {
+          "kind": "own-pinned",
+          "path": "jqk-quants/Nanbeige4.3-33B-JQ4_K.gguf",
+          "ref": "ced0e470a57e56de95857fa0d1a4c6bb78481846",
+          "repo": "eaddario/Nanbeige4.3-33B-JQK"
+        },
+        "kld": "0.056265",
+        "label": "Nanbeige4.3-33B-JQ4_K",
+        "line": 121,
+        "ppl": "23.993358",
+        "rho": "99.12",
+        "size_reported": "18.67"
+      },
+      "provenance": "both linked in card; no exact-size claim",
+      "repo": "eaddario/Nanbeige4.3-33B-JQK",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "comparator",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.6767",
+        "file": {
+          "kind": "own-pinned",
+          "path": "naive-quants/Nanbeige4.3-33B-Q5_K.gguf",
+          "ref": "ced0e470a57e56de95857fa0d1a4c6bb78481846",
+          "repo": "eaddario/Nanbeige4.3-33B-JQK"
+        },
+        "kld": "0.055529",
+        "label": "Nanbeige4.3-33B-Q5_K",
+        "line": 122,
+        "ppl": "23.426267",
+        "rho": "99.12",
+        "size_reported": "21.89"
+      },
+      "comparison": "JQ versus Q same nominal number",
+      "optimized": {
+        "bpw": "5.6766",
+        "file": {
+          "kind": "own-pinned",
+          "path": "jqk-quants/Nanbeige4.3-33B-JQ5_K.gguf",
+          "ref": "ced0e470a57e56de95857fa0d1a4c6bb78481846",
+          "repo": "eaddario/Nanbeige4.3-33B-JQK"
+        },
+        "kld": "0.033910",
+        "label": "Nanbeige4.3-33B-JQ5_K",
+        "line": 123,
+        "ppl": "23.734256",
+        "rho": "99.37",
+        "size_reported": "21.89"
+      },
+      "provenance": "both linked in card; no exact-size claim",
+      "repo": "eaddario/Nanbeige4.3-33B-JQK",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "comparator",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "6.5627",
+        "file": {
+          "kind": "own-pinned",
+          "path": "naive-quants/Nanbeige4.3-33B-Q6_K.gguf",
+          "ref": "ced0e470a57e56de95857fa0d1a4c6bb78481846",
+          "repo": "eaddario/Nanbeige4.3-33B-JQK"
+        },
+        "kld": "0.018520",
+        "label": "Nanbeige4.3-33B-Q6_K",
+        "line": 124,
+        "ppl": "23.861180",
+        "rho": "99.56",
+        "size_reported": "25.30"
+      },
+      "comparison": "JQ versus Q same nominal number",
+      "optimized": {
+        "bpw": "6.5629",
+        "file": {
+          "kind": "own-pinned",
+          "path": "jqk-quants/Nanbeige4.3-33B-JQ6_K.gguf",
+          "ref": "ced0e470a57e56de95857fa0d1a4c6bb78481846",
+          "repo": "eaddario/Nanbeige4.3-33B-JQK"
+        },
+        "kld": "0.020032",
+        "label": "Nanbeige4.3-33B-JQ6_K",
+        "line": 125,
+        "ppl": "23.466374",
+        "rho": "99.53",
+        "size_reported": "25.30"
+      },
+      "provenance": "both linked in card; no exact-size claim",
+      "repo": "eaddario/Nanbeige4.3-33B-JQK",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "optimized",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "8.4995",
+        "file": {
+          "kind": "own-pinned",
+          "path": "naive-quants/Nanbeige4.3-33B-Q8_0.gguf",
+          "ref": "ced0e470a57e56de95857fa0d1a4c6bb78481846",
+          "repo": "eaddario/Nanbeige4.3-33B-JQK"
+        },
+        "kld": "0.010387",
+        "label": "Nanbeige4.3-33B-Q8_0",
+        "line": 126,
+        "ppl": "23.728107",
+        "rho": "99.68",
+        "size_reported": "32.77"
+      },
+      "comparison": "JQ versus Q same nominal number",
+      "optimized": {
+        "bpw": "8.5001",
+        "file": {
+          "kind": "own-pinned",
+          "path": "jqk-quants/Nanbeige4.3-33B-JQ8_0.gguf",
+          "ref": "ced0e470a57e56de95857fa0d1a4c6bb78481846",
+          "repo": "eaddario/Nanbeige4.3-33B-JQK"
+        },
+        "kld": "0.010880",
+        "label": "Nanbeige4.3-33B-JQ8_0",
+        "line": 127,
+        "ppl": "23.734085",
+        "rho": "99.67",
+        "size_reported": "32.77"
+      },
+      "provenance": "both linked in card; no exact-size claim",
+      "repo": "eaddario/Nanbeige4.3-33B-JQK",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    }
+  ],
+  "other_method_summary": {
+    "eaddario/IQ2_NL-IQ3_NL-Test-Models": {
+      "3. Comparative Performance Tables": {
+        "KL_and_PPL": {
+          "both comparator": 3,
+          "both tied": 4
+        },
+        "KL_and_rho": {
+          "unreported": 7
+        },
+        "equal_reported_bpw": 4,
+        "lower_KL": {
+          "comparator": 3,
+          "tie": 4
+        },
+        "lower_PPL": {
+          "comparator": 3,
+          "tie": 4
+        },
+        "rows": 7
+      }
+    },
+    "eaddario/Inkling-2-Mini-DKL": {
+      "standard llama.cpp": {
+        "KL_and_PPL": {
+          "both optimized": 5,
+          "incomparable": 1
+        },
+        "KL_and_rho": {
+          "both optimized": 6
+        },
+        "equal_reported_bpw": 6,
+        "lower_KL": {
+          "optimized": 6
+        },
+        "lower_PPL": {
+          "comparator": 1,
+          "optimized": 5
+        },
+        "rows": 6
+      }
+    },
+    "eaddario/Inkling-2-Mini-JQK": {
+      "ISTA-DASLab/Inkling-2-Mini-GSQ-RCO-GGUF": {
+        "KL_and_PPL": {
+          "both comparator": 3,
+          "incomparable": 1
+        },
+        "KL_and_rho": {
+          "both comparator": 3,
+          "comparator weakly dominates, rho tied": 1
+        },
+        "equal_reported_bpw": 4,
+        "lower_KL": {
+          "comparator": 4
+        },
+        "lower_PPL": {
+          "comparator": 3,
+          "optimized": 1
+        },
+        "rows": 4
+      },
+      "unsloth/Inkling-2-Mini-GGUF": {
+        "KL_and_PPL": {
+          "both comparator": 4,
+          "both optimized": 3,
+          "incomparable": 1
+        },
+        "KL_and_rho": {
+          "both comparator": 3,
+          "both optimized": 4,
+          "comparator weakly dominates, rho tied": 1
+        },
+        "equal_reported_bpw": 8,
+        "lower_KL": {
+          "comparator": 4,
+          "optimized": 4
+        },
+        "lower_PPL": {
+          "comparator": 5,
+          "optimized": 3
+        },
+        "rows": 8
+      }
+    },
+    "eaddario/JQ2_K-JQ6_K-Test-Models": {
+      "K2-Horizon-7B": {
+        "KL_and_PPL": {
+          "both comparator": 1,
+          "both optimized": 3,
+          "incomparable": 1
+        },
+        "KL_and_rho": {
+          "unreported": 5
+        },
+        "equal_reported_bpw": 3,
+        "lower_KL": {
+          "comparator": 1,
+          "optimized": 4
+        },
+        "lower_PPL": {
+          "comparator": 2,
+          "optimized": 3
+        },
+        "rows": 5
+      },
+      "LFM2.5-8B-A1B": {
+        "KL_and_PPL": {
+          "both optimized": 2,
+          "incomparable": 3
+        },
+        "KL_and_rho": {
+          "unreported": 5
+        },
+        "equal_reported_bpw": 3,
+        "lower_KL": {
+          "comparator": 1,
+          "optimized": 4
+        },
+        "lower_PPL": {
+          "comparator": 2,
+          "optimized": 3
+        },
+        "rows": 5
+      }
+    },
+    "eaddario/Nanbeige4.3-33B-JQK": {
+      "JQ versus Q same nominal number": {
+        "KL_and_PPL": {
+          "both comparator": 1,
+          "both optimized": 1,
+          "incomparable": 4
+        },
+        "KL_and_rho": {
+          "both comparator": 2,
+          "both optimized": 4
+        },
+        "equal_reported_bpw": 3,
+        "lower_KL": {
+          "comparator": 2,
+          "optimized": 4
+        },
+        "lower_PPL": {
+          "comparator": 4,
+          "optimized": 2
+        },
+        "rows": 6
+      }
+    }
+  },
+  "primary_pairs": [
+    {
+      "comparator": {
+        "bpw": "4.8667",
+        "file": {
+          "bytes": 8785478144,
+          "filename": "ServiceNow-AI_Apriel-1.6-15b-Thinker-Q4_K_M.gguf",
+          "repo": "bartowski/ServiceNow-AI_Apriel-1.6-15b-Thinker-GGUF",
+          "revision": "e77d133d1b8be41576511b5497d12868107f31a8",
+          "revision_date": "2025-12-12T18:11:19.000Z",
+          "sha256": "00bea8063ebdbfab1537572106912c9849dee347eb245a72eaac6f9ea3af5f69",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.032732",
+        "label": "Apriel-1.6-15b-Thinker-Q4_K_M-bartowski",
+        "line": 115,
+        "ppl": "10.385404",
+        "rho": "99.37",
+        "size_reported": "8.8"
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2026-01-01",
+      "larger": "comparator",
+      "last_card_edit": "2026-01-02",
+      "optimized": {
+        "bpw": "4.8666",
+        "file": {
+          "bytes": 8785396192,
+          "filename": "Apriel-1.6-15b-Thinker-Q4_K_M-bpw.gguf",
+          "repo": "eaddario/Apriel-1.6-15b-Thinker-GGUF",
+          "revision": "350e4959b759ae0dce21414cd865324b6e11264f",
+          "sha256": "41a70a8126a75c5102a4a5da99c859afd3d7904aac8e0b90f027be0d380ed336",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.028314",
+        "label": "Apriel-1.6-15b-Thinker-Q4_K_M-bpw",
+        "line": 116,
+        "ppl": "10.447756",
+        "rho": "99.45",
+        "size_reported": "8.8"
+      },
+      "repo": "eaddario/Apriel-1.6-15b-Thinker-GGUF",
+      "stratum": "same-nominal-target-bpw",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "comparator",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8620",
+        "file": {
+          "bytes": 14333916128,
+          "filename": "mistralai_Devstral-Small-2505-Q4_K_M.gguf",
+          "repo": "bartowski/mistralai_Devstral-Small-2505-GGUF",
+          "revision": "80bbcce0bd66019a0a01bb5ba786d5a7ce36743a",
+          "revision_date": "2025-05-21T16:59:06.000Z",
+          "sha256": "6bcda763d93e24e1aa37972869d58dccb3cf79d6a42466fc39094ebbe3a72185",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.020939",
+        "label": "Devstral-Small-2505-Q4_K_M-bartowski",
+        "line": 104,
+        "ppl": "5.151812",
+        "rho": "99.47",
+        "size_reported": null
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2025-07-17",
+      "larger": "comparator",
+      "last_card_edit": "2025-07-17",
+      "optimized": {
+        "bpw": "4.4333",
+        "file": {
+          "bytes": 13070702048,
+          "filename": "Devstral-Small-2505-Q4_K_M.gguf",
+          "repo": "eaddario/Devstral-Small-2505-GGUF",
+          "revision": "19e744a3d648ae5c11f01cec60552756659c3d1a",
+          "sha256": "0dfd9117e93b7225a03bf1ff4fed33fc4a9a2dd9679063279d547b802a0b1c58",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.044568",
+        "label": "Devstral-Small-2505-Q4_K_M",
+        "line": 103,
+        "ppl": "5.289606",
+        "rho": "98.81",
+        "size_reported": null
+      },
+      "repo": "eaddario/Devstral-Small-2505-GGUF",
+      "stratum": "same-nominal-layerwise",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8620",
+        "file": {
+          "bytes": 14333916224,
+          "filename": "Devstral-Small-2505-Q4_K_M.gguf",
+          "repo": "unsloth/Devstral-Small-2505-GGUF",
+          "revision": "3ce570b0808f8533af8c9fb568e2476f9b7033f3",
+          "revision_date": "2025-05-25T03:26:44.000Z",
+          "sha256": "d98d8300f6907baf284ac8d81c190bf9390cd9e55a0d8dee93693da1cd4e656b",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.021015",
+        "label": "Devstral-Small-2505-Q4_K_M-unsloth",
+        "line": 105,
+        "ppl": "5.153395",
+        "rho": "99.47",
+        "size_reported": null
+      },
+      "comparator_type": "unsloth",
+      "first_complete": "2025-07-17",
+      "larger": "comparator",
+      "last_card_edit": "2025-07-17",
+      "optimized": {
+        "bpw": "4.4333",
+        "file": {
+          "bytes": 13070702048,
+          "filename": "Devstral-Small-2505-Q4_K_M.gguf",
+          "repo": "eaddario/Devstral-Small-2505-GGUF",
+          "revision": "19e744a3d648ae5c11f01cec60552756659c3d1a",
+          "sha256": "0dfd9117e93b7225a03bf1ff4fed33fc4a9a2dd9679063279d547b802a0b1c58",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.044568",
+        "label": "Devstral-Small-2505-Q4_K_M",
+        "line": 103,
+        "ppl": "5.289606",
+        "rho": "98.81",
+        "size_reported": null
+      },
+      "repo": "eaddario/Devstral-Small-2505-GGUF",
+      "stratum": "same-nominal-layerwise",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": null,
+        "file": {
+          "bytes": 14333909344,
+          "filename": "cognitivecomputations_Dolphin-Mistral-24B-Venice-Edition-Q4_K_M.gguf",
+          "repo": "bartowski/cognitivecomputations_Dolphin-Mistral-24B-Venice-Edition-GGUF",
+          "revision": "35af52865c9d2e3fe0c37c70d7b455d21508bbf0",
+          "revision_date": "2025-05-09T16:33:56.000Z",
+          "sha256": "cb35c3598b64cb054b43430134d224e7d27a9e1538bbdcd64562cd6a47e8a08f",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.016941",
+        "label": "Dolphin-Mistral-24B-Venice-Edition-Q4_K_M-bartowski",
+        "line": 124,
+        "ppl": "6.304728",
+        "rho": "99.60",
+        "size_reported": null
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2025-06-29",
+      "larger": "comparator",
+      "last_card_edit": "2025-07-01",
+      "optimized": {
+        "bpw": null,
+        "file": {
+          "bytes": 13103470880,
+          "filename": "Dolphin-Mistral-24B-Venice-Edition-Q4_K_M.gguf",
+          "repo": "eaddario/Dolphin-Mistral-24B-Venice-Edition-GGUF",
+          "revision": "785f33a0b0e1fb0ca6d873c9d7ae4a3228b46de6",
+          "sha256": "021f94ead2af4469da879d0030a31aa5ea6880953f004705f108a1477a559c1c",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.029709",
+        "label": "Dolphin-Mistral-24B-Venice-Edition-Q4_K_M",
+        "line": 123,
+        "ppl": "6.349140",
+        "rho": "99.30",
+        "size_reported": null
+      },
+      "repo": "eaddario/Dolphin-Mistral-24B-Venice-Edition-GGUF",
+      "stratum": "same-nominal-layerwise",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.2400",
+        "file": {
+          "bytes": 6166578304,
+          "filename": "zai-org_GLM-4.6V-Flash-Q4_K_M.gguf",
+          "repo": "bartowski/zai-org_GLM-4.6V-Flash-GGUF",
+          "revision": "6a3b3ca7bbda9a5495091faa7421ebb30365f6aa",
+          "revision_date": "2025-12-17T21:31:21.000Z",
+          "sha256": "1d807dab274a2d77026fc593020591b730dd0d381c831736feeefe8e165dfe85",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.013882",
+        "label": "GLM-4.6V-Flash-Q4_K_M-bartowski",
+        "line": 130,
+        "ppl": "7.623492",
+        "rho": "99.70",
+        "size_reported": "6.2"
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2026-01-01",
+      "larger": "comparator",
+      "last_card_edit": "2026-01-02",
+      "optimized": {
+        "bpw": "5.2400",
+        "file": {
+          "bytes": 6166512768,
+          "filename": "GLM-4.6V-Flash-Q4_K_M-bpw.gguf",
+          "repo": "eaddario/GLM-4.6V-Flash-GGUF",
+          "revision": "aef1e2b1e8d761c3e56f60f88b2777264ca4a9d6",
+          "sha256": "e87d3f21ee29d530467229fbbfe3e2ed12d7c0de38d4b74fd80ff113a4b3845e",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.010960",
+        "label": "GLM-4.6V-Flash-Q4_K_M-bpw",
+        "line": 132,
+        "ppl": "7.587755",
+        "rho": "99.76",
+        "size_reported": "6.2"
+      },
+      "repo": "eaddario/GLM-4.6V-Flash-GGUF",
+      "stratum": "same-nominal-target-bpw",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.2400",
+        "file": {
+          "bytes": 6166578784,
+          "filename": "GLM-4.6V-Flash-Q4_K_M.gguf",
+          "repo": "unsloth/GLM-4.6V-Flash-GGUF",
+          "revision": "c78a0727cb5ee489db2f218a212f613943023ee8",
+          "revision_date": "2025-12-27T11:17:13.000Z",
+          "sha256": "4f06cac67c0ad96cabe4b6a99123f02393e63a4aaacc03486e0939dac0df0f31",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.013953",
+        "label": "GLM-4.6V-Flash-Q4_K_M-unsloth",
+        "line": 131,
+        "ppl": "7.633401",
+        "rho": "99.70",
+        "size_reported": "6.2"
+      },
+      "comparator_type": "unsloth",
+      "first_complete": "2026-01-01",
+      "larger": "comparator",
+      "last_card_edit": "2026-01-02",
+      "optimized": {
+        "bpw": "5.2400",
+        "file": {
+          "bytes": 6166512768,
+          "filename": "GLM-4.6V-Flash-Q4_K_M-bpw.gguf",
+          "repo": "eaddario/GLM-4.6V-Flash-GGUF",
+          "revision": "aef1e2b1e8d761c3e56f60f88b2777264ca4a9d6",
+          "sha256": "e87d3f21ee29d530467229fbbfe3e2ed12d7c0de38d4b74fd80ff113a4b3845e",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.010960",
+        "label": "GLM-4.6V-Flash-Q4_K_M-bpw",
+        "line": 132,
+        "ppl": "7.587755",
+        "rho": "99.76",
+        "size_reported": "6.2"
+      },
+      "repo": "eaddario/GLM-4.6V-Flash-GGUF",
+      "stratum": "same-nominal-target-bpw",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": null,
+        "file": {
+          "bytes": null,
+          "status": "no linked file in metric row"
+        },
+        "kld": "0.019868",
+        "label": "Llama-xLAM-2-8b-fc-r-Q4_K_M (naive)",
+        "line": 99,
+        "ppl": "8.072811",
+        "rho": "99.60",
+        "size_reported": null
+      },
+      "comparator_type": "naive",
+      "first_complete": "2025-04-27",
+      "larger": "unresolved",
+      "last_card_edit": "2025-04-27",
+      "optimized": {
+        "bpw": null,
+        "file": {
+          "bytes": 4405149152,
+          "filename": "Llama-xLAM-2-8B-fc-r-Q4_K_M.gguf",
+          "repo": "eaddario/Llama-xLAM-2-8b-fc-r-GGUF",
+          "revision": "8a13c11adfe9b6519e5538f8557670b5fae651be",
+          "sha256": "da1269af529450642a19384ea4343cc8f23eaa17e7d0b67d6885f765e49fe431",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.041808",
+        "label": "Llama-xLAM-2-8b-fc-r-Q4_K_M",
+        "line": 98,
+        "ppl": "8.230419",
+        "rho": "99.18",
+        "size_reported": null
+      },
+      "repo": "eaddario/Llama-xLAM-2-8b-fc-r-GGUF",
+      "stratum": "same-nominal-layerwise",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8755",
+        "file": {
+          "bytes": 8239068576,
+          "filename": "mistralai_Ministral-3-14B-Instruct-2512-Q4_K_M.gguf",
+          "repo": "bartowski/mistralai_Ministral-3-14B-Instruct-2512-GGUF",
+          "revision": "9289ba93995b2a15fd72b1a9fe4f85697199ed1f",
+          "revision_date": "2025-12-19T19:44:24.000Z",
+          "sha256": "a95aea79c3043039306f9c3957aa091baf24d428507eb7596c59ddc54ff75b80",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.010576",
+        "label": "Ministral-3-14B-Instruct-2512-Q4_K_M-bartowski",
+        "line": 105,
+        "ppl": "6.165798",
+        "rho": "99.77",
+        "size_reported": "8.24"
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2026-02-01",
+      "larger": "optimized",
+      "last_card_edit": "2026-02-01",
+      "optimized": {
+        "bpw": "4.8755",
+        "file": {
+          "bytes": 8239510880,
+          "filename": "Ministral-3-14B-Instruct-2512-Q4_K_M-bpw.gguf",
+          "repo": "eaddario/Ministral-3-14B-Instruct-2512-GGUF",
+          "revision": "1e5946de4230d8f559485ffc6ad89799c0e70190",
+          "sha256": "7fa95c19dca7ad2a00605a1f366937b361d9e65f99d858f813aca33dbcb44555",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.007267",
+        "label": "Ministral-3-14B-Instruct-2512-Q4_K_M-bpw",
+        "line": 107,
+        "ppl": "6.150051",
+        "rho": "99.84",
+        "size_reported": "8.24"
+      },
+      "repo": "eaddario/Ministral-3-14B-Instruct-2512-GGUF",
+      "stratum": "same-nominal-target-bpw",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8755",
+        "file": {
+          "bytes": 8239067840,
+          "filename": "Ministral-3-14B-Instruct-2512-Q4_K_M.gguf",
+          "repo": "unsloth/Ministral-3-14B-Instruct-2512-GGUF",
+          "revision": "9b948841b705cc11285ff274b84ba6c885908b19",
+          "revision_date": "2025-12-04T15:25:23.000Z",
+          "sha256": "76ce697c065f2e40f1e8e958118b02cab38e2c10a6015f7d7908036a292dc8c8",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.010569",
+        "label": "Ministral-3-14B-Instruct-2512-Q4_K_M-unsloth",
+        "line": 106,
+        "ppl": "6.166569",
+        "rho": "99.77",
+        "size_reported": "8.24"
+      },
+      "comparator_type": "unsloth",
+      "first_complete": "2026-02-01",
+      "larger": "optimized",
+      "last_card_edit": "2026-02-01",
+      "optimized": {
+        "bpw": "4.8755",
+        "file": {
+          "bytes": 8239510880,
+          "filename": "Ministral-3-14B-Instruct-2512-Q4_K_M-bpw.gguf",
+          "repo": "eaddario/Ministral-3-14B-Instruct-2512-GGUF",
+          "revision": "1e5946de4230d8f559485ffc6ad89799c0e70190",
+          "sha256": "7fa95c19dca7ad2a00605a1f366937b361d9e65f99d858f813aca33dbcb44555",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.007267",
+        "label": "Ministral-3-14B-Instruct-2512-Q4_K_M-bpw",
+        "line": 107,
+        "ppl": "6.150051",
+        "rho": "99.84",
+        "size_reported": "8.24"
+      },
+      "repo": "eaddario/Ministral-3-14B-Instruct-2512-GGUF",
+      "stratum": "same-nominal-target-bpw",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8755",
+        "file": {
+          "bytes": 8239067008,
+          "filename": "mistralai_Ministral-3-14B-Reasoning-2512-Q4_K_M.gguf",
+          "repo": "bartowski/mistralai_Ministral-3-14B-Reasoning-2512-GGUF",
+          "revision": "32bfb9dd2531f94153b7d65f05c956381f1b64e3",
+          "revision_date": "2025-12-19T18:52:42.000Z",
+          "sha256": "61130e92a6ee3c2a7e8e85431d9218ff69998f513f1ea8f21637dd3e2bc3a159",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.009252",
+        "label": "Ministral-3-14B-Reasoning-2512-Q4_K_M-bartowski",
+        "line": 106,
+        "ppl": "6.495948",
+        "rho": "99.79",
+        "size_reported": "8.24"
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2026-02-01",
+      "larger": "comparator",
+      "last_card_edit": "2026-02-01",
+      "optimized": {
+        "bpw": "4.8755",
+        "file": {
+          "bytes": 8238985056,
+          "filename": "Ministral-3-14B-Reasoning-2512-Q4_K_M-bpw.gguf",
+          "repo": "eaddario/Ministral-3-14B-Reasoning-2512-GGUF",
+          "revision": "f2a5c4a6dc0e6b6e40a23041de08be3ab5624a87",
+          "sha256": "d633f0ff0c3e764b84615163d6bb8479faf60aaf32ddc7da7842c43c89d04c8c",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.007521",
+        "label": "Ministral-3-14B-Reasoning-2512-Q4_K_M-bpw",
+        "line": 108,
+        "ppl": "6.479312",
+        "rho": "99.83",
+        "size_reported": "8.24"
+      },
+      "repo": "eaddario/Ministral-3-14B-Reasoning-2512-GGUF",
+      "stratum": "same-nominal-target-bpw",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8755",
+        "file": {
+          "bytes": 8239066304,
+          "filename": "Ministral-3-14B-Reasoning-2512-Q4_K_M.gguf",
+          "repo": "unsloth/Ministral-3-14B-Reasoning-2512-GGUF",
+          "revision": "2d687ca0523d4d87469835433b53642dfae83152",
+          "revision_date": "2025-12-04T15:22:12.000Z",
+          "sha256": "f577390559b89ebdbfe52cc234ea334649c24e6003ffa4b6a2474c5e2a47aa17",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.009316",
+        "label": "Ministral-3-14B-Reasoning-2512-Q4_K_M-unsloth",
+        "line": 107,
+        "ppl": "6.496198",
+        "rho": "99.79",
+        "size_reported": "8.24"
+      },
+      "comparator_type": "unsloth",
+      "first_complete": "2026-02-01",
+      "larger": "comparator",
+      "last_card_edit": "2026-02-01",
+      "optimized": {
+        "bpw": "4.8755",
+        "file": {
+          "bytes": 8238985056,
+          "filename": "Ministral-3-14B-Reasoning-2512-Q4_K_M-bpw.gguf",
+          "repo": "eaddario/Ministral-3-14B-Reasoning-2512-GGUF",
+          "revision": "f2a5c4a6dc0e6b6e40a23041de08be3ab5624a87",
+          "sha256": "d633f0ff0c3e764b84615163d6bb8479faf60aaf32ddc7da7842c43c89d04c8c",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.007521",
+        "label": "Ministral-3-14B-Reasoning-2512-Q4_K_M-bpw",
+        "line": 108,
+        "ppl": "6.479312",
+        "rho": "99.83",
+        "size_reported": "8.24"
+      },
+      "repo": "eaddario/Ministral-3-14B-Reasoning-2512-GGUF",
+      "stratum": "same-nominal-target-bpw",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8620",
+        "file": {
+          "bytes": 14333915264,
+          "filename": "mistralai_Mistral-Small-3.2-24B-Instruct-2506-Q4_K_M.gguf",
+          "repo": "bartowski/mistralai_Mistral-Small-3.2-24B-Instruct-2506-GGUF",
+          "revision": "0f1fb0ee84ec48cfde25ea1c5cea4e37ad269b9a",
+          "revision_date": "2025-06-24T21:56:58.000Z",
+          "sha256": "80f5bda68f156f12650ca03a0a2dbfae06a215ac41caa773b8631a479f82415e",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.022338",
+        "label": "Mistral-Small-3.2-24B-Instruct-2506-Q4_K_M-bartowski",
+        "line": 103,
+        "ppl": "5.162781",
+        "rho": "99.42",
+        "size_reported": null
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2025-07-18",
+      "larger": "comparator",
+      "last_card_edit": "2025-07-19",
+      "optimized": {
+        "bpw": "4.1108",
+        "file": {
+          "bytes": 13070702112,
+          "filename": "Mistral-Small-3.2-24B-Instruct-2506-Q4_K_M.gguf",
+          "repo": "eaddario/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
+          "revision": "902511cd84c916cfd6d9d2df26769a8dbcd34e4f",
+          "sha256": "f4753cb15ff28791e2840eef584550c7c53bb8dfb8380a89efa0f45c2a63c0ad",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.046663",
+        "label": "Mistral-Small-3.2-24B-Instruct-2506-Q4_K_M",
+        "line": 102,
+        "ppl": "5.288988",
+        "rho": "98.74",
+        "size_reported": null
+      },
+      "repo": "eaddario/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
+      "stratum": "same-nominal-layerwise",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8620",
+        "file": {
+          "bytes": 14333922688,
+          "filename": "Mistral-Small-3.2-24B-Instruct-2506-Q4_K_M.gguf",
+          "repo": "unsloth/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
+          "revision": "93e21573256bfdf064c959d8a4223733e28925f3",
+          "revision_date": "2025-06-23T12:47:36.000Z",
+          "sha256": "6a62a374d2776856bc193baec7e7b6897f2da6e5c6ca77a5ae81869d58b0d90d",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.022240",
+        "label": "Mistral-Small-3.2-24B-Instruct-2506-Q4_K_M-unsloth",
+        "line": 104,
+        "ppl": "5.163345",
+        "rho": "99.43",
+        "size_reported": null
+      },
+      "comparator_type": "unsloth",
+      "first_complete": "2025-07-18",
+      "larger": "comparator",
+      "last_card_edit": "2025-07-19",
+      "optimized": {
+        "bpw": "4.1108",
+        "file": {
+          "bytes": 13070702112,
+          "filename": "Mistral-Small-3.2-24B-Instruct-2506-Q4_K_M.gguf",
+          "repo": "eaddario/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
+          "revision": "902511cd84c916cfd6d9d2df26769a8dbcd34e4f",
+          "sha256": "f4753cb15ff28791e2840eef584550c7c53bb8dfb8380a89efa0f45c2a63c0ad",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.046663",
+        "label": "Mistral-Small-3.2-24B-Instruct-2506-Q4_K_M",
+        "line": 102,
+        "ppl": "5.288988",
+        "rho": "98.74",
+        "size_reported": null
+      },
+      "repo": "eaddario/Mistral-Small-3.2-24B-Instruct-2506-GGUF",
+      "stratum": "same-nominal-layerwise",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": null,
+        "file": {
+          "bytes": 4472020544,
+          "filename": "OLMo-2-1124-7B-Instruct-Q4_K_M.gguf",
+          "repo": "bartowski/OLMo-2-1124-7B-Instruct-GGUF",
+          "revision": "01a56cca7da47f11851889af56ec36a9e75ceac8",
+          "revision_date": "2024-11-27T12:42:17.000Z",
+          "sha256": "88790198b8ab4f251b5b462756adc0265b3f6b9d9d87708d847645d9568bf168",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.144072",
+        "label": "OLMo-2-1124-7B-Instruct-Q4_K_M-bartowski",
+        "line": 110,
+        "ppl": "7.951677",
+        "rho": "97.11",
+        "size_reported": null
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2025-05-03",
+      "larger": "comparator",
+      "last_card_edit": "2025-05-03",
+      "optimized": {
+        "bpw": null,
+        "file": {
+          "bytes": 4007239200,
+          "filename": "OLMo-2-1124-7B-Instruct-Q4_K_M.gguf",
+          "repo": "eaddario/OLMo-2-1124-7B-Instruct-GGUF",
+          "revision": "1986cfdd7cafb9f91c096b2f4637f79c809290ad",
+          "sha256": "09247dbc3e526c6247d50e2a3347d7b9bbeb64c11db0f68b8903b46962644ad3",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.071862",
+        "label": "OLMo-2-1124-7B-Instruct-Q4_K_M",
+        "line": 109,
+        "ppl": "8.683512",
+        "rho": "98.46",
+        "size_reported": null
+      },
+      "repo": "eaddario/OLMo-2-1124-7B-Instruct-GGUF",
+      "stratum": "same-nominal-layerwise",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "comparator",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8978",
+        "file": {
+          "bytes": 4471601792,
+          "filename": "allenai_Olmo-3-7B-Instruct-Q4_K_M.gguf",
+          "repo": "bartowski/allenai_Olmo-3-7B-Instruct-GGUF",
+          "revision": "0d00999146ae9606a15cf049858a2ccf46fe0706",
+          "revision_date": "2025-11-21T15:48:21.000Z",
+          "sha256": "f20a42d5d72d467c11aebd2de940389c4ad9511febf14957dbcfd3789bedf3bf",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.101048",
+        "label": "Olmo-3-7B-Instruct-Q4_K_M-bartowski",
+        "line": 115,
+        "ppl": "13.893317",
+        "rho": "98.24",
+        "size_reported": "4.5"
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2025-12-28",
+      "larger": "comparator",
+      "last_card_edit": "2026-01-02",
+      "optimized": {
+        "bpw": "4.8972",
+        "file": {
+          "bytes": 4471077920,
+          "filename": "Olmo-3-7B-Instruct-Q4_K_M-bpw.gguf",
+          "repo": "eaddario/Olmo-3-7B-Instruct-GGUF",
+          "revision": "7c6b21f267534e17fd72145038daecdaa454797e",
+          "sha256": "3a461445a1a04ee45de860433ecb1371483eccc1a00ea311a6b1e083cf5093ba",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.039396",
+        "label": "Olmo-3-7B-Instruct-Q4_K_M-bpw",
+        "line": 117,
+        "ppl": "13.976423",
+        "rho": "99.32",
+        "size_reported": "4.5"
+      },
+      "repo": "eaddario/Olmo-3-7B-Instruct-GGUF",
+      "stratum": "same-nominal-target-bpw",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "comparator",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8978",
+        "file": {
+          "bytes": 4471602048,
+          "filename": "Olmo-3-7B-Instruct-Q4_K_M.gguf",
+          "repo": "unsloth/Olmo-3-7B-Instruct-GGUF",
+          "revision": "a2a9ae53f5a95087616b3f45ca96e9d2631344ee",
+          "revision_date": "2025-11-21T05:52:24.000Z",
+          "sha256": "0de0bc63fae8a73a48e167be48f149c9544bd4af61d223cd3f331c6ea664c5c4",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.101428",
+        "label": "Olmo-3-7B-Instruct-Q4_K_M-unsloth",
+        "line": 116,
+        "ppl": "13.891710",
+        "rho": "98.24",
+        "size_reported": "4.5"
+      },
+      "comparator_type": "unsloth",
+      "first_complete": "2025-12-28",
+      "larger": "comparator",
+      "last_card_edit": "2026-01-02",
+      "optimized": {
+        "bpw": "4.8972",
+        "file": {
+          "bytes": 4471077920,
+          "filename": "Olmo-3-7B-Instruct-Q4_K_M-bpw.gguf",
+          "repo": "eaddario/Olmo-3-7B-Instruct-GGUF",
+          "revision": "7c6b21f267534e17fd72145038daecdaa454797e",
+          "sha256": "3a461445a1a04ee45de860433ecb1371483eccc1a00ea311a6b1e083cf5093ba",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.039396",
+        "label": "Olmo-3-7B-Instruct-Q4_K_M-bpw",
+        "line": 117,
+        "ppl": "13.976423",
+        "rho": "99.32",
+        "size_reported": "4.5"
+      },
+      "repo": "eaddario/Olmo-3-7B-Instruct-GGUF",
+      "stratum": "same-nominal-target-bpw",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "comparator",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8978",
+        "file": {
+          "bytes": 4471600832,
+          "filename": "allenai_Olmo-3-7B-Think-Q4_K_M.gguf",
+          "repo": "bartowski/allenai_Olmo-3-7B-Think-GGUF",
+          "revision": "d5a1bf052bdb80f09cd79eee4d2037c3f8ced190",
+          "revision_date": "2025-11-21T16:07:24.000Z",
+          "sha256": "4a4a31e4dd68e6ad4fdd876605265fadabd72d6b1aeefbe04a01531dbc176126",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.055111",
+        "label": "Olmo-3-7B-Think-Q4_K_M-bartowski",
+        "line": 114,
+        "ppl": "11.546397",
+        "rho": "99.01",
+        "size_reported": "4.5"
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2025-12-28",
+      "larger": "comparator",
+      "last_card_edit": "2026-01-02",
+      "optimized": {
+        "bpw": "4.8974",
+        "file": {
+          "bytes": 4471208000,
+          "filename": "Olmo-3-7B-Think-Q4_K_M-bpw.gguf",
+          "repo": "eaddario/Olmo-3-7B-Think-GGUF",
+          "revision": "dd8caba9ab1c4fbfd55ece56ec67ff52ef52449a",
+          "sha256": "4b662e0a31e41e4d484cdf4de75d890e4e87e24a3a3d2aea52c289120b4f8202",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.016039",
+        "label": "Olmo-3-7B-Think-Q4_K_M-bpw",
+        "line": 116,
+        "ppl": "11.271116",
+        "rho": "99.69",
+        "size_reported": "4.5"
+      },
+      "repo": "eaddario/Olmo-3-7B-Think-GGUF",
+      "stratum": "same-nominal-target-bpw",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "4.8978",
+        "file": {
+          "bytes": 4471600960,
+          "filename": "Olmo-3-7B-Think-Q4_K_M.gguf",
+          "repo": "unsloth/Olmo-3-7B-Think-GGUF",
+          "revision": "1dcda0d5e447e9da698330014e38a9080616f2df",
+          "revision_date": "2025-11-21T04:54:49.000Z",
+          "sha256": "fff99a0185f28daff91a6871169be9cf5db9b1e3e70aea1394a93ea09fca5a64",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.055783",
+        "label": "Olmo-3-7B-Think-Q4_K_M-unsloth",
+        "line": 115,
+        "ppl": "11.552669",
+        "rho": "98.99",
+        "size_reported": "4.5"
+      },
+      "comparator_type": "unsloth",
+      "first_complete": "2025-12-28",
+      "larger": "comparator",
+      "last_card_edit": "2026-01-02",
+      "optimized": {
+        "bpw": "4.8974",
+        "file": {
+          "bytes": 4471208000,
+          "filename": "Olmo-3-7B-Think-Q4_K_M-bpw.gguf",
+          "repo": "eaddario/Olmo-3-7B-Think-GGUF",
+          "revision": "dd8caba9ab1c4fbfd55ece56ec67ff52ef52449a",
+          "sha256": "4b662e0a31e41e4d484cdf4de75d890e4e87e24a3a3d2aea52c289120b4f8202",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.016039",
+        "label": "Olmo-3-7B-Think-Q4_K_M-bpw",
+        "line": 116,
+        "ppl": "11.271116",
+        "rho": "99.69",
+        "size_reported": "4.5"
+      },
+      "repo": "eaddario/Olmo-3-7B-Think-GGUF",
+      "stratum": "same-nominal-target-bpw",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": null,
+        "file": {
+          "bytes": 18632184480,
+          "filename": "Qwen_Qwen3-30B-A3B-Q4_K_M.gguf",
+          "repo": "bartowski/Qwen_Qwen3-30B-A3B-GGUF",
+          "revision": "46f17e079cba70b04390bef39b57d2783e9fd015",
+          "revision_date": "2025-04-29T06:24:05.000Z",
+          "sha256": "a015794bfb1d69cb03dbb86b185fb2b9b339f757df5f8f9dd9ebdab8f6ed5d32",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.016689",
+        "label": "Qwen3-30B-A3B-Q4_K_M-bartowski",
+        "line": 102,
+        "ppl": "8.598264",
+        "rho": "99.52",
+        "size_reported": null
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2025-06-06",
+      "larger": "comparator",
+      "last_card_edit": "2025-07-01",
+      "optimized": {
+        "bpw": null,
+        "file": {
+          "bytes": 17082081472,
+          "filename": "Qwen3-30B-A3B-Q4_K_M.gguf",
+          "repo": "eaddario/Qwen3-30B-A3B-GGUF",
+          "revision": "9f6cce727cfd2bd110549890112c0704b2b1b3be",
+          "sha256": "12d334ea9dd33d0350a6f97bb3e23fce5258df82273220d2aa53a035d68fe315",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.033649",
+        "label": "Qwen3-30B-A3B-Q4_K_M",
+        "line": 101,
+        "ppl": "8.823778",
+        "rho": "99.13",
+        "size_reported": null
+      },
+      "repo": "eaddario/Qwen3-30B-A3B-GGUF",
+      "stratum": "same-nominal-layerwise",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": null,
+        "file": {
+          "bytes": 18556686912,
+          "filename": "Qwen3-30B-A3B-Q4_K_M.gguf",
+          "repo": "unsloth/Qwen3-30B-A3B-GGUF",
+          "revision": "dbdad3b5f13fb115f0968d4f7dbc7cb51b9fcd85",
+          "revision_date": "2025-05-30T03:43:12.000Z",
+          "sha256": "9f1a24700a339b09c06009b729b5c809e0b64c213b8af5b711b3dbdfd0c5ba48",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.022466",
+        "label": "Qwen3-30B-A3B-Q4_K_M-unsloth",
+        "line": 103,
+        "ppl": "8.715955",
+        "rho": "99.37",
+        "size_reported": null
+      },
+      "comparator_type": "unsloth",
+      "first_complete": "2025-06-06",
+      "larger": "comparator",
+      "last_card_edit": "2025-07-01",
+      "optimized": {
+        "bpw": null,
+        "file": {
+          "bytes": 17082081472,
+          "filename": "Qwen3-30B-A3B-Q4_K_M.gguf",
+          "repo": "eaddario/Qwen3-30B-A3B-GGUF",
+          "revision": "9f6cce727cfd2bd110549890112c0704b2b1b3be",
+          "sha256": "12d334ea9dd33d0350a6f97bb3e23fce5258df82273220d2aa53a035d68fe315",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.033649",
+        "label": "Qwen3-30B-A3B-Q4_K_M",
+        "line": 101,
+        "ppl": "8.823778",
+        "rho": "99.13",
+        "size_reported": null
+      },
+      "repo": "eaddario/Qwen3-30B-A3B-GGUF",
+      "stratum": "same-nominal-layerwise",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": null,
+        "file": {
+          "bytes": 5027784224,
+          "filename": "Qwen_Qwen3-8B-Q4_K_M.gguf",
+          "repo": "bartowski/Qwen_Qwen3-8B-GGUF",
+          "revision": "0b69f75b7472688e6808490aa2b85efdb81b5ce7",
+          "revision_date": "2025-04-28T16:20:38.000Z",
+          "sha256": "54fffa050078e984116639c83dfb64b5aa6d4cd474e018b076777c632bbccccd",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.023098",
+        "label": "Qwen3-8B-Q4_K_M-bartowski",
+        "line": 103,
+        "ppl": "9.520300",
+        "rho": "99.21",
+        "size_reported": null
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2025-04-30",
+      "larger": "comparator",
+      "last_card_edit": "2025-04-30",
+      "optimized": {
+        "bpw": null,
+        "file": {
+          "bytes": 4476798400,
+          "filename": "Qwen3-8B-Q4_K_M.gguf",
+          "repo": "eaddario/Qwen3-8B-GGUF",
+          "revision": "8396203319e41f017819687c155d9d7ec0313fa0",
+          "sha256": "006385fb39ebc75cd0dde67d26a82f2469cbb9801513269aa2390930ba3033fd",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.052384",
+        "label": "Qwen3-8B-Q4_K_M",
+        "line": 102,
+        "ppl": "9.575811",
+        "rho": "98.58",
+        "size_reported": null
+      },
+      "repo": "eaddario/Qwen3-8B-GGUF",
+      "stratum": "same-nominal-layerwise",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": null,
+        "file": {
+          "bytes": 5027784288,
+          "filename": "Qwen3-8B-Q4_K_M.gguf",
+          "repo": "unsloth/Qwen3-8B-GGUF",
+          "revision": "413579d2d43d70de85f39129c5647cadf567f2be",
+          "revision_date": "2025-04-29T08:50:24.000Z",
+          "sha256": "c78b9569f39542171e5234c6237551e9b587441235d9b20a7d192f95fbc0c628",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.023327",
+        "label": "Qwen3-8B-Q4_K_M-unsloth",
+        "line": 104,
+        "ppl": "9.460756",
+        "rho": "99.21",
+        "size_reported": null
+      },
+      "comparator_type": "unsloth",
+      "first_complete": "2025-04-30",
+      "larger": "comparator",
+      "last_card_edit": "2025-04-30",
+      "optimized": {
+        "bpw": null,
+        "file": {
+          "bytes": 4476798400,
+          "filename": "Qwen3-8B-Q4_K_M.gguf",
+          "repo": "eaddario/Qwen3-8B-GGUF",
+          "revision": "8396203319e41f017819687c155d9d7ec0313fa0",
+          "sha256": "006385fb39ebc75cd0dde67d26a82f2469cbb9801513269aa2390930ba3033fd",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.052384",
+        "label": "Qwen3-8B-Q4_K_M",
+        "line": 102,
+        "ppl": "9.575811",
+        "rho": "98.58",
+        "size_reported": null
+      },
+      "repo": "eaddario/Qwen3-8B-GGUF",
+      "stratum": "same-nominal-layerwise",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.1317",
+        "file": {
+          "bytes": 2708804640,
+          "filename": "Qwen3.5-4B-Q4_K_M-naive.gguf",
+          "repo": "eaddario/Qwen3.5-4B-GGUF",
+          "revision": "ccd7fcc6d9098759ec3a15c36a0d00c15fad2e30",
+          "sha256": "59d41025335b75dec6207742546b02b8f6b346ee73ab8c3f90e420e089830ee3",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.027049",
+        "label": "Qwen3.5-4B-Q4_K_M-naive",
+        "line": 136,
+        "ppl": "9.496066",
+        "rho": "99.45",
+        "size_reported": "2.5"
+      },
+      "comparator_type": "naive",
+      "first_complete": "2026-04-10",
+      "larger": "comparator",
+      "last_card_edit": "2026-05-13",
+      "optimized": {
+        "bpw": "5.1317",
+        "file": {
+          "bytes": 2708791200,
+          "filename": "Qwen3.5-4B-Q4_K.gguf",
+          "repo": "eaddario/Qwen3.5-4B-GGUF",
+          "revision": "ccd7fcc6d9098759ec3a15c36a0d00c15fad2e30",
+          "sha256": "017c00267458fc28614ec6b783e8e901f64e01b75bcb307fae658a9e1e4bd5be",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.021645",
+        "label": "Qwen3.5-4B-Q4_K",
+        "line": 133,
+        "ppl": "9.391956",
+        "rho": "99.57",
+        "size_reported": "2.5"
+      },
+      "repo": "eaddario/Qwen3.5-4B-GGUF",
+      "stratum": "explicit-bpw-match",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.4416",
+        "file": {
+          "bytes": 2871743520,
+          "filename": "Qwen_Qwen3.5-4B-Q4_K_M.gguf",
+          "repo": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+          "revision": "46c186957c9958ec509a674dbb1326fff49f042b",
+          "revision_date": "2026-03-10T03:08:08.000Z",
+          "sha256": "68c9c6bfeecee13dd3b3c1de7f73b2d86e5feadc100f0f50e5e11fd2388ca66d",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.022134",
+        "label": "Qwen3.5-4B-Q4_K_M-bartowski",
+        "line": 137,
+        "ppl": "9.420318",
+        "rho": "99.56",
+        "size_reported": "2.7"
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2026-04-10",
+      "larger": "comparator",
+      "last_card_edit": "2026-05-13",
+      "optimized": {
+        "bpw": "5.4416",
+        "file": {
+          "bytes": 2871719200,
+          "filename": "Qwen3.5-4B-Q4_K-B.gguf",
+          "repo": "eaddario/Qwen3.5-4B-GGUF",
+          "revision": "ccd7fcc6d9098759ec3a15c36a0d00c15fad2e30",
+          "sha256": "bc37d128a084b7a45ccb7d1184eba2881f414be89e6253b049b32d96bf6f1ea1",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.012931",
+        "label": "Qwen3.5-4B-Q4_K-B",
+        "line": 134,
+        "ppl": "9.429869",
+        "rho": "99.74",
+        "size_reported": "2.7"
+      },
+      "repo": "eaddario/Qwen3.5-4B-GGUF",
+      "stratum": "explicit-bpw-match",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "comparator",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.1928",
+        "file": {
+          "bytes": 2740937888,
+          "filename": "Qwen3.5-4B-Q4_K_M.gguf",
+          "repo": "unsloth/Qwen3.5-4B-GGUF",
+          "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+          "revision_date": "2026-03-02T14:08:17.000Z",
+          "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.023295",
+        "label": "Qwen3.5-4B-Q4_K_M-unsloth",
+        "line": 138,
+        "ppl": "9.451633",
+        "rho": "99.55",
+        "size_reported": "2.6"
+      },
+      "comparator_type": "unsloth",
+      "first_complete": "2026-04-10",
+      "larger": "comparator",
+      "last_card_edit": "2026-05-13",
+      "optimized": {
+        "bpw": "5.1928",
+        "file": {
+          "bytes": 2740912800,
+          "filename": "Qwen3.5-4B-Q4_K-U.gguf",
+          "repo": "eaddario/Qwen3.5-4B-GGUF",
+          "revision": "ccd7fcc6d9098759ec3a15c36a0d00c15fad2e30",
+          "sha256": "7cbf259fe3ea8685721dd90f17ff57211c4f61cfbbac28a334e5ea4e5927124e",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.020518",
+        "label": "Qwen3.5-4B-Q4_K-U",
+        "line": 135,
+        "ppl": "9.369096",
+        "rho": "99.59",
+        "size_reported": "2.6"
+      },
+      "repo": "eaddario/Qwen3.5-4B-GGUF",
+      "stratum": "explicit-bpw-match",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.0197",
+        "file": {
+          "bytes": 5629109344,
+          "filename": "Qwen3.5-9B-Q4_K_M-naive.gguf",
+          "repo": "eaddario/Qwen3.5-9B-GGUF",
+          "revision": "17bcadeb90b42f5181bf4c109ba44227532e267d",
+          "sha256": "2eedb62e8ba5263e526c3158c971145ddc53ba2f992e0acd8f4cc9a625cb9a4a",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.020758",
+        "label": "Qwen3.5-9B-Q4_K_M-naive",
+        "line": 136,
+        "ppl": "7.802555",
+        "rho": "99.51",
+        "size_reported": "5.2"
+      },
+      "comparator_type": "naive",
+      "first_complete": "2026-04-10",
+      "larger": "optimized",
+      "last_card_edit": "2026-05-13",
+      "optimized": {
+        "bpw": "5.0197",
+        "file": {
+          "bytes": 5629142112,
+          "filename": "Qwen3.5-9B-Q4_K.gguf",
+          "repo": "eaddario/Qwen3.5-9B-GGUF",
+          "revision": "17bcadeb90b42f5181bf4c109ba44227532e267d",
+          "sha256": "b0ab529c50013d1bf5cfc61c39d2bdb9d5dc91a1dd0c14fcff5b2f4bd9817b31",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.017196",
+        "label": "Qwen3.5-9B-Q4_K",
+        "line": 133,
+        "ppl": "7.818710",
+        "rho": "99.61",
+        "size_reported": "5.2"
+      },
+      "repo": "eaddario/Qwen3.5-9B-GGUF",
+      "stratum": "explicit-bpw-match",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "comparator",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.2526",
+        "file": {
+          "bytes": 5889811552,
+          "filename": "Qwen_Qwen3.5-9B-Q4_K_M.gguf",
+          "repo": "bartowski/Qwen_Qwen3.5-9B-GGUF",
+          "revision": "ff13963796ee209598509a81340172bb1c3869fe",
+          "revision_date": "2026-03-10T03:25:04.000Z",
+          "sha256": "9437f5bf0dd0c97800caaf902f41e6a6aa00223ab232f159eda41dcbbb492645",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.016737",
+        "label": "Qwen3.5-9B-Q4_K_M-bartowski",
+        "line": 137,
+        "ppl": "7.837441",
+        "rho": "99.58",
+        "size_reported": "5.5"
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2026-04-10",
+      "larger": "tie",
+      "last_card_edit": "2026-05-13",
+      "optimized": {
+        "bpw": "5.2526",
+        "file": {
+          "bytes": 5889811552,
+          "filename": "Qwen3.5-9B-Q4_K-B.gguf",
+          "repo": "eaddario/Qwen3.5-9B-GGUF",
+          "revision": "17bcadeb90b42f5181bf4c109ba44227532e267d",
+          "sha256": "2a0e56e0b2c548abd3122cc2f17403dfcae95b458b62213641409627d127b03b",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.012362",
+        "label": "Qwen3.5-9B-Q4_K-B",
+        "line": 134,
+        "ppl": "7.802908",
+        "rho": "99.71",
+        "size_reported": "5.5"
+      },
+      "repo": "eaddario/Qwen3.5-9B-GGUF",
+      "stratum": "explicit-bpw-match",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": "5.0656",
+        "file": {
+          "bytes": 5680522464,
+          "filename": "Qwen3.5-9B-Q4_K_M.gguf",
+          "repo": "unsloth/Qwen3.5-9B-GGUF",
+          "revision": "3885219b6810b007914f3a7950a8d1b469d598a5",
+          "revision_date": "2026-03-02T14:08:36.000Z",
+          "sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.018559",
+        "label": "Qwen3.5-9B-Q4_K_M-unsloth",
+        "line": 138,
+        "ppl": "7.855939",
+        "rho": "99.55",
+        "size_reported": "5.3"
+      },
+      "comparator_type": "unsloth",
+      "first_complete": "2026-04-10",
+      "larger": "comparator",
+      "last_card_edit": "2026-05-13",
+      "optimized": {
+        "bpw": "5.0656",
+        "file": {
+          "bytes": 5680505952,
+          "filename": "Qwen3.5-9B-Q4_K-U.gguf",
+          "repo": "eaddario/Qwen3.5-9B-GGUF",
+          "revision": "17bcadeb90b42f5181bf4c109ba44227532e267d",
+          "sha256": "fbde5adca0743921ed5cf95c94c06e3d7dea76c9901c939646fd8126317a10c6",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.015860",
+        "label": "Qwen3.5-9B-Q4_K-U",
+        "line": 135,
+        "ppl": "7.811403",
+        "rho": "99.64",
+        "size_reported": "5.3"
+      },
+      "repo": "eaddario/Qwen3.5-9B-GGUF",
+      "stratum": "explicit-bpw-match",
+      "winner": {
+        "kld": "optimized",
+        "ppl": "optimized",
+        "rho": "optimized"
+      }
+    },
+    {
+      "comparator": {
+        "bpw": null,
+        "file": {
+          "bytes": 7300575264,
+          "filename": "google_gemma-3-12b-it-Q4_K_M.gguf",
+          "repo": "bartowski/google_gemma-3-12b-it-GGUF",
+          "revision": "648e3a36a77c8a9f12d86e741f9dcb9089c769c4",
+          "revision_date": "2025-03-22T19:09:41.000Z",
+          "sha256": "fc57f67efa46d711c346e587cbef7d049e95f3df8db2eb2271153343ef0acc7b",
+          "status": "mutable card link resolved as of card date; run did not publish a digest"
+        },
+        "kld": "0.045560",
+        "label": "gemma-3-12b-it-Q4_K_M-bartowski",
+        "line": 116,
+        "ppl": "9.197963",
+        "rho": "98.63",
+        "size_reported": null
+      },
+      "comparator_type": "bartowski",
+      "first_complete": "2025-05-31",
+      "larger": "comparator",
+      "last_card_edit": "2025-07-01",
+      "optimized": {
+        "bpw": null,
+        "file": {
+          "bytes": 6430830624,
+          "filename": "gemma-3-12b-it-Q4_K_M.gguf",
+          "repo": "eaddario/gemma-3-12b-it-GGUF",
+          "revision": "52a8973d5e05b7182cd386c355143b563c3224f6",
+          "sha256": "7e1ce7232832d6f5d084a0e0d16c62a6501ee82807966c728c4b55b93dd57a33",
+          "status": "pinned card repository file"
+        },
+        "kld": "0.127527",
+        "label": "gemma-3-12b-it-Q4_K_M",
+        "line": 115,
+        "ppl": "9.788871",
+        "rho": "97.05",
+        "size_reported": null
+      },
+      "repo": "eaddario/gemma-3-12b-it-GGUF",
+      "stratum": "same-nominal-layerwise",
+      "winner": {
+        "kld": "comparator",
+        "ppl": "comparator",
+        "rho": "comparator"
+      }
+    }
+  ],
+  "primary_summary": {
+    "KL_and_PPL": {
+      "both comparator": 11,
+      "both optimized": 12,
+      "incomparable": 6
+    },
+    "KL_and_rho": {
+      "both comparator": 11,
+      "both optimized": 18
+    },
+    "cards": 16,
+    "larger_kld": {
+      "metric_ties": 0,
+      "predictions": 27,
+      "strict_hits": 13
+    },
+    "larger_ppl": {
+      "metric_ties": 0,
+      "predictions": 27,
+      "strict_hits": 17
+    },
+    "larger_rho": {
+      "metric_ties": 0,
+      "predictions": 27,
+      "strict_hits": 13
+    },
+    "optimized_kld": {
+      "comparator": 11,
+      "optimized": 18
+    },
+    "optimized_ppl": {
+      "comparator": 17,
+      "optimized": 12
+    },
+    "optimized_rho": {
+      "comparator": 11,
+      "optimized": 18
+    },
+    "pairs": 29,
+    "size_comparison": {
+      "comparator": 24,
+      "optimized": 3,
+      "tie": 1,
+      "unresolved": 1
+    }
+  },
+  "retention_by_card": {
+    "eaddario/Apriel-1.6-15b-Thinker-GGUF": [
+      {
+        "criterion": "correlation",
+        "line": 61
+      }
+    ],
+    "eaddario/Devstral-Small-2505-GGUF": [
+      {
+        "criterion": "best scores, no scalar stated",
+        "line": 71
+      }
+    ],
+    "eaddario/Dolphin-Mistral-24B-Venice-Edition-GGUF": [
+      {
+        "criterion": "best scores, no scalar stated",
+        "line": 91
+      }
+    ],
+    "eaddario/GLM-4.6V-Flash-GGUF": [
+      {
+        "criterion": "correlation",
+        "line": 80
+      }
+    ],
+    "eaddario/IQ2_NL-IQ3_NL-Test-Models": [],
+    "eaddario/Inkling-2-Mini-DKL": [],
+    "eaddario/Inkling-2-Mini-JQK": [],
+    "eaddario/JQ2_K-JQ6_K-Test-Models": [],
+    "eaddario/K2-Horizon-7B-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 58
+      }
+    ],
+    "eaddario/K2-Horizon-MoVA-36B-A4B-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 57
+      }
+    ],
+    "eaddario/Llama-xLAM-2-8b-fc-r-GGUF": [
+      {
+        "criterion": "best scores, no scalar stated",
+        "line": 66
+      }
+    ],
+    "eaddario/MiniCPM5-1B-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 57
+      }
+    ],
+    "eaddario/MiniCPM5-2B-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 158
+      }
+    ],
+    "eaddario/Ministral-3-14B-Instruct-2512-GGUF": [
+      {
+        "criterion": "correlation",
+        "line": 51
+      }
+    ],
+    "eaddario/Ministral-3-14B-Reasoning-2512-GGUF": [
+      {
+        "criterion": "correlation",
+        "line": 52
+      }
+    ],
+    "eaddario/Mistral-Small-3.2-24B-Instruct-2506-GGUF": [
+      {
+        "criterion": "best scores, no scalar stated",
+        "line": 70
+      }
+    ],
+    "eaddario/Nanbeige4.3-33B-GGUF": [],
+    "eaddario/Nanbeige4.3-33B-JQK": [],
+    "eaddario/OLMo-2-1124-7B-Instruct-GGUF": [
+      {
+        "criterion": "best scores, no scalar stated",
+        "line": 77
+      }
+    ],
+    "eaddario/Olmo-3-7B-Instruct-GGUF": [
+      {
+        "criterion": "correlation",
+        "line": 61
+      }
+    ],
+    "eaddario/Olmo-3-7B-Think-GGUF": [
+      {
+        "criterion": "correlation",
+        "line": 60
+      }
+    ],
+    "eaddario/Qwen3-30B-A3B-GGUF": [
+      {
+        "criterion": "best scores, no scalar stated",
+        "line": 69
+      }
+    ],
+    "eaddario/Qwen3-8B-GGUF": [
+      {
+        "criterion": "best scores, no scalar stated",
+        "line": 69
+      }
+    ],
+    "eaddario/Qwen3.5-4B-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 73
+      }
+    ],
+    "eaddario/Qwen3.5-9B-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 73
+      }
+    ],
+    "eaddario/Qwen3.6-27B-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 68
+      }
+    ],
+    "eaddario/Qwen3.6-35B-A3B-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 68
+      }
+    ],
+    "eaddario/Qwen3.8-27B-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 57
+      }
+    ],
+    "eaddario/Spark-X2.5-1.7B-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 57
+      }
+    ],
+    "eaddario/Spark-X2.5-4B-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 58
+      }
+    ],
+    "eaddario/gemma-3-12b-it-GGUF": [
+      {
+        "criterion": "best scores, no scalar stated",
+        "line": 83
+      }
+    ],
+    "eaddario/gemma-4-26B-A4B-it-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 77
+      }
+    ],
+    "eaddario/gemma-4-E2B-it-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 77
+      }
+    ],
+    "eaddario/gemma-4-E4B-it-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 77
+      }
+    ],
+    "eaddario/granite-4.1-30b-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 64
+      }
+    ],
+    "eaddario/granite-4.1-8b-GGUF": [
+      {
+        "criterion": "correlation and mean KL",
+        "line": 64
+      }
+    ]
+  },
+  "strata": {
+    "explicit-bpw-match": {
+      "KL_and_PPL": {
+        "both optimized": 4,
+        "incomparable": 2
+      },
+      "KL_and_rho": {
+        "both optimized": 6
+      },
+      "cards": 2,
+      "larger_kld": {
+        "metric_ties": 0,
+        "predictions": 5,
+        "strict_hits": 1
+      },
+      "larger_ppl": {
+        "metric_ties": 0,
+        "predictions": 5,
+        "strict_hits": 1
+      },
+      "larger_rho": {
+        "metric_ties": 0,
+        "predictions": 5,
+        "strict_hits": 1
+      },
+      "optimized_kld": {
+        "optimized": 6
+      },
+      "optimized_ppl": {
+        "comparator": 2,
+        "optimized": 4
+      },
+      "optimized_rho": {
+        "optimized": 6
+      },
+      "pairs": 6,
+      "size_comparison": {
+        "comparator": 4,
+        "optimized": 1,
+        "tie": 1
+      }
+    },
+    "same-nominal-layerwise": {
+      "KL_and_PPL": {
+        "both comparator": 11,
+        "incomparable": 1
+      },
+      "KL_and_rho": {
+        "both comparator": 11,
+        "both optimized": 1
+      },
+      "cards": 8,
+      "larger_kld": {
+        "metric_ties": 0,
+        "predictions": 11,
+        "strict_hits": 10
+      },
+      "larger_ppl": {
+        "metric_ties": 0,
+        "predictions": 11,
+        "strict_hits": 11
+      },
+      "larger_rho": {
+        "metric_ties": 0,
+        "predictions": 11,
+        "strict_hits": 10
+      },
+      "optimized_kld": {
+        "comparator": 11,
+        "optimized": 1
+      },
+      "optimized_ppl": {
+        "comparator": 12
+      },
+      "optimized_rho": {
+        "comparator": 11,
+        "optimized": 1
+      },
+      "pairs": 12,
+      "size_comparison": {
+        "comparator": 11,
+        "unresolved": 1
+      }
+    },
+    "same-nominal-target-bpw": {
+      "KL_and_PPL": {
+        "both optimized": 8,
+        "incomparable": 3
+      },
+      "KL_and_rho": {
+        "both optimized": 11
+      },
+      "cards": 6,
+      "larger_kld": {
+        "metric_ties": 0,
+        "predictions": 11,
+        "strict_hits": 2
+      },
+      "larger_ppl": {
+        "metric_ties": 0,
+        "predictions": 11,
+        "strict_hits": 5
+      },
+      "larger_rho": {
+        "metric_ties": 0,
+        "predictions": 11,
+        "strict_hits": 2
+      },
+      "optimized_kld": {
+        "optimized": 11
+      },
+      "optimized_ppl": {
+        "comparator": 3,
+        "optimized": 8
+      },
+      "optimized_rho": {
+        "optimized": 11
+      },
+      "pairs": 11,
+      "size_comparison": {
+        "comparator": 9,
+        "optimized": 2
+      }
+    }
+  }
+}
