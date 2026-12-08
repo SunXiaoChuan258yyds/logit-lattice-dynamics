@@ -1,0 +1,49 @@
+\section{Publisher selection on public question answering}
+\label{sec:publisher-qa}
+For each of the 48 titles in the SQuAD v1.1 development set
+\citep{rajpurkar2016squad}, we selected the question with the smallest
+SHA-256 hash of its ID. A fixed prompt included the passage and question.
+For each of SmolLM2-360M-Instruct and LFM2-350M-Extract we compared
+three published Q4\_K\_M files against their higher-precision reference.
+We registered the inputs before inference and committed all numerical
+choices before scoring. These were public questions and existing releases.
+The primary criterion was mean forward KL at the first answer position,
+with tolerance \(10^{-4}\) nat.
+
+\begin{table}[ht]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{The three publisher files in each menu. NLL is the mean over
+titles for the first token or the entire first annotated answer.
+Greedy decoding stopped at 16 tokens, end of generation or the first
+newline. EM and F1 are official max-over-gold scores in percent.}
+\label{tab:publisher-qa}
+\begin{tabular}{llrrrrr}\toprule
+Family & Publisher & KL & First & Full & EM & F1\\\midrule
+Smol & bartowski     & .134 & 7.40 & 8.56 & 0 & 7.55\\
+     & mradermacher  & .974 & 10.35 & 11.46 & 0 & 1.35\\
+     & QuantFactory  & .327 & 7.54 & 8.53 & 4.17 & 9.33\\
+LFM  & bartowski     & .632 & 11.66 & 27.99 & 0 & 1.41\\
+     & mradermacher  & .546 & 11.73 & 28.95 & 0 & 1.59\\
+     & QuantFactory  & 1.165 & 11.77 & 30.61 & 0 & 0\\\bottomrule
+\end{tabular}
+\end{table}
+
+Midpoint and matched qeval read the same candidate logits and selected
+both exact KL winners at each teacher-byte ceiling. At 4 bits the
+native paired guarantee released one menu
+and the conditional sparse guarantee released two. At 8 bits both released
+two, as did the mixed record and the common-offset sparse reader.
+The registered 8-bit point and native coverage predictions held.
+The mixed record certified no action beyond the union of the two
+pure guarantees. Across the 96 individual title--family comparisons it
+certified 92, versus 93 for native and 88 for conditional sparse.
+
+The Smol KL winner lost 1.78 F1 points to QuantFactory
+(paired-title 95\% percentile interval for QuantFactory minus bartowski,
+\([-4.75,9.15]\)). The LFM KL winner led bartowski by 0.19 F1 points
+(\([-1.07,1.36]\)). Both intervals use 10,000 common resamples of the 48
+titles. A different publisher minimized full-answer NLL in both families.
+Under this plain completion prompt the three Smol files returned 35--46
+blank answers each, and the LFM files returned 6--14. The certificates
+concern KL on the observed prompts; these low task scores limit what the
+two menus establish about answer quality.

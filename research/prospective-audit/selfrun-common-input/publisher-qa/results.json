@@ -1,0 +1,1204 @@
+{
+  "bootstrap": {
+    "draws": 10000,
+    "index_sha256": "22ab504fc1147e4e3499af1fa3024c8e71e9ec20a79f3443812515918068b049",
+    "numpy": "2.2.6",
+    "python": "3.10.10",
+    "seed": 20261208,
+    "titles": 48
+  },
+  "families": {
+    "lfm350": {
+      "contrasts": {
+        "bartowski/mradermacher": {
+          "em": {
+            "mean": 0.0,
+            "percentile95": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": {
+            "mean": -0.0018683862433862431,
+            "percentile95": [
+              -0.013642113095238096,
+              0.010717592592592546
+            ]
+          },
+          "first_nll": {
+            "mean": -0.06766816118863393,
+            "percentile95": [
+              -0.37487079264251316,
+              0.2451289493873193
+            ]
+          },
+          "kl": {
+            "mean": 0.08661648949194674,
+            "percentile95": [
+              -0.037074178336205285,
+              0.2073823632212842
+            ]
+          },
+          "sequence_nll": {
+            "mean": -0.9525254841154366,
+            "percentile95": [
+              -1.906127454149989,
+              -0.038254344166173786
+            ]
+          }
+        },
+        "bartowski/quantfactory": {
+          "em": {
+            "mean": 0.0,
+            "percentile95": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": {
+            "mean": 0.014065734989648034,
+            "percentile95": [
+              0.001488095238095238,
+              0.03007246376811594
+            ]
+          },
+          "first_nll": {
+            "mean": -0.11002975936977406,
+            "percentile95": [
+              -0.574626998661795,
+              0.3335001098638995
+            ]
+          },
+          "kl": {
+            "mean": -0.5322337569214973,
+            "percentile95": [
+              -0.7547160961967028,
+              -0.3330237743606988
+            ]
+          },
+          "sequence_nll": {
+            "mean": -2.6132761631907178,
+            "percentile95": [
+              -4.359447985117252,
+              -1.0292747764749335
+            ]
+          }
+        },
+        "mradermacher/quantfactory": {
+          "em": {
+            "mean": 0.0,
+            "percentile95": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": {
+            "mean": 0.01593412123303428,
+            "percentile95": [
+              0.0023148148148148147,
+              0.033893525707384374
+            ]
+          },
+          "first_nll": {
+            "mean": -0.042361598181140124,
+            "percentile95": [
+              -0.563800334567387,
+              0.4777010299691953
+            ]
+          },
+          "kl": {
+            "mean": -0.6188502464134441,
+            "percentile95": [
+              -0.8399181272955452,
+              -0.4226372484777971
+            ]
+          },
+          "sequence_nll": {
+            "mean": -1.6607506790752813,
+            "percentile95": [
+              -3.5075090592767926,
+              0.10874958342869243
+            ]
+          }
+        }
+      },
+      "f1_winners": [
+        "mradermacher"
+      ],
+      "identical_first_logits": [],
+      "kl_winner_f1_shortfall": {
+        "mradermacher": 0.0
+      },
+      "kl_winners": [
+        "mradermacher"
+      ],
+      "maximum_row_kl_recomputation_errors": {
+        "bartowski": 1.2434497875801753e-14,
+        "mradermacher": 2.0095036745715333e-14,
+        "quantfactory": 3.197442310920451e-14
+      },
+      "model_metrics": {
+        "bartowski": {
+          "em": {
+            "mean": 0.0,
+            "percentile95": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": {
+            "mean": 0.014065734989648034,
+            "percentile95": [
+              0.001488095238095238,
+              0.03007246376811594
+            ]
+          },
+          "first_nll": {
+            "mean": 11.662952118655772,
+            "percentile95": [
+              10.510112170321568,
+              12.780385064522363
+            ]
+          },
+          "kl": {
+            "mean": 0.6323755745836611,
+            "percentile95": [
+              0.5219693547378985,
+              0.7502411394161378
+            ]
+          },
+          "sequence_nll": {
+            "mean": 27.99377598016699,
+            "percentile95": [
+              23.86284656185975,
+              32.2730031490581
+            ]
+          },
+          "token_nll": {
+            "mean": 5.462200191252096,
+            "percentile95": [
+              4.4186539191947665,
+              6.725269400624088
+            ],
+            "tokens": 246
+          }
+        },
+        "mradermacher": {
+          "em": {
+            "mean": 0.0,
+            "percentile95": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": {
+            "mean": 0.01593412123303428,
+            "percentile95": [
+              0.0023148148148148147,
+              0.033893525707384374
+            ]
+          },
+          "first_nll": {
+            "mean": 11.730620279844404,
+            "percentile95": [
+              10.592273403910683,
+              12.851392961467141
+            ]
+          },
+          "kl": {
+            "mean": 0.5457590850917143,
+            "percentile95": [
+              0.452189842246529,
+              0.6435306888055382
+            ]
+          },
+          "sequence_nll": {
+            "mean": 28.946301464282428,
+            "percentile95": [
+              24.577681816610134,
+              33.53954596780578
+            ]
+          },
+          "token_nll": {
+            "mean": 5.64805882229901,
+            "percentile95": [
+              4.619518176360668,
+              6.929627402009111
+            ],
+            "tokens": 246
+          }
+        },
+        "quantfactory": {
+          "em": {
+            "mean": 0.0,
+            "percentile95": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": {
+            "mean": 0.0,
+            "percentile95": [
+              0.0,
+              0.0
+            ]
+          },
+          "first_nll": {
+            "mean": 11.772981878025542,
+            "percentile95": [
+              10.783760258045804,
+              12.733227192021738
+            ]
+          },
+          "kl": {
+            "mean": 1.1646093315051582,
+            "percentile95": [
+              0.9932451377623197,
+              1.3595242228076503
+            ]
+          },
+          "sequence_nll": {
+            "mean": 30.60705214335771,
+            "percentile95": [
+              26.08800357932907,
+              35.433325789645224
+            ]
+          },
+          "token_nll": {
+            "mean": 5.97210773528931,
+            "percentile95": [
+              4.764552780047781,
+              7.418563332396676
+            ],
+            "tokens": 246
+          }
+        },
+        "teacher": {
+          "em": {
+            "mean": 0.0,
+            "percentile95": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": {
+            "mean": 0.010168650793650792,
+            "percentile95": [
+              0.0,
+              0.02405753968253968
+            ]
+          },
+          "first_nll": {
+            "mean": 11.952705021462393,
+            "percentile95": [
+              10.79486651783592,
+              13.09023921291125
+            ]
+          },
+          "kl": {
+            "mean": 0.0,
+            "percentile95": [
+              0.0,
+              0.0
+            ]
+          },
+          "sequence_nll": {
+            "mean": 29.298799465720972,
+            "percentile95": [
+              25.017904974258748,
+              33.81516976770701
+            ]
+          },
+          "token_nll": {
+            "mean": 5.7168389201406775,
+            "percentile95": [
+              4.623483548241435,
+              7.050867317860732
+            ],
+            "tokens": 246
+          }
+        }
+      },
+      "outcomes": {
+        "4": {
+          "anchored_midpoint": {
+            "pick": null,
+            "qualifies": null,
+            "regret": null
+          },
+          "matched_qeval": {
+            "pick": "mradermacher",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "midpoint": {
+            "pick": "mradermacher",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "paired": {
+            "pick": null,
+            "qualifies": null,
+            "regret": null
+          },
+          "separate": {
+            "pick": null,
+            "qualifies": null,
+            "regret": null
+          },
+          "sparse_avx2": {
+            "pick": "mradermacher",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "sparse_offset": {
+            "pick": null,
+            "qualifies": null,
+            "regret": null
+          },
+          "uniform_tail": {
+            "pick": "mradermacher",
+            "qualifies": true,
+            "regret": 0.0
+          }
+        },
+        "8": {
+          "anchored_midpoint": {
+            "pick": "mradermacher",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "matched_qeval": {
+            "pick": "mradermacher",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "midpoint": {
+            "pick": "mradermacher",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "paired": {
+            "pick": "mradermacher",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "separate": {
+            "pick": null,
+            "qualifies": null,
+            "regret": null
+          },
+          "sparse_avx2": {
+            "pick": "mradermacher",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "sparse_offset": {
+            "pick": "mradermacher",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "uniform_tail": {
+            "pick": "mradermacher",
+            "qualifies": true,
+            "regret": 0.0
+          }
+        }
+      },
+      "receipts": {
+        "bartowski": {
+          "blank_answers": 14,
+          "first": {
+            "context": 334,
+            "first_logits_sha256": "5ba3a685056a946ae9ae1a2fa492534ae82a4f38a22230cd34a1931830442de7",
+            "forecast_lock": null,
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "bartowski",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "2f06f415bcd13513c4ce45391f332d8298ec2a1fac59c749ae2708610f45ee51",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 30.54022969999994,
+            "stage": "first",
+            "started_epoch_utc": 1796704700.8663397,
+            "threads": 4,
+            "weight_bytes": 229311040,
+            "weight_sha256": "340a7fb24b98a7dbe933169dbbb869f4d89f8c7bf27ee45d62afabfc5b376743"
+          },
+          "official_scores_percent": {
+            "exact_match": 0.0,
+            "f1": 1.4065734989648033
+          },
+          "stop_counts": {
+            "cap": 22,
+            "eog": 0,
+            "newline": 26
+          },
+          "task": {
+            "context": 334,
+            "forecast_lock": "1eb95aef504300402142de7ff2e220501d665296",
+            "gold_logits_sha256": "19bedbbdd04dddcd71fa1b527391b645036f086e05c80d3ea5f4154be87acb6a",
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "bartowski",
+            "raw_task_sha256": "e820cbb8986da3be626fcd767c11a6c7e99898f914fb0e0faa9e65b8bd94c992",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "2f06f415bcd13513c4ce45391f332d8298ec2a1fac59c749ae2708610f45ee51",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 58.474721600000066,
+            "stage": "task",
+            "started_epoch_utc": 1796705293.9275696,
+            "threads": 4,
+            "weight_bytes": 229311040,
+            "weight_sha256": "340a7fb24b98a7dbe933169dbbb869f4d89f8c7bf27ee45d62afabfc5b376743"
+          }
+        },
+        "mradermacher": {
+          "blank_answers": 6,
+          "first": {
+            "context": 334,
+            "first_logits_sha256": "1756d7c16397e68f5f91ae2d9218df67d792326db1b505c565bca39b83e07ce5",
+            "forecast_lock": null,
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "mradermacher",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "2f06f415bcd13513c4ce45391f332d8298ec2a1fac59c749ae2708610f45ee51",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 30.13844699999993,
+            "stage": "first",
+            "started_epoch_utc": 1796704731.7273815,
+            "threads": 4,
+            "weight_bytes": 229311456,
+            "weight_sha256": "1831ae45824138da05cf4ca8c592c2d9b19a997652ea112a961efc2d0952ebb2"
+          },
+          "official_scores_percent": {
+            "exact_match": 0.0,
+            "f1": 1.5934121233034277
+          },
+          "stop_counts": {
+            "cap": 28,
+            "eog": 0,
+            "newline": 20
+          },
+          "task": {
+            "context": 334,
+            "forecast_lock": "1eb95aef504300402142de7ff2e220501d665296",
+            "gold_logits_sha256": "baf1a80af94ee1b1e802a4d6714cde1bfbeefeb73bbd4f5e5581a461f1a086ae",
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "mradermacher",
+            "raw_task_sha256": "062b88800416c866a5bf1fa7d33b97b0384cb34ac61d802cc078a646cebe7cf9",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "2f06f415bcd13513c4ce45391f332d8298ec2a1fac59c749ae2708610f45ee51",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 59.365101400000185,
+            "stage": "task",
+            "started_epoch_utc": 1796705352.7580078,
+            "threads": 4,
+            "weight_bytes": 229311456,
+            "weight_sha256": "1831ae45824138da05cf4ca8c592c2d9b19a997652ea112a961efc2d0952ebb2"
+          }
+        },
+        "quantfactory": {
+          "blank_answers": 8,
+          "first": {
+            "context": 334,
+            "first_logits_sha256": "5c7b5538e7e4b2da065d0f910e0a67d3e161ff3946a69a20adf1042945e5840e",
+            "forecast_lock": null,
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "quantfactory",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "2f06f415bcd13513c4ce45391f332d8298ec2a1fac59c749ae2708610f45ee51",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 31.580027200000018,
+            "stage": "first",
+            "started_epoch_utc": 1796704762.2259858,
+            "threads": 4,
+            "weight_bytes": 267058112,
+            "weight_sha256": "e81d7067a878ce3936902ab611914d9f87a677d5d2c3bf4912733bf332d2b98b"
+          },
+          "official_scores_percent": {
+            "exact_match": 0.0,
+            "f1": 0.0
+          },
+          "stop_counts": {
+            "cap": 33,
+            "eog": 0,
+            "newline": 15
+          },
+          "task": {
+            "context": 334,
+            "forecast_lock": "1eb95aef504300402142de7ff2e220501d665296",
+            "gold_logits_sha256": "542db557b0248d6ebcb0ec7202f3d4980321b4fdf3f6003a00c790f7837e2c11",
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "quantfactory",
+            "raw_task_sha256": "9432a3ebc43fd9095ef77e1fd06e54d9754e8c8707a396c690f3eabe8cdd2fe0",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "2f06f415bcd13513c4ce45391f332d8298ec2a1fac59c749ae2708610f45ee51",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 55.018337299999985,
+            "stage": "task",
+            "started_epoch_utc": 1796705412.4880774,
+            "threads": 4,
+            "weight_bytes": 267058112,
+            "weight_sha256": "e81d7067a878ce3936902ab611914d9f87a677d5d2c3bf4912733bf332d2b98b"
+          }
+        },
+        "teacher": {
+          "blank_answers": 14,
+          "first": {
+            "context": 334,
+            "first_logits_sha256": "e7815b2984b51bd003ceaf04981f70cb045ca038cfabf2be02d8a6c86d111890",
+            "forecast_lock": null,
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "teacher",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "2f06f415bcd13513c4ce45391f332d8298ec2a1fac59c749ae2708610f45ee51",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 53.74392870000008,
+            "stage": "first",
+            "started_epoch_utc": 1796704646.5424845,
+            "threads": 4,
+            "weight_bytes": 711483680,
+            "weight_sha256": "048aa54285a04e70338b70fbae6d5943cd3d0ffca62ca90dac2cf7f0e85cc90e"
+          },
+          "official_scores_percent": {
+            "exact_match": 0.0,
+            "f1": 1.0168650793650793
+          },
+          "stop_counts": {
+            "cap": 25,
+            "eog": 0,
+            "newline": 23
+          },
+          "task": {
+            "context": 334,
+            "forecast_lock": "1eb95aef504300402142de7ff2e220501d665296",
+            "gold_logits_sha256": "91448088f7b0eaced4624f0043b37c8515820062753867fcf0e9352b8d9e2bce",
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "teacher",
+            "raw_task_sha256": "eaf7446ee1aff4ea8baa3e2ab2a87181b7f73fba806c2de9c6703d139b0fabbd",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "2f06f415bcd13513c4ce45391f332d8298ec2a1fac59c749ae2708610f45ee51",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 124.95214469999996,
+            "stage": "task",
+            "started_epoch_utc": 1796705168.6460292,
+            "threads": 4,
+            "weight_bytes": 711483680,
+            "weight_sha256": "048aa54285a04e70338b70fbae6d5943cd3d0ffca62ca90dac2cf7f0e85cc90e"
+          }
+        }
+      },
+      "regret": {
+        "bartowski": 0.08661648949194678,
+        "mradermacher": 0.0,
+        "quantfactory": 0.6188502464134439
+      }
+    },
+    "smol360": {
+      "contrasts": {
+        "bartowski/mradermacher": {
+          "em": {
+            "mean": 0.0,
+            "percentile95": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": {
+            "mean": 0.06193274318274319,
+            "percentile95": [
+              0.020833333333333332,
+              0.11432196275946271
+            ]
+          },
+          "first_nll": {
+            "mean": -2.9435517636839514,
+            "percentile95": [
+              -3.381232586219049,
+              -2.52743795375397
+            ]
+          },
+          "kl": {
+            "mean": -0.8406930528491365,
+            "percentile95": [
+              -1.0842016733852442,
+              -0.6214802247393743
+            ]
+          },
+          "sequence_nll": {
+            "mean": -2.9041601449389405,
+            "percentile95": [
+              -3.33389485203375,
+              -2.4955033448255044
+            ]
+          }
+        },
+        "bartowski/quantfactory": {
+          "em": {
+            "mean": -0.041666666666666664,
+            "percentile95": [
+              -0.10416666666666667,
+              0.0
+            ]
+          },
+          "f1": {
+            "mean": -0.017845695970695966,
+            "percentile95": [
+              -0.09146698209198208,
+              0.04747052426739927
+            ]
+          },
+          "first_nll": {
+            "mean": -0.13177368901996425,
+            "percentile95": [
+              -0.6290077310943727,
+              0.38606633369386356
+            ]
+          },
+          "kl": {
+            "mean": -0.19349516280710963,
+            "percentile95": [
+              -0.2763462804020692,
+              -0.11563008534166441
+            ]
+          },
+          "sequence_nll": {
+            "mean": 0.030035592106857228,
+            "percentile95": [
+              -0.48465773875153556,
+              0.5597140295399338
+            ]
+          }
+        },
+        "mradermacher/quantfactory": {
+          "em": {
+            "mean": -0.041666666666666664,
+            "percentile95": [
+              -0.10416666666666667,
+              0.0
+            ]
+          },
+          "f1": {
+            "mean": -0.07977843915343916,
+            "percentile95": [
+              -0.15327794312169313,
+              -0.020833333333333332
+            ]
+          },
+          "first_nll": {
+            "mean": 2.8117780746639873,
+            "percentile95": [
+              2.1724297806493245,
+              3.4837822381668153
+            ]
+          },
+          "kl": {
+            "mean": 0.6471978900420269,
+            "percentile95": [
+              0.4175352345486605,
+              0.9021023862061494
+            ]
+          },
+          "sequence_nll": {
+            "mean": 2.934195737045799,
+            "percentile95": [
+              2.281536500879422,
+              3.622975651010448
+            ]
+          }
+        }
+      },
+      "f1_winners": [
+        "quantfactory"
+      ],
+      "identical_first_logits": [],
+      "kl_winner_f1_shortfall": {
+        "bartowski": 0.017845695970695977
+      },
+      "kl_winners": [
+        "bartowski"
+      ],
+      "maximum_row_kl_recomputation_errors": {
+        "bartowski": 2.9976021664879227e-15,
+        "mradermacher": 1.2656542480726785e-14,
+        "quantfactory": 1.3988810110276972e-14
+      },
+      "model_metrics": {
+        "bartowski": {
+          "em": {
+            "mean": 0.0,
+            "percentile95": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": {
+            "mean": 0.07546088171088171,
+            "percentile95": [
+              0.02857142857142857,
+              0.1326314195064195
+            ]
+          },
+          "first_nll": {
+            "mean": 7.403449686256006,
+            "percentile95": [
+              6.306265116273139,
+              8.524654634082584
+            ]
+          },
+          "kl": {
+            "mean": 0.13378293143245715,
+            "percentile95": [
+              0.09274045394092287,
+              0.18214999844295765
+            ]
+          },
+          "sequence_nll": {
+            "mean": 8.557967132340785,
+            "percentile95": [
+              7.294882603054998,
+              9.84164196455367
+            ]
+          },
+          "token_nll": {
+            "mean": 1.6365833559854888,
+            "percentile95": [
+              1.3147512380046973,
+              2.088024893805952
+            ],
+            "tokens": 251
+          }
+        },
+        "mradermacher": {
+          "em": {
+            "mean": 0.0,
+            "percentile95": [
+              0.0,
+              0.0
+            ]
+          },
+          "f1": {
+            "mean": 0.013528138528138528,
+            "percentile95": [
+              0.0,
+              0.03463203463203463
+            ]
+          },
+          "first_nll": {
+            "mean": 10.347001449939958,
+            "percentile95": [
+              9.157761299198032,
+              11.566250440767854
+            ]
+          },
+          "kl": {
+            "mean": 0.9744759842815935,
+            "percentile95": [
+              0.7283670088889558,
+              1.244485018042541
+            ]
+          },
+          "sequence_nll": {
+            "mean": 11.462127277279725,
+            "percentile95": [
+              10.140753566831776,
+              12.809720183985014
+            ]
+          },
+          "token_nll": {
+            "mean": 2.191960594858274,
+            "percentile95": [
+              1.759068681184878,
+              2.822308735331539
+            ],
+            "tokens": 251
+          }
+        },
+        "quantfactory": {
+          "em": {
+            "mean": 0.041666666666666664,
+            "percentile95": [
+              0.0,
+              0.10416666666666667
+            ]
+          },
+          "f1": {
+            "mean": 0.09330657768157768,
+            "percentile95": [
+              0.03273809523809524,
+              0.16710595538720535
+            ]
+          },
+          "first_nll": {
+            "mean": 7.53522337527597,
+            "percentile95": [
+              6.413664999812743,
+              8.675033071267315
+            ]
+          },
+          "kl": {
+            "mean": 0.3272780942395668,
+            "percentile95": [
+              0.25471253354589457,
+              0.4055946610988144
+            ]
+          },
+          "sequence_nll": {
+            "mean": 8.527931540233928,
+            "percentile95": [
+              7.258910795238566,
+              9.8191589367932
+            ]
+          },
+          "token_nll": {
+            "mean": 1.630839497733978,
+            "percentile95": [
+              1.318142499869131,
+              2.071429708908488
+            ],
+            "tokens": 251
+          }
+        },
+        "teacher": {
+          "em": {
+            "mean": 0.020833333333333332,
+            "percentile95": [
+              0.0,
+              0.0625
+            ]
+          },
+          "f1": {
+            "mean": 0.09457972582972585,
+            "percentile95": [
+              0.03852107383357384,
+              0.16032212000962
+            ]
+          },
+          "first_nll": {
+            "mean": 6.8010963720917985,
+            "percentile95": [
+              5.819741426336316,
+              7.808293435583884
+            ]
+          },
+          "kl": {
+            "mean": 0.0,
+            "percentile95": [
+              0.0,
+              0.0
+            ]
+          },
+          "sequence_nll": {
+            "mean": 7.884620269545937,
+            "percentile95": [
+              6.7504109382012105,
+              9.040720037778382
+            ]
+          },
+          "token_nll": {
+            "mean": 1.5078158284390635,
+            "percentile95": [
+              1.2210464602798,
+              1.9048852955429778
+            ],
+            "tokens": 251
+          }
+        }
+      },
+      "outcomes": {
+        "4": {
+          "anchored_midpoint": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "matched_qeval": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "midpoint": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "paired": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "separate": {
+            "pick": null,
+            "qualifies": null,
+            "regret": null
+          },
+          "sparse_avx2": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "sparse_offset": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "uniform_tail": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          }
+        },
+        "8": {
+          "anchored_midpoint": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "matched_qeval": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "midpoint": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "paired": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "separate": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "sparse_avx2": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "sparse_offset": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          },
+          "uniform_tail": {
+            "pick": "bartowski",
+            "qualifies": true,
+            "regret": 0.0
+          }
+        }
+      },
+      "receipts": {
+        "bartowski": {
+          "blank_answers": 35,
+          "first": {
+            "context": 345,
+            "first_logits_sha256": "49a1226007408549b9cac6aef9314e53f1666679e94f1ecadd0c9326e8a8ad08",
+            "forecast_lock": null,
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "bartowski",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "332cc3cc2b025cdb7e10c876ec265957d624b2da2987a54737c7b93c5679b05a",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 79.33023739999999,
+            "stage": "first",
+            "started_epoch_utc": 1796704709.8090675,
+            "threads": 4,
+            "weight_bytes": 270590880,
+            "weight_sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2"
+          },
+          "official_scores_percent": {
+            "exact_match": 0.0,
+            "f1": 7.546088171088171
+          },
+          "stop_counts": {
+            "cap": 6,
+            "eog": 37,
+            "newline": 5
+          },
+          "task": {
+            "context": 345,
+            "forecast_lock": "1eb95aef504300402142de7ff2e220501d665296",
+            "gold_logits_sha256": "6d510bdab71bfde2b4e9a8a1893ca6d92cc1b4a623ffd3ebb96c818ee2fe9c45",
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "bartowski",
+            "raw_task_sha256": "1b4247f5b82b2402a49cead9db70ec46f6ad5a5bb798bd68c38de8c62c6a9986",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "332cc3cc2b025cdb7e10c876ec265957d624b2da2987a54737c7b93c5679b05a",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 139.90644010000005,
+            "stage": "task",
+            "started_epoch_utc": 1796705295.66504,
+            "threads": 4,
+            "weight_bytes": 270590880,
+            "weight_sha256": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2"
+          }
+        },
+        "mradermacher": {
+          "blank_answers": 46,
+          "first": {
+            "context": 345,
+            "first_logits_sha256": "cc7367f093fdd8959a4a210f9b376bfd4188396abff0eef67fe2e0e73a317dcc",
+            "forecast_lock": null,
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "mradermacher",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "332cc3cc2b025cdb7e10c876ec265957d624b2da2987a54737c7b93c5679b05a",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 73.8425909,
+            "stage": "first",
+            "started_epoch_utc": 1796704789.6243026,
+            "threads": 4,
+            "weight_bytes": 270591232,
+            "weight_sha256": "263b1221cc052eb0eb1eee83173212de3669e6209fa9c6f16bdf1327cd247bda"
+          },
+          "official_scores_percent": {
+            "exact_match": 0.0,
+            "f1": 1.3528138528138527
+          },
+          "stop_counts": {
+            "cap": 0,
+            "eog": 46,
+            "newline": 2
+          },
+          "task": {
+            "context": 345,
+            "forecast_lock": "1eb95aef504300402142de7ff2e220501d665296",
+            "gold_logits_sha256": "12284fb449567ce6658c42bd7bfdb6b6d73257a606d680ff51d351132c9f9dcd",
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "mradermacher",
+            "raw_task_sha256": "d6fcbd342fdab8b5e1d682c5b8e1608d5ae59d2f6a8f23c0e52e4aa37e3a6a5a",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "332cc3cc2b025cdb7e10c876ec265957d624b2da2987a54737c7b93c5679b05a",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 120.69740090000005,
+            "stage": "task",
+            "started_epoch_utc": 1796705436.0228543,
+            "threads": 4,
+            "weight_bytes": 270591232,
+            "weight_sha256": "263b1221cc052eb0eb1eee83173212de3669e6209fa9c6f16bdf1327cd247bda"
+          }
+        },
+        "quantfactory": {
+          "blank_answers": 39,
+          "first": {
+            "context": 345,
+            "first_logits_sha256": "ad1a8988795af9fb78628541fe45da9f3dabfd87d1ee41ae3c20d7eb4d48a1a6",
+            "forecast_lock": null,
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "quantfactory",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "332cc3cc2b025cdb7e10c876ec265957d624b2da2987a54737c7b93c5679b05a",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 78.45809340000005,
+            "stage": "first",
+            "started_epoch_utc": 1796704863.845117,
+            "threads": 4,
+            "weight_bytes": 270590592,
+            "weight_sha256": "75c4346ef9e855ed630f80078a2430cf63aaca599e340360998a313070fcdc47"
+          },
+          "official_scores_percent": {
+            "exact_match": 4.166666666666667,
+            "f1": 9.330657768157767
+          },
+          "stop_counts": {
+            "cap": 0,
+            "eog": 39,
+            "newline": 9
+          },
+          "task": {
+            "context": 345,
+            "forecast_lock": "1eb95aef504300402142de7ff2e220501d665296",
+            "gold_logits_sha256": "ffadb09ef45347b433f79dec63469f070310df86d1b899c93d5cf5dbe0d93b22",
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "quantfactory",
+            "raw_task_sha256": "ceb104ac349d00c336438b20775629fd37f431e8e5d35c4004677eb7d6bc4c17",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "332cc3cc2b025cdb7e10c876ec265957d624b2da2987a54737c7b93c5679b05a",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 92.473299,
+            "stage": "task",
+            "started_epoch_utc": 1796705557.1793444,
+            "threads": 4,
+            "weight_bytes": 270590592,
+            "weight_sha256": "75c4346ef9e855ed630f80078a2430cf63aaca599e340360998a313070fcdc47"
+          }
+        },
+        "teacher": {
+          "blank_answers": 32,
+          "first": {
+            "context": 345,
+            "first_logits_sha256": "333ce4c03bece7d6518feb6f47b0ebd55b64f632a877bea3fcc14eaadd289cf8",
+            "forecast_lock": null,
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "teacher",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "332cc3cc2b025cdb7e10c876ec265957d624b2da2987a54737c7b93c5679b05a",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 62.82880899999998,
+            "stage": "first",
+            "started_epoch_utc": 1796704646.5665588,
+            "threads": 4,
+            "weight_bytes": 725553792,
+            "weight_sha256": "7d23be4097d67c5c43c3df62ebc19609a25f483c7d0b77d3989e1d94e36ccab6"
+          },
+          "official_scores_percent": {
+            "exact_match": 2.0833333333333335,
+            "f1": 9.457972582972586
+          },
+          "stop_counts": {
+            "cap": 4,
+            "eog": 35,
+            "newline": 9
+          },
+          "task": {
+            "context": 345,
+            "forecast_lock": "1eb95aef504300402142de7ff2e220501d665296",
+            "gold_logits_sha256": "44f308c538c0856ecf389b5f2ea963a4e0a4d06083366ca2730c8d8c814c193f",
+            "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+            "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+            "name": "teacher",
+            "raw_task_sha256": "d76485d9e26724b816f588be68d047b96f0d025e79fdfc7ba81a6bf6d437ea82",
+            "registration": "a83e92026e6b0edaadaffe8cc246c5deff40b168",
+            "rows_sha256": "332cc3cc2b025cdb7e10c876ec265957d624b2da2987a54737c7b93c5679b05a",
+            "script_sha256": "459d62af258ecb9c096b0ead09508b60ac62003e786c832c0272d35335200631",
+            "seconds": 126.4741411,
+            "stage": "task",
+            "started_epoch_utc": 1796705168.818447,
+            "threads": 4,
+            "weight_bytes": 725553792,
+            "weight_sha256": "7d23be4097d67c5c43c3df62ebc19609a25f483c7d0b77d3989e1d94e36ccab6"
+          }
+        }
+      },
+      "regret": {
+        "bartowski": 0.0,
+        "mradermacher": 0.8406930528491364,
+        "quantfactory": 0.19349516280710963
+      }
+    }
+  },
+  "forecast_lock": "1eb95aef504300402142de7ff2e220501d665296",
+  "forecast_sha256": "9e0ed77edabf89e83b52ded1445091b8472b6e8806dbf1b25214f1cd723cf6f6",
+  "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4",
+  "rows_results_sha256": "609f2cd34294250a2ae31e3aefb2c01665f42aedea1083d71152834ac3f1b8af",
+  "scoring_sha256": "f5a673dbbd173e29e9ea38f1b2091d883583b77b3a4c17144b223fb0f2f9bd09",
+  "scoring_source": "https://worksheets.codalab.org/rest/bundles/0xbcd57bee090b421c982906709c8c27e1/contents/blob/"
+}

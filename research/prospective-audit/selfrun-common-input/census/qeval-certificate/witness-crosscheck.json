@@ -1,0 +1,936 @@
+{
+  "smol135/designed/4": {
+    "counts": {
+      "menus": 343,
+      "excluded_actions": 690,
+      "deterministic_impossible": 4,
+      "randomized_impossible": 4,
+      "deterministic_lower_zero": 339,
+      "deterministic_positive_at_most_guarded": 0,
+      "qeval_point_misses": 2,
+      "missed_and_deterministic_impossible": 0,
+      "missed_and_randomized_impossible": 0
+    },
+    "upper_readers": {
+      "offset": {
+        "certified_menu": 52,
+        "certified_actions": 52,
+        "abstained": 291,
+        "abstained_and_deterministic_impossible": 4,
+        "abstained_and_randomized_impossible": 4,
+        "abstained_without_deterministic_witness": 287
+      },
+      "avx2": {
+        "certified_menu": 232,
+        "certified_actions": 232,
+        "abstained": 111,
+        "abstained_and_deterministic_impossible": 4,
+        "abstained_and_randomized_impossible": 4,
+        "abstained_without_deterministic_witness": 107
+      }
+    },
+    "original_rows": 24,
+    "alternative_writer_calls": 20733,
+    "byte_mismatches": 20335,
+    "proposed_without_score_increase": 0,
+    "accepted_shift_counts": {
+      "0": 150,
+      "1": 135,
+      "16": 113
+    },
+    "fallback_rows": 6658,
+    "primary_and_positive_menus": {
+      "block-04/block-12/block-24": {
+        "action_lower": {
+          "block-04": 0.012011463793616296,
+          "block-12": 0.0013230501962067716,
+          "block-24": 0.0005756473382910145
+        },
+        "deterministic_lower": 0.0005756473382910145,
+        "randomized_lower": 0.0003881599214551401,
+        "qeval_point_action": "block-12",
+        "qeval_point_regret": 0.0,
+        "physical_upper": {
+          "offset": {
+            "eligible": [],
+            "deterministic_upper": 0.019181576733199555
+          },
+          "avx2": {
+            "eligible": [],
+            "deterministic_upper": 0.006693560423238283
+          }
+        }
+      },
+      "block-04/block-13/block-24": {
+        "action_lower": {
+          "block-04": 0.011893136672346994,
+          "block-13": 0.0010031320361867718,
+          "block-24": 0.0
+        },
+        "deterministic_lower": 0.0,
+        "randomized_lower": 0.0,
+        "qeval_point_action": "block-13",
+        "qeval_point_regret": 0.00010564180523481292,
+        "physical_upper": {
+          "offset": {
+            "eligible": [],
+            "deterministic_upper": 0.019181576733199555
+          },
+          "avx2": {
+            "eligible": [],
+            "deterministic_upper": 0.006306568177599543
+          }
+        }
+      },
+      "block-04/block-13/block-25": {
+        "action_lower": {
+          "block-04": 0.011893136672346994,
+          "block-13": 0.0008002589589252476,
+          "block-25": 0.001060922019693986
+        },
+        "deterministic_lower": 0.0008002589589252476,
+        "randomized_lower": 0.0004393182910338648,
+        "qeval_point_action": "block-13",
+        "qeval_point_regret": 0.0,
+        "physical_upper": {
+          "offset": {
+            "eligible": [],
+            "deterministic_upper": 0.018674689137719396
+          },
+          "avx2": {
+            "eligible": [],
+            "deterministic_upper": 0.007051848751370185
+          }
+        }
+      },
+      "block-05/block-12/block-24": {
+        "action_lower": {
+          "block-05": 0.004404823311275953,
+          "block-12": 0.0013230501962067716,
+          "block-24": 0.0005756473382910145
+        },
+        "deterministic_lower": 0.0005756473382910145,
+        "randomized_lower": 0.0003676433016581267,
+        "qeval_point_action": "block-12",
+        "qeval_point_regret": 0.0,
+        "physical_upper": {
+          "offset": {
+            "eligible": [],
+            "deterministic_upper": 0.023177486533013048
+          },
+          "avx2": {
+            "eligible": [],
+            "deterministic_upper": 0.006693560423238283
+          }
+        }
+      },
+      "block-05/block-13/block-24": {
+        "action_lower": {
+          "block-05": 0.003177684209445167,
+          "block-13": 0.0010031320361867718,
+          "block-24": 0.0
+        },
+        "deterministic_lower": 0.0,
+        "randomized_lower": 0.0,
+        "qeval_point_action": "block-13",
+        "qeval_point_regret": 0.00010564180523481292,
+        "physical_upper": {
+          "offset": {
+            "eligible": [],
+            "deterministic_upper": 0.023177486533013048
+          },
+          "avx2": {
+            "eligible": [],
+            "deterministic_upper": 0.006306568177599543
+          }
+        }
+      },
+      "block-05/block-13/block-25": {
+        "action_lower": {
+          "block-05": 0.003177684209445167,
+          "block-13": 0.0008002589589252476,
+          "block-25": 0.001060922019693986
+        },
+        "deterministic_lower": 0.0008002589589252476,
+        "randomized_lower": 0.0003989043798133403,
+        "qeval_point_action": "block-13",
+        "qeval_point_regret": 0.0,
+        "physical_upper": {
+          "offset": {
+            "eligible": [],
+            "deterministic_upper": 0.022451936912223136
+          },
+          "avx2": {
+            "eligible": [],
+            "deterministic_upper": 0.007051848751370185
+          }
+        }
+      }
+    },
+    "upper_archive_sha256": "fdca6ac8a5673de6722b2ffbd8109deb224712beced24120d5a6351a4e077145"
+  },
+  "smol135/designed/8": {
+    "counts": {
+      "menus": 343,
+      "excluded_actions": 686,
+      "deterministic_impossible": 0,
+      "randomized_impossible": 0,
+      "deterministic_lower_zero": 343,
+      "deterministic_positive_at_most_guarded": 0,
+      "qeval_point_misses": 2,
+      "missed_and_deterministic_impossible": 0,
+      "missed_and_randomized_impossible": 0
+    },
+    "upper_readers": {
+      "offset": {
+        "certified_menu": 209,
+        "certified_actions": 209,
+        "abstained": 134,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 134
+      },
+      "avx2": {
+        "certified_menu": 306,
+        "certified_actions": 306,
+        "abstained": 37,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 37
+      }
+    },
+    "original_rows": 24,
+    "alternative_writer_calls": 20927,
+    "byte_mismatches": 20695,
+    "proposed_without_score_increase": 0,
+    "accepted_shift_counts": {
+      "0": 87,
+      "1": 67,
+      "16": 78
+    },
+    "fallback_rows": 6824,
+    "primary_and_positive_menus": {
+      "block-04/block-13/block-24": {
+        "action_lower": {
+          "block-04": 0.01160492482743861,
+          "block-13": 0.00026553932269123844,
+          "block-24": 0.0
+        },
+        "deterministic_lower": 0.0,
+        "randomized_lower": 0.0,
+        "qeval_point_action": "block-13",
+        "qeval_point_regret": 0.00010564180523481292,
+        "physical_upper": {
+          "offset": {
+            "eligible": [],
+            "deterministic_upper": 0.004877315752891255
+          },
+          "avx2": {
+            "eligible": [],
+            "deterministic_upper": 0.002313577806867771
+          }
+        }
+      },
+      "block-05/block-13/block-24": {
+        "action_lower": {
+          "block-05": 0.00289511218071697,
+          "block-13": 0.00026553932269123844,
+          "block-24": 0.0
+        },
+        "deterministic_lower": 0.0,
+        "randomized_lower": 0.0,
+        "qeval_point_action": "block-13",
+        "qeval_point_regret": 0.00010564180523481292,
+        "physical_upper": {
+          "offset": {
+            "eligible": [],
+            "deterministic_upper": 0.004877315752891255
+          },
+          "avx2": {
+            "eligible": [],
+            "deterministic_upper": 0.002313577806867771
+          }
+        }
+      }
+    },
+    "upper_archive_sha256": "fdca6ac8a5673de6722b2ffbd8109deb224712beced24120d5a6351a4e077145"
+  },
+  "smol135/panel1/4": {
+    "counts": {
+      "menus": 1,
+      "excluded_actions": 2,
+      "deterministic_impossible": 0,
+      "randomized_impossible": 0,
+      "deterministic_lower_zero": 1,
+      "deterministic_positive_at_most_guarded": 0,
+      "qeval_point_misses": 0,
+      "missed_and_deterministic_impossible": 0,
+      "missed_and_randomized_impossible": 0
+    },
+    "upper_readers": {
+      "offset": {
+        "certified_menu": 0,
+        "certified_actions": 0,
+        "abstained": 1,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 1
+      },
+      "avx2": {
+        "certified_menu": 1,
+        "certified_actions": 1,
+        "abstained": 0,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 0
+      }
+    },
+    "original_rows": 24,
+    "alternative_writer_calls": 417,
+    "byte_mismatches": 405,
+    "proposed_without_score_increase": 0,
+    "accepted_shift_counts": {
+      "0": 6,
+      "1": 3,
+      "16": 3
+    },
+    "fallback_rows": 132,
+    "primary_and_positive_menus": {
+      "early/late/middle": {
+        "action_lower": {
+          "early": 0.023295531838491847,
+          "late": 0.0,
+          "middle": 0.031619402818296546
+        },
+        "deterministic_lower": 0.0,
+        "randomized_lower": 0.0,
+        "qeval_point_action": "late",
+        "qeval_point_regret": 0.0,
+        "physical_upper": {
+          "offset": {
+            "eligible": [],
+            "deterministic_upper": 0.004200443471618525
+          },
+          "avx2": {
+            "eligible": [
+              "late"
+            ],
+            "deterministic_upper": 0.0
+          }
+        }
+      }
+    },
+    "upper_archive_sha256": "70b864abec03c3d866657a358c2376d102612f42c8758f803fc561c76a489604"
+  },
+  "smol135/panel1/8": {
+    "counts": {
+      "menus": 1,
+      "excluded_actions": 2,
+      "deterministic_impossible": 0,
+      "randomized_impossible": 0,
+      "deterministic_lower_zero": 1,
+      "deterministic_positive_at_most_guarded": 0,
+      "qeval_point_misses": 0,
+      "missed_and_deterministic_impossible": 0,
+      "missed_and_randomized_impossible": 0
+    },
+    "upper_readers": {
+      "offset": {
+        "certified_menu": 1,
+        "certified_actions": 1,
+        "abstained": 0,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 0
+      },
+      "avx2": {
+        "certified_menu": 1,
+        "certified_actions": 1,
+        "abstained": 0,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 0
+      }
+    },
+    "original_rows": 24,
+    "alternative_writer_calls": 430,
+    "byte_mismatches": 427,
+    "proposed_without_score_increase": 0,
+    "accepted_shift_counts": {
+      "0": 1,
+      "1": 0,
+      "16": 2
+    },
+    "fallback_rows": 141,
+    "primary_and_positive_menus": {
+      "early/late/middle": {
+        "action_lower": {
+          "early": 0.022713048083006747,
+          "late": 0.0,
+          "middle": 0.03177603900597938
+        },
+        "deterministic_lower": 0.0,
+        "randomized_lower": 0.0,
+        "qeval_point_action": "late",
+        "qeval_point_regret": 0.0,
+        "physical_upper": {
+          "offset": {
+            "eligible": [
+              "late"
+            ],
+            "deterministic_upper": 0.0
+          },
+          "avx2": {
+            "eligible": [
+              "late"
+            ],
+            "deterministic_upper": 0.0
+          }
+        }
+      }
+    },
+    "upper_archive_sha256": "70b864abec03c3d866657a358c2376d102612f42c8758f803fc561c76a489604"
+  },
+  "smol135/panel2/4": {
+    "counts": {
+      "menus": 1,
+      "excluded_actions": 2,
+      "deterministic_impossible": 0,
+      "randomized_impossible": 0,
+      "deterministic_lower_zero": 1,
+      "deterministic_positive_at_most_guarded": 0,
+      "qeval_point_misses": 0,
+      "missed_and_deterministic_impossible": 0,
+      "missed_and_randomized_impossible": 0
+    },
+    "upper_readers": {
+      "offset": {
+        "certified_menu": 0,
+        "certified_actions": 0,
+        "abstained": 1,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 1
+      },
+      "avx2": {
+        "certified_menu": 0,
+        "certified_actions": 0,
+        "abstained": 1,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 1
+      }
+    },
+    "original_rows": 24,
+    "alternative_writer_calls": 419,
+    "byte_mismatches": 409,
+    "proposed_without_score_increase": 0,
+    "accepted_shift_counts": {
+      "0": 4,
+      "1": 5,
+      "16": 1
+    },
+    "fallback_rows": 134,
+    "primary_and_positive_menus": {
+      "early/late/middle": {
+        "action_lower": {
+          "early": 0.0,
+          "late": 0.002428264586306238,
+          "middle": 0.004779641750192676
+        },
+        "deterministic_lower": 0.0,
+        "randomized_lower": 0.0,
+        "qeval_point_action": "early",
+        "qeval_point_regret": 0.0,
+        "physical_upper": {
+          "offset": {
+            "eligible": [],
+            "deterministic_upper": 0.021560605714052262
+          },
+          "avx2": {
+            "eligible": [],
+            "deterministic_upper": 0.00518463589689224
+          }
+        }
+      }
+    },
+    "upper_archive_sha256": "f38a9e15e1a19065f5b666fae1b25eec6aa68bf10663386ec80e015cefbb4b68"
+  },
+  "smol135/panel2/8": {
+    "counts": {
+      "menus": 1,
+      "excluded_actions": 2,
+      "deterministic_impossible": 0,
+      "randomized_impossible": 0,
+      "deterministic_lower_zero": 1,
+      "deterministic_positive_at_most_guarded": 0,
+      "qeval_point_misses": 0,
+      "missed_and_deterministic_impossible": 0,
+      "missed_and_randomized_impossible": 0
+    },
+    "upper_readers": {
+      "offset": {
+        "certified_menu": 0,
+        "certified_actions": 0,
+        "abstained": 1,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 1
+      },
+      "avx2": {
+        "certified_menu": 0,
+        "certified_actions": 0,
+        "abstained": 1,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 1
+      }
+    },
+    "original_rows": 24,
+    "alternative_writer_calls": 430,
+    "byte_mismatches": 426,
+    "proposed_without_score_increase": 0,
+    "accepted_shift_counts": {
+      "0": 1,
+      "1": 0,
+      "16": 3
+    },
+    "fallback_rows": 140,
+    "primary_and_positive_menus": {
+      "early/late/middle": {
+        "action_lower": {
+          "early": 0.0,
+          "late": 0.001157928028749248,
+          "middle": 0.004635256966138766
+        },
+        "deterministic_lower": 0.0,
+        "randomized_lower": 0.0,
+        "qeval_point_action": "early",
+        "qeval_point_regret": 0.0,
+        "physical_upper": {
+          "offset": {
+            "eligible": [],
+            "deterministic_upper": 0.006775074346856061
+          },
+          "avx2": {
+            "eligible": [],
+            "deterministic_upper": 0.0012818558496910449
+          }
+        }
+      }
+    },
+    "upper_archive_sha256": "f38a9e15e1a19065f5b666fae1b25eec6aa68bf10663386ec80e015cefbb4b68"
+  },
+  "qwen05/designed/4": {
+    "counts": {
+      "menus": 125,
+      "excluded_actions": 250,
+      "deterministic_impossible": 0,
+      "randomized_impossible": 0,
+      "deterministic_lower_zero": 125,
+      "deterministic_positive_at_most_guarded": 0,
+      "qeval_point_misses": 0,
+      "missed_and_deterministic_impossible": 0,
+      "missed_and_randomized_impossible": 0
+    },
+    "upper_readers": {
+      "offset": {
+        "certified_menu": 109,
+        "certified_actions": 109,
+        "abstained": 16,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 16
+      },
+      "avx2": {
+        "certified_menu": 117,
+        "certified_actions": 117,
+        "abstained": 8,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 8
+      }
+    },
+    "original_rows": 24,
+    "alternative_writer_calls": 10784,
+    "byte_mismatches": 10772,
+    "proposed_without_score_increase": 0,
+    "accepted_shift_counts": {
+      "0": 7,
+      "1": 2,
+      "16": 3
+    },
+    "fallback_rows": 3588,
+    "primary_and_positive_menus": {
+      "block-01/block-08/block-16": {
+        "action_lower": {
+          "block-01": 0.009046134798955085,
+          "block-08": 0.0,
+          "block-16": 0.009969376495669448
+        },
+        "deterministic_lower": 0.0,
+        "randomized_lower": 0.0,
+        "qeval_point_action": "block-08",
+        "qeval_point_regret": 0.0,
+        "physical_upper": {
+          "offset": {
+            "eligible": [
+              "block-08"
+            ],
+            "deterministic_upper": 0.0
+          },
+          "avx2": {
+            "eligible": [
+              "block-08"
+            ],
+            "deterministic_upper": 0.0
+          }
+        }
+      }
+    },
+    "upper_archive_sha256": "a4119cb40f608148de7d82451823ccdd4d13d40ffbd5248a3cd6e974fc481366"
+  },
+  "qwen05/designed/8": {
+    "counts": {
+      "menus": 125,
+      "excluded_actions": 250,
+      "deterministic_impossible": 0,
+      "randomized_impossible": 0,
+      "deterministic_lower_zero": 125,
+      "deterministic_positive_at_most_guarded": 0,
+      "qeval_point_misses": 0,
+      "missed_and_deterministic_impossible": 0,
+      "missed_and_randomized_impossible": 0
+    },
+    "upper_readers": {
+      "offset": {
+        "certified_menu": 121,
+        "certified_actions": 121,
+        "abstained": 4,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 4
+      },
+      "avx2": {
+        "certified_menu": 125,
+        "certified_actions": 125,
+        "abstained": 0,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 0
+      }
+    },
+    "original_rows": 24,
+    "alternative_writer_calls": 10800,
+    "byte_mismatches": 10800,
+    "proposed_without_score_increase": 0,
+    "accepted_shift_counts": {
+      "0": 0,
+      "1": 0,
+      "16": 0
+    },
+    "fallback_rows": 3600,
+    "primary_and_positive_menus": {
+      "block-01/block-08/block-16": {
+        "action_lower": {
+          "block-01": 0.009046134798955085,
+          "block-08": 0.0,
+          "block-16": 0.009969376495669448
+        },
+        "deterministic_lower": 0.0,
+        "randomized_lower": 0.0,
+        "qeval_point_action": "block-08",
+        "qeval_point_regret": 0.0,
+        "physical_upper": {
+          "offset": {
+            "eligible": [
+              "block-08"
+            ],
+            "deterministic_upper": 0.0
+          },
+          "avx2": {
+            "eligible": [
+              "block-08"
+            ],
+            "deterministic_upper": 0.0
+          }
+        }
+      }
+    },
+    "upper_archive_sha256": "a4119cb40f608148de7d82451823ccdd4d13d40ffbd5248a3cd6e974fc481366"
+  },
+  "qwen05/panel1/4": {
+    "counts": {
+      "menus": 1,
+      "excluded_actions": 2,
+      "deterministic_impossible": 0,
+      "randomized_impossible": 0,
+      "deterministic_lower_zero": 1,
+      "deterministic_positive_at_most_guarded": 0,
+      "qeval_point_misses": 0,
+      "missed_and_deterministic_impossible": 0,
+      "missed_and_randomized_impossible": 0
+    },
+    "upper_readers": {
+      "offset": {
+        "certified_menu": 0,
+        "certified_actions": 0,
+        "abstained": 1,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 1
+      },
+      "avx2": {
+        "certified_menu": 1,
+        "certified_actions": 1,
+        "abstained": 0,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 0
+      }
+    },
+    "original_rows": 24,
+    "alternative_writer_calls": 432,
+    "byte_mismatches": 432,
+    "proposed_without_score_increase": 0,
+    "accepted_shift_counts": {
+      "0": 0,
+      "1": 0,
+      "16": 0
+    },
+    "fallback_rows": 144,
+    "primary_and_positive_menus": {
+      "early/late/middle": {
+        "action_lower": {
+          "early": 0.0,
+          "late": 0.021483588478124212,
+          "middle": 0.004119761417712899
+        },
+        "deterministic_lower": 0.0,
+        "randomized_lower": 0.0,
+        "qeval_point_action": "early",
+        "qeval_point_regret": 0.0,
+        "physical_upper": {
+          "offset": {
+            "eligible": [],
+            "deterministic_upper": 0.006265164098663525
+          },
+          "avx2": {
+            "eligible": [
+              "early"
+            ],
+            "deterministic_upper": 0.0
+          }
+        }
+      }
+    },
+    "upper_archive_sha256": "adc50ac1c43b60c8524acccb591b7be643385ecd5c40d923d125eb509df580f0"
+  },
+  "qwen05/panel1/8": {
+    "counts": {
+      "menus": 1,
+      "excluded_actions": 2,
+      "deterministic_impossible": 0,
+      "randomized_impossible": 0,
+      "deterministic_lower_zero": 1,
+      "deterministic_positive_at_most_guarded": 0,
+      "qeval_point_misses": 0,
+      "missed_and_deterministic_impossible": 0,
+      "missed_and_randomized_impossible": 0
+    },
+    "upper_readers": {
+      "offset": {
+        "certified_menu": 1,
+        "certified_actions": 1,
+        "abstained": 0,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 0
+      },
+      "avx2": {
+        "certified_menu": 1,
+        "certified_actions": 1,
+        "abstained": 0,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 0
+      }
+    },
+    "original_rows": 24,
+    "alternative_writer_calls": 432,
+    "byte_mismatches": 432,
+    "proposed_without_score_increase": 0,
+    "accepted_shift_counts": {
+      "0": 0,
+      "1": 0,
+      "16": 0
+    },
+    "fallback_rows": 144,
+    "primary_and_positive_menus": {
+      "early/late/middle": {
+        "action_lower": {
+          "early": 0.0,
+          "late": 0.021483588478124212,
+          "middle": 0.004119761417712899
+        },
+        "deterministic_lower": 0.0,
+        "randomized_lower": 0.0,
+        "qeval_point_action": "early",
+        "qeval_point_regret": 0.0,
+        "physical_upper": {
+          "offset": {
+            "eligible": [
+              "early"
+            ],
+            "deterministic_upper": 0.0
+          },
+          "avx2": {
+            "eligible": [
+              "early"
+            ],
+            "deterministic_upper": 0.0
+          }
+        }
+      }
+    },
+    "upper_archive_sha256": "adc50ac1c43b60c8524acccb591b7be643385ecd5c40d923d125eb509df580f0"
+  },
+  "qwen05/panel2/4": {
+    "counts": {
+      "menus": 1,
+      "excluded_actions": 2,
+      "deterministic_impossible": 0,
+      "randomized_impossible": 0,
+      "deterministic_lower_zero": 1,
+      "deterministic_positive_at_most_guarded": 0,
+      "qeval_point_misses": 0,
+      "missed_and_deterministic_impossible": 0,
+      "missed_and_randomized_impossible": 0
+    },
+    "upper_readers": {
+      "offset": {
+        "certified_menu": 1,
+        "certified_actions": 1,
+        "abstained": 0,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 0
+      },
+      "avx2": {
+        "certified_menu": 1,
+        "certified_actions": 1,
+        "abstained": 0,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 0
+      }
+    },
+    "original_rows": 24,
+    "alternative_writer_calls": 430,
+    "byte_mismatches": 428,
+    "proposed_without_score_increase": 0,
+    "accepted_shift_counts": {
+      "0": 1,
+      "1": 0,
+      "16": 1
+    },
+    "fallback_rows": 142,
+    "primary_and_positive_menus": {
+      "early/late/middle": {
+        "action_lower": {
+          "early": 0.0,
+          "late": 0.030417701341850557,
+          "middle": 0.029227628434409594
+        },
+        "deterministic_lower": 0.0,
+        "randomized_lower": 0.0,
+        "qeval_point_action": "early",
+        "qeval_point_regret": 0.0,
+        "physical_upper": {
+          "offset": {
+            "eligible": [
+              "early"
+            ],
+            "deterministic_upper": 0.0
+          },
+          "avx2": {
+            "eligible": [
+              "early"
+            ],
+            "deterministic_upper": 0.0
+          }
+        }
+      }
+    },
+    "upper_archive_sha256": "d940ba01637b01aa8999ac52b319feafc12d80a0b65aa611b36fe12e78e2e3df"
+  },
+  "qwen05/panel2/8": {
+    "counts": {
+      "menus": 1,
+      "excluded_actions": 2,
+      "deterministic_impossible": 0,
+      "randomized_impossible": 0,
+      "deterministic_lower_zero": 1,
+      "deterministic_positive_at_most_guarded": 0,
+      "qeval_point_misses": 0,
+      "missed_and_deterministic_impossible": 0,
+      "missed_and_randomized_impossible": 0
+    },
+    "upper_readers": {
+      "offset": {
+        "certified_menu": 1,
+        "certified_actions": 1,
+        "abstained": 0,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 0
+      },
+      "avx2": {
+        "certified_menu": 1,
+        "certified_actions": 1,
+        "abstained": 0,
+        "abstained_and_deterministic_impossible": 0,
+        "abstained_and_randomized_impossible": 0,
+        "abstained_without_deterministic_witness": 0
+      }
+    },
+    "original_rows": 24,
+    "alternative_writer_calls": 432,
+    "byte_mismatches": 432,
+    "proposed_without_score_increase": 0,
+    "accepted_shift_counts": {
+      "0": 0,
+      "1": 0,
+      "16": 0
+    },
+    "fallback_rows": 144,
+    "primary_and_positive_menus": {
+      "early/late/middle": {
+        "action_lower": {
+          "early": 0.0,
+          "late": 0.030417701341850557,
+          "middle": 0.02917975884814537
+        },
+        "deterministic_lower": 0.0,
+        "randomized_lower": 0.0,
+        "qeval_point_action": "early",
+        "qeval_point_regret": 0.0,
+        "physical_upper": {
+          "offset": {
+            "eligible": [
+              "early"
+            ],
+            "deterministic_upper": 0.0
+          },
+          "avx2": {
+            "eligible": [
+              "early"
+            ],
+            "deterministic_upper": 0.0
+          }
+        }
+      }
+    },
+    "upper_archive_sha256": "d940ba01637b01aa8999ac52b319feafc12d80a0b65aa611b36fe12e78e2e3df"
+  }
+}

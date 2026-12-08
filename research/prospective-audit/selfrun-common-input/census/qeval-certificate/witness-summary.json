@@ -1,0 +1,628 @@
+{
+  "protocol_commit": "c2a8f665f738f72d62e3b90a6042b4271a6967ac",
+  "protocol_sha256": "cbbeddc29f13b48d1a9fcbe1c09316f0f9ddd4513a5f14feb248bce2799a3d68",
+  "families": {
+    "smol135": {
+      "artifact_sha256": "0db987fb6d4c67a7635bc87f030664fcb2330107ed591ec5db332d5553884b98",
+      "tests": {
+        "designed/4": {
+          "denominator": 343,
+          "menus_checked": 343,
+          "excluded_actions": 690,
+          "all_deterministic": 4,
+          "all_randomized": 4,
+          "menus_with_2_excluded": 339,
+          "menus_with_3_excluded": 4,
+          "considered_directions": 294,
+          "eligible_rows": 7056,
+          "alternative_writer_calls": 20733,
+          "accepted_rows": 398,
+          "fallback_rows": 6658,
+          "deterministic_range": [
+            0.0,
+            0.0008002589589252476
+          ],
+          "randomized_range": [
+            0.0,
+            0.0004393182910338648
+          ],
+          "primary_menus": {
+            "block-04/block-13/block-24": {
+              "action_lower": {
+                "block-04": 0.011893136672346994,
+                "block-13": 0.0010031320361867718,
+                "block-24": 0.0
+              },
+              "supporting_worlds": {
+                "block-04": "block-04/block-13",
+                "block-13": "block-13/block-24",
+                "block-24": null
+              },
+              "deterministic_lower": 0.0,
+              "randomized_lower": 0.0,
+              "excluded_actions": 2,
+              "random_excluded": false,
+              "common_prior": {}
+            },
+            "block-05/block-13/block-24": {
+              "action_lower": {
+                "block-05": 0.003177684209445167,
+                "block-13": 0.0010031320361867718,
+                "block-24": 0.0
+              },
+              "supporting_worlds": {
+                "block-05": "block-05/block-13",
+                "block-13": "block-13/block-24",
+                "block-24": null
+              },
+              "deterministic_lower": 0.0,
+              "randomized_lower": 0.0,
+              "excluded_actions": 2,
+              "random_excluded": false,
+              "common_prior": {}
+            }
+          },
+          "positive_menus": {
+            "block-04/block-12/block-24": {
+              "action_lower": {
+                "block-04": 0.012011463793616296,
+                "block-12": 0.0013230501962067716,
+                "block-24": 0.0005756473382910145
+              },
+              "supporting_worlds": {
+                "block-04": "block-04/block-12",
+                "block-12": "block-12/block-24",
+                "block-24": "block-24/block-12"
+              },
+              "deterministic_lower": 0.0005756473382910145,
+              "randomized_lower": 0.0003881599214551401,
+              "excluded_actions": 3,
+              "random_excluded": true,
+              "common_prior": {
+                "51294034d0a75017343bcde239bfe9f3d01376f81b85d16a25efdfd4b685b5da": "32395320459816216408372619608725/1002461092136865421823257523784893",
+                "30d36b113e355a6c2e2e8dc17d965ba8603eca4552bd20131ca17ba513bdda60": "294104652946113317241694518401400/1002461092136865421823257523784893",
+                "4bcedf6cc748b5695e61bfa548fc8e29a44dbb3e32739aea209cff835a8b46c2": "675961118730935888173190385774768/1002461092136865421823257523784893"
+              }
+            },
+            "block-04/block-13/block-25": {
+              "action_lower": {
+                "block-04": 0.011893136672346994,
+                "block-13": 0.0008002589589252476,
+                "block-25": 0.001060922019693986
+              },
+              "supporting_worlds": {
+                "block-04": "block-04/block-13",
+                "block-13": "block-13/block-25",
+                "block-25": "block-25/block-13"
+              },
+              "deterministic_lower": 0.0008002589589252476,
+              "randomized_lower": 0.0004393182910338648,
+              "excluded_actions": 3,
+              "random_excluded": true,
+              "common_prior": {
+                "fdd408c8cca34c1af332f0a1b3c01504cb93dca2cdb292317aae9f116691817c": "36112991542123319186314500367143/977643664794908220601589792863423",
+                "50e9b028fd4edca6f01ebe1a19c72a5e8685e03efce1f508b69508fc76a7ed66": "536697201908992446945635126273328/977643664794908220601589792863423",
+                "932d0bdf429f1c667e3f9aba7ade654524e8b8aa5207251e5cef0214b444f638": "404833471343792454469640166222952/977643664794908220601589792863423"
+              }
+            },
+            "block-05/block-12/block-24": {
+              "action_lower": {
+                "block-05": 0.004404823311275953,
+                "block-12": 0.0013230501962067716,
+                "block-24": 0.0005756473382910145
+              },
+              "supporting_worlds": {
+                "block-05": "block-05/block-12",
+                "block-12": "block-12/block-24",
+                "block-24": "block-24/block-12"
+              },
+              "deterministic_lower": 0.0005756473382910145,
+              "randomized_lower": 0.0003676433016581267,
+              "excluded_actions": 3,
+              "random_excluded": true,
+              "common_prior": {
+                "a606b522b0358e2b0957416c528e0345b387a4debe67e3aca18f6304bee1be4a": "32395320459816216408372619608725/388136169200076092188027799710253",
+                "30d36b113e355a6c2e2e8dc17d965ba8603eca4552bd20131ca17ba513bdda60": "107853551699524672906354389779400/388136169200076092188027799710253",
+                "4bcedf6cc748b5695e61bfa548fc8e29a44dbb3e32739aea209cff835a8b46c2": "247887297040735202873300790322128/388136169200076092188027799710253"
+              }
+            },
+            "block-05/block-13/block-25": {
+              "action_lower": {
+                "block-05": 0.003177684209445167,
+                "block-13": 0.0008002589589252476,
+                "block-25": 0.001060922019693986
+              },
+              "supporting_worlds": {
+                "block-05": "block-05/block-13",
+                "block-13": "block-13/block-25",
+                "block-25": "block-25/block-13"
+              },
+              "deterministic_lower": 0.0008002589589252476,
+              "randomized_lower": 0.0003989043798133403,
+              "excluded_actions": 3,
+              "random_excluded": true,
+              "common_prior": {
+                "9fe6318f6bde525172ffb95f8eac4e0f191d271cafc9ff852756f3a359b0b0ec": "36112991542123319186314500367143/287677169734084844945171044842923",
+                "50e9b028fd4edca6f01ebe1a19c72a5e8685e03efce1f508b69508fc76a7ed66": "143398185923903546773927907307528/287677169734084844945171044842923",
+                "932d0bdf429f1c667e3f9aba7ade654524e8b8aa5207251e5cef0214b444f638": "108165992268057978984928637168252/287677169734084844945171044842923"
+              }
+            }
+          }
+        },
+        "designed/8": {
+          "denominator": 343,
+          "menus_checked": 343,
+          "excluded_actions": 686,
+          "all_deterministic": 0,
+          "all_randomized": 0,
+          "menus_with_2_excluded": 343,
+          "considered_directions": 294,
+          "eligible_rows": 7056,
+          "alternative_writer_calls": 20927,
+          "accepted_rows": 232,
+          "fallback_rows": 6824,
+          "deterministic_range": [
+            0.0,
+            0.0
+          ],
+          "randomized_range": [
+            0.0,
+            0.0
+          ],
+          "primary_menus": {
+            "block-04/block-13/block-24": {
+              "action_lower": {
+                "block-04": 0.01160492482743861,
+                "block-13": 0.00026553932269123844,
+                "block-24": 0.0
+              },
+              "supporting_worlds": {
+                "block-04": "original",
+                "block-13": "block-13/block-24",
+                "block-24": null
+              },
+              "deterministic_lower": 0.0,
+              "randomized_lower": 0.0,
+              "excluded_actions": 2,
+              "random_excluded": false,
+              "common_prior": {}
+            },
+            "block-05/block-13/block-24": {
+              "action_lower": {
+                "block-05": 0.00289511218071697,
+                "block-13": 0.00026553932269123844,
+                "block-24": 0.0
+              },
+              "supporting_worlds": {
+                "block-05": "original",
+                "block-13": "block-13/block-24",
+                "block-24": null
+              },
+              "deterministic_lower": 0.0,
+              "randomized_lower": 0.0,
+              "excluded_actions": 2,
+              "random_excluded": false,
+              "common_prior": {}
+            }
+          },
+          "positive_menus": {}
+        },
+        "panel1/4": {
+          "denominator": 1,
+          "menus_checked": 1,
+          "excluded_actions": 2,
+          "all_deterministic": 0,
+          "all_randomized": 0,
+          "menus_with_2_excluded": 1,
+          "considered_directions": 6,
+          "eligible_rows": 144,
+          "alternative_writer_calls": 417,
+          "accepted_rows": 12,
+          "fallback_rows": 132,
+          "deterministic_range": [
+            0.0,
+            0.0
+          ],
+          "randomized_range": [
+            0.0,
+            0.0
+          ],
+          "primary_menus": {
+            "early/middle/late": {
+              "action_lower": {
+                "early": 0.023295531838491847,
+                "middle": 0.031619402818296546,
+                "late": 0.0
+              },
+              "supporting_worlds": {
+                "early": "early/late",
+                "middle": "original",
+                "late": null
+              },
+              "deterministic_lower": 0.0,
+              "randomized_lower": 0.0,
+              "excluded_actions": 2,
+              "random_excluded": false,
+              "common_prior": {}
+            }
+          },
+          "positive_menus": {}
+        },
+        "panel1/8": {
+          "denominator": 1,
+          "menus_checked": 1,
+          "excluded_actions": 2,
+          "all_deterministic": 0,
+          "all_randomized": 0,
+          "menus_with_2_excluded": 1,
+          "considered_directions": 6,
+          "eligible_rows": 144,
+          "alternative_writer_calls": 430,
+          "accepted_rows": 3,
+          "fallback_rows": 141,
+          "deterministic_range": [
+            0.0,
+            0.0
+          ],
+          "randomized_range": [
+            0.0,
+            0.0
+          ],
+          "primary_menus": {
+            "early/middle/late": {
+              "action_lower": {
+                "early": 0.022713048083006747,
+                "middle": 0.03177603900597938,
+                "late": 0.0
+              },
+              "supporting_worlds": {
+                "early": "original",
+                "middle": "middle/late",
+                "late": null
+              },
+              "deterministic_lower": 0.0,
+              "randomized_lower": 0.0,
+              "excluded_actions": 2,
+              "random_excluded": false,
+              "common_prior": {}
+            }
+          },
+          "positive_menus": {}
+        },
+        "panel2/4": {
+          "denominator": 1,
+          "menus_checked": 1,
+          "excluded_actions": 2,
+          "all_deterministic": 0,
+          "all_randomized": 0,
+          "menus_with_2_excluded": 1,
+          "considered_directions": 6,
+          "eligible_rows": 144,
+          "alternative_writer_calls": 419,
+          "accepted_rows": 10,
+          "fallback_rows": 134,
+          "deterministic_range": [
+            0.0,
+            0.0
+          ],
+          "randomized_range": [
+            0.0,
+            0.0
+          ],
+          "primary_menus": {
+            "early/middle/late": {
+              "action_lower": {
+                "early": 0.0,
+                "middle": 0.004779641750192676,
+                "late": 0.002428264586306238
+              },
+              "supporting_worlds": {
+                "early": null,
+                "middle": "middle/early",
+                "late": "late/early"
+              },
+              "deterministic_lower": 0.0,
+              "randomized_lower": 0.0,
+              "excluded_actions": 2,
+              "random_excluded": false,
+              "common_prior": {}
+            }
+          },
+          "positive_menus": {}
+        },
+        "panel2/8": {
+          "denominator": 1,
+          "menus_checked": 1,
+          "excluded_actions": 2,
+          "all_deterministic": 0,
+          "all_randomized": 0,
+          "menus_with_2_excluded": 1,
+          "considered_directions": 6,
+          "eligible_rows": 144,
+          "alternative_writer_calls": 430,
+          "accepted_rows": 4,
+          "fallback_rows": 140,
+          "deterministic_range": [
+            0.0,
+            0.0
+          ],
+          "randomized_range": [
+            0.0,
+            0.0
+          ],
+          "primary_menus": {
+            "early/middle/late": {
+              "action_lower": {
+                "early": 0.0,
+                "middle": 0.004635256966138766,
+                "late": 0.001157928028749248
+              },
+              "supporting_worlds": {
+                "early": null,
+                "middle": "original",
+                "late": "original"
+              },
+              "deterministic_lower": 0.0,
+              "randomized_lower": 0.0,
+              "excluded_actions": 2,
+              "random_excluded": false,
+              "common_prior": {}
+            }
+          },
+          "positive_menus": {}
+        }
+      }
+    },
+    "qwen05": {
+      "artifact_sha256": "2db75ad2f12cf4067e612a0403a043065dd4cb0997406bb9f1abb1325ac5e1cb",
+      "tests": {
+        "designed/4": {
+          "denominator": 125,
+          "menus_checked": 125,
+          "excluded_actions": 250,
+          "all_deterministic": 0,
+          "all_randomized": 0,
+          "menus_with_2_excluded": 125,
+          "considered_directions": 150,
+          "eligible_rows": 3600,
+          "alternative_writer_calls": 10784,
+          "accepted_rows": 12,
+          "fallback_rows": 3588,
+          "deterministic_range": [
+            0.0,
+            0.0
+          ],
+          "randomized_range": [
+            0.0,
+            0.0
+          ],
+          "primary_menus": {
+            "block-01/block-08/block-16": {
+              "action_lower": {
+                "block-01": 0.009046134798955085,
+                "block-08": 0.0,
+                "block-16": 0.009969376495669448
+              },
+              "supporting_worlds": {
+                "block-01": "original",
+                "block-08": null,
+                "block-16": "original"
+              },
+              "deterministic_lower": 0.0,
+              "randomized_lower": 0.0,
+              "excluded_actions": 2,
+              "random_excluded": false,
+              "common_prior": {}
+            }
+          },
+          "positive_menus": {}
+        },
+        "designed/8": {
+          "denominator": 125,
+          "menus_checked": 125,
+          "excluded_actions": 250,
+          "all_deterministic": 0,
+          "all_randomized": 0,
+          "menus_with_2_excluded": 125,
+          "considered_directions": 150,
+          "eligible_rows": 3600,
+          "alternative_writer_calls": 10800,
+          "accepted_rows": 0,
+          "fallback_rows": 3600,
+          "deterministic_range": [
+            0.0,
+            0.0
+          ],
+          "randomized_range": [
+            0.0,
+            0.0
+          ],
+          "primary_menus": {
+            "block-01/block-08/block-16": {
+              "action_lower": {
+                "block-01": 0.009046134798955085,
+                "block-08": 0.0,
+                "block-16": 0.009969376495669448
+              },
+              "supporting_worlds": {
+                "block-01": "original",
+                "block-08": null,
+                "block-16": "original"
+              },
+              "deterministic_lower": 0.0,
+              "randomized_lower": 0.0,
+              "excluded_actions": 2,
+              "random_excluded": false,
+              "common_prior": {}
+            }
+          },
+          "positive_menus": {}
+        },
+        "panel1/4": {
+          "denominator": 1,
+          "menus_checked": 1,
+          "excluded_actions": 2,
+          "all_deterministic": 0,
+          "all_randomized": 0,
+          "menus_with_2_excluded": 1,
+          "considered_directions": 6,
+          "eligible_rows": 144,
+          "alternative_writer_calls": 432,
+          "accepted_rows": 0,
+          "fallback_rows": 144,
+          "deterministic_range": [
+            0.0,
+            0.0
+          ],
+          "randomized_range": [
+            0.0,
+            0.0
+          ],
+          "primary_menus": {
+            "early/middle/late": {
+              "action_lower": {
+                "early": 0.0,
+                "middle": 0.004119761417712899,
+                "late": 0.021483588478124212
+              },
+              "supporting_worlds": {
+                "early": null,
+                "middle": "original",
+                "late": "original"
+              },
+              "deterministic_lower": 0.0,
+              "randomized_lower": 0.0,
+              "excluded_actions": 2,
+              "random_excluded": false,
+              "common_prior": {}
+            }
+          },
+          "positive_menus": {}
+        },
+        "panel1/8": {
+          "denominator": 1,
+          "menus_checked": 1,
+          "excluded_actions": 2,
+          "all_deterministic": 0,
+          "all_randomized": 0,
+          "menus_with_2_excluded": 1,
+          "considered_directions": 6,
+          "eligible_rows": 144,
+          "alternative_writer_calls": 432,
+          "accepted_rows": 0,
+          "fallback_rows": 144,
+          "deterministic_range": [
+            0.0,
+            0.0
+          ],
+          "randomized_range": [
+            0.0,
+            0.0
+          ],
+          "primary_menus": {
+            "early/middle/late": {
+              "action_lower": {
+                "early": 0.0,
+                "middle": 0.004119761417712899,
+                "late": 0.021483588478124212
+              },
+              "supporting_worlds": {
+                "early": null,
+                "middle": "original",
+                "late": "original"
+              },
+              "deterministic_lower": 0.0,
+              "randomized_lower": 0.0,
+              "excluded_actions": 2,
+              "random_excluded": false,
+              "common_prior": {}
+            }
+          },
+          "positive_menus": {}
+        },
+        "panel2/4": {
+          "denominator": 1,
+          "menus_checked": 1,
+          "excluded_actions": 2,
+          "all_deterministic": 0,
+          "all_randomized": 0,
+          "menus_with_2_excluded": 1,
+          "considered_directions": 6,
+          "eligible_rows": 144,
+          "alternative_writer_calls": 430,
+          "accepted_rows": 2,
+          "fallback_rows": 142,
+          "deterministic_range": [
+            0.0,
+            0.0
+          ],
+          "randomized_range": [
+            0.0,
+            0.0
+          ],
+          "primary_menus": {
+            "early/middle/late": {
+              "action_lower": {
+                "early": 0.0,
+                "middle": 0.029227628434409594,
+                "late": 0.030417701341850557
+              },
+              "supporting_worlds": {
+                "early": null,
+                "middle": "middle/early",
+                "late": "original"
+              },
+              "deterministic_lower": 0.0,
+              "randomized_lower": 0.0,
+              "excluded_actions": 2,
+              "random_excluded": false,
+              "common_prior": {}
+            }
+          },
+          "positive_menus": {}
+        },
+        "panel2/8": {
+          "denominator": 1,
+          "menus_checked": 1,
+          "excluded_actions": 2,
+          "all_deterministic": 0,
+          "all_randomized": 0,
+          "menus_with_2_excluded": 1,
+          "considered_directions": 6,
+          "eligible_rows": 144,
+          "alternative_writer_calls": 432,
+          "accepted_rows": 0,
+          "fallback_rows": 144,
+          "deterministic_range": [
+            0.0,
+            0.0
+          ],
+          "randomized_range": [
+            0.0,
+            0.0
+          ],
+          "primary_menus": {
+            "early/middle/late": {
+              "action_lower": {
+                "early": 0.0,
+                "middle": 0.02917975884814537,
+                "late": 0.030417701341850557
+              },
+              "supporting_worlds": {
+                "early": null,
+                "middle": "original",
+                "late": "original"
+              },
+              "deterministic_lower": 0.0,
+              "randomized_lower": 0.0,
+              "excluded_actions": 2,
+              "random_excluded": false,
+              "common_prior": {}
+            }
+          },
+          "positive_menus": {}
+        }
+      }
+    }
+  }
+}

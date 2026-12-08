@@ -48,6 +48,65 @@ def natural_menus():
     return rows
 
 
+def packet_tables():
+    sparse = load_replay("matched_sparse_replay", "census/qeval-certificate/replay.py")
+    witness = load_replay("physical_witness_report", "census/qeval-certificate/witness-report.py")
+    join = load_replay("physical_witness_join", "census/qeval-certificate/witness-crosscheck.py")
+    mixed = load_replay("mixed_record_replay", "census/mixed-record/replay.py")
+    upper = sparse.HERE / "upper-bounds"
+    mix_reports = mixed.all_scopes()
+    pure_rows, budget_rows, witness_rows, mixed_rows = [], [], [], []
+    doc_totals = Counter()
+    for family in controlled.FAMILIES:
+        artifact = sparse.HERE / f"witness-{family}.json"
+        registered = witness.analyze(artifact, None)[1]["tests"]
+        archive = join.read(artifact)
+        for panel in ("census", "panel1", "panel2"):
+            scope = f"{panel}/{family}"
+            pure = sparse.summarize(family, panel, upper)
+            menu_bounds = join.read(upper / f"{panel}-{family}.json")
+            subpan = "designed" if panel=="census" else panel
+            mix = mix_reports[panel,family]
+            for bit in ("4","8"):
+                s = pure["all",bit]
+                r = registered[f"{subpan}/{bit}"]
+                pure_rows.append([scope, bit, r["denominator"], s["native"], s["offset"], s["avx2"],
+                                  s["ideal"], s["native_only"], s["sparse_only"]])
+                prefix = f"{subpan}/{bit}/"
+                directions = {tuple(k[len(prefix):].split("/")):v for k,v in archive["directions"].items()
+                              if k.startswith(prefix)}
+                check = join.scope_checks(family,subpan,bit,directions,menu_bounds,r)
+                unknown = check["upper_readers"]["avx2"]["abstained_without_deterministic_witness"]
+                witness_rows.append([scope, bit, r["denominator"], r["excluded_actions"], r["all_deterministic"],
+                                     r["all_randomized"], unknown])
+                if panel=="census":
+                    schedule = sparse.calibrated(family,bit,"avx2",upper)
+                    budget_rows.append([family,bit,*schedule])
+            m = Counter(mix["all"]["counts"])
+            mixed_rows.append(mixed_table_row(scope,m))
+            for key,record in mix.items():
+                if key!="all":
+                    doc_totals.update(record["counts"])
+    mixed_rows.append(mixed_table_row("Natural document/family scopes",doc_totals))
+    table("Pure physical records at matched prices",
+          ["Scope","Bits","Menus","Native direct","Sparse offset","Sparse AVX2","Ideal top-K",
+           "Only native vs AVX2","Only AVX2 vs native"],pure_rows)
+    table("Sparse AVX2 certificates on the fixed calibration schedule",
+          ["Family","Bits","0 files","1 file","2 files","3 files","6 files"],budget_rows)
+    table("Identical sparse bytes and forward-KL regret",
+          ["Scope","Bits","Menus","Excluded actions","All deterministic excluded","All randomized excluded",
+           "AVX2 abstentions without a deterministic witness"],witness_rows)
+    table("Mixed physical record at the eight-bit ceiling",
+          ["Scope","Menus","Point adequate","Offset releases","AVX2 releases","Pure AVX2 releases",
+           "Mixed gains vs pure AVX2","Mixed losses vs pure AVX2"],mixed_rows)
+
+
+def mixed_table_row(scope, counts):
+    return [scope,counts["menus"],counts["point_adequate"],counts["offset_release"],counts["avx2_release"],
+            counts["pure_avx2_release"],counts["avx2_vs_avx2/mixed_only"],counts["avx2_vs_avx2/pure_only"]]
+
+
+
 def main():
     rows, contrasts = controlled.read_stats(controlled.STATS)
     controlled.require(controlled.digest(calibration.HERE / "PROTOCOL.md") == calibration.PROTOCOL,
@@ -88,6 +147,7 @@ def main():
     table("Certified menus after calibration",
           ["Family", "Bits", "Menus", "Packet + 0 files", "Packet + 3 files", "Packet + 6 files",
            "Only measured, 0 / 3 / 6 files"], calibrated)
+    packet_tables()
 
 
 if __name__ == "__main__":
