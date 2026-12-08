@@ -1,0 +1,5 @@
+# Recorded recovery
+
+The first forward launcher stopped at the Windows below-normal priority call before creating any model, opening any candidate or producing any native score. Its error was `OSError: Could not select below-normal process priority`, and its retained original log SHA-256 is `e5047af9f65de116da77f5db7ccf41dbaecb9b809e012b1806e17979df728e74`. An isolated check showed that the implicit 32-bit ctypes signature for the Windows process pseudo-handle was the cause. With a pointer-width handle, Windows independently returned priority class 16384 after changing the initial normal class 32. The corrected launcher checks that value before every run. The sample, candidate identities, decision rules and score code stayed as registered.
+
+The range ledger separately records 15 failed HTTP attempts and 256 completed requested ranges. The client received no body bytes from those failed attempts through its chunk iterator. Protocol/TLS traffic and bytes buffered below that iterator were not measured.

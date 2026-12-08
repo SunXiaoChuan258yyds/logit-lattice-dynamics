@@ -141,7 +141,11 @@ def evaluate(name):
              tests_scoring_cpu=sum(x["scoring_cpu"] for x in chunks)))
 if __name__=="__main__":
     # Allow foreground and other normal-priority workstation jobs to take precedence.
-    if not C.windll.kernel32.SetPriorityClass(C.windll.kernel32.GetCurrentProcess(),0x4000):
+    kernel=C.WinDLL("kernel32",use_last_error=True)
+    kernel.SetPriorityClass.argtypes=[C.c_void_p,C.c_uint32]
+    kernel.GetPriorityClass.argtypes=[C.c_void_p]
+    process=C.c_void_p(-1)
+    if not kernel.SetPriorityClass(process,0x4000) or kernel.GetPriorityClass(process)!=0x4000:
         raise OSError("Could not select below-normal process priority")
     for name in sys.argv[1:] or NAMES:
         if name not in NAMES:raise ValueError(name)
