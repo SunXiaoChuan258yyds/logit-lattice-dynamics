@@ -1,0 +1,915 @@
+{
+  "registration": "d249b2e",
+  "names": [
+    "bartowski",
+    "naive",
+    "october-bartowski",
+    "target",
+    "target-B",
+    "target-U",
+    "unsloth"
+  ],
+  "native_mean": "exact arithmetic mean of returned binary64 row scores",
+  "blocks": [
+    {
+      "block": 82,
+      "old_decoder_excess": {
+        "exact": "12535938009671189897/147573952589676412928",
+        "nat": 0.08494682015143197
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "target",
+        "menu": [
+          "bartowski",
+          "october-bartowski"
+        ],
+        "choice": "bartowski"
+      },
+      "same_encoder_oracle": {
+        "exact": "101812530213413891/18446744073709551616",
+        "nat": 0.00551926832218147
+      },
+      "oracle_pass": false,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "12535938009671189897/147573952589676412928",
+        "nat": 0.08494682015143197
+      },
+      "free_old_decoder": {
+        "exact": "6709741054522552139/36893488147419103232",
+        "nat": 0.18186789570321327
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 3,
+        "cells": [
+          65,
+          6,
+          56
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "local_head_known_messages": 2
+    },
+    {
+      "block": 328,
+      "old_decoder_excess": {
+        "exact": "285489170131168157/36893488147419103232",
+        "nat": 0.0077381994619324075
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "target-B",
+        "menu": [
+          "october-bartowski",
+          "unsloth"
+        ],
+        "choice": "unsloth"
+      },
+      "same_encoder_oracle": {
+        "exact": "35249799110252903/36893488147419103232",
+        "nat": 0.000955447719375345
+      },
+      "oracle_pass": false,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "285489170131168157/36893488147419103232",
+        "nat": 0.0077381994619324075
+      },
+      "free_old_decoder": {
+        "exact": "692437430778937657/36893488147419103232",
+        "nat": 0.01876855416902013
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 4,
+        "cells": [
+          69,
+          2,
+          40,
+          16
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "local_head_known_messages": 2
+    },
+    {
+      "block": 156,
+      "old_decoder_excess": {
+        "exact": "333510641210109781/36893488147419103232",
+        "nat": 0.009039824043675865
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "target-U",
+        "menu": [
+          "naive",
+          "october-bartowski"
+        ],
+        "choice": "naive"
+      },
+      "same_encoder_oracle": {
+        "exact": "45202515159474979/73786976294838206464",
+        "nat": 0.0006126083142213965
+      },
+      "oracle_pass": false,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "333510641210109781/36893488147419103232",
+        "nat": 0.009039824043675865
+      },
+      "free_old_decoder": {
+        "exact": "7959486482542391357/147573952589676412928",
+        "nat": 0.05393557835150917
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 4,
+        "cells": [
+          7,
+          8,
+          48,
+          64
+        ],
+        "worst": {
+          "exact": "4374302006948993/73786976294838206464",
+          "nat": 5.9282846738022504e-05
+        }
+      },
+      "local_head_known_messages": 2
+    },
+    {
+      "block": 96,
+      "old_decoder_excess": {
+        "exact": "4010267085041306553/36893488147419103232",
+        "nat": 0.1086985071462224
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "naive",
+        "menu": [
+          "october-bartowski",
+          "target-U"
+        ],
+        "choice": "october-bartowski"
+      },
+      "same_encoder_oracle": {
+        "exact": "6530133841947264837/295147905179352825856",
+        "nat": 0.022124954056438557
+      },
+      "oracle_pass": false,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "4010267085041306553/36893488147419103232",
+        "nat": 0.1086985071462224
+      },
+      "free_old_decoder": {
+        "exact": "4010267085041306553/36893488147419103232",
+        "nat": 0.1086985071462224
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 5,
+        "cells": [
+          1,
+          2,
+          68,
+          24,
+          32
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "local_head_known_messages": 2
+    },
+    {
+      "block": 78,
+      "old_decoder_excess": {
+        "exact": "117803335144724207/36893488147419103232",
+        "nat": 0.003193065797248699
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "target-B",
+        "menu": [
+          "bartowski",
+          "unsloth"
+        ],
+        "choice": "unsloth"
+      },
+      "same_encoder_oracle": {
+        "exact": "6623593999187265/18446744073709551616",
+        "nat": 0.00035906575017903916
+      },
+      "oracle_pass": false,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "117803335144724207/36893488147419103232",
+        "nat": 0.003193065797248699
+      },
+      "free_old_decoder": {
+        "exact": "1641634999649825595/73786976294838206464",
+        "nat": 0.022248302913107264
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 6,
+        "cells": [
+          1,
+          2,
+          68,
+          8,
+          16,
+          32
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "local_head_known_messages": 3
+    },
+    {
+      "block": 208,
+      "old_decoder_excess": {
+        "exact": "924420536770079917/73786976294838206464",
+        "nat": 0.01252823442820421
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "target-B",
+        "menu": [
+          "october-bartowski",
+          "unsloth"
+        ],
+        "choice": "unsloth"
+      },
+      "same_encoder_oracle": {
+        "exact": "13866785206385147/9223372036854775808",
+        "nat": 0.0015034398646152631
+      },
+      "oracle_pass": false,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "924420536770079917/73786976294838206464",
+        "nat": 0.01252823442820421
+      },
+      "free_old_decoder": {
+        "exact": "1422481949277647675/36893488147419103232",
+        "nat": 0.03855645049320602
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 4,
+        "cells": [
+          1,
+          70,
+          8,
+          48
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "local_head_known_messages": 2
+    },
+    {
+      "block": 192,
+      "old_decoder_excess": {
+        "exact": "573022204655377041/36893488147419103232",
+        "nat": 0.015531797979244828
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "target-U",
+        "menu": [
+          "bartowski",
+          "naive"
+        ],
+        "choice": "naive"
+      },
+      "same_encoder_oracle": {
+        "exact": "59712291776462009/36893488147419103232",
+        "nat": 0.0016185049117032107
+      },
+      "oracle_pass": false,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "573022204655377041/36893488147419103232",
+        "nat": 0.015531797979244828
+      },
+      "free_old_decoder": {
+        "exact": "2608680804480082467/73786976294838206464",
+        "nat": 0.035354217444231735
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 4,
+        "cells": [
+          67,
+          4,
+          40,
+          16
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "local_head_known_messages": 2
+    },
+    {
+      "block": 301,
+      "old_decoder_excess": {
+        "exact": "234325799800927527/73786976294838206464",
+        "nat": 0.0031757067651696125
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "unsloth",
+        "menu": [
+          "bartowski",
+          "naive"
+        ],
+        "choice": "bartowski"
+      },
+      "same_encoder_oracle": {
+        "exact": "42313320985850137/18446744073709551616",
+        "nat": 0.00229380972689676
+      },
+      "oracle_pass": false,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "234325799800927527/73786976294838206464",
+        "nat": 0.0031757067651696125
+      },
+      "free_old_decoder": {
+        "exact": "427213196562235267/18446744073709551616",
+        "nat": 0.023159273791362615
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 5,
+        "cells": [
+          5,
+          2,
+          40,
+          16,
+          64
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "local_head_known_messages": 2
+    },
+    {
+      "block": 62,
+      "old_decoder_excess": {
+        "exact": "37790365371847155/9223372036854775808",
+        "nat": 0.004097239623517766
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "target-B",
+        "menu": [
+          "bartowski",
+          "october-bartowski"
+        ],
+        "choice": "october-bartowski"
+      },
+      "same_encoder_oracle": {
+        "exact": "820679196060031/36893488147419103232",
+        "nat": 2.224455418204857e-05
+      },
+      "oracle_pass": true,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "37790365371847155/9223372036854775808",
+        "nat": 0.004097239623517766
+      },
+      "free_old_decoder": {
+        "exact": "1443699672164774299/36893488147419103232",
+        "nat": 0.03913155802444147
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 4,
+        "cells": [
+          1,
+          70,
+          40,
+          16
+        ],
+        "worst": {
+          "exact": "820679196060031/36893488147419103232",
+          "nat": 2.224455418204857e-05
+        }
+      },
+      "local_head_known_messages": 2
+    },
+    {
+      "block": 180,
+      "old_decoder_excess": {
+        "exact": "53936827502672977/9223372036854775808",
+        "nat": 0.0058478425555373945
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "target",
+        "menu": [
+          "naive",
+          "october-bartowski"
+        ],
+        "choice": "naive"
+      },
+      "same_encoder_oracle": {
+        "exact": "11466566379793531/36893488147419103232",
+        "nat": 0.00031080190449803483
+      },
+      "oracle_pass": false,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "53936827502672977/9223372036854775808",
+        "nat": 0.0058478425555373945
+      },
+      "free_old_decoder": {
+        "exact": "4134708021435122873/147573952589676412928",
+        "nat": 0.02801787137145751
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 5,
+        "cells": [
+          5,
+          2,
+          40,
+          16,
+          64
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "local_head_known_messages": 2
+    },
+    {
+      "block": 24,
+      "old_decoder_excess": {
+        "exact": "407206016836916839/36893488147419103232",
+        "nat": 0.011037341202593854
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "target-U",
+        "menu": [
+          "october-bartowski",
+          "unsloth"
+        ],
+        "choice": "unsloth"
+      },
+      "same_encoder_oracle": {
+        "exact": "123794092898928629/36893488147419103232",
+        "nat": 0.0033554456115472693
+      },
+      "oracle_pass": false,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "407206016836916839/36893488147419103232",
+        "nat": 0.011037341202593854
+      },
+      "free_old_decoder": {
+        "exact": "2586838697886758091/73786976294838206464",
+        "nat": 0.035058201701479955
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 6,
+        "cells": [
+          65,
+          2,
+          4,
+          8,
+          16,
+          32
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "local_head_known_messages": 3
+    },
+    {
+      "block": 57,
+      "old_decoder_excess": {
+        "exact": "189464088530361785/36893488147419103232",
+        "nat": 0.005135434409815105
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "target-U",
+        "menu": [
+          "bartowski",
+          "naive"
+        ],
+        "choice": "naive"
+      },
+      "same_encoder_oracle": {
+        "exact": "0",
+        "nat": 0.0
+      },
+      "oracle_pass": true,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "189464088530361785/36893488147419103232",
+        "nat": 0.005135434409815105
+      },
+      "free_old_decoder": {
+        "exact": "4113991727016088191/147573952589676412928",
+        "nat": 0.02787749230011397
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 3,
+        "cells": [
+          71,
+          40,
+          16
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "local_head_known_messages": 2
+    },
+    {
+      "block": 21,
+      "old_decoder_excess": {
+        "exact": "2535021927041595179/147573952589676412928",
+        "nat": 0.017177976753730548
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "bartowski",
+        "menu": [
+          "target-B",
+          "target-U"
+        ],
+        "choice": "target-B"
+      },
+      "same_encoder_oracle": {
+        "exact": "28006393970301467/9223372036854775808",
+        "nat": 0.0030364593186085784
+      },
+      "oracle_pass": false,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "2535021927041595179/147573952589676412928",
+        "nat": 0.017177976753730548
+      },
+      "free_old_decoder": {
+        "exact": "69373800042741598637/1180591620717411303424",
+        "nat": 0.05876189431243392
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 5,
+        "cells": [
+          1,
+          2,
+          68,
+          40,
+          16
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "local_head_known_messages": 2
+    },
+    {
+      "block": 292,
+      "old_decoder_excess": {
+        "exact": "234887776711279075/36893488147419103232",
+        "nat": 0.006366645945016471
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "target",
+        "menu": [
+          "naive",
+          "october-bartowski"
+        ],
+        "choice": "naive"
+      },
+      "same_encoder_oracle": {
+        "exact": "140890168427093165/147573952589676412928",
+        "nat": 0.000954708916815644
+      },
+      "oracle_pass": false,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "234887776711279075/36893488147419103232",
+        "nat": 0.006366645945016471
+      },
+      "free_old_decoder": {
+        "exact": "2355008573902994657/73786976294838206464",
+        "nat": 0.0319163176505952
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 3,
+        "cells": [
+          1,
+          70,
+          56
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "local_head_known_messages": 2
+    },
+    {
+      "block": 314,
+      "old_decoder_excess": {
+        "exact": "51669318675537815/18446744073709551616",
+        "nat": 0.0028009993779431973
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "bartowski",
+        "menu": [
+          "target",
+          "target-U"
+        ],
+        "choice": "target"
+      },
+      "same_encoder_oracle": {
+        "exact": "196058412877523833/147573952589676412928",
+        "nat": 0.001328543482349196
+      },
+      "oracle_pass": false,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "51669318675537815/18446744073709551616",
+        "nat": 0.0028009993779431973
+      },
+      "free_old_decoder": {
+        "exact": "1584346540567225597/36893488147419103232",
+        "nat": 0.042943799031321984
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 5,
+        "cells": [
+          5,
+          66,
+          8,
+          16,
+          32
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "local_head_known_messages": 3
+    },
+    {
+      "block": 4,
+      "old_decoder_excess": {
+        "exact": "398646731021103943/73786976294838206464",
+        "nat": 0.005402670647841568
+      },
+      "old_decoder_pass": false,
+      "worst_case": {
+        "teacher": "target",
+        "menu": [
+          "bartowski",
+          "naive"
+        ],
+        "choice": "naive"
+      },
+      "same_encoder_oracle": {
+        "exact": "0",
+        "nat": 0.0
+      },
+      "oracle_pass": true,
+      "free_named_teacher_with_old_ranking": {
+        "exact": "398646731021103943/73786976294838206464",
+        "nat": 0.005402670647841568
+      },
+      "free_old_decoder": {
+        "exact": "2491746132422057481/73786976294838206464",
+        "nat": 0.03376945712567935
+      },
+      "public_identity_and_complete_score_table": 0,
+      "local_optimum": {
+        "messages": 3,
+        "cells": [
+          71,
+          40,
+          16
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "local_head_known_messages": 2
+    }
+  ],
+  "passed": 0,
+  "finite_population_95": [
+    0,
+    74
+  ],
+  "median_max_excess": {
+    "exact": "4065444897206619/576460752303423488",
+    "nat": 0.007052422703474439
+  },
+  "first_failure": {
+    "block": 82,
+    "old_decoder_excess": {
+      "exact": "12535938009671189897/147573952589676412928",
+      "nat": 0.08494682015143197
+    },
+    "old_decoder_pass": false,
+    "worst_case": {
+      "teacher": "target",
+      "menu": [
+        "bartowski",
+        "october-bartowski"
+      ],
+      "choice": "bartowski"
+    },
+    "same_encoder_oracle": {
+      "exact": "101812530213413891/18446744073709551616",
+      "nat": 0.00551926832218147
+    },
+    "oracle_pass": false,
+    "free_named_teacher_with_old_ranking": {
+      "exact": "12535938009671189897/147573952589676412928",
+      "nat": 0.08494682015143197
+    },
+    "free_old_decoder": {
+      "exact": "6709741054522552139/36893488147419103232",
+      "nat": 0.18186789570321327
+    },
+    "public_identity_and_complete_score_table": 0,
+    "local_optimum": {
+      "messages": 3,
+      "cells": [
+        65,
+        6,
+        56
+      ],
+      "worst": {
+        "exact": "0",
+        "nat": 0.0
+      }
+    },
+    "local_head_known_messages": 2
+  },
+  "oracle_passed": 3,
+  "common_encoder": {
+    "sixteen": {
+      "overall": {
+        "messages": 7,
+        "cells": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "head_groups": [
+        {
+          "head_teachers": [
+            "bartowski",
+            "october-bartowski",
+            "unsloth"
+          ],
+          "messages": 3,
+          "cells": [
+            1,
+            4,
+            64
+          ],
+          "worst": {
+            "exact": "0",
+            "nat": 0.0
+          }
+        },
+        {
+          "head_teachers": [
+            "naive"
+          ],
+          "messages": 1,
+          "cells": [
+            2
+          ],
+          "worst": {
+            "exact": "0",
+            "nat": 0.0
+          }
+        },
+        {
+          "head_teachers": [
+            "target",
+            "target-B",
+            "target-U"
+          ],
+          "messages": 3,
+          "cells": [
+            8,
+            16,
+            32
+          ],
+          "worst": {
+            "exact": "0",
+            "nat": 0.0
+          }
+        }
+      ],
+      "head_known_messages": 3
+    },
+    "seventeen": {
+      "overall": {
+        "messages": 7,
+        "cells": [
+          1,
+          2,
+          4,
+          8,
+          16,
+          32,
+          64
+        ],
+        "worst": {
+          "exact": "0",
+          "nat": 0.0
+        }
+      },
+      "head_groups": [
+        {
+          "head_teachers": [
+            "bartowski",
+            "october-bartowski",
+            "unsloth"
+          ],
+          "messages": 3,
+          "cells": [
+            1,
+            4,
+            64
+          ],
+          "worst": {
+            "exact": "0",
+            "nat": 0.0
+          }
+        },
+        {
+          "head_teachers": [
+            "naive"
+          ],
+          "messages": 1,
+          "cells": [
+            2
+          ],
+          "worst": {
+            "exact": "0",
+            "nat": 0.0
+          }
+        },
+        {
+          "head_teachers": [
+            "target",
+            "target-B",
+            "target-U"
+          ],
+          "messages": 3,
+          "cells": [
+            8,
+            16,
+            32
+          ],
+          "worst": {
+            "exact": "0",
+            "nat": 0.0
+          }
+        }
+      ],
+      "head_known_messages": 3
+    }
+  }
+}

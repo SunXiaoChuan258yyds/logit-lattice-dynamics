@@ -1,5 +1,12 @@
 # 本轮缓存论文的审阅记录
 
+## 对两位评审所提证据缺口的实测回答
+
+- **免费榜单能否替代缓存。** 在 16 个随机抽到的新块上，免费规则的 11 次错误均由事前已封存的缓存选择改对。简单计数也能改对 10 次。最早两个选对但未优于免费规则的十月结果仍在正文。[预测](research/prospective-audit/selfrun-common-input/external-demand/block-holdout/predictions.json) · [全部结果](research/prospective-audit/selfrun-common-input/external-demand/block-holdout/RESULTS.md)
+- **节省流量能否兑现成时间。** 同样候选输入、精确评分的两个强对照都比优化后的缓存更快；全数保留 6 个计时次序和早期较慢实现。两场公开评测确有其事；本机 64 项是基于这些名单的区块重放，未观测独立客户采购。[时间](research/prospective-audit/selfrun-common-input/external-demand/block-holdout/speed/RESULTS.md)
+- **可达模型和最坏情形有什么联系。** 七份公开真权重给出有限严格下界，且首段四消息码不能覆盖十六个留出段。但所有实际文本中两两比较都检出了最坏损失；任意大最小失败名单只在显式数学构造上证明。[真实有限博弈](research/prospective-audit/selfrun-common-input/external-demand/finite-menu-game/certificate.json) · [成对比较审计](research/prospective-audit/selfrun-common-input/external-demand/finite-menu-game/pair-heldout.json)
+- **逐段判断能否支持全程只买一个文件。** 第一批 16 块中，固定文件的领先量比跨文本标准误小一个数量级。精确改权反演表明只转移 0.3383% 的段权重即可打平。新的 32 块按独立注册的动作、阈值和停止条件评分。[新样本原始登记](research/prospective-audit/selfrun-common-input/external-demand/pooled-transfer/PROTOCOL.md)
+
 ## 25 页稿的两个实质问题
 
 两位回访评审均给 5/6，置信度 4/5，对应同一冻结提交 `b660d5744ae3f52b58c50b50f7b4be6311b9632a`。两份原评分别给出本地独立重算、未检查的实验及评分依据。[第一份原评](research/prospective-audit/reviews/2021585-returning-decision.md) · [第二份原评](research/prospective-audit/reviews/2021585-returning-menu.md)

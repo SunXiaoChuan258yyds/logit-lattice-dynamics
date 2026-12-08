@@ -70,6 +70,16 @@ REQUIRED.update({
 })
 
 
+BLOCK="block-holdout"
+CONTROL=BLOCK+"/count-control"
+REQUIRED.update({
+    37:["heldout_tables.py"]+[BLOCK+"/"+s for s in ("verify_block.py","native-fields.f64.gz","predictions.json","results.json",
+        "reveal.json","sealed.json","draw.json","weight.json","messages/82.qcert")]+[CONTROL+"/"+s for s in ("verify.py","scores.json","draws.json")],
+    38:["heldout_tables.py"]+[BLOCK+"/"+s for s in ("block_tables.py","costs.json","speed/summarize_speed.py","speed/summary.json","timing.json","speed/timing.json")],
+    39:["heldout_tables.py"]+[GAME+"/"+s for s in ("cross.json","transfer.py","transfer.json","cross_lower.py","cross-lower.json")],
+    40:["heldout_tables.py",BLOCK+"/results.json",BLOCK+"/predictions.json"],
+})
+
 def read(path):
     return json.loads((HERE/path).read_bytes())
 
@@ -419,6 +429,9 @@ def native_menu_geometry(table):
 def show(table, numbers):
     methods = {27:random_accuracy,28:capacity,29:whole_archive,30:crossover,33:public_catalogue,34:october_transfer,
                35:calibrated_native_game,36:native_menu_geometry}
+    if any(n in (37,38,39,40) for n in numbers):
+        held=module("held_out_public_tables","heldout_tables.py")
+        methods.update({37:held.local_choices,38:held.service,39:held.source_transfer,40:held.pooled})
     if any(n in (31,32) for n in numbers):
         buyer = module("public_buyer_tables","buyer_tables.py")
         methods.update({31:buyer.hard_caps,32:buyer.reader_decisions})

@@ -75,7 +75,7 @@ def log_factor(multiplier,family):
     return log_upper(multiplier*family)
 
 
-def intervals(rows):
+def intervals(rows, families=(1,64,128)):
     n=len(rows)
     point,hoeff,sx,sx2,_,total,errs,bounds=map(sum,zip(*rows))
     point/=n
@@ -85,7 +85,7 @@ def intervals(rows):
     var=scale**2*(sx2-sx**2/total)/(total-1) if total>1 else F(0)
     assert var>=0
     methods={}
-    for family in (1,64,128):
+    for family in families:
         h=sqrt_upper(hoeff*log_factor(40,family)/(2*n*n))
         if not width:
             e=F(0)

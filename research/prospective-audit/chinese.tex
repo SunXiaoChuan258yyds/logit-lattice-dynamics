@@ -6,7 +6,8 @@
 \setlength{\parskip}{.10em}
 \begin{document}
 \begin{center}{\LARGE\bfseries 量化候选公布以前，教师缓存应保存什么？}\end{center}
-\section*{公开实验中的答案}
+\input{selfrun-common-input/external-demand/block-holdout/current-zh}
+\section*{已发布评分的精确复现}
 同一份教师输出可以用来算不同的损失。Qwen3.8-Flash-Next 评测使用全部有效词元上的 KL；另一场公开量化挑战把前 512 个词以外的概率合为一类；llama.cpp 的一种原生评分只累加解码后对数概率严格大于 $-16$ 的项。缓存要保留的信息由所选评分决定。
 
 下表使用 eaddario 发布的 Qwen3.5-4B 教师档案。原文件为 73,424,632,836 字节，含 386 段 WikiText，每段 768 个词元。其中每段有 383 个位置计入验证。我们在读取评测结果前为新实验固定了取样和判据。原作者已公布的整库成绩在登记前可见。

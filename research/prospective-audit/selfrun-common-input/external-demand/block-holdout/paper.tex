@@ -1,0 +1,31 @@
+\section{Does the cache change a decision on new text?}\label{sec:block-test}
+Two public evaluations specify the files in our four menus. One compares three targeted Qwen3.5-4B quantizations to matched references. The other compares three publishers' Q4\_K\_M files. We fixed the menus, their free published choices, a material gap of \(10^{-4}\) nat, the switch rule and its failure criteria before new forwards. We sampled 16 of 370 previously unvisited WikiText blocks without replacement. Each block contributes 32 prespecified labeled positions from eight strata. These positions define the loss for this test. Whole-benchmark scores were available at registration. The block-specific requests are local replays of the external evaluations.
+
+Each first-write count record contained the teacher mass and randomly rounded token counts, independent of the candidate values. After committing these records, we ran all eight GGUF models, then committed estimates and intervals for all 96 pairwise contrasts before revealing native KLD on the sampled teacher rows. The reader replaced the public choice only when the proposed file was certified within tolerance and its upper confidence limit against the public file was below \(-10^{-4}\). One simultaneous 95\% family covered the fixed contrasts. Its randomization concerns the estimated loss at these positions. Uncertainty about additional \emph{text} comes from the separate block-sampling design.
+
+\begin{table}[t]\centering\small
+\caption{Files selected on 64 block/menu inputs. The exact prefix uses as many complete compressed scoring rows as fit in each count record. The categorical comparator was added after the primary reveal.}\label{tab:block-buyers}
+\begin{tabular}{@{}lrr@{}}\toprule
+Choice rule & Exact winners & Mean excess (nat)\\\midrule
+Published corpus rank & 53 & 0.00255519\\
+Old 32-position calibration & 53 & 0.00255519\\
+Larger file & 21 & 0.00612070\\
+Exact prefix, same byte cap & 43 & 0.00328207\\
+First 16 exact rows & 55 & 0.00021459\\
+Certified count switch & 64 & 0\\
+Certified categorical switch & 63 & 0.00000753\\
+All 32 exact rows & 64 & 0\\\bottomrule
+\end{tabular}
+\end{table}
+
+The primary rule made 11 switches, each of which improved the native choice. It strictly certified 63 of 64 menus; the remaining public choice was already correct. All 96 contrasts lay within their intervals. Improvements occurred on six sampled blocks, with ten ties and no worsened block. The paired mean gain was 0.002555 nat per position; the median was zero and the sixteen leave-one-block-out means ranged from 0.001261 to 0.002726. Inverting the hypergeometric tails gives a 95\% interval of 58--237 improved blocks out of 370 (15.68--64.05\%), conditional on the registered position frames and possible independent writer coins. The 64 menus share blocks and candidate files.
+
+As a stronger comparator we made new records using independent categorical samples compressed as token counts. All first draws at rate 310,400 fit the original per-block byte cap, totaling 1,785,113 bytes versus 1,947,871 for coordinate counts. We allowed for the three admissible size tiers in its simultaneous intervals. Its point estimates selected every correct file, and its certified rule made ten of the eleven useful switches. This was a post-reveal sensitivity test. Both encodings improved on the public ranking. The one additional certified switch does not establish a general advantage of coordinate rounding.
+
+\begin{figure*}[t]\centering
+\includegraphics[width=.96\textwidth]{../research/prospective-audit/selfrun-common-input/external-demand/block-holdout/decision-cost.pdf}
+\caption{Left: each point is the mean native excess avoided over four public-menu replays in one sampled block. The dashed line is the mean across blocks. Middle and right: two real local sessions on four other blocks of the registered panel, separate from timing development. Count is the certified reader, literal scores native teacher rows directly, and active scores a separately prepared active-coordinate file. All three read the same 1.144 GB of candidate arrays. Each gray line connects measurements from one run order. Dark marks are medians.}\label{fig:block-cost}
+\end{figure*}
+
+\paragraph{Cost of returning the file.}
+In two local sessions on the first four sampled blocks, the original certified implementation had median wall time 28.677 s versus 4.915 s for direct native scoring. We kept that result and registered an optimized comparison before timing four other blocks. The three services ran in all six orders. Two returned exact native KLD choices; the certified implementation also returned the original rational interval endpoints. With identical candidate input, the certified service read 1.26 MB of teacher data versus 127.14 MB literal or 36.13 MB preprocessed active data (Figure~\ref{fig:block-cost}). Its median paired wall penalty was 0.396 s versus literal and 0.404 s versus active. Preparing the count records took 2.504 s and wrote 0.63 MB; preparing active files took 0.189 s and wrote 18.06 MB. These were measured local calls. Public ranking lookup requires no candidate forward or teacher read.

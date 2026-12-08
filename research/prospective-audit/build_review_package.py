@@ -33,6 +33,10 @@ CHECKS = {
     LIVE + "verify.py": "Physical 383-row first message",
     LIVE + "catalogue/verify.py": "Six real quantizations, fifteen pairs and 57 nonsingleton menus",
     NATIVE + "random-writer/rate/catalogue_check.py": "Mathematical catalogue witness, 255 submenus and 225 parameter regimes",
+    EXTERNAL + "block-holdout/verify_block.py": "Sixteen previously unvisited WikiText blocks",
+    EXTERNAL + "block-holdout/count-control/verify.py": "Independent compressed categorical controls",
+    EXTERNAL + "finite-menu-game/game.py": "Rational certificates for seven released quantizations",
+    EXTERNAL + "finite-menu-game/cross_lower.py": "All 21 native hidden-identity separations",
     LIVE + "october/verify.py": "October candidate pair and two message instances",
 }
 ROOT_FILES = {CORE_RUNNER, "README.md", ISSUES, HISTORY, "LICENSE"}
@@ -40,7 +44,7 @@ EXACT = {STUDY + "census/records/" + n + "-informed.bin" for n in ("qwen05", "sm
 SCOPES = ("paper/", BASE, "skills/ml-theory-paper/", "figures/", "tables/")
 SUFFIXES = {".py", ".md", ".tex", ".bib", ".bst", ".sty", ".cpp", ".yaml", ".json", ".csv",
             ".jsonl", ".gz", ".sha256", ".txt", ".pdf", ".png", ".rwc", ".mwc", ".qsa",
-            ".qcert", ".catcert"}
+            ".qcert", ".catcert", ".exact", ".pyz"}
 REQUIRED = {SKILL, ISSUES, HISTORY, CORE_RUNNER, "paper/main.tex", BASE + "chinese.tex",
             BASE + "manuscript.tex", BASE + "研究摘要.md", NATIVE + "count-confidence/proof.tex",
             NATIVE + "random-writer/rate/catalogue.tex", STUDY + "REPORT.md", *PAPERS}
@@ -180,6 +184,8 @@ Git blob and SHA-256 is recorded in [{INDEX}]({INDEX}).
 - [Reviewer questions and responses]({ISSUES}), [earlier assessments]({BASE}reviews/) and [research history]({HISTORY})
 - [English source](paper/main.tex), [proof of the reader interval]({NATIVE}count-confidence/proof.tex), [catalogue proof]({NATIVE}random-writer/rate/catalogue.tex)
 - [Results, including failed forecasts]({STUDY}REPORT.md), [predeclared holdout and misses]({EXTERNAL}native-holdout/RESULTS.md), [original timing and paired crossover]({EXTERNAL}cross-evaluator/ephemeral/crossover/README.md)
+- [Sixteen-block local outcomes]({EXTERNAL}block-holdout/RESULTS.md), [same-byte categorical control]({EXTERNAL}block-holdout/count-control/DESIGN.md) and [two optimized services]({EXTERNAL}block-holdout/speed/RESULTS.md)
+- [Finite-menu proofs]({EXTERNAL}finite-menu-game/cycles.tex), [randomized decisions]({EXTERNAL}finite-menu-game/mixed.tex) and [held-out cross-teacher scores]({EXTERNAL}finite-menu-game/transfer.json)
 - [Physical six-file catalogue]({LIVE}catalogue/README.md) and [finite mathematical witness]({NATIVE}random-writer/rate/catalogue_check.py)
 - [Research skill]({SKILL}), [source information]({EXTERNAL}README.md) and [repository licence](LICENSE)
 
