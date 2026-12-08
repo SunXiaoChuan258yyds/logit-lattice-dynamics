@@ -1,0 +1,69 @@
+{
+  "frame_sha256": "36532554c5731caa216d79ad8d1caaf023c413e96cd3f19afc85d266cf0d6d53",
+  "vocabulary": 248077,
+  "positions": 40,
+  "Q": 310400,
+  "archives": {
+    "count": {
+      "file": "count.rwc",
+      "bytes": 62336,
+      "sha256": "7a5c5f7cfec8f5e8f94865b057812a3387cf3e3bff6b74d016e36db4af6e85bd"
+    },
+    "nearest": {
+      "file": "nearest.rwc",
+      "bytes": 44601,
+      "sha256": "0716b52cc354e7c6417f013fdc3c82adee91ca5e9ebbca7ad48ff2c078b74481"
+    },
+    "sample_count_budget": {
+      "file": "sample_count_budget.qsa",
+      "bytes": 62248,
+      "sha256": "8b62b5c152e65d5220af27573c586d4fb86d0248d8b4e1164a49b8d5df447041",
+      "cap": 62336,
+      "k": 680,
+      "unspent": 88
+    },
+    "sample_nearest_budget": {
+      "file": "sample_nearest_budget.qsa",
+      "bytes": 44528,
+      "sha256": "dfea157f74efe2768ad8ac1cb02cb61e18cca5296a04d4e9296e21d7ec37d410",
+      "cap": 44601,
+      "k": 483,
+      "unspent": 73
+    }
+  },
+  "runtime": {
+    "upstream_sha256": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+    "ucrt_sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca",
+    "translation_unit_sha256": "78c890398f16f403f71e9e99f9dee7da993bd1db254145e80719007b413209ee",
+    "dll_sha256": "4bb46f5d9afcfd14830baa3c047f2dfb21a91cb95dda4538b64b3f73f2286212",
+    "compiler_version": "0.13.0",
+    "compile_args": [
+      "clang",
+      "-target",
+      "x86_64-pc-windows-msvc",
+      "-nostdinc",
+      "-ffreestanding",
+      "-fno-exceptions",
+      "-fno-rtti",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-O1",
+      "-c",
+      "extract.cpp",
+      "-o",
+      "extract.obj"
+    ],
+    "link_args": [
+      "lld-link",
+      "/dll",
+      "/noentry",
+      "/nodefaultlib",
+      "/timestamp:0",
+      "/export:weights",
+      "/export:normalizer",
+      "/out:extract.dll",
+      "extract.obj"
+    ]
+  },
+  "exact_effective_archive_bytes": 466255
+}

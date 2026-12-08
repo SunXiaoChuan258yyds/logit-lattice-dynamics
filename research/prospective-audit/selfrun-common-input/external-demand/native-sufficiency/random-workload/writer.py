@@ -83,7 +83,7 @@ def read_varint(inp):
     raise ValueError("Invalid uint32 varint")
 
 
-def packet(mass, ids, y):
+def packet(mass, ids, y, v=V):
     positive = y != 0
     ids, y = ids[positive], y[positive]
     sparse = bytearray()
@@ -92,9 +92,9 @@ def packet(mass, ids, y):
         append_varint(sparse, idx-previous)
         append_varint(sparse, value)
         previous = idx
-    dense = np.zeros(V, dtype="<u4")
+    dense = np.zeros(v, dtype="<u4")
     dense[ids] = y
-    alternatives = [zlib.compress(sparse, 6), zlib.compress(dense.view("u1").reshape(V,4).T.tobytes(), 6)]
+    alternatives = [zlib.compress(sparse, 6), zlib.compress(dense.view("u1").reshape(v,4).T.tobytes(), 6)]
     mode = min(range(2), key=lambda k:len(alternatives[k]))
     body = ROW.pack(mass,len(ids),mode)+alternatives[mode]
     return struct.pack("<I",len(body))+body
@@ -107,7 +107,7 @@ def read_exact(inp, count):
     return b
 
 
-def read(data):
+def read(data, expected_v=V):
     body, check = data[:-32], data[-32:]
     if hashlib.sha256(body).digest() != check:
         raise ValueError("Invalid SHA-256 footer")
@@ -118,7 +118,7 @@ def read(data):
     records = {}
     for _ in range(frames):
         mark,v,c,n,sha_bytes = FRAME.unpack(read_exact(inp,FRAME.size))
-        if (mark,v) != (b"BPC1",V):
+        if (mark,v) != (b"BPC1",expected_v):
             raise ValueError("Unexpected workload frame")
         positions = [struct.unpack("<II",read_exact(inp,8)) for _ in range(n)]
         for j,t in positions:
@@ -133,18 +133,18 @@ def read(data):
                 for k in range(nnz):
                     gap, value = read_varint(sparse), read_varint(sparse)
                     idx += gap
-                    if gap == 0 or idx >= V or value == 0:
+                    if gap == 0 or idx >= v or value == 0:
                         raise ValueError("Malformed sparse count")
                     ids[k], values[k] = idx,value
                 if sparse.read(1):
                     raise ValueError("Excess sparse bytes")
             elif mode == 1:
-                dense = np.frombuffer(raw,"u1").reshape(4,V).T.copy().view("<u4").ravel()
+                dense = np.frombuffer(raw,"u1").reshape(4,v).T.copy().view("<u4").ravel()
                 ids = np.flatnonzero(dense)
                 values = dense[ids]
             else:
                 raise ValueError("Unknown count codec")
-            if len(ids) != nnz or (c,j) in records or t >= V:
+            if len(ids) != nnz or (c,j) in records or t >= v:
                 raise ValueError("Invalid count or frame identities")
             records[c,j] = (t,sha_bytes.hex(),mass,ids,values,mode)
     if inp.read(1):
