@@ -1,0 +1,238 @@
+{
+  "header_bytes_once": 1185812,
+  "native_teacher_payload_retrieved": 254283776,
+  "teacher_requests": 128,
+  "teacher_attempts_with_errors": 0,
+  "teacher_wall": 254.7809999999954,
+  "teacher_process_cpu": 8.890625,
+  "pilot": {
+    "candidate_array_bytes": 31785088,
+    "source_bytes_read": 17879328,
+    "source_opens": 3,
+    "informative_source_bytes": 15892736
+  },
+  "paid_i1_payload": 2708805056,
+  "weight_requests": 323,
+  "weight_attempts_with_errors": 128,
+  "resumed_weight_process_wall": 642.25,
+  "resumed_weight_process_cpu": 16.578125,
+  "weight_transfer_scope": "The initial 204 downloaded segments were retained after an outage. The process timer covers the resumed segment. Add 128 bytes for four successful endpoint probes; failed partial response payloads were not metered. See TRANSFER.md.",
+  "candidate": {
+    "target": {
+      "bytes": 2708791200,
+      "new_download": false,
+      "array_bytes": 508561408,
+      "test_forwards": 16,
+      "model_open_wall": 1.5010043000002042,
+      "model_open_cpu": 1.453125,
+      "test_decode_wall": 255.9717948000034,
+      "test_decode_cpu": 1005.25,
+      "pilot_forward": 0,
+      "pilot_array_bytes": 0,
+      "pilot_decode_wall": 0,
+      "pilot_decode_cpu": 0
+    },
+    "naive": {
+      "bytes": 2708804640,
+      "new_download": false,
+      "array_bytes": 508561408,
+      "test_forwards": 16,
+      "model_open_wall": 1.940802099998109,
+      "model_open_cpu": 1.9375,
+      "test_decode_wall": 349.0734822999948,
+      "test_decode_cpu": 1360.375,
+      "pilot_forward": 0,
+      "pilot_array_bytes": 0,
+      "pilot_decode_wall": 0,
+      "pilot_decode_cpu": 0
+    },
+    "target-B": {
+      "bytes": 2871719200,
+      "new_download": false,
+      "array_bytes": 508561408,
+      "test_forwards": 16,
+      "model_open_wall": 1.1367707000026712,
+      "model_open_cpu": 1.0625,
+      "test_decode_wall": 294.5731228000077,
+      "test_decode_cpu": 1135.796875,
+      "pilot_forward": 0,
+      "pilot_array_bytes": 0,
+      "pilot_decode_wall": 0,
+      "pilot_decode_cpu": 0
+    },
+    "bartowski": {
+      "bytes": 2871743520,
+      "new_download": false,
+      "array_bytes": 508561408,
+      "test_forwards": 16,
+      "model_open_wall": 2.0543061999997008,
+      "model_open_cpu": 2.0625,
+      "test_decode_wall": 276.75662340001145,
+      "test_decode_cpu": 1089.21875,
+      "pilot_forward": 0,
+      "pilot_array_bytes": 0,
+      "pilot_decode_wall": 0,
+      "pilot_decode_cpu": 0
+    },
+    "target-U": {
+      "bytes": 2740912800,
+      "new_download": false,
+      "array_bytes": 508561408,
+      "test_forwards": 16,
+      "model_open_wall": 1.0353256999951554,
+      "model_open_cpu": 1.03125,
+      "test_decode_wall": 235.24075909999374,
+      "test_decode_cpu": 928.75,
+      "pilot_forward": 0,
+      "pilot_array_bytes": 0,
+      "pilot_decode_wall": 0,
+      "pilot_decode_cpu": 0
+    },
+    "unsloth": {
+      "bytes": 2740937888,
+      "new_download": false,
+      "array_bytes": 508561408,
+      "test_forwards": 16,
+      "model_open_wall": 1.7244537999940803,
+      "model_open_cpu": 1.71875,
+      "test_decode_wall": 253.35731849999866,
+      "test_decode_cpu": 1001.359375,
+      "pilot_forward": 0,
+      "pilot_array_bytes": 0,
+      "pilot_decode_wall": 0,
+      "pilot_decode_cpu": 0
+    },
+    "oct-bartowski": {
+      "bytes": 3013027808,
+      "new_download": false,
+      "array_bytes": 508561408,
+      "test_forwards": 16,
+      "model_open_wall": 1.897874900001625,
+      "model_open_cpu": 1.875,
+      "test_decode_wall": 284.1890167999809,
+      "test_decode_cpu": 1115.1875,
+      "pilot_forward": 0,
+      "pilot_array_bytes": 0,
+      "pilot_decode_wall": 0,
+      "pilot_decode_cpu": 0
+    },
+    "i1": {
+      "bytes": 2708805056,
+      "new_download": true,
+      "array_bytes": 508561408,
+      "test_forwards": 16,
+      "model_open_wall": 2.786897999998473,
+      "model_open_cpu": 2.5625,
+      "test_decode_wall": 290.7380538000143,
+      "test_decode_cpu": 1143.703125,
+      "pilot_forward": 1,
+      "pilot_array_bytes": 31785088,
+      "pilot_decode_wall": 18.671501899996656,
+      "pilot_decode_cpu": 73.25
+    }
+  },
+  "candidate_total_weight_bytes": 22364742112,
+  "new_target_forward_arrays": 4068491264,
+  "new_target_decode_wall": 2239.900171500005,
+  "new_target_decode_cpu": 8779.640625,
+  "candidate_baselines": "Public lookup and constant-publisher/file-size policies use no local forward. The fixed-prefix sample can request fewer output vectors in a forward; an independent cheaper restricted-mask forward was not timed.",
+  "policy_input_accounting": {
+    "literal_1": {
+      "native_source_bytes": 7946368,
+      "buyer_teacher_bytes": 7947904,
+      "informative_positions": 16,
+      "context_header_bytes_once": 1185812
+    },
+    "literal_4": {
+      "native_source_bytes": 31785472,
+      "buyer_teacher_bytes": 31787392,
+      "informative_positions": 64,
+      "context_header_bytes_once": 1185812
+    },
+    "literal_16": {
+      "native_source_bytes": 127141888,
+      "buyer_teacher_bytes": 127145344,
+      "informative_positions": 256,
+      "context_header_bytes_once": 1185812
+    },
+    "literal_32": {
+      "native_source_bytes": 254283776,
+      "buyer_teacher_bytes": 254289280,
+      "informative_positions": 512,
+      "context_header_bytes_once": 1185812
+    },
+    "count": {
+      "native_source_bytes": 254283776,
+      "buyer_teacher_bytes": 1947871,
+      "informative_positions": 512,
+      "writer_wall_seconds": 9.863263699997333,
+      "writer_cpu_seconds": 9.578125
+    },
+    "exact_same_count_bytes": {
+      "native_source_bytes": 44698320,
+      "buyer_teacher_bytes": 1443471,
+      "informative_positions": 74,
+      "writer_wall_seconds": 3.3215494000032777,
+      "writer_cpu_seconds": 3.0625
+    }
+  },
+  "repeated_full_panel_payloads": {
+    "1": {
+      "literal": 254283776,
+      "count": 258179518,
+      "net_payload_saving": -3895742
+    },
+    "2": {
+      "literal": 508567552,
+      "count": 260127389,
+      "net_payload_saving": 248440163
+    },
+    "3": {
+      "literal": 762851328,
+      "count": 262075260,
+      "net_payload_saving": 500776068
+    },
+    "4": {
+      "literal": 1017135104,
+      "count": 264023131,
+      "net_payload_saving": 753111973
+    },
+    "8": {
+      "literal": 2034270208,
+      "count": 271814615,
+      "net_payload_saving": 1762455593
+    }
+  },
+  "break_even": 2,
+  "economics": "For K full repeated accesses to an existing literal file, direct K*A versus count A+E+K*E. A common one-time network fetch and token table, candidate generation and file system metadata are outside this differential. The direct native reader can also retain its computed menu answers for identical future requests.",
+  "measured_service_charge_per_two_sessions": {
+    "B": {
+      "candidate_bytes": 1144263168,
+      "candidate_opens": 36,
+      "teacher_bytes": 127141888,
+      "teacher_opens": 8,
+      "response_bytes": 294,
+      "response_writes": 2
+    },
+    "A": {
+      "candidate_bytes": 1144263168,
+      "candidate_opens": 36,
+      "teacher_bytes": 706976,
+      "teacher_opens": 8,
+      "response_bytes": 294,
+      "response_writes": 2
+    }
+  },
+  "measured_wall_difference": [
+    -23.286849200005236,
+    -23.691664399993897,
+    -25.849241999996593,
+    -23.422401299998455
+  ],
+  "measured_cpu_difference": [
+    -22.578125,
+    -23.125,
+    -25.046875,
+    -23.140625
+  ]
+}

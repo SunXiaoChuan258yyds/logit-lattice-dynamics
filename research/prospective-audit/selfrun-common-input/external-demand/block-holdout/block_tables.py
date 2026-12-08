@@ -2,13 +2,19 @@
 from fractions import Fraction as F
 from math import ceil
 from statistics import mean,median
-from plan import HERE,NAMES,read,freeze
+import json
+from pathlib import Path
+
+HERE=Path(__file__).resolve().parent
+
+def read(path):
+    return json.loads(path.read_bytes())
 
 def accounting():
     s=read(HERE/"sealed.json");t=read(HERE/"teacher.json");weight=read(HERE/"weight.json")
     plan=read(HERE/"draw.json");timing=read(HERE/"timing.json");reveal=read(HERE/"reveal.json")
     rows=list(s["blocks"].values());A=sum(x["writer_source_bytes"] for x in rows);E=sum(x["bytes"] for x in rows)
-    forwards={name:read(HERE/"forwards"/(name+".json")) for name in NAMES}
+    forwards={name:read(HERE/"forwards"/(name+".json")) for name in plan["weights"]}
     charges={}
     for k in (1,4,16,32):
         # Each direct fixed-budget file pays the same literal header, identities and SHA as the framed prefix comparator.
@@ -61,4 +67,10 @@ def tables():
     print("Measured two-session charges",cost["measured_service_charge_per_two_sessions"])
     print("Paired native minus certified seconds",cost["measured_wall_difference"],cost["measured_cpu_difference"])
 if __name__=="__main__":
-    freeze(HERE/"costs.json",accounting());tables()
+    destination=HERE/"costs.json";ledger=accounting()
+    if destination.exists():
+        assert read(destination)==json.loads(json.dumps(ledger))
+    else:
+        with destination.open("x",encoding="utf8",newline="\n") as fp:
+            fp.write(json.dumps(ledger,indent=2,allow_nan=False)+"\n")
+    tables()
