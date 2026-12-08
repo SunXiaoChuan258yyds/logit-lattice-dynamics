@@ -68,7 +68,8 @@ def run(f,lock):
     byte_scope={}
     for i,(doc,idxs) in enumerate(docs.items()):
         files=rec["files"][doc]
-        native={str(b):(heads,codes) for b,heads,codes in r.native_rows(src,doc,2,v,rhash,files["native"])}
+        # The progressive reader fills the same backing buffer for both depths.
+        native={str(b):(heads,codes.copy()) for b,heads,codes in r.native_rows(src,doc,2,v,rhash,files["native"])}
         pure={"id"+b:read_records(src/(doc+".q"+b),rows_sha=rhash,doc=doc,n=2,v=v,bits=int(b),receipt=files["topk"][b]) for b in ("4","8")}
         pure["bitmap"]= [x[0] for x in bm.read_doc(src/(doc+".pure"),"pure",doc,2,v,rhash,files["pure"])]
         mixed={"idmix":list(decode(src/(doc+".mix8"),doc,2,v,rhash,files["intmixed"])),
