@@ -1,0 +1,871 @@
+{
+  "all_shared_named_sha256": "fa5aec0d7c9711c6921d451ffe914eba477a13f067c3f151b049ff460091f122",
+  "models": {
+    "bartowski": {
+      "architecture": "qwen35",
+      "backend_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "config": {
+        "qwen35.attention.head_count": 16,
+        "qwen35.attention.head_count_kv": 4,
+        "qwen35.attention.key_length": 256,
+        "qwen35.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "qwen35.attention.value_length": 256,
+        "qwen35.block_count": 32,
+        "qwen35.context_length": 262144,
+        "qwen35.embedding_length": 2560,
+        "qwen35.feed_forward_length": 9216,
+        "qwen35.full_attention_interval": 4,
+        "qwen35.rope.dimension_count": 64,
+        "qwen35.rope.dimension_sections": [
+          11,
+          11,
+          10,
+          0
+        ],
+        "qwen35.rope.freq_base": 10000000.0,
+        "qwen35.ssm.conv_kernel": 4,
+        "qwen35.ssm.group_count": 16,
+        "qwen35.ssm.inner_size": 4096,
+        "qwen35.ssm.state_size": 128,
+        "qwen35.ssm.time_step_rank": 32
+      },
+      "config_sha256": "667bed87eb8ea4dcb5cc04d8b4ac59b025b177350b384a4b46710ceabe5453e2",
+      "forward_manifest_sha256": "75a29d75f0a5234ae2fcb00691acbaa320bc72dd66bf5664a3681fd5e86eeda4",
+      "gguf_bytes": 2871743520,
+      "gguf_sha256": "68c9c6bfeecee13dd3b3c1de7f73b2d86e5feadc100f0f50e5e11fd2388ca66d",
+      "logits_sha256": "e92fdc5266c887107733c2c2000cbafc86aae2652e057410359ac49c06912185",
+      "named_sha256": "6815eb5c9775088a5375fcff543a249a272318f0a6762e05d8a53c678867c02e",
+      "ordered_token_ids_sha256": "5ee0f927bcaa4b9fe85c244776ae9487468e427f83e053fc81f2a186f14936a3",
+      "output_tensor": "token_embd.weight",
+      "selected_tensors": {
+        "output_norm.weight": {
+          "bytes": 10240,
+          "dtype": 0,
+          "ggml_type": "F32",
+          "sha256": "e5e6e9612623633e59ac0e9a8847079dc1342ab73b1054c6e0b502a3b44ade00",
+          "shape": [
+            2560
+          ]
+        },
+        "token_embd.weight": {
+          "bytes": 521472000,
+          "dtype": 14,
+          "ggml_type": "Q6_K",
+          "sha256": "9bb406bff36f8a27a70d3f1f642759443eeab13786f361938a3a22658f8211ad",
+          "shape": [
+            248320,
+            2560
+          ]
+        }
+      },
+      "source": "https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF/resolve/46c186957c9958ec509a674dbb1326fff49f042b/Qwen_Qwen3.5-4B-Q4_K_M.gguf",
+      "structural_layout_sha256": "5e0952260ccb152747cf6ee500d1ca1cf14d1a12c8219da02c643ed30afc266c",
+      "tensor_count": 426,
+      "tensor_types": {
+        "0": 225,
+        "12": 136,
+        "14": 53,
+        "8": 12
+      },
+      "tied_lookup": true,
+      "tokenizer_fields": {
+        "tokenizer.chat_template": "12de9034d5269e8b1fe6012b3538374fcb3941bf93c95fc81b0cf5acf3f08ce4",
+        "tokenizer.ggml.add_bos_token": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "tokenizer.ggml.eos_token_id": "54363ddee68f4a5db81c9d37e5fb738d28f5b67dc7f725ad7333172b1ea157da",
+        "tokenizer.ggml.merges": "7e299304d9ad9dc312acdbcb1f6ccf0dce1256bf1aa986d651f13814dfd27e7b",
+        "tokenizer.ggml.model": "7c2bf9af9cf78e18f0a9d8524d62d12ce43c085082aeb386eba76851a982fc72",
+        "tokenizer.ggml.padding_token_id": "94d900ff08ca543320568025562e5131dfbc2b3952ebdddb7a99ed799ec6b42b",
+        "tokenizer.ggml.pre": "088a32250f5fd0fd71011c6176ddd42dd7412bd89cb0bcecdd6002a59950a311",
+        "tokenizer.ggml.token_type": "f6fdca1063d1ae1cc77ba1f5087d259f044c2634e64b65e31bc844ec00e9acab",
+        "tokenizer.ggml.tokens": "5ee0f927bcaa4b9fe85c244776ae9487468e427f83e053fc81f2a186f14936a3"
+      }
+    },
+    "naive": {
+      "architecture": "qwen35",
+      "backend_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "config": {
+        "qwen35.attention.head_count": 16,
+        "qwen35.attention.head_count_kv": 4,
+        "qwen35.attention.key_length": 256,
+        "qwen35.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "qwen35.attention.value_length": 256,
+        "qwen35.block_count": 32,
+        "qwen35.context_length": 262144,
+        "qwen35.embedding_length": 2560,
+        "qwen35.feed_forward_length": 9216,
+        "qwen35.full_attention_interval": 4,
+        "qwen35.rope.dimension_count": 64,
+        "qwen35.rope.dimension_sections": [
+          11,
+          11,
+          10,
+          0
+        ],
+        "qwen35.rope.freq_base": 10000000.0,
+        "qwen35.ssm.conv_kernel": 4,
+        "qwen35.ssm.group_count": 16,
+        "qwen35.ssm.inner_size": 4096,
+        "qwen35.ssm.state_size": 128,
+        "qwen35.ssm.time_step_rank": 32
+      },
+      "config_sha256": "667bed87eb8ea4dcb5cc04d8b4ac59b025b177350b384a4b46710ceabe5453e2",
+      "forward_manifest_sha256": "8481d9a33f5436b602c45ceab7f40c54f76014a82313db3411ae0adb6b9efe8b",
+      "gguf_bytes": 2708804640,
+      "gguf_sha256": "59d41025335b75dec6207742546b02b8f6b346ee73ab8c3f90e420e089830ee3",
+      "logits_sha256": "8d30f07b22eea9154052fbf8c41c15efe609b1c4da286b27029aa3322eb8cf2a",
+      "named_sha256": "e0a07f196e467ef2afdfd3500dd3b031b8d8b8cddd8254584cee8f197a04513a",
+      "ordered_token_ids_sha256": "5ee0f927bcaa4b9fe85c244776ae9487468e427f83e053fc81f2a186f14936a3",
+      "output_tensor": "token_embd.weight",
+      "selected_tensors": {
+        "output_norm.weight": {
+          "bytes": 10240,
+          "dtype": 0,
+          "ggml_type": "F32",
+          "sha256": "e5e6e9612623633e59ac0e9a8847079dc1342ab73b1054c6e0b502a3b44ade00",
+          "shape": [
+            2560
+          ]
+        },
+        "token_embd.weight": {
+          "bytes": 521472000,
+          "dtype": 14,
+          "ggml_type": "Q6_K",
+          "sha256": "592a6b53fb53d4113f11e2007fd578452bba0478684c11a3309db78450ca9e51",
+          "shape": [
+            248320,
+            2560
+          ]
+        }
+      },
+      "source": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/resolve/f2fa3acba8fd6dafdf49195117753b1eb789bd29/Qwen3.5-4B-Q4_K_M-naive.gguf",
+      "structural_layout_sha256": "5e0952260ccb152747cf6ee500d1ca1cf14d1a12c8219da02c643ed30afc266c",
+      "tensor_count": 426,
+      "tensor_types": {
+        "0": 177,
+        "12": 216,
+        "14": 33
+      },
+      "tied_lookup": true,
+      "tokenizer_fields": {
+        "tokenizer.chat_template": "12de9034d5269e8b1fe6012b3538374fcb3941bf93c95fc81b0cf5acf3f08ce4",
+        "tokenizer.ggml.add_bos_token": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "tokenizer.ggml.eos_token_id": "54363ddee68f4a5db81c9d37e5fb738d28f5b67dc7f725ad7333172b1ea157da",
+        "tokenizer.ggml.merges": "7e299304d9ad9dc312acdbcb1f6ccf0dce1256bf1aa986d651f13814dfd27e7b",
+        "tokenizer.ggml.model": "7c2bf9af9cf78e18f0a9d8524d62d12ce43c085082aeb386eba76851a982fc72",
+        "tokenizer.ggml.padding_token_id": "94d900ff08ca543320568025562e5131dfbc2b3952ebdddb7a99ed799ec6b42b",
+        "tokenizer.ggml.pre": "088a32250f5fd0fd71011c6176ddd42dd7412bd89cb0bcecdd6002a59950a311",
+        "tokenizer.ggml.token_type": "f6fdca1063d1ae1cc77ba1f5087d259f044c2634e64b65e31bc844ec00e9acab",
+        "tokenizer.ggml.tokens": "5ee0f927bcaa4b9fe85c244776ae9487468e427f83e053fc81f2a186f14936a3"
+      }
+    },
+    "october-bartowski": {
+      "architecture": "qwen35",
+      "backend_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "config": {
+        "qwen35.attention.head_count": 16,
+        "qwen35.attention.head_count_kv": 4,
+        "qwen35.attention.key_length": 256,
+        "qwen35.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "qwen35.attention.value_length": 256,
+        "qwen35.block_count": 33,
+        "qwen35.context_length": 262144,
+        "qwen35.embedding_length": 2560,
+        "qwen35.feed_forward_length": 9216,
+        "qwen35.full_attention_interval": 4,
+        "qwen35.nextn_predict_layers": 1,
+        "qwen35.rope.dimension_count": 64,
+        "qwen35.rope.dimension_sections": [
+          11,
+          11,
+          10,
+          0
+        ],
+        "qwen35.rope.freq_base": 10000000.0,
+        "qwen35.ssm.conv_kernel": 4,
+        "qwen35.ssm.group_count": 16,
+        "qwen35.ssm.inner_size": 4096,
+        "qwen35.ssm.state_size": 128,
+        "qwen35.ssm.time_step_rank": 32
+      },
+      "config_sha256": "240765be43f961990b3ec71ec5cb1d482b3a189d9a5fe92fd2e75dceff1e5f75",
+      "forward_manifest_sha256": "777d068d61ff84f86bd3dca637bab624a6ad52d3d40d0033003448bdd71f9a28",
+      "gguf_bytes": 3013027808,
+      "gguf_sha256": "13c16f426047e2de38cd075bdade4a7bcbc8c774384876f677740cda65f8a983",
+      "logits_sha256": "e34cbae4adfb0ab8d6c2b070f94e44f5f6bfcf155097b7350f50dd508b8592ce",
+      "named_sha256": "827ffeb89dc6e46443bd4e1240697e879689b7801fa5cc1a101371e11aa4f814",
+      "ordered_token_ids_sha256": "5ee0f927bcaa4b9fe85c244776ae9487468e427f83e053fc81f2a186f14936a3",
+      "output_tensor": "token_embd.weight",
+      "selected_tensors": {
+        "output_norm.weight": {
+          "bytes": 10240,
+          "dtype": 0,
+          "ggml_type": "F32",
+          "sha256": "e5e6e9612623633e59ac0e9a8847079dc1342ab73b1054c6e0b502a3b44ade00",
+          "shape": [
+            2560
+          ]
+        },
+        "token_embd.weight": {
+          "bytes": 521472000,
+          "dtype": 14,
+          "ggml_type": "Q6_K",
+          "sha256": "9bb406bff36f8a27a70d3f1f642759443eeab13786f361938a3a22658f8211ad",
+          "shape": [
+            248320,
+            2560
+          ]
+        }
+      },
+      "source": "https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF/resolve/4168f45a16a1290d65a4ec0fa312ae917a4c15d6/Qwen_Qwen3.5-4B-Q4_K_M.gguf",
+      "structural_layout_sha256": "a13b7436a4549e04528b6ce9fd5fe291d8fa2f8dc19a5ff039d3c1d47abf3369",
+      "tensor_count": 441,
+      "tensor_types": {
+        "0": 232,
+        "12": 124,
+        "13": 16,
+        "14": 49,
+        "8": 20
+      },
+      "tied_lookup": true,
+      "tokenizer_fields": {
+        "tokenizer.chat_template": "12de9034d5269e8b1fe6012b3538374fcb3941bf93c95fc81b0cf5acf3f08ce4",
+        "tokenizer.ggml.add_bos_token": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "tokenizer.ggml.eos_token_id": "54363ddee68f4a5db81c9d37e5fb738d28f5b67dc7f725ad7333172b1ea157da",
+        "tokenizer.ggml.merges": "7e299304d9ad9dc312acdbcb1f6ccf0dce1256bf1aa986d651f13814dfd27e7b",
+        "tokenizer.ggml.model": "7c2bf9af9cf78e18f0a9d8524d62d12ce43c085082aeb386eba76851a982fc72",
+        "tokenizer.ggml.padding_token_id": "94d900ff08ca543320568025562e5131dfbc2b3952ebdddb7a99ed799ec6b42b",
+        "tokenizer.ggml.pre": "088a32250f5fd0fd71011c6176ddd42dd7412bd89cb0bcecdd6002a59950a311",
+        "tokenizer.ggml.token_type": "f6fdca1063d1ae1cc77ba1f5087d259f044c2634e64b65e31bc844ec00e9acab",
+        "tokenizer.ggml.tokens": "5ee0f927bcaa4b9fe85c244776ae9487468e427f83e053fc81f2a186f14936a3"
+      }
+    },
+    "target": {
+      "architecture": "qwen35",
+      "backend_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "config": {
+        "qwen35.attention.head_count": 16,
+        "qwen35.attention.head_count_kv": 4,
+        "qwen35.attention.key_length": 256,
+        "qwen35.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "qwen35.attention.value_length": 256,
+        "qwen35.block_count": 32,
+        "qwen35.context_length": 262144,
+        "qwen35.embedding_length": 2560,
+        "qwen35.feed_forward_length": 9216,
+        "qwen35.full_attention_interval": 4,
+        "qwen35.rope.dimension_count": 64,
+        "qwen35.rope.dimension_sections": [
+          11,
+          11,
+          10,
+          0
+        ],
+        "qwen35.rope.freq_base": 10000000.0,
+        "qwen35.ssm.conv_kernel": 4,
+        "qwen35.ssm.group_count": 16,
+        "qwen35.ssm.inner_size": 4096,
+        "qwen35.ssm.state_size": 128,
+        "qwen35.ssm.time_step_rank": 32
+      },
+      "config_sha256": "667bed87eb8ea4dcb5cc04d8b4ac59b025b177350b384a4b46710ceabe5453e2",
+      "forward_manifest_sha256": "1e68fa8cc776fc8e2eb30892b7537a66c7c78b8f98ed920a8361e2b1d6b0789a",
+      "gguf_bytes": 2708791200,
+      "gguf_sha256": "017c00267458fc28614ec6b783e8e901f64e01b75bcb307fae658a9e1e4bd5be",
+      "logits_sha256": "14751da394eafe062aae3444c82ab0adbde52dd7e87bb0a9dd2aa3741dffc2f7",
+      "named_sha256": "0d6e026e4215019d65b9b57153f95fd67fb13fbcbee8b0e6c35d0447de39d0eb",
+      "ordered_token_ids_sha256": "5ee0f927bcaa4b9fe85c244776ae9487468e427f83e053fc81f2a186f14936a3",
+      "output_tensor": "token_embd.weight",
+      "selected_tensors": {
+        "output_norm.weight": {
+          "bytes": 10240,
+          "dtype": 0,
+          "ggml_type": "F32",
+          "sha256": "e5e6e9612623633e59ac0e9a8847079dc1342ab73b1054c6e0b502a3b44ade00",
+          "shape": [
+            2560
+          ]
+        },
+        "token_embd.weight": {
+          "bytes": 437043200,
+          "dtype": 13,
+          "ggml_type": "Q5_K",
+          "sha256": "719025a6079c481a2051b9c3a66dc66d905e56038fde70fdb680faf7cae0d6f8",
+          "shape": [
+            248320,
+            2560
+          ]
+        }
+      },
+      "source": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/resolve/f2fa3acba8fd6dafdf49195117753b1eb789bd29/Qwen3.5-4B-Q4_K.gguf",
+      "structural_layout_sha256": "5e0952260ccb152747cf6ee500d1ca1cf14d1a12c8219da02c643ed30afc266c",
+      "tensor_count": 426,
+      "tensor_types": {
+        "0": 177,
+        "12": 49,
+        "13": 164,
+        "14": 11,
+        "23": 25
+      },
+      "tied_lookup": true,
+      "tokenizer_fields": {
+        "tokenizer.chat_template": "12de9034d5269e8b1fe6012b3538374fcb3941bf93c95fc81b0cf5acf3f08ce4",
+        "tokenizer.ggml.add_bos_token": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "tokenizer.ggml.eos_token_id": "54363ddee68f4a5db81c9d37e5fb738d28f5b67dc7f725ad7333172b1ea157da",
+        "tokenizer.ggml.merges": "7e299304d9ad9dc312acdbcb1f6ccf0dce1256bf1aa986d651f13814dfd27e7b",
+        "tokenizer.ggml.model": "7c2bf9af9cf78e18f0a9d8524d62d12ce43c085082aeb386eba76851a982fc72",
+        "tokenizer.ggml.padding_token_id": "94d900ff08ca543320568025562e5131dfbc2b3952ebdddb7a99ed799ec6b42b",
+        "tokenizer.ggml.pre": "088a32250f5fd0fd71011c6176ddd42dd7412bd89cb0bcecdd6002a59950a311",
+        "tokenizer.ggml.token_type": "f6fdca1063d1ae1cc77ba1f5087d259f044c2634e64b65e31bc844ec00e9acab",
+        "tokenizer.ggml.tokens": "5ee0f927bcaa4b9fe85c244776ae9487468e427f83e053fc81f2a186f14936a3"
+      }
+    },
+    "target-B": {
+      "architecture": "qwen35",
+      "backend_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "config": {
+        "qwen35.attention.head_count": 16,
+        "qwen35.attention.head_count_kv": 4,
+        "qwen35.attention.key_length": 256,
+        "qwen35.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "qwen35.attention.value_length": 256,
+        "qwen35.block_count": 32,
+        "qwen35.context_length": 262144,
+        "qwen35.embedding_length": 2560,
+        "qwen35.feed_forward_length": 9216,
+        "qwen35.full_attention_interval": 4,
+        "qwen35.rope.dimension_count": 64,
+        "qwen35.rope.dimension_sections": [
+          11,
+          11,
+          10,
+          0
+        ],
+        "qwen35.rope.freq_base": 10000000.0,
+        "qwen35.ssm.conv_kernel": 4,
+        "qwen35.ssm.group_count": 16,
+        "qwen35.ssm.inner_size": 4096,
+        "qwen35.ssm.state_size": 128,
+        "qwen35.ssm.time_step_rank": 32
+      },
+      "config_sha256": "667bed87eb8ea4dcb5cc04d8b4ac59b025b177350b384a4b46710ceabe5453e2",
+      "forward_manifest_sha256": "a1663e4a5f8c1842d3e33374e4225000871c212f330c61612fadefab647eab6e",
+      "gguf_bytes": 2871719200,
+      "gguf_sha256": "bc37d128a084b7a45ccb7d1184eba2881f414be89e6253b049b32d96bf6f1ea1",
+      "logits_sha256": "52398a52579c6072d4ae385418b3c8a0cffed151d35a5125f5998ea63c2a8630",
+      "named_sha256": "47a38cf90bde959f2c40fb68ae9f4c6c02c40922f7f5be618c4df50e48048b07",
+      "ordered_token_ids_sha256": "5ee0f927bcaa4b9fe85c244776ae9487468e427f83e053fc81f2a186f14936a3",
+      "output_tensor": "token_embd.weight",
+      "selected_tensors": {
+        "output_norm.weight": {
+          "bytes": 10240,
+          "dtype": 0,
+          "ggml_type": "F32",
+          "sha256": "e5e6e9612623633e59ac0e9a8847079dc1342ab73b1054c6e0b502a3b44ade00",
+          "shape": [
+            2560
+          ]
+        },
+        "token_embd.weight": {
+          "bytes": 437043200,
+          "dtype": 13,
+          "ggml_type": "Q5_K",
+          "sha256": "719025a6079c481a2051b9c3a66dc66d905e56038fde70fdb680faf7cae0d6f8",
+          "shape": [
+            248320,
+            2560
+          ]
+        }
+      },
+      "source": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/resolve/f2fa3acba8fd6dafdf49195117753b1eb789bd29/Qwen3.5-4B-Q4_K-B.gguf",
+      "structural_layout_sha256": "5e0952260ccb152747cf6ee500d1ca1cf14d1a12c8219da02c643ed30afc266c",
+      "tensor_count": 426,
+      "tensor_types": {
+        "0": 177,
+        "12": 5,
+        "13": 226,
+        "14": 10,
+        "23": 8
+      },
+      "tied_lookup": true,
+      "tokenizer_fields": {
+        "tokenizer.chat_template": "12de9034d5269e8b1fe6012b3538374fcb3941bf93c95fc81b0cf5acf3f08ce4",
+        "tokenizer.ggml.add_bos_token": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "tokenizer.ggml.eos_token_id": "54363ddee68f4a5db81c9d37e5fb738d28f5b67dc7f725ad7333172b1ea157da",
+        "tokenizer.ggml.merges": "7e299304d9ad9dc312acdbcb1f6ccf0dce1256bf1aa986d651f13814dfd27e7b",
+        "tokenizer.ggml.model": "7c2bf9af9cf78e18f0a9d8524d62d12ce43c085082aeb386eba76851a982fc72",
+        "tokenizer.ggml.padding_token_id": "94d900ff08ca543320568025562e5131dfbc2b3952ebdddb7a99ed799ec6b42b",
+        "tokenizer.ggml.pre": "088a32250f5fd0fd71011c6176ddd42dd7412bd89cb0bcecdd6002a59950a311",
+        "tokenizer.ggml.token_type": "f6fdca1063d1ae1cc77ba1f5087d259f044c2634e64b65e31bc844ec00e9acab",
+        "tokenizer.ggml.tokens": "5ee0f927bcaa4b9fe85c244776ae9487468e427f83e053fc81f2a186f14936a3"
+      }
+    },
+    "target-U": {
+      "architecture": "qwen35",
+      "backend_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "config": {
+        "qwen35.attention.head_count": 16,
+        "qwen35.attention.head_count_kv": 4,
+        "qwen35.attention.key_length": 256,
+        "qwen35.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "qwen35.attention.value_length": 256,
+        "qwen35.block_count": 32,
+        "qwen35.context_length": 262144,
+        "qwen35.embedding_length": 2560,
+        "qwen35.feed_forward_length": 9216,
+        "qwen35.full_attention_interval": 4,
+        "qwen35.rope.dimension_count": 64,
+        "qwen35.rope.dimension_sections": [
+          11,
+          11,
+          10,
+          0
+        ],
+        "qwen35.rope.freq_base": 10000000.0,
+        "qwen35.ssm.conv_kernel": 4,
+        "qwen35.ssm.group_count": 16,
+        "qwen35.ssm.inner_size": 4096,
+        "qwen35.ssm.state_size": 128,
+        "qwen35.ssm.time_step_rank": 32
+      },
+      "config_sha256": "667bed87eb8ea4dcb5cc04d8b4ac59b025b177350b384a4b46710ceabe5453e2",
+      "forward_manifest_sha256": "70981d6efde71800ba6b5fff9f8faebf602559ba364459a93d8661757ccd53f3",
+      "gguf_bytes": 2740912800,
+      "gguf_sha256": "7cbf259fe3ea8685721dd90f17ff57211c4f61cfbbac28a334e5ea4e5927124e",
+      "logits_sha256": "b8ba24b7bab363ae4e1eed24d1983cf3dfed4f12b62eb679aeaacd390a3dcac9",
+      "named_sha256": "aa5e925d7e5adb23daff1c8fee182bacd38cf45724f8042fc209b88517974c56",
+      "ordered_token_ids_sha256": "5ee0f927bcaa4b9fe85c244776ae9487468e427f83e053fc81f2a186f14936a3",
+      "output_tensor": "token_embd.weight",
+      "selected_tensors": {
+        "output_norm.weight": {
+          "bytes": 10240,
+          "dtype": 0,
+          "ggml_type": "F32",
+          "sha256": "e5e6e9612623633e59ac0e9a8847079dc1342ab73b1054c6e0b502a3b44ade00",
+          "shape": [
+            2560
+          ]
+        },
+        "token_embd.weight": {
+          "bytes": 437043200,
+          "dtype": 13,
+          "ggml_type": "Q5_K",
+          "sha256": "719025a6079c481a2051b9c3a66dc66d905e56038fde70fdb680faf7cae0d6f8",
+          "shape": [
+            248320,
+            2560
+          ]
+        }
+      },
+      "source": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/resolve/f2fa3acba8fd6dafdf49195117753b1eb789bd29/Qwen3.5-4B-Q4_K-U.gguf",
+      "structural_layout_sha256": "5e0952260ccb152747cf6ee500d1ca1cf14d1a12c8219da02c643ed30afc266c",
+      "tensor_count": 426,
+      "tensor_types": {
+        "0": 177,
+        "12": 38,
+        "13": 176,
+        "14": 9,
+        "23": 25,
+        "8": 1
+      },
+      "tied_lookup": true,
+      "tokenizer_fields": {
+        "tokenizer.chat_template": "12de9034d5269e8b1fe6012b3538374fcb3941bf93c95fc81b0cf5acf3f08ce4",
+        "tokenizer.ggml.add_bos_token": "fcbcf165908dd18a9e49f7ff27810176db8e9f63b4352213741664245224f8aa",
+        "tokenizer.ggml.eos_token_id": "54363ddee68f4a5db81c9d37e5fb738d28f5b67dc7f725ad7333172b1ea157da",
+        "tokenizer.ggml.merges": "7e299304d9ad9dc312acdbcb1f6ccf0dce1256bf1aa986d651f13814dfd27e7b",
+        "tokenizer.ggml.model": "7c2bf9af9cf78e18f0a9d8524d62d12ce43c085082aeb386eba76851a982fc72",
+        "tokenizer.ggml.padding_token_id": "94d900ff08ca543320568025562e5131dfbc2b3952ebdddb7a99ed799ec6b42b",
+        "tokenizer.ggml.pre": "088a32250f5fd0fd71011c6176ddd42dd7412bd89cb0bcecdd6002a59950a311",
+        "tokenizer.ggml.token_type": "f6fdca1063d1ae1cc77ba1f5087d259f044c2634e64b65e31bc844ec00e9acab",
+        "tokenizer.ggml.tokens": "5ee0f927bcaa4b9fe85c244776ae9487468e427f83e053fc81f2a186f14936a3"
+      }
+    },
+    "unsloth": {
+      "architecture": "qwen35",
+      "backend_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "config": {
+        "qwen35.attention.head_count": 16,
+        "qwen35.attention.head_count_kv": 4,
+        "qwen35.attention.key_length": 256,
+        "qwen35.attention.layer_norm_rms_epsilon": 9.999999974752427e-07,
+        "qwen35.attention.value_length": 256,
+        "qwen35.block_count": 32,
+        "qwen35.context_length": 262144,
+        "qwen35.embedding_length": 2560,
+        "qwen35.feed_forward_length": 9216,
+        "qwen35.full_attention_interval": 4,
+        "qwen35.rope.dimension_count": 64,
+        "qwen35.rope.dimension_sections": [
+          11,
+          11,
+          10,
+          0
+        ],
+        "qwen35.rope.freq_base": 10000000.0,
+        "qwen35.ssm.conv_kernel": 4,
+        "qwen35.ssm.group_count": 16,
+        "qwen35.ssm.inner_size": 4096,
+        "qwen35.ssm.state_size": 128,
+        "qwen35.ssm.time_step_rank": 32
+      },
+      "config_sha256": "667bed87eb8ea4dcb5cc04d8b4ac59b025b177350b384a4b46710ceabe5453e2",
+      "forward_manifest_sha256": "549c15af645103ea7645aec92bf0efb80535d1492d0cefe3b3b8a6666374f715",
+      "gguf_bytes": 2740937888,
+      "gguf_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+      "logits_sha256": "991a1d2fcf7de3d7fdfb9f229e47305d0e247fbb5b941ec7ee5242c418bf8f39",
+      "named_sha256": "11fde9462e057ad461c1bc3a5254a562e6b16ae4aa9ed9d5291fa47323bc8fee",
+      "ordered_token_ids_sha256": "5ee0f927bcaa4b9fe85c244776ae9487468e427f83e053fc81f2a186f14936a3",
+      "output_tensor": "token_embd.weight",
+      "selected_tensors": {
+        "output_norm.weight": {
+          "bytes": 10240,
+          "dtype": 0,
+          "ggml_type": "F32",
+          "sha256": "e5e6e9612623633e59ac0e9a8847079dc1342ab73b1054c6e0b502a3b44ade00",
+          "shape": [
+            2560
+          ]
+        },
+        "token_embd.weight": {
+          "bytes": 521472000,
+          "dtype": 14,
+          "ggml_type": "Q6_K",
+          "sha256": "9bb406bff36f8a27a70d3f1f642759443eeab13786f361938a3a22658f8211ad",
+          "shape": [
+            248320,
+            2560
+          ]
+        }
+      },
+      "source": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_K_M.gguf",
+      "structural_layout_sha256": "5e0952260ccb152747cf6ee500d1ca1cf14d1a12c8219da02c643ed30afc266c",
+      "tensor_count": 426,
+      "tensor_types": {
+        "0": 177,
+        "12": 131,
+        "13": 48,
+        "14": 22,
+        "8": 48
+      },
+      "tied_lookup": true,
+      "tokenizer_fields": {
+        "tokenizer.chat_template": "c17a933c26907f0982a96e5cb3b6a5ef393f1722f13558ebda7be039649cb4cd",
+        "tokenizer.ggml.eos_token_id": "54363ddee68f4a5db81c9d37e5fb738d28f5b67dc7f725ad7333172b1ea157da",
+        "tokenizer.ggml.merges": "7e299304d9ad9dc312acdbcb1f6ccf0dce1256bf1aa986d651f13814dfd27e7b",
+        "tokenizer.ggml.model": "7c2bf9af9cf78e18f0a9d8524d62d12ce43c085082aeb386eba76851a982fc72",
+        "tokenizer.ggml.padding_token_id": "d64467f35ff1f89dab2af6895f787048cc1c0aa5c7dbc46c898add6c3d8c4902",
+        "tokenizer.ggml.pre": "088a32250f5fd0fd71011c6176ddd42dd7412bd89cb0bcecdd6002a59950a311",
+        "tokenizer.ggml.token_type": "f6fdca1063d1ae1cc77ba1f5087d259f044c2634e64b65e31bc844ec00e9acab",
+        "tokenizer.ggml.tokens": "5ee0f927bcaa4b9fe85c244776ae9487468e427f83e053fc81f2a186f14936a3"
+      }
+    }
+  },
+  "names_common_to_all": 426,
+  "pairs": {
+    "bartowski/naive": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 156,
+      "token_embedding_equal": false
+    },
+    "bartowski/october-bartowski": {
+      "head_equal": true,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 240,
+      "token_embedding_equal": true
+    },
+    "bartowski/target": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 156,
+      "token_embedding_equal": false
+    },
+    "bartowski/target-B": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 156,
+      "token_embedding_equal": false
+    },
+    "bartowski/target-U": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 156,
+      "token_embedding_equal": false
+    },
+    "bartowski/unsloth": {
+      "head_equal": true,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 166,
+      "token_embedding_equal": true
+    },
+    "naive/october-bartowski": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 156,
+      "token_embedding_equal": false
+    },
+    "naive/target": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 212,
+      "token_embedding_equal": false
+    },
+    "naive/target-B": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 182,
+      "token_embedding_equal": false
+    },
+    "naive/target-U": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 203,
+      "token_embedding_equal": false
+    },
+    "naive/unsloth": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 155,
+      "token_embedding_equal": false
+    },
+    "october-bartowski/target": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 156,
+      "token_embedding_equal": false
+    },
+    "october-bartowski/target-B": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 156,
+      "token_embedding_equal": false
+    },
+    "october-bartowski/target-U": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 156,
+      "token_embedding_equal": false
+    },
+    "october-bartowski/unsloth": {
+      "head_equal": true,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 166,
+      "token_embedding_equal": true
+    },
+    "target-B/target-U": {
+      "head_equal": true,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 369,
+      "token_embedding_equal": true
+    },
+    "target-B/unsloth": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 155,
+      "token_embedding_equal": false
+    },
+    "target-U/unsloth": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 155,
+      "token_embedding_equal": false
+    },
+    "target/target-B": {
+      "head_equal": true,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 359,
+      "token_embedding_equal": true
+    },
+    "target/target-U": {
+      "head_equal": true,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 412,
+      "token_embedding_equal": true
+    },
+    "target/unsloth": {
+      "head_equal": false,
+      "names_in_common": 426,
+      "output_norm_equal": true,
+      "shared_payloads": 155,
+      "token_embedding_equal": false
+    }
+  },
+  "same_payload_all_count": 155,
+  "same_payload_all_names": [
+    "blk.0.attn_norm.weight",
+    "blk.0.post_attention_norm.weight",
+    "blk.0.ssm_conv1d.weight",
+    "blk.0.ssm_dt.bias",
+    "blk.0.ssm_norm.weight",
+    "blk.1.attn_norm.weight",
+    "blk.1.post_attention_norm.weight",
+    "blk.1.ssm_conv1d.weight",
+    "blk.1.ssm_dt.bias",
+    "blk.1.ssm_norm.weight",
+    "blk.10.attn_norm.weight",
+    "blk.10.post_attention_norm.weight",
+    "blk.10.ssm_conv1d.weight",
+    "blk.10.ssm_dt.bias",
+    "blk.10.ssm_norm.weight",
+    "blk.11.attn_k_norm.weight",
+    "blk.11.attn_norm.weight",
+    "blk.11.attn_q_norm.weight",
+    "blk.11.post_attention_norm.weight",
+    "blk.12.attn_norm.weight",
+    "blk.12.post_attention_norm.weight",
+    "blk.12.ssm_a",
+    "blk.12.ssm_conv1d.weight",
+    "blk.12.ssm_dt.bias",
+    "blk.12.ssm_norm.weight",
+    "blk.13.attn_norm.weight",
+    "blk.13.post_attention_norm.weight",
+    "blk.13.ssm_conv1d.weight",
+    "blk.13.ssm_dt.bias",
+    "blk.13.ssm_norm.weight",
+    "blk.14.attn_norm.weight",
+    "blk.14.post_attention_norm.weight",
+    "blk.14.ssm_conv1d.weight",
+    "blk.14.ssm_dt.bias",
+    "blk.14.ssm_norm.weight",
+    "blk.15.attn_k_norm.weight",
+    "blk.15.attn_norm.weight",
+    "blk.15.attn_q_norm.weight",
+    "blk.15.post_attention_norm.weight",
+    "blk.16.attn_norm.weight",
+    "blk.16.post_attention_norm.weight",
+    "blk.16.ssm_conv1d.weight",
+    "blk.16.ssm_dt.bias",
+    "blk.16.ssm_norm.weight",
+    "blk.17.attn_norm.weight",
+    "blk.17.post_attention_norm.weight",
+    "blk.17.ssm_conv1d.weight",
+    "blk.17.ssm_dt.bias",
+    "blk.17.ssm_norm.weight",
+    "blk.18.attn_norm.weight",
+    "blk.18.post_attention_norm.weight",
+    "blk.18.ssm_conv1d.weight",
+    "blk.18.ssm_dt.bias",
+    "blk.18.ssm_norm.weight",
+    "blk.19.attn_k_norm.weight",
+    "blk.19.attn_norm.weight",
+    "blk.19.attn_q_norm.weight",
+    "blk.19.post_attention_norm.weight",
+    "blk.2.attn_norm.weight",
+    "blk.2.post_attention_norm.weight",
+    "blk.2.ssm_conv1d.weight",
+    "blk.2.ssm_dt.bias",
+    "blk.2.ssm_norm.weight",
+    "blk.20.attn_norm.weight",
+    "blk.20.post_attention_norm.weight",
+    "blk.20.ssm_conv1d.weight",
+    "blk.20.ssm_dt.bias",
+    "blk.20.ssm_norm.weight",
+    "blk.21.attn_norm.weight",
+    "blk.21.post_attention_norm.weight",
+    "blk.21.ssm_conv1d.weight",
+    "blk.21.ssm_dt.bias",
+    "blk.21.ssm_norm.weight",
+    "blk.22.attn_norm.weight",
+    "blk.22.post_attention_norm.weight",
+    "blk.22.ssm_conv1d.weight",
+    "blk.22.ssm_dt.bias",
+    "blk.22.ssm_norm.weight",
+    "blk.23.attn_k_norm.weight",
+    "blk.23.attn_norm.weight",
+    "blk.23.attn_q_norm.weight",
+    "blk.23.post_attention_norm.weight",
+    "blk.24.attn_norm.weight",
+    "blk.24.post_attention_norm.weight",
+    "blk.24.ssm_conv1d.weight",
+    "blk.24.ssm_dt.bias",
+    "blk.24.ssm_norm.weight",
+    "blk.25.attn_norm.weight",
+    "blk.25.post_attention_norm.weight",
+    "blk.25.ssm_conv1d.weight",
+    "blk.25.ssm_dt.bias",
+    "blk.25.ssm_norm.weight",
+    "blk.26.attn_norm.weight",
+    "blk.26.post_attention_norm.weight",
+    "blk.26.ssm_conv1d.weight",
+    "blk.26.ssm_dt.bias",
+    "blk.26.ssm_norm.weight",
+    "blk.27.attn_k_norm.weight",
+    "blk.27.attn_norm.weight",
+    "blk.27.attn_q_norm.weight",
+    "blk.27.post_attention_norm.weight",
+    "blk.28.attn_norm.weight",
+    "blk.28.post_attention_norm.weight",
+    "blk.28.ssm_conv1d.weight",
+    "blk.28.ssm_dt.bias",
+    "blk.28.ssm_norm.weight",
+    "blk.29.attn_norm.weight",
+    "blk.29.post_attention_norm.weight",
+    "blk.29.ssm_conv1d.weight",
+    "blk.29.ssm_dt.bias",
+    "blk.29.ssm_norm.weight",
+    "blk.3.attn_k_norm.weight",
+    "blk.3.attn_norm.weight",
+    "blk.3.attn_q_norm.weight",
+    "blk.3.post_attention_norm.weight",
+    "blk.30.attn_norm.weight",
+    "blk.30.post_attention_norm.weight",
+    "blk.30.ssm_conv1d.weight",
+    "blk.30.ssm_dt.bias",
+    "blk.30.ssm_norm.weight",
+    "blk.31.attn_k_norm.weight",
+    "blk.31.attn_norm.weight",
+    "blk.31.attn_q_norm.weight",
+    "blk.31.post_attention_norm.weight",
+    "blk.4.attn_norm.weight",
+    "blk.4.post_attention_norm.weight",
+    "blk.4.ssm_conv1d.weight",
+    "blk.4.ssm_dt.bias",
+    "blk.4.ssm_norm.weight",
+    "blk.5.attn_norm.weight",
+    "blk.5.post_attention_norm.weight",
+    "blk.5.ssm_conv1d.weight",
+    "blk.5.ssm_dt.bias",
+    "blk.5.ssm_norm.weight",
+    "blk.6.attn_norm.weight",
+    "blk.6.post_attention_norm.weight",
+    "blk.6.ssm_conv1d.weight",
+    "blk.6.ssm_dt.bias",
+    "blk.6.ssm_norm.weight",
+    "blk.7.attn_k_norm.weight",
+    "blk.7.attn_norm.weight",
+    "blk.7.attn_q_norm.weight",
+    "blk.7.post_attention_norm.weight",
+    "blk.8.attn_norm.weight",
+    "blk.8.post_attention_norm.weight",
+    "blk.8.ssm_conv1d.weight",
+    "blk.8.ssm_dt.bias",
+    "blk.8.ssm_norm.weight",
+    "blk.9.attn_norm.weight",
+    "blk.9.post_attention_norm.weight",
+    "blk.9.ssm_a",
+    "blk.9.ssm_conv1d.weight",
+    "blk.9.ssm_dt.bias",
+    "blk.9.ssm_norm.weight",
+    "output_norm.weight"
+  ]
+}
