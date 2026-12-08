@@ -16,6 +16,8 @@ For the private writer the expectation includes its independent rounding coins. 
 
 ## Independent length and risk calculation
 
+A pair can be fixed before encoding and still be unknown to the writer. The one-bit winner message mentioned with the [deterministic theorem](../headline.tex) requires disclosing that pair to the writer before it encodes the teacher. The amended wording distinguishes that protocol from a fixed hidden pair.
+
 A positive binary32 weight with exponent at least \(-24\) is an integer multiple of \(2^{-47}\). Hence \(2^{47}m_i\) is exact and below \(2^{48}\); a 64-bit field suffices. Each count is one of the two nearest integers to \(Qp_{ij}\). A slack count maps \(\sum_j y_{ij}\le L\) to the weak compositions of \(L\) into \(V+1\) parts. Exact integer binomial coefficients give these lengths.
 
 | \(Q\) | \(L\) | Rank bits | Bits with mass | Upper bound on expected native excess |

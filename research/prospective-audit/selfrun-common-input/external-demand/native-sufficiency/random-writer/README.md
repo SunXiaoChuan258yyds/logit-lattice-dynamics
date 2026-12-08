@@ -1,6 +1,6 @@
 # Randomized writing for a single subsequent native comparison
 
-At \(V=248320\) tokens and \(N=147838\) positions, a writer can spend **720,360 bits per row (2.90094 bits per coordinate, rounded up)** and achieve expected excess below \(10^{-4}\) for every fixed pair in the class below. The deterministic-writer lower bound of 9.3916 bits per coordinate already holds on a subclass. This comparison changes the writer and the placement of the expectation. It concerns a choice between two candidates by mean native double-precision KLD. It provides no replay of absolute scores or ancillary diagnostics. [Deterministic theorem and proof](../appendix.tex).
+At \(V=248320\) tokens and \(N=147838\) positions, a writer can spend **720,360 bits per row (2.90094 bits per coordinate, rounded up)** and achieve expected excess below \(10^{-4}\) for every fixed pair in the class below. The deterministic-writer lower bound of 9.3916 bits per coordinate already holds on a subclass. Both guarantees bound expected excess for each fixed hidden pair. In the randomized protocol the expectation includes the writer's private coins. It concerns a choice between two candidates by mean native double-precision KLD. It provides no replay of absolute scores or ancillary diagnostics. [Deterministic theorem and proof](../appendix.tex).
 
 ## Domain and quantifiers
 
