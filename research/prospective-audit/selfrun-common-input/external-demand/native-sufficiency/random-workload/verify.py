@@ -1,14 +1,27 @@
 """Small exhaustive variance/rounding fixtures and an independent physical reader cross-check."""
 import argparse
+import ctypes
 from fractions import Fraction as F
 from itertools import product
+import os
+from pathlib import Path
+import struct
 
 from evaluate import dot_counts
 from score_archive import score
-from writer import CROSS,D,FILES,HERE,MASS_UNIT,Q,RAW,V,counts,levels,load,nearest,np,packet,read,stream
+from writer import CROSS,D,FILES,HERE,MASS_UNIT,Q,RAW,V,counts,kernel,levels,load,nearest,np,packet,read,save,sha,stream
 
 
 def fixtures():
+    # At -16 exactly the coordinate is omitted. The next FP32 value toward zero is active.
+    ucrt = ctypes.CDLL(str(Path(os.environ["SystemRoot"])/"System32/ucrtbase.dll"))
+    ucrt.expf.argtypes,ucrt.expf.restype = [ctypes.c_float],ctypes.c_float
+    ucrt.log.argtypes,ucrt.log.restype = [ctypes.c_double],ctypes.c_double
+    with kernel() as (extract,normalizer,_):
+        raw = struct.pack("<ff4H",2**-20,-16,0,1,2,65535)
+        obtained = extract(raw,3)
+        assert obtained.tolist() == [0,ucrt.expf(-16+2**-20),ucrt.expf(-16+2**-19)]
+        assert normalizer(np.full(4,100,dtype="<f4")) == float(np.float32(100+np.float32(ucrt.log(4))))
     # Every quarter-grid rounding law is enumerated, independently of a PRNG.
     probabilities = np.array([2**-8,2**-9,3*2**-9,0],dtype=np.float32)
     ids,_,total,base,r = levels(probabilities)
@@ -56,16 +69,21 @@ def fixtures():
 
 
 def physical():
-    receipt = load(HERE/("results.json" if (HERE/"results.json").exists() else "partial.json"))
+    path = HERE/("results.json" if (HERE/"results.json").exists() else "partial.json")
+    receipt = load(path)
     names = [name for pair in receipt["pairs"] for name in pair["pair"]]
     inputs = [(CROSS/"forwards"/(n+".json"),RAW/"candidate-rows"/n) for n in names]
+    comparisons = []
     for index,key in enumerate(["physical_first","physical_nearest"]):
         values = dict(zip(names,score(HERE/FILES[index],inputs)))
         for row in receipt["pairs"]:
             a,b = row["pair"]
             rec = row[key]["contrast"]
             assert values[a]-values[b] == F(int(rec["numerator"]),int(rec["denominator"]))
+            comparisons.append(dict(archive=FILES[index],pair=[a,b],numerator=rec["numerator"],denominator=rec["denominator"]))
             print(key,a,b,float(values[a]-values[b]),flush=True)
+    if receipt["status"] == "complete":
+        save(HERE/"verification.json",dict(result_sha256=sha(path.read_bytes()),checked_exact_physical_contrasts=comparisons))
 
 
 if __name__=="__main__":
