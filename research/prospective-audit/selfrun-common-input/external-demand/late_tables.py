@@ -86,6 +86,21 @@ REQUIRED.update({
         "raw-seal.json","devvexus-indexed-seal.json","ttindall-indexed-seal.json")],
 })
 
+NATURAL = 'natural-menu-audit/'
+REQUIRED.update({
+    46: [NATURAL+name for name in ('core_tables.py','replay.py','audit.json.gz','gemma/make_witness.py',
+          'gemma/native-ledger.json','gemma/menu-results.json','gemma/doc08-witness.json','gemma/fresh-forwards.json',
+          'gemma/independent-audit.json','gemma/all-cells.jsonl.gz','gemma/local-positive.jsonl.gz','gemma/material-certificates.jsonl.gz')]
+        +[NATURAL+stem+ext for stem in ('gum',*(f'panel-{i:02d}' for i in range(1,9))) for ext in ('.json','.f64.gz')],
+    47: [NATURAL+name for name in ('core_tables.py','gum.json','gum.f64.gz')]
+        +[NATURAL+'gum-replica/'+name for name in ('check_decisions.py','gum-native.json','holdout-native.json','metadata-before-scores.json',
+          'gum-decisions.json','holdout-decisions.json','gum-forwards.json','gum-score-check.json','verification.json')],
+    48: [NATURAL+'core_tables.py']+[NATURAL+'pythia-choices/'+name for name in ('witness.py','witness.json','results.json',
+          'known-teacher-results.json','count-check.json','losses.npz')],
+    49: [NATURAL+'core_tables.py','sources/grouped-decisions/fle-measurements.json']
+        +[NATURAL+'named-operator/'+name for name in ('independent.py','triangles.py','summary.json','verify.py')],
+})
+
 def read(path):
     return json.loads((HERE/path).read_bytes())
 
@@ -441,6 +456,9 @@ def show(table, numbers):
     if any(n in (31,32) for n in numbers):
         buyer = module("public_buyer_tables","buyer_tables.py")
         methods.update({31:buyer.hard_caps,32:buyer.reader_decisions})
+    if any(n in (46,47,48,49) for n in numbers):
+        natural = module('natural_menu_core_tables',NATURAL+'core_tables.py')
+        methods.update({46:natural.natural,47:natural.transfer,48:natural.pythia,49:natural.named_operator})
     for number in numbers:
         methods[number](table)
 

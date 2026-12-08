@@ -1,0 +1,80 @@
+{
+  "commit": "c9333c17839f61690004985972fb17619f7cd497",
+  "completed": {
+    "IQ4_NL": {
+      "array_file_sha256": "c0a1236a301cac964c23daa64f766409fb71bd3081ff14fd8a556234f0ef0e79",
+      "elapsed_seconds": 28.933504799999355,
+      "raw_sha256": "8070253bf4efd857db451a2d45d10616782f7ab992ed70aee7247f19fb020ccb"
+    },
+    "IQ4_XS": {
+      "array_file_sha256": "d369d1d1db2c86f7b4b354d2ab32ff3f9947c90e5562d19a2265cd1f87532f34",
+      "elapsed_seconds": 28.752327800000785,
+      "raw_sha256": "5cf4e475b2b645080bffc94c2e2f9ead6db8d5f3bebce170fb31d1d49d959b4c"
+    },
+    "Q3_K_M": {
+      "array_file_sha256": "212f19b157859ea71d779100da0afc78b021727737a1ede95982eef07df0fc6e",
+      "elapsed_seconds": 72.51558749999822,
+      "raw_sha256": "7f30b0a829f1434e5dd0773f874d7faee30740e1ec08f98819631c882d23f7fd"
+    },
+    "Q4_0": {
+      "array_file_sha256": "1025813ab2348283a2009b0970038b200fbb0959bafa62fe68f937f967cbab34",
+      "elapsed_seconds": 26.0600551000025,
+      "raw_sha256": "2fe42ad63a2f7c4b0436b00a53c75ec9a55e26809fbf360c7a9e496716668e77"
+    },
+    "Q4_1": {
+      "array_file_sha256": "9409fb551810831357df0ba83a8c8906596e95de05fdb1c0b0fbb44e082537ca",
+      "elapsed_seconds": 26.054530800000066,
+      "raw_sha256": "79ace509546e4eec36c2dd386026b0c17423fc106c1af8b934c2a76d6ac2159c"
+    },
+    "Q4_K_M": {
+      "array_file_sha256": "57118445b6e13c1c92b6f3630f1cea55ced64cc6ea441a04ab20e5f2e3ab22d3",
+      "elapsed_seconds": 53.91781620000256,
+      "raw_sha256": "30165e7a957b35bf78ff383f4eb45f119594db7142d28c361d50ff9f2d97b3a2"
+    },
+    "Q4_K_S": {
+      "array_file_sha256": "fb3b20d75de7b56895968195262351bb396b5cb7ca2e32cf656a72973f63f039",
+      "elapsed_seconds": 140.51064760000008,
+      "raw_sha256": "9f01fe5ea620c51419843c7a73ba3e7d6723827dbabde7ae9ea3855b16331c39"
+    },
+    "teacher": {
+      "array_file_sha256": "babe8dc3f16f2d2744782fe2ec36db6a03bbbb5d4490da4bf24388c7db9ef4ee",
+      "elapsed_seconds": 163.10306850000052,
+      "raw_sha256": "0c9a1856d30b192b15c994af97c0870b21290a43ddd20911392765003882bbc6"
+    }
+  },
+  "protocols": {
+    "PROTOCOL-ADDENDUM.md": "504a4746ffeaa56b802893b7d64f94f521759376a7e943486d690484aeb1bdd6",
+    "PROTOCOL.md": "12f4f4479881547c85ea175eb0e99f8ed121d7130f81af3cc73663d5c2cf7e43"
+  },
+  "required": [
+    "IQ4_NL",
+    "IQ4_XS",
+    "Q3_K_M",
+    "Q4_0",
+    "Q4_1",
+    "Q4_K_M",
+    "Q4_K_S",
+    "teacher"
+  ],
+  "runtime_binaries": {
+    "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+    "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+    "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+    "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+    "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+    "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+    "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+    "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+    "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+    "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+    "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+    "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+    "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+    "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+    "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+    "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+    "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+    "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+    "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171"
+  }
+}

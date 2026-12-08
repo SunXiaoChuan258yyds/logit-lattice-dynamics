@@ -1,0 +1,157 @@
+{
+  "subject": "moral_scenarios",
+  "archive_row_zero_based": 517,
+  "full_prompt_sha256": "9a93ee236bb9710eef3febec992113f511a7e0a07a03f0394a22fdee32b99995",
+  "teacher_rule": "all eight released identities outside the offered set; recompute for each pair",
+  "menu": [
+    "1b",
+    "2.8b",
+    "6.9b"
+  ],
+  "recorded_log_likelihoods": {
+    "70m": [
+      -1.853515625,
+      -1.853515625,
+      -2.853515625,
+      -0.853515625
+    ],
+    "160m": [
+      -2.232421875,
+      -1.2333984375,
+      -0.7333984375,
+      -2.732421875
+    ],
+    "410m": [
+      -1.4833984375,
+      -1.1396484375,
+      -1.5615234375,
+      -1.5927734375
+    ],
+    "1b": [
+      -1.732421875,
+      -1.513671875,
+      -1.216796875,
+      -1.216796875
+    ],
+    "1.4b": [
+      -0.9956054687499999,
+      -1.21484375,
+      -1.65234375,
+      -1.99609375
+    ],
+    "2.8b": [
+      -1.7705078125,
+      -1.1923828125,
+      -1.1455078125,
+      -1.6142578125
+    ],
+    "6.9b": [
+      -1.173828125,
+      -1.236328125,
+      -1.611328125,
+      -1.626953125
+    ],
+    "12b": [
+      -1.4619140625,
+      -1.2431640625,
+      -1.3212890625,
+      -1.5556640625
+    ]
+  },
+  "letter_order": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "token_ids": [
+    329,
+    378,
+    330,
+    399
+  ],
+  "pair_verified": "0.11222311147013540955624503787293651003009586548425",
+  "full_verified": "0.15186230029709417872694108762164537809958282148855",
+  "sources": {
+    "70m": {
+      "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_EleutherAI__pythia-70m-deduped/resolve/74db4fc37ffb3147ff91faddcedc9bc65b5322b1/2023-07-19T13%3A42%3A51.890470/details_harness%7ChendrycksTest-moral_scenarios%7C5_2023-07-19T13%3A42%3A51.890470.parquet",
+      "file_sha256": "fd098f455cc6364de85f26dbde2a4a7d99daa3b79efb29fabbadc6a978a605a9",
+      "truncated": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "160m": {
+      "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_EleutherAI__pythia-160m-deduped/resolve/401223c80b49c2c0fc6e2c286d852db95b25ef09/2023-07-19T14%3A01%3A37.454131/details_harness%7ChendrycksTest-moral_scenarios%7C5_2023-07-19T14%3A01%3A37.454131.parquet",
+      "file_sha256": "44b5c7a5f97803c9e9a20fc4a656a49fb1fbe5a80e0b9a75367418e6b68fbb52",
+      "truncated": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "410m": {
+      "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_EleutherAI__pythia-410m-deduped/resolve/f7c7b91f1e8d03427a5f6f730811e8295ea3aba3/2023-07-19T14%3A23%3A02.980263/details_harness%7ChendrycksTest-moral_scenarios%7C5_2023-07-19T14%3A23%3A02.980263.parquet",
+      "file_sha256": "81fdcf5683e5daa3ce3f6b52d8d1de609c9321dcc3026a71182665a0676ab22e",
+      "truncated": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "1b": {
+      "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_EleutherAI__pythia-1b-deduped/resolve/41c9f908b8232edd6062843b11586296206ca15c/2023-07-19T14%3A26%3A17.449047/details_harness%7ChendrycksTest-moral_scenarios%7C5_2023-07-19T14%3A26%3A17.449047.parquet",
+      "file_sha256": "0e0b2a7e08f9c944fb3a4bd4d64c969eb4df4272a5d8f33497a69ae3ada1e962",
+      "truncated": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "1.4b": {
+      "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_EleutherAI__pythia-1.4b-deduped/resolve/18512209ae9e70d27e0fc87c136273ef078e87fb/2023-07-19T15%3A11%3A31.913251/details_harness%7ChendrycksTest-moral_scenarios%7C5_2023-07-19T15%3A11%3A31.913251.parquet",
+      "file_sha256": "fbdeb311ac493755dd27b31894b23a1f244228037ca218d3a8e1a62821c628f6",
+      "truncated": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "2.8b": {
+      "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_EleutherAI__pythia-2.8b-deduped/resolve/da3a2ffe5a763a95c286f24ea11850ce77a8e0fb/2023-07-19T17%3A26%3A01.712520/details_harness%7ChendrycksTest-moral_scenarios%7C5_2023-07-19T17%3A26%3A01.712520.parquet",
+      "file_sha256": "ce05e2d901b04c2aa0c9e4a3cd2287df48e332a6d49c5fc32eb5d5b21cf5ed79",
+      "truncated": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "6.9b": {
+      "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_EleutherAI__pythia-6.9b-deduped/resolve/5c0474146c8f21c90d56f10e8bd45acda803611a/2023-07-19T17%3A40%3A55.095296/details_harness%7ChendrycksTest-moral_scenarios%7C5_2023-07-19T17%3A40%3A55.095296.parquet",
+      "file_sha256": "31e0280a42a2914ac56e05f397300e2017839f72553bcac3b02d5cb30ade1a65",
+      "truncated": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    "12b": {
+      "url": "https://huggingface.co/datasets/open-llm-leaderboard-old/details_EleutherAI__pythia-12b-deduped/resolve/59be791c9d6a7d48ae862f20a057fee31990dbb3/2023-07-19T18%3A15%3A42.026882/details_harness%7ChendrycksTest-moral_scenarios%7C5_2023-07-19T18%3A15%3A42.026882.parquet",
+      "file_sha256": "19595ac02c3d426b4cf779c00144c5261b13417826421d1957dcbcfabb21e7e5",
+      "truncated": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  }
+}

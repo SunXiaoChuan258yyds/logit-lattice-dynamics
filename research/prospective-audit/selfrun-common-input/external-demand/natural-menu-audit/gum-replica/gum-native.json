@@ -1,0 +1,152 @@
+{
+  "dense_sparse_checked": 30,
+  "names": [
+    "control",
+    "artemis",
+    "importance",
+    "rom",
+    "static",
+    "unsloth"
+  ],
+  "registration": "d7ccbfa10e427fe204a21ec597bd923b5289990f",
+  "rows": [
+    {
+      "actual_target": 37698,
+      "document": "GUM_speech_austria",
+      "index": 3,
+      "position": 127,
+      "scores": [
+        [
+          null,
+          "0x1.fde0339e6aff6p-8",
+          "0x1.63eb5d793d7cap-6",
+          "0x1.26a66f8ac8970p-6",
+          "0x1.c5412eeccdc24p-7",
+          "0x1.29fa5eaea178bp-6"
+        ],
+        [
+          "0x1.00912abf3287ap-7",
+          null,
+          "0x1.934e9f3ac3413p-6",
+          "0x1.cc2aa2728ab6ap-6",
+          "0x1.3836eba3093ebp-6",
+          "0x1.0395a10ba668ap-6"
+        ],
+        [
+          "0x1.4c6c855941fafp-6",
+          "0x1.756004d5a75e4p-6",
+          null,
+          "0x1.8afba2b9eb968p-6",
+          "0x1.87dd2c42f9d22p-6",
+          "0x1.3a70026f980dap-7"
+        ],
+        [
+          "0x1.17c17526e3093p-6",
+          "0x1.bbd05c4935975p-6",
+          "0x1.8f193a4ef32adp-6",
+          null,
+          "0x1.d58ba3f5c4420p-7",
+          "0x1.6e5bd9abfff14p-6"
+        ],
+        [
+          "0x1.d2f20cf2bd20dp-7",
+          "0x1.3f11eff8a3db6p-6",
+          "0x1.a5919f058289fp-6",
+          "0x1.e19bc0acc716cp-7",
+          null,
+          "0x1.972fabcb0ef9ep-6"
+        ],
+        [
+          "0x1.2133bc848a824p-6",
+          "0x1.ea81f90f2babap-7",
+          "0x1.3f8274f6370b5p-7",
+          "0x1.735f88edd8d49p-6",
+          "0x1.7ebe3a446ae93p-6",
+          null
+        ]
+      ],
+      "word_sha256": [
+        "b3ad108ab2ea3d5a770d49d3692a001d913d0f8f0bcdce4a3c5e6d9726b5e13d",
+        "d2a5b61a6164ff7f6ff2178f3def355a0bea2677de5d9961ab4006812915d6a3",
+        "863c231fa73208924f02df9e0c2bf47e85630c3d99fb587b2ecda6dfc64ca6cc",
+        "8d4420db2ed9d5249bae5305aa6e302b1b3bb28f7e827d689db49ee5e4afd220",
+        "8de03f6af70c384a9e988e641a6bedcef08be628c3f5afb868950b4197d59802",
+        "a20bc2f72f66202af2c0b5a1f33c261de48e4309d4c407729fd97e86be1bcdb4"
+      ]
+    }
+  ],
+  "scorer": {
+    "compile_flags": [
+      "clang",
+      "-target",
+      "x86_64-pc-windows-msvc",
+      "-nostdinc",
+      "-ffreestanding",
+      "-fno-exceptions",
+      "-fno-rtti",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-O1",
+      "-c",
+      "score.cpp",
+      "-o",
+      "score.obj"
+    ],
+    "compiler_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "compiler_version": "0.13.0",
+    "dll_sha256": "49b9a940d370366d4b9614a18b2cc1843e631f0d8fb6acbcc49e49742d055e8b",
+    "link_flags": [
+      "lld-link",
+      "/dll",
+      "/noentry",
+      "/nodefaultlib",
+      "/timestamp:0",
+      "/export:reference_score",
+      "/export:sparse_score",
+      "/out:score.dll",
+      "score.obj"
+    ],
+    "scorer_source_sha256": "3d4b1172748f239f497644d45ef1e2a79029b2870830fc5915c546ce81f3d8e2",
+    "source_sha256": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+    "translation_unit_sha256": "6986497675eebfdd970dacd2d46a680bbc8756b709872a1311474f0dc29f25e0",
+    "ucrt_sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+  },
+  "source_commit": "c9333c17839f61690004985972fb17619f7cd497",
+  "writer": {
+    "compiler_args": [
+      "clang",
+      "-target",
+      "x86_64-pc-windows-msvc",
+      "-nostdinc",
+      "-ffreestanding",
+      "-fno-exceptions",
+      "-fno-rtti",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-O1",
+      "-c",
+      "row.cpp",
+      "-o",
+      "row.obj"
+    ],
+    "compiler_mode": "source-compiled scalar b13032 writer, Windows UCRT expf and log",
+    "linker_args": [
+      "lld-link",
+      "/dll",
+      "/noentry",
+      "/nodefaultlib",
+      "/timestamp:0",
+      "/export:audit_row",
+      "/out:row.dll",
+      "row.obj"
+    ],
+    "operating_system": "Windows-10-10.0.26300-SP0",
+    "row_dll_sha256": "c98a335ab34b589bcfe23b4f3fc69e8d53bbf97f2ce6846577a6128057d792b1",
+    "ucrtbase_sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca",
+    "unchanged_core_sha256": "7baf36a4b39f1bc276098243ddebfc564eb46306ff1be01425ec3715ce45c666",
+    "upstream_source_sha256": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+    "wrapper_and_core_sha256": "379cd6185c737d23bd72cdccf0cdb9f006eed7ac5d5710806d696468b0799b6a",
+    "zig_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "zig_version": "0.13.0"
+  }
+}

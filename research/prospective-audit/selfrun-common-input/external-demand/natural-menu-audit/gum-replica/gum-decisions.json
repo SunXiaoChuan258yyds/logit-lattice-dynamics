@@ -1,0 +1,214 @@
+{
+  "registration": "d7ccbfa10e427fe204a21ec597bd923b5289990f",
+  "gamma": "57/5000",
+  "teachers": [
+    "control",
+    "rom",
+    "unsloth"
+  ],
+  "requested": [
+    "artemis",
+    "importance",
+    "static"
+  ],
+  "all_six": [
+    "control",
+    "artemis",
+    "importance",
+    "rom",
+    "static",
+    "unsloth"
+  ],
+  "summary": {
+    "discovery": {
+      "restricted": {
+        "cross_gamma": 1,
+        "strict_interval": 1,
+        "total": 1,
+        "max_width": 0.0027292091190591894
+      },
+      "whole": {
+        "cross_gamma": 1,
+        "strict_interval": 1,
+        "total": 1,
+        "max_width": 0.0027292091190591894
+      }
+    }
+  },
+  "units": [
+    {
+      "level": "discovery",
+      "unit": "GUM_speech_austria",
+      "title": null,
+      "positions": 1,
+      "restricted": {
+        "B": "2890850233290909/288230376151711744",
+        "F": "3677491204274021/288230376151711744",
+        "delta": "98330121372889/36028797018963968",
+        "B_decimal": 0.010029651530445539,
+        "F_decimal": 0.012758860649504728,
+        "delta_decimal": 0.0027292091190591894,
+        "cross_gamma": true,
+        "strict_interval": true
+      },
+      "projected_pair_choices": {
+        "control/artemis": {
+          "action": "control",
+          "worst": "773145649695431/288230376151711744"
+        },
+        "control/importance": {
+          "action": "importance",
+          "worst": "1049750828777741/144115188075855872"
+        },
+        "control/rom": {
+          "action": "control",
+          "worst": "0"
+        },
+        "control/static": {
+          "action": "control",
+          "worst": "791348575735427/288230376151711744"
+        },
+        "control/unsloth": {
+          "action": "control",
+          "worst": "0"
+        },
+        "artemis/importance": {
+          "action": "artemis",
+          "worst": "3008230553766405/576460752303423488"
+        },
+        "artemis/rom": {
+          "action": "artemis",
+          "worst": "0"
+        },
+        "artemis/static": {
+          "action": "static",
+          "worst": "1209367997622427/144115188075855872"
+        },
+        "artemis/unsloth": {
+          "action": "artemis",
+          "worst": "1362604846176865/288230376151711744"
+        },
+        "importance/rom": {
+          "action": "importance",
+          "worst": "538930071185197/144115188075855872"
+        },
+        "importance/static": {
+          "action": "importance",
+          "worst": "2890850233290909/288230376151711744"
+        },
+        "importance/unsloth": {
+          "action": "unsloth",
+          "worst": "0"
+        },
+        "rom/static": {
+          "action": "static",
+          "worst": "100010640576677/144115188075855872"
+        },
+        "rom/unsloth": {
+          "action": "rom",
+          "worst": "0"
+        },
+        "static/unsloth": {
+          "action": "static",
+          "worst": "0"
+        }
+      },
+      "rejected_candidates": {
+        "artemis": {
+          "excess": "3677491204274021/288230376151711744",
+          "witness_teacher": "rom",
+          "best": "static"
+        },
+        "importance": {
+          "excess": "8037885570996121/576460752303423488",
+          "witness_teacher": "control",
+          "best": "artemis"
+        },
+        "static": {
+          "excess": "7845702544256113/576460752303423488",
+          "witness_teacher": "unsloth",
+          "best": "importance"
+        }
+      },
+      "minimax_action": "artemis",
+      "whole": {
+        "B": "2890850233290909/288230376151711744",
+        "F": "3677491204274021/288230376151711744",
+        "delta": "98330121372889/36028797018963968",
+        "B_decimal": 0.010029651530445539,
+        "F_decimal": 0.012758860649504728,
+        "delta_decimal": 0.0027292091190591894,
+        "cross_gamma": true,
+        "strict_interval": true,
+        "max_menu": [
+          "artemis",
+          "importance",
+          "static"
+        ],
+        "max_pair": [
+          "importance",
+          "static"
+        ]
+      },
+      "mixed": {
+        "full": {
+          "value": "131126565379051282911865009361996819722282474339/19130430517767021707448083663646093749180711305216",
+          "decimal": 0.006854344718341283,
+          "action_lottery": {
+            "artemis": "37872697087321051901294035586617/132744027698854389542615942352053",
+            "importance": "42539948600986486765730885511069/132744027698854389542615942352053",
+            "static": "52331382010546850875591021254367/132744027698854389542615942352053"
+          },
+          "teacher_prior": {
+            "control": "29736190131213506484852643751602/132744027698854389542615942352053",
+            "rom": "49378235620170519491248000611673/132744027698854389542615942352053",
+            "unsloth": "53629601947470363566515297988778/132744027698854389542615942352053"
+          }
+        },
+        "pairs": {
+          "artemis/importance": {
+            "value": "24179812962348657527724195115005/6367652411311582642808040810610688",
+            "decimal": 0.0037972884511402218,
+            "action_lottery": {
+              "artemis": "8037885570996121/11046116124762526",
+              "importance": "3008230553766405/11046116124762526"
+            },
+            "teacher_prior": {
+              "control": "3008230553766405/11046116124762526",
+              "rom": "0",
+              "unsloth": "8037885570996121/11046116124762526"
+            }
+          },
+          "artemis/static": {
+            "value": "4447440173986960433708603068967/878558929411810810303122243584000",
+            "decimal": 0.005062199045617226,
+            "action_lottery": {
+              "artemis": "2418735995244854/6096227199518875",
+              "static": "3677491204274021/6096227199518875"
+            },
+            "teacher_prior": {
+              "control": "0",
+              "rom": "2418735995244854/6096227199518875",
+              "unsloth": "3677491204274021/6096227199518875"
+            }
+          },
+          "importance/static": {
+            "value": "22680751030393862559171330576717/3927831495784786004157129413361664",
+            "decimal": 0.00577436966293846,
+            "action_lottery": {
+              "importance": "7845702544256113/13627403010837931",
+              "static": "5781700466581818/13627403010837931"
+            },
+            "teacher_prior": {
+              "control": "0",
+              "rom": "7845702544256113/13627403010837931",
+              "unsloth": "5781700466581818/13627403010837931"
+            }
+          }
+        },
+        "max_pair": "22680751030393862559171330576717/3927831495784786004157129413361664",
+        "cross_gamma": false
+      }
+    }
+  ]
+}

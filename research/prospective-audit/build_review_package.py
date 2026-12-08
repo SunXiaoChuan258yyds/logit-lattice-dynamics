@@ -23,6 +23,7 @@ SKILL = "skills/ml-theory-paper/SKILL.md"
 INDEX = "PACKAGE-INDEX.json"
 CORE = "CORE-TABLES.md"
 CORE_RUNNER = "verify_core_tables.py"
+NATURAL = EXTERNAL + "natural-menu-audit/"
 DATE = (1980, 1, 1, 0, 0, 0)
 CHECKS = {
     NATIVE + "sample-workload/replay.py": "Qwen ordered categorical samples",
@@ -46,8 +47,17 @@ CHECKS = {
     EXTERNAL + "finite-menu-game/cross_lower.py": "All 21 native hidden-identity separations",
     LIVE + "october/verify.py": "October candidate pair and two message instances",
 }
+NATURAL_CHECKS = {
+    NATURAL+'replay.py': (46, 'Exhaustive native menu census for GUM and TinyLlama'),
+    NATURAL+'gemma/verify_results.py': (46, 'All Gemma native cells, restricted catalogues and material witnesses'),
+    NATURAL+'gum-replica/check_decisions.py': (47, 'Fresh GUM and locked SimpleWiki fixed-role transfer, including mixed decoders'),
+    NATURAL+'pythia-choices/witness.py': (48, 'Pythia four-choice public record, all 28 pairs and 246 eligible menus'),
+    NATURAL+'named-operator/verify.py': (49, 'FLE printed points and joint rounding, all nonempty submenus of both catalogues'),
+}
+CHECKS.update({path: label for path, (_,label) in NATURAL_CHECKS.items()})
 ROOT_FILES = {CORE_RUNNER, "README.md", ISSUES, HISTORY, "LICENSE"}
 EXACT = {STUDY + "census/records/" + n + "-informed.bin" for n in ("qwen05", "smol135")}
+EXACT.update({NATURAL+'pythia-choices/losses.npz',NATURAL+'gum-replica/protocol.bundle'})
 SCOPES = ("paper/", BASE, "skills/ml-theory-paper/", "figures/", "tables/")
 SUFFIXES = {".py", ".md", ".tex", ".bib", ".bst", ".sty", ".cpp", ".yaml", ".json", ".csv",
             ".jsonl", ".gz", ".sha256", ".txt", ".pdf", ".png", ".rwc", ".mwc", ".qsa",
@@ -166,6 +176,10 @@ def compute(folder, quick=False):
                 "Core table set is incomplete")
     outputs = {}
     for path, label in CHECKS.items():
+        if path in NATURAL_CHECKS:
+            version = NATURAL_CHECKS[path][0]
+            if rec['planned_tables'] < version or (quick and f'table_{version}' in rec['pending_inputs']):
+                continue
         if quick and (not (folder/path).is_file() or path == LIVE+"october/verify.py" and
                       not (folder/(LIVE+"october/reveal.json")).is_file()):
             continue
@@ -179,6 +193,12 @@ def index_text(manifest):
     rev, end = manifest["assessed_revision"], manifest["delivery_revision"]
     ra, rb = manifest["original_reviews"]
     n = manifest["core_receipt"]["replayed_tables"]
+    catalogue = (f"- [Gemma seven-file witness]({NATURAL}gemma/README.md), "
+                 f"[GUM and its SimpleWiki holdout]({NATURAL}gum-replica/README.md), and "
+                 f"[Pythia four-choice and known-reference records]({NATURAL}pythia-choices/README.md)\n"
+                 if manifest['core_receipt']['planned_tables'] >= 48 else '')
+    if manifest['core_receipt']['planned_tables'] >= 49:
+        catalogue += f"- [Public FLE known-reference menus and joint rounding]({NATURAL}named-operator/PROTOCOL.md)\n"
     return f"""# Research companion / 阅读入口
 
 [English paper]({PAPERS[0]}) · [中文报告]({PAPERS[1]}) · [一页研究摘要]({BASE}研究摘要.md) · [{n} reproduced tables]({CORE})
@@ -194,7 +214,7 @@ Git blob and SHA-256 is recorded in [{INDEX}]({INDEX}).
 - [Sixteen-block local outcomes]({EXTERNAL}block-holdout/RESULTS.md), [same-byte categorical control]({EXTERNAL}block-holdout/count-control/DESIGN.md) and [two optimized services]({EXTERNAL}block-holdout/speed/RESULTS.md)
 - [Finite-menu proofs]({EXTERNAL}finite-menu-game/cycles.tex), [randomized decisions]({EXTERNAL}finite-menu-game/mixed.tex) and [held-out cross-teacher scores]({EXTERNAL}finite-menu-game/transfer.json)
 - [Physical six-file catalogue]({LIVE}catalogue/README.md) and [finite mathematical witness]({NATIVE}random-writer/rate/catalogue_check.py)
-- [Research skill]({SKILL}), [source information]({EXTERNAL}README.md) and [repository licence](LICENSE)
+{catalogue}- [Research skill]({SKILL}), [source information]({EXTERNAL}README.md) and [repository licence](LICENSE)
 
 After extraction, run `python {BUILDER} verify` to verify all indexed bytes and independently
 rerun the tables and supplementary checks. The checks have separate entries for mathematical
@@ -295,7 +315,9 @@ def main():
         body,core,checks=compute(stage,quick=args.action=="plan")
         report.update(core_receipt=core,supplementary=checks)
         if args.action=="plan":
-            report["supplement_pending"] = sorted(CHECKS.keys()-checks.keys())
+            applicable = {path for path in CHECKS
+                          if path not in NATURAL_CHECKS or NATURAL_CHECKS[path][0] <= core['planned_tables']}
+            report["supplement_pending"] = sorted(applicable-checks.keys())
             print(canonical(report).decode())
             return
         require(all((stage/k).read_bytes().startswith(b"%PDF-") for k in PAPERS), "Assessed PDFs are invalid")

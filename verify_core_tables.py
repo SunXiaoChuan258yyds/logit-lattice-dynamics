@@ -21,6 +21,17 @@ FIRST_30 = "40f45997c1bcc6b16742b098bf6d7fee7e35ae92b104ce6f82817e9d90d16ccb"
 FIRST_32 = "76015948ca2ac406845df93441beaa64ad2951d72cc3eb562c8c5941eca822ea"
 FIRST_36 = "d47dce97a7eabe7a3f631ac9f93bc845caba4b6d2de4de7ce63c4e08dc87b4da"
 FIRST_45 = "25d34476925413732a810a61933ec72f0832b1e18c5fa0b19ec390c6cebe89c4"
+FIRST_46 = "9cdfbd54ca5aac8e8c07543f47291b2072e2fdadf4138ad00d49ac9db84a5904"
+FIRST_47 = "220f2d66b20c26cd03746ed0205079fdc5725b7c4e2ad4f205407dcead5ade69"
+FIRST_48 = "93b0a4d9f9c86930011f7f8b55e6d42bb44610d5d3ca431bcbc3cd5bf1cf65fc"
+FIRST_49 = "804f9a1afe6335954518de761a7c6dd357e6eceed44b20271c124e652f1d23f0"
+NATURAL_TABLES = {
+    46: "7fe753ac292e6745cfe10a05866741cf8297037b0ef1e8396ae975f5ad3b95ab",
+    47: "77110086e4e5bae7f4388505cfab307ec7f37243b6762b387475f4d3e377cdc3",
+    48: "c424e93d5afb357eb9f6bad9092f5c6a1e5c219f8d36eda223e4743466ba7029",
+    49: "6b73b54197a9319625c225bac0f10eb1e287a599fb64fb08ecccbb50847d2850",
+}
+VERSIONS = (26,28,30,32,34,36,40,41,42,43,44,45,46,47,48,49)
 FIRST_44 = "c481dfde81861be869b72bd6f0ea1c2d286b6c52ea6b30802a4d21db42262a0a"
 FIRST_43 = "f9e161ac653efa321247397a3f14511f1138d35d48b4e2aa473f3573ef9c074c"
 FIRST_42 = "7741fba3c822acb93b0536ee4b33001b7c584029516c5724cf8be96134486949"
@@ -104,9 +115,9 @@ def check_times():
     return {"measured_cells": len(runs), "chunks": len(chunks), "repeats": 3}
 
 
-def verify(through=45):
+def verify(through=VERSIONS[-1]):
     check(__debug__, "Python assertions must be enabled")
-    check(through in (26,28,30,32,34,36,40,41,42,43,44,45), "unsupported table version")
+    check(through in VERSIONS, "unsupported table version")
     models = read("environment.json")["model_order"]
     check(len(models) == len(set(models)) == 6, "candidate registration")
     requirements = {"six_candidate_scores": [f"{kind}/{n}.json" for n in models for kind in ("forwards", "scores")],
@@ -145,13 +156,13 @@ def verify(through=45):
     check(digest(b"".join(sections[:24])) == FIRST_24, "a registered table differs in the first 24")
     if menu and timing:
         check(digest(b"".join(sections[:26]))==FIRST_26, "the original 26-table output changed")
-        for n,expected in ((28,FIRST_28),(30,FIRST_30),(32,FIRST_32),(34,FULL_34),(36,FIRST_36),(40,FIRST_40),(41,FIRST_41),(42,FIRST_42),(43,FIRST_43),(44,FIRST_44),(45,FIRST_45)):
+        for n,expected in ((28,FIRST_28),(30,FIRST_30),(32,FIRST_32),(34,FULL_34),(36,FIRST_36),(40,FIRST_40),(41,FIRST_41),(42,FIRST_42),(43,FIRST_43),(44,FIRST_44),(45,FIRST_45),(46,FIRST_46),(47,FIRST_47),(48,FIRST_48),(49,FIRST_49)):
             if numbers[:n]==list(range(1,n+1)):
                 check(digest(b"".join(sections[:n]))==expected,f"the {n}-table output changed")
     details = []
     for number,block in zip(numbers,sections):
         snapshot = {29:WHOLE_TABLE,30:CROSSOVER_TABLE,31:HARD_CAP_TABLE,32:READER_TABLE,
-                    33:CATALOGUE_TABLE,34:OCTOBER_TABLE}.get(number)
+                    33:CATALOGUE_TABLE,34:OCTOBER_TABLE,**NATURAL_TABLES}.get(number)
         if snapshot:
             check(digest(block)==snapshot,f"registered table {number} output changed")
         title, *lines = block.decode("utf8").splitlines()
@@ -166,7 +177,7 @@ def verify(through=45):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--through", type=int, choices=(26,28,30,32,34,36,40,41,42,43,44,45), default=45, help="target table version (default: all 45)")
+    p.add_argument("--through", type=int, choices=VERSIONS, default=VERSIONS[-1], help="target table version (default: all available versions)")
     p.add_argument("--available", action="store_true", help="verify ready tables and identify missing inputs by table")
     p.add_argument("--tables", action="store_true", help="print the reproduced Markdown, submission status goes to stderr")
     args = p.parse_args()

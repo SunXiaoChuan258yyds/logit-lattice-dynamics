@@ -1,0 +1,1 @@
+Before opening or computing any new row scores, retain the historical 0.0001 nat as the direct comparison threshold with the original paper and report 0.0002 nat alongside it throughout. Keep the prespecified material increment at 0.0002 nat and distinguish a threshold crossing from an increment of that size. The original protocol is retained verbatim.

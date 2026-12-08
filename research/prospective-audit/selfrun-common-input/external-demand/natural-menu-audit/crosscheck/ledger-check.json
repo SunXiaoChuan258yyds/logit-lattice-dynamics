@@ -1,0 +1,823 @@
+{
+  "inputs": {
+    "gum": {
+      "gzip_sha256": "b016fa73c4363b8bc085165d11ae1bac83417ef2253e970a34047500ce14d33b",
+      "uncompressed_sha256": "235867d02744b0dbd82b706f3b40d9b446a2035141d2ac6d1ea78dfd618474f3",
+      "compressed_bytes": 6639,
+      "uncompressed_bytes": 6912,
+      "positions": 24
+    },
+    "panel-01": {
+      "gzip_sha256": "fc98fb09206519cedc88294b32d84de6f29bfd0ade501da606a6e1e98a871b33",
+      "uncompressed_sha256": "21db71ca867ab7ec900b7a8c8fd4462f0a151bcb791f26faf2af9cac13b25987",
+      "compressed_bytes": 13201,
+      "uncompressed_bytes": 13824,
+      "positions": 48
+    },
+    "panel-02": {
+      "gzip_sha256": "62e1d6b51b6613b985bfdd3dab4c0b9f34841d12374a881e007701871e043508",
+      "uncompressed_sha256": "14fff9fbd350a220b0b7a48bca670e08a1ea0d9fbc544c1adc8214ca1c1c36cd",
+      "compressed_bytes": 13200,
+      "uncompressed_bytes": 13824,
+      "positions": 48
+    },
+    "panel-03": {
+      "gzip_sha256": "41b809c66a47a8484082d94b75653f42fd8126e36c512bb432470e6d7710a902",
+      "uncompressed_sha256": "42c46119e73f5c0f5da0168e30fe100fe24c211b4b9be53f1aba2b384dc7a06d",
+      "compressed_bytes": 13202,
+      "uncompressed_bytes": 13824,
+      "positions": 48
+    },
+    "panel-04": {
+      "gzip_sha256": "1d329fd5aebc0a429f2de98fed92ccd8fda926ad1bdcfee2e27435be808e194b",
+      "uncompressed_sha256": "307d7c5e0c1f4de521e277a1a1f44fab1cf98609f306359ebd786e001aed7558",
+      "compressed_bytes": 13225,
+      "uncompressed_bytes": 13824,
+      "positions": 48
+    },
+    "panel-05": {
+      "gzip_sha256": "a73097e722e2b3190e6a11a7f6ec7241e6a7e299e073b8adc64c6f15b607bc7b",
+      "uncompressed_sha256": "2efb6787adf7e0f21fb665c832804017d032eebda4185c340881dbf185a1d536",
+      "compressed_bytes": 13131,
+      "uncompressed_bytes": 13824,
+      "positions": 48
+    },
+    "panel-06": {
+      "gzip_sha256": "f7944dddbe9c0ea173585ff2bf71c7e5a5c37893f98699b1539d66b95395a009",
+      "uncompressed_sha256": "eb6f8efa051f6db1a28c6e4d7826e2258f9153cb514ce284c0f89c3d2f1a54b9",
+      "compressed_bytes": 13188,
+      "uncompressed_bytes": 13824,
+      "positions": 48
+    },
+    "panel-07": {
+      "gzip_sha256": "a80c56d61c33fc80755b18815ace0672d3a9fa4f102d2821d03875099eaf0322",
+      "uncompressed_sha256": "2661f1727e3328389d5f19186bef72431496e5672dd421b77847a5a10a11e71e",
+      "compressed_bytes": 13189,
+      "uncompressed_bytes": 13824,
+      "positions": 48
+    },
+    "panel-08": {
+      "gzip_sha256": "ff7073399634e073d42d0a4ef85f6d7353808f7af4bcbf0bfdfc0d01f2f0d571",
+      "uncompressed_sha256": "e5a37cc4ba4a2567cf72dcdd9c64bdda408e20343de79250a87b0ad84d63d084",
+      "compressed_bytes": 13197,
+      "uncompressed_bytes": 13824,
+      "positions": 48
+    }
+  },
+  "reference_result_sha256": "57009b206a797da307d6b246d5575d149718fa92696a211342c2de97a3219127",
+  "units": 130,
+  "complete_records": 8190,
+  "restricted_records": 2600,
+  "exact_endpoint_table_sha256": "cac06c97625aac2dc62631fc984b39372f57d2f97ed4ab547c04f04fef596216",
+  "counts": {
+    "gum/document": {
+      "units": 24,
+      "complete_records": 1512,
+      "complete_zero": 1504,
+      "complete_registered": 0,
+      "complete_material": 8,
+      "restricted_records": 480,
+      "restricted_negative": 211,
+      "restricted_registered": 0,
+      "restricted_material": 1,
+      "restricted_zero": 268,
+      "complete_positive": 8,
+      "restricted_positive": 1
+    },
+    "gum/pooled": {
+      "units": 1,
+      "complete_records": 63,
+      "complete_zero": 63,
+      "complete_registered": 0,
+      "complete_material": 0,
+      "restricted_records": 20,
+      "restricted_zero": 13,
+      "restricted_registered": 0,
+      "restricted_material": 0,
+      "restricted_negative": 7
+    },
+    "tiny/document": {
+      "units": 96,
+      "complete_records": 6048,
+      "complete_zero": 6042,
+      "complete_registered": 0,
+      "complete_material": 6,
+      "restricted_records": 1920,
+      "restricted_zero": 1263,
+      "restricted_registered": 0,
+      "restricted_material": 1,
+      "restricted_negative": 656,
+      "complete_positive": 6,
+      "restricted_positive": 1
+    },
+    "tiny/batch": {
+      "units": 8,
+      "complete_records": 504,
+      "complete_zero": 496,
+      "complete_registered": 0,
+      "complete_material": 8,
+      "restricted_records": 160,
+      "restricted_zero": 122,
+      "restricted_registered": 0,
+      "restricted_material": 1,
+      "restricted_negative": 37,
+      "complete_positive": 8,
+      "restricted_positive": 1
+    },
+    "tiny/pooled": {
+      "units": 1,
+      "complete_records": 63,
+      "complete_zero": 63,
+      "complete_registered": 0,
+      "complete_material": 0,
+      "restricted_records": 20,
+      "restricted_zero": 19,
+      "restricted_registered": 0,
+      "restricted_material": 0,
+      "restricted_negative": 1
+    }
+  },
+  "positive_certificates": [
+    {
+      "family": "gum",
+      "unit": "GUM_speech_austria",
+      "kind": "document",
+      "scope": "complete",
+      "cell_mask": 41,
+      "menu_mask": 22,
+      "pair": "2890850233290909/288230376151711744",
+      "full": "3677491204274021/288230376151711744",
+      "cycle_edges": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "gum",
+      "unit": "GUM_speech_austria",
+      "kind": "document",
+      "scope": "complete",
+      "cell_mask": 43,
+      "menu_mask": 22,
+      "pair": "2890850233290909/288230376151711744",
+      "full": "3677491204274021/288230376151711744",
+      "cycle_edges": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "gum",
+      "unit": "GUM_speech_austria",
+      "kind": "document",
+      "scope": "complete",
+      "cell_mask": 45,
+      "menu_mask": 22,
+      "pair": "5999254222984987/576460752303423488",
+      "full": "3677491204274021/288230376151711744",
+      "cycle_edges": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "gum",
+      "unit": "GUM_speech_austria",
+      "kind": "document",
+      "scope": "complete",
+      "cell_mask": 47,
+      "menu_mask": 22,
+      "pair": "5999254222984987/576460752303423488",
+      "full": "3677491204274021/288230376151711744",
+      "cycle_edges": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "gum",
+      "unit": "GUM_speech_austria",
+      "kind": "document",
+      "scope": "complete",
+      "cell_mask": 57,
+      "menu_mask": 22,
+      "pair": "3180044972322793/288230376151711744",
+      "full": "3677491204274021/288230376151711744",
+      "cycle_edges": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "gum",
+      "unit": "GUM_speech_austria",
+      "kind": "document",
+      "scope": "complete",
+      "cell_mask": 59,
+      "menu_mask": 22,
+      "pair": "3180044972322793/288230376151711744",
+      "full": "3677491204274021/288230376151711744",
+      "cycle_edges": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "gum",
+      "unit": "GUM_speech_austria",
+      "kind": "document",
+      "scope": "complete",
+      "cell_mask": 61,
+      "menu_mask": 22,
+      "pair": "3180044972322793/288230376151711744",
+      "full": "3677491204274021/288230376151711744",
+      "cycle_edges": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "gum",
+      "unit": "GUM_speech_austria",
+      "kind": "document",
+      "scope": "complete",
+      "cell_mask": 63,
+      "menu_mask": 22,
+      "pair": "3180044972322793/288230376151711744",
+      "full": "3677491204274021/288230376151711744",
+      "cycle_edges": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "gum",
+      "unit": "GUM_speech_austria",
+      "kind": "document",
+      "scope": "restricted",
+      "cell_mask": 41,
+      "menu_mask": 22,
+      "pair": "2890850233290909/288230376151711744",
+      "full": "3677491204274021/288230376151711744",
+      "cycle_edges": [
+        [
+          1,
+          4,
+          3
+        ],
+        [
+          4,
+          2,
+          5
+        ],
+        [
+          2,
+          1,
+          0
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "71123",
+      "kind": "document",
+      "scope": "complete",
+      "cell_mask": 50,
+      "menu_mask": 13,
+      "pair": "1054602628590907/72057594037927936",
+      "full": "9057243910758907/576460752303423488",
+      "cycle_edges": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "71123",
+      "kind": "document",
+      "scope": "complete",
+      "cell_mask": 51,
+      "menu_mask": 13,
+      "pair": "1054602628590907/72057594037927936",
+      "full": "9057243910758907/576460752303423488",
+      "cycle_edges": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "71123",
+      "kind": "document",
+      "scope": "complete",
+      "cell_mask": 54,
+      "menu_mask": 13,
+      "pair": "1054602628590907/72057594037927936",
+      "full": "9057243910758907/576460752303423488",
+      "cycle_edges": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "71123",
+      "kind": "document",
+      "scope": "complete",
+      "cell_mask": 55,
+      "menu_mask": 13,
+      "pair": "1054602628590907/72057594037927936",
+      "full": "9057243910758907/576460752303423488",
+      "cycle_edges": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "71123",
+      "kind": "document",
+      "scope": "complete",
+      "cell_mask": 58,
+      "menu_mask": 13,
+      "pair": "1054602628590907/72057594037927936",
+      "full": "9057243910758907/576460752303423488",
+      "cycle_edges": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "71123",
+      "kind": "document",
+      "scope": "complete",
+      "cell_mask": 62,
+      "menu_mask": 13,
+      "pair": "1054602628590907/72057594037927936",
+      "full": "9057243910758907/576460752303423488",
+      "cycle_edges": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "71123",
+      "kind": "document",
+      "scope": "restricted",
+      "cell_mask": 50,
+      "menu_mask": 13,
+      "pair": "1054602628590907/72057594037927936",
+      "full": "9057243910758907/576460752303423488",
+      "cycle_edges": [
+        [
+          0,
+          3,
+          4
+        ],
+        [
+          3,
+          2,
+          1
+        ],
+        [
+          2,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "panel-02",
+      "kind": "batch",
+      "scope": "complete",
+      "cell_mask": 52,
+      "menu_mask": 11,
+      "pair": "339865775524197379/4611686018427387904",
+      "full": "342968629761490983/4611686018427387904",
+      "cycle_edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "panel-02",
+      "kind": "batch",
+      "scope": "complete",
+      "cell_mask": 53,
+      "menu_mask": 11,
+      "pair": "339865775524197379/4611686018427387904",
+      "full": "342968629761490983/4611686018427387904",
+      "cycle_edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "panel-02",
+      "kind": "batch",
+      "scope": "complete",
+      "cell_mask": 54,
+      "menu_mask": 11,
+      "pair": "339865775524197379/4611686018427387904",
+      "full": "342968629761490983/4611686018427387904",
+      "cycle_edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "panel-02",
+      "kind": "batch",
+      "scope": "complete",
+      "cell_mask": 55,
+      "menu_mask": 11,
+      "pair": "339865775524197379/4611686018427387904",
+      "full": "342968629761490983/4611686018427387904",
+      "cycle_edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "panel-02",
+      "kind": "batch",
+      "scope": "complete",
+      "cell_mask": 60,
+      "menu_mask": 11,
+      "pair": "339865775524197379/4611686018427387904",
+      "full": "342968629761490983/4611686018427387904",
+      "cycle_edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "panel-02",
+      "kind": "batch",
+      "scope": "complete",
+      "cell_mask": 61,
+      "menu_mask": 11,
+      "pair": "339865775524197379/4611686018427387904",
+      "full": "342968629761490983/4611686018427387904",
+      "cycle_edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "panel-02",
+      "kind": "batch",
+      "scope": "complete",
+      "cell_mask": 62,
+      "menu_mask": 11,
+      "pair": "339865775524197379/4611686018427387904",
+      "full": "342968629761490983/4611686018427387904",
+      "cycle_edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "panel-02",
+      "kind": "batch",
+      "scope": "complete",
+      "cell_mask": 63,
+      "menu_mask": 11,
+      "pair": "339865775524197379/4611686018427387904",
+      "full": "342968629761490983/4611686018427387904",
+      "cycle_edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          0,
+          5
+        ]
+      ]
+    },
+    {
+      "family": "tiny",
+      "unit": "panel-02",
+      "kind": "batch",
+      "scope": "restricted",
+      "cell_mask": 52,
+      "menu_mask": 11,
+      "pair": "339865775524197379/4611686018427387904",
+      "full": "342968629761490983/4611686018427387904",
+      "cycle_edges": [
+        [
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          3,
+          4
+        ],
+        [
+          3,
+          0,
+          5
+        ]
+      ]
+    }
+  ],
+  "edge_indexing": "[losing action, better action, witness teacher]; zero-based historical indices",
+  "execution": {
+    "wall_seconds": 18.27599259999988,
+    "process_cpu_seconds": 11.5,
+    "model_forwards": 0
+  }
+}
