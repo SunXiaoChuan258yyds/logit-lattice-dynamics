@@ -1,0 +1,631 @@
+{
+  "object_sha256": "ca42cdb0a114c9192e6f854279725ed74be09ea43d91fbdcf082574b2d70f641",
+  "repo": "ttindall/qwen4-35b-a3b-kld-study",
+  "source_bytes": 12664728820,
+  "rows": 25500,
+  "context": 512,
+  "vocab": 248320,
+  "chunks": 100,
+  "overhead": 204933,
+  "tool_sha256": "20afc94e0cebcb9d5b3cc2f383ee6a2c88b8c8efa71e5d1fca6d6740dc3dc240",
+  "row_predictions": [
+    {
+      "stage": "pilot",
+      "chunk": 60,
+      "position": 440,
+      "sha256": "1253aa757747149485ce188402e16f95c88010f2b3b6bb8d909c5753487c3c9d",
+      "target": 506,
+      "active": 9680,
+      "f": 62320,
+      "e": 27548,
+      "prediction": {
+        "full_bytes": 1589364933,
+        "effective_bytes": 702678933,
+        "saved_fraction": 0.5578869783708761,
+        "compressed_conversion_threshold": 3,
+        "raw_conversion_threshold": 16,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -1405357866,
+            "raw_conversion": -12480721753,
+            "both_fresh": 1773372000
+          },
+          "2": {
+            "compressed_conversion": -518671866,
+            "raw_conversion": -11594035753,
+            "both_fresh": 2660058000
+          },
+          "4": {
+            "compressed_conversion": 1254700134,
+            "raw_conversion": -9820663753,
+            "both_fresh": 4433430000
+          }
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "chunk": 60,
+      "position": 485,
+      "sha256": "eb77bfda5f88943c116ff7d54033b0d9fd998f2dc5706f5a90e07a5a5a5d62bb",
+      "target": 12638,
+      "active": 724,
+      "f": 2976,
+      "e": 2964,
+      "prediction": {
+        "full_bytes": 76092933,
+        "effective_bytes": 75786933,
+        "saved_fraction": 0.004021398412911748,
+        "compressed_conversion_threshold": 497,
+        "raw_conversion_threshold": 41636,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -151573866,
+            "raw_conversion": -12740209753,
+            "both_fresh": 612000
+          },
+          "2": {
+            "compressed_conversion": -151267866,
+            "raw_conversion": -12739903753,
+            "both_fresh": 918000
+          },
+          "4": {
+            "compressed_conversion": -150655866,
+            "raw_conversion": -12739291753,
+            "both_fresh": 1530000
+          }
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "chunk": 61,
+      "position": 317,
+      "sha256": "c5b03894872a24014ef81d59daa2a15cadb1afb907f3f0d842dd7acc0771c9e2",
+      "target": 13108,
+      "active": 6550,
+      "f": 23693,
+      "e": 19773,
+      "prediction": {
+        "full_bytes": 604376433,
+        "effective_bytes": 504416433,
+        "saved_fraction": 0.1653936099126486,
+        "compressed_conversion_threshold": 12,
+        "raw_conversion_threshold": 132,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -1008832866,
+            "raw_conversion": -13069185253,
+            "both_fresh": 199920000
+          },
+          "2": {
+            "compressed_conversion": -908872866,
+            "raw_conversion": -12969225253,
+            "both_fresh": 299880000
+          },
+          "4": {
+            "compressed_conversion": -708952866,
+            "raw_conversion": -12769305253,
+            "both_fresh": 499800000
+          }
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "chunk": 61,
+      "position": 424,
+      "sha256": "3289a8472f5ae6e63a0286180ad819a01b1318c3cd6951864b29d6a617ba9c48",
+      "target": 1379,
+      "active": 9285,
+      "f": 48313,
+      "e": 26169,
+      "prediction": {
+        "full_bytes": 1232186433,
+        "effective_bytes": 667514433,
+        "saved_fraction": 0.45826831466176354,
+        "compressed_conversion_threshold": 4,
+        "raw_conversion_threshold": 24,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -1335028866,
+            "raw_conversion": -12767571253,
+            "both_fresh": 1129344000
+          },
+          "2": {
+            "compressed_conversion": -770356866,
+            "raw_conversion": -12202899253,
+            "both_fresh": 1694016000
+          },
+          "4": {
+            "compressed_conversion": 358987134,
+            "raw_conversion": -11073555253,
+            "both_fresh": 2823360000
+          }
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "chunk": 12,
+      "position": 270,
+      "sha256": "ffb35743220f4c4d72a791621532693ad3daa9052cbe7c6a550219fa49cdd8ae",
+      "target": 36783,
+      "active": 30346,
+      "f": 150372,
+      "e": 73015,
+      "prediction": {
+        "full_bytes": 3834690933,
+        "effective_bytes": 1862087433,
+        "saved_fraction": 0.5144100357670207,
+        "compressed_conversion_threshold": 3,
+        "raw_conversion_threshold": 8,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -3724174866,
+            "raw_conversion": -12554212753,
+            "both_fresh": 3945207000
+          },
+          "2": {
+            "compressed_conversion": -1751571366,
+            "raw_conversion": -10581609253,
+            "both_fresh": 5917810500
+          },
+          "4": {
+            "compressed_conversion": 2193635634,
+            "raw_conversion": -6636402253,
+            "both_fresh": 9863017500
+          }
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "chunk": 12,
+      "position": 328,
+      "sha256": "bb9be038360b5f0b17acb983aaa5e4d43b71094968379a545fbbac7f16d838cc",
+      "target": 1599,
+      "active": 4220,
+      "f": 13393,
+      "e": 13165,
+      "prediction": {
+        "full_bytes": 341726433,
+        "effective_bytes": 335912433,
+        "saved_fraction": 0.017013609245732537,
+        "compressed_conversion_threshold": 117,
+        "raw_conversion_threshold": 2237,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -671824866,
+            "raw_conversion": -12994827253,
+            "both_fresh": 11628000
+          },
+          "2": {
+            "compressed_conversion": -666010866,
+            "raw_conversion": -12989013253,
+            "both_fresh": 17442000
+          },
+          "4": {
+            "compressed_conversion": -654382866,
+            "raw_conversion": -12977385253,
+            "both_fresh": 29070000
+          }
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "chunk": 51,
+      "position": 364,
+      "sha256": "eab7c9362a2d9b166ac499005df1d974f1f17d27cd0fbf0e2c27f155466258d3",
+      "target": 302,
+      "active": 445,
+      "f": 2864,
+      "e": 1899,
+      "prediction": {
+        "full_bytes": 73236933,
+        "effective_bytes": 48629433,
+        "saved_fraction": 0.33599850501658773,
+        "compressed_conversion_threshold": 5,
+        "raw_conversion_threshold": 517,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -97258866,
+            "raw_conversion": -12688750753,
+            "both_fresh": 49215000
+          },
+          "2": {
+            "compressed_conversion": -72651366,
+            "raw_conversion": -12664143253,
+            "both_fresh": 73822500
+          },
+          "4": {
+            "compressed_conversion": -23436366,
+            "raw_conversion": -12614928253,
+            "both_fresh": 123037500
+          }
+        }
+      }
+    },
+    {
+      "stage": "pilot",
+      "chunk": 51,
+      "position": 431,
+      "sha256": "bec0a8a62006d405a26d3964eb58fc8a737ef854065a7764ccb5ab940798ae41",
+      "target": 561,
+      "active": 5995,
+      "f": 22309,
+      "e": 18623,
+      "prediction": {
+        "full_bytes": 569084433,
+        "effective_bytes": 475091433,
+        "saved_fraction": 0.16516529806395178,
+        "compressed_conversion_threshold": 12,
+        "raw_conversion_threshold": 140,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -950182866,
+            "raw_conversion": -13045827253,
+            "both_fresh": 187986000
+          },
+          "2": {
+            "compressed_conversion": -856189866,
+            "raw_conversion": -12951834253,
+            "both_fresh": 281979000
+          },
+          "4": {
+            "compressed_conversion": -668203866,
+            "raw_conversion": -12763848253,
+            "both_fresh": 469965000
+          }
+        }
+      }
+    },
+    {
+      "stage": "holdout",
+      "chunk": 69,
+      "position": 299,
+      "sha256": "c12d5a4dd6847c99b7dbb810dc1eb33fd0ca6e4a7a7d043fdbefbac680228ea7",
+      "target": 4634,
+      "active": 4161,
+      "f": 14248,
+      "e": 13353,
+      "prediction": {
+        "full_bytes": 363528933,
+        "effective_bytes": 340706433,
+        "saved_fraction": 0.06278042248703214,
+        "compressed_conversion_threshold": 31,
+        "raw_conversion_threshold": 570,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -681412866,
+            "raw_conversion": -12982612753,
+            "both_fresh": 45645000
+          },
+          "2": {
+            "compressed_conversion": -658590366,
+            "raw_conversion": -12959790253,
+            "both_fresh": 68467500
+          },
+          "4": {
+            "compressed_conversion": -612945366,
+            "raw_conversion": -12914145253,
+            "both_fresh": 114112500
+          }
+        }
+      }
+    },
+    {
+      "stage": "holdout",
+      "chunk": 69,
+      "position": 488,
+      "sha256": "bf121551ea7cf33d0513d42e98c570b5e28a0afe2d5d5429282f7987e2b0b496",
+      "target": 20,
+      "active": 564,
+      "f": 4362,
+      "e": 2077,
+      "prediction": {
+        "full_bytes": 111435933,
+        "effective_bytes": 53168433,
+        "saved_fraction": 0.5228789173416801,
+        "compressed_conversion_threshold": 3,
+        "raw_conversion_threshold": 219,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -106336866,
+            "raw_conversion": -12659629753,
+            "both_fresh": 116535000
+          },
+          "2": {
+            "compressed_conversion": -48069366,
+            "raw_conversion": -12601362253,
+            "both_fresh": 174802500
+          },
+          "4": {
+            "compressed_conversion": 68465634,
+            "raw_conversion": -12484827253,
+            "both_fresh": 291337500
+          }
+        }
+      }
+    },
+    {
+      "stage": "holdout",
+      "chunk": 88,
+      "position": 267,
+      "sha256": "205b1605052102dc6e585f5aa5634d868fb8786b2c03f53cec419d38a3a5f4c0",
+      "target": 314,
+      "active": 5205,
+      "f": 30275,
+      "e": 16266,
+      "prediction": {
+        "full_bytes": 772217433,
+        "effective_bytes": 414987933,
+        "saved_fraction": 0.46260222151705815,
+        "compressed_conversion_threshold": 4,
+        "raw_conversion_threshold": 37,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -829975866,
+            "raw_conversion": -12722487253,
+            "both_fresh": 714459000
+          },
+          "2": {
+            "compressed_conversion": -472746366,
+            "raw_conversion": -12365257753,
+            "both_fresh": 1071688500
+          },
+          "4": {
+            "compressed_conversion": 241712634,
+            "raw_conversion": -11650798753,
+            "both_fresh": 1786147500
+          }
+        }
+      }
+    },
+    {
+      "stage": "holdout",
+      "chunk": 88,
+      "position": 330,
+      "sha256": "e9fec73e025c4d15dcce8aaf4c926165efdc715bc8cf10f85f18004fdfd809b4",
+      "target": 7459,
+      "active": 5323,
+      "f": 35838,
+      "e": 16820,
+      "prediction": {
+        "full_bytes": 914073933,
+        "effective_bytes": 429114933,
+        "saved_fraction": 0.5305467998724781,
+        "compressed_conversion_threshold": 3,
+        "raw_conversion_threshold": 27,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -858229866,
+            "raw_conversion": -12608884753,
+            "both_fresh": 969918000
+          },
+          "2": {
+            "compressed_conversion": -373270866,
+            "raw_conversion": -12123925753,
+            "both_fresh": 1454877000
+          },
+          "4": {
+            "compressed_conversion": 596647134,
+            "raw_conversion": -11154007753,
+            "both_fresh": 2424795000
+          }
+        }
+      }
+    },
+    {
+      "stage": "holdout",
+      "chunk": 99,
+      "position": 282,
+      "sha256": "fab58155eaa2fa7fb4d169b21860f80dd4982c61a3f1a2c1d20c523b8c26d073",
+      "target": 998,
+      "active": 1001,
+      "f": 4371,
+      "e": 3689,
+      "prediction": {
+        "full_bytes": 111665433,
+        "effective_bytes": 94274433,
+        "saved_fraction": 0.15574201910809768,
+        "compressed_conversion_threshold": 12,
+        "raw_conversion_threshold": 734,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -188548866,
+            "raw_conversion": -12741612253,
+            "both_fresh": 34782000
+          },
+          "2": {
+            "compressed_conversion": -171157866,
+            "raw_conversion": -12724221253,
+            "both_fresh": 52173000
+          },
+          "4": {
+            "compressed_conversion": -136375866,
+            "raw_conversion": -12689439253,
+            "both_fresh": 86955000
+          }
+        }
+      }
+    },
+    {
+      "stage": "holdout",
+      "chunk": 99,
+      "position": 499,
+      "sha256": "ac4a6318b1752a3714818e6541051776797f31785423ba841eacf2dd02444158",
+      "target": 279,
+      "active": 10120,
+      "f": 46148,
+      "e": 29159,
+      "prediction": {
+        "full_bytes": 1176978933,
+        "effective_bytes": 743759433,
+        "saved_fraction": 0.36807753125688275,
+        "compressed_conversion_threshold": 5,
+        "raw_conversion_threshold": 31,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -1487518866,
+            "raw_conversion": -12975268753,
+            "both_fresh": 866439000
+          },
+          "2": {
+            "compressed_conversion": -1054299366,
+            "raw_conversion": -12542049253,
+            "both_fresh": 1299658500
+          },
+          "4": {
+            "compressed_conversion": -187860366,
+            "raw_conversion": -11675610253,
+            "both_fresh": 2166097500
+          }
+        }
+      }
+    },
+    {
+      "stage": "holdout",
+      "chunk": 83,
+      "position": 382,
+      "sha256": "8e25fe0673802adf269f91077214668a751da88000e0bd7a9b0c338740aea883",
+      "target": 54463,
+      "active": 24278,
+      "f": 99653,
+      "e": 60540,
+      "prediction": {
+        "full_bytes": 2541356433,
+        "effective_bytes": 1543974933,
+        "saved_fraction": 0.3924602968118955,
+        "compressed_conversion_threshold": 5,
+        "raw_conversion_threshold": 15,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -3087949866,
+            "raw_conversion": -13211322253,
+            "both_fresh": 1994763000
+          },
+          "2": {
+            "compressed_conversion": -2090568366,
+            "raw_conversion": -12213940753,
+            "both_fresh": 2992144500
+          },
+          "4": {
+            "compressed_conversion": -95805366,
+            "raw_conversion": -10219177753,
+            "both_fresh": 4986907500
+          }
+        }
+      }
+    },
+    {
+      "stage": "holdout",
+      "chunk": 83,
+      "position": 483,
+      "sha256": "8e06ed09a898524aa26fa146f08d73e1c0125b5307d90ee2c3c79a05fa3a021f",
+      "target": 321,
+      "active": 2725,
+      "f": 16170,
+      "e": 9318,
+      "prediction": {
+        "full_bytes": 412539933,
+        "effective_bytes": 237813933,
+        "saved_fraction": 0.4235371803388546,
+        "compressed_conversion_threshold": 4,
+        "raw_conversion_threshold": 74,
+        "at_K": {
+          "1": {
+            "compressed_conversion": -475627866,
+            "raw_conversion": -12727816753,
+            "both_fresh": 349452000
+          },
+          "2": {
+            "compressed_conversion": -300901866,
+            "raw_conversion": -12553090753,
+            "both_fresh": 524178000
+          },
+          "4": {
+            "compressed_conversion": 48550134,
+            "raw_conversion": -12203638753,
+            "both_fresh": 873630000
+          }
+        }
+      }
+    }
+  ],
+  "pooled": {
+    "pilot": {
+      "full_bytes": 1040094933,
+      "effective_bytes": 584014683,
+      "saved_fraction": 0.43849867500508244,
+      "compressed_conversion_threshold": 4,
+      "raw_conversion_threshold": 30,
+      "at_K": {
+        "1": {
+          "compressed_conversion": -1168029366,
+          "raw_conversion": -12792663253,
+          "both_fresh": 912160500
+        },
+        "2": {
+          "compressed_conversion": -711949116,
+          "raw_conversion": -12336583003,
+          "both_fresh": 1368240750
+        },
+        "4": {
+          "compressed_conversion": 200211384,
+          "raw_conversion": -11424422503,
+          "both_fresh": 2280401250
+        }
+      }
+    },
+    "holdout": {
+      "full_bytes": 800474621,
+      "effective_bytes": 482225058,
+      "saved_fraction": 0.3975760813033946,
+      "compressed_conversion_threshold": 5,
+      "raw_conversion_threshold": 42,
+      "at_K": {
+        "1": {
+          "compressed_conversion": -964450116,
+          "raw_conversion": -12828704315,
+          "both_fresh": 636499126
+        },
+        "2": {
+          "compressed_conversion": -646200553,
+          "raw_conversion": -12510454752,
+          "both_fresh": 954748689
+        },
+        "4": {
+          "compressed_conversion": -9701427,
+          "raw_conversion": -11873955626,
+          "both_fresh": 1591247815
+        }
+      }
+    },
+    "all16": {
+      "full_bytes": 920284777,
+      "effective_bytes": 533119871,
+      "saved_fraction": 0.42070119562566666,
+      "compressed_conversion_threshold": 4,
+      "raw_conversion_threshold": 35,
+      "at_K": {
+        "1": {
+          "compressed_conversion": -1066239742,
+          "raw_conversion": -12810683785,
+          "both_fresh": 774329812
+        },
+        "2": {
+          "compressed_conversion": -679074836,
+          "raw_conversion": -12423518879,
+          "both_fresh": 1161494718
+        },
+        "4": {
+          "compressed_conversion": 95254976,
+          "raw_conversion": -11649189067,
+          "both_fresh": 1935824530
+        }
+      }
+    }
+  }
+}
