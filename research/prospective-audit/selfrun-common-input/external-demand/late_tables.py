@@ -1,10 +1,12 @@
-"""Common-input tables 27–32, generated from compact checked records with the standard library."""
+"""Common-input tables 27–34, generated from compact checked records with the standard library."""
+from contextlib import redirect_stdout
 from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR, localcontext
 from fractions import Fraction
 import csv
 import gzip
 import hashlib
 import importlib.util
+import io
 import json
 import math
 import re
@@ -29,6 +31,9 @@ REQUIRED = {
 SAMPLES = "native-sufficiency/sample-workload"
 FLASH_TRANSFER = "flash-next/count-transfer"
 CONFIDENCE = "native-sufficiency/count-confidence"
+CATALOGUE = CONFIDENCE+"/live/catalogue"
+RATE = "native-sufficiency/random-writer/rate"
+OCTOBER = CONFIDENCE+"/live/october"
 REQUIRED.update({
     31:["buyer_tables.py"]+[f"{folder}/{name}" for folder,names in (
         (SAMPLES,("results.json","verification.json","count-fallback.json","count-size-audit.json")),
@@ -43,6 +48,16 @@ REQUIRED.update({
         +[f"{CONFIDENCE}/flash-sample_{cap}_budget.catcert" for cap in ("count","nearest")]
         +[RANDOM+"/results.json",FLASH_TRANSFER+"/results.json"]
         +["cross-evaluator/scores/"+k+".json" for k in ("target","naive","target-B","bartowski","target-U","unsloth")],
+    33:[f"{CATALOGUE}/{file}" for file in ("buyer.json","verification.json","verify.py")]
+        +[f"{CONFIDENCE}/live/{file}" for file in ("first.qcert","write.json")]
+        +[f"{RATE}/{file}" for file in ("catalogue_check.py","catalogue-native.json","dyadic/certificate.json")]
+        +[f"cross-evaluator/{kind}/{k}.json" for kind in ("scores","forwards")
+          for k in ("target","naive","target-B","bartowski","target-U","unsloth")],
+    34:[f"{OCTOBER}/{file}" for file in ("verify.py","secondary.qcert","secondary-write.json","predictions.json",
+                                          "weight.json","forward.json","native-rows.json","reveal.json")]
+        +[CONFIDENCE+"/live/first.qcert","sources/maker-menus.json","sources/native-log-check.json"]
+        +[f"sources/public/{run}_qwen3.5-4b--{name}--q4_k_m.kld.log.gz"
+          for run,name in (("20261021T081756","bartowski"),("20261021T081235","unsloth"))],
 })
 
 
@@ -276,9 +291,82 @@ def require_inputs(numbers):
             raise FileNotFoundError(f"Core table {number} requires " + ", ".join(missing))
 
 
+def public_catalogue(table):
+    ledger=read(CATALOGUE+"/verification.json")
+    replay=module("all_submenus",CATALOGUE+"/verify.py")
+    check(replay.check()==ledger,"reconstruction of the frozen simultaneous decisions")
+    proof=module("catalogue_bounds",RATE+"/catalogue_check.py")
+    witness=proof.check_receipt()
+    boundaries=proof.check_range()
+    buyer=read(CATALOGUE+"/buyer.json")
+    nfiles=len(buyer["bindings"])
+    pair_count=math.comb(nfiles,2)
+    pairs=ledger["pair_results"]
+    closest=min(pairs,key=lambda key:abs(fraction(pairs[key]["native"])))
+    r=buyer["pairs"][closest]
+    rows=[
+        ["Theorem","bounded native operation","fixed hidden catalogue of M >= 2","n/a","n/a","n/a","n/a",
+         "Worst-case public-coin bits Theta(min(NV, log2(M)/gamma^2)), V=248320, 1<=N<=300000000, 0<gamma<=1"],
+        ["Theorem check","constructed 8-file catalogue",witness,"n/a","n/a","n/a",witness,
+         "Sixteen native row scores over two real-width rows, all nonempty subsets"],
+        ["Theorem check","finite parameter combinations",boundaries,"n/a","n/a","n/a","n/a",
+         "Integer rounding and saturation checks across the stated finite range"],
+        ["Single 383-row cache","15 pair intervals",pair_count,ledger["pair_coverage"],
+         sum(z["strict_sign"] for z in pairs.values()),"n/a",sum(z["point_correct"] for z in pairs.values()),
+         "One 95% family over every fixed pair of the six registered candidate files"],
+        ["Closest pair",closest,1,int(pairs[closest]["covered"]),int(pairs[closest]["strict_sign"]),"n/a",
+         int(pairs[closest]["point_correct"]),f"Native {float(fraction(pairs[closest]['native'])):+.12f} nat, "+
+         f"interval [{r['lower']['value']:+.12f}, {r['upper']['value']:+.12f}] (rounded)"]]
+    for key,data in [("all nontrivial",ledger["nontrivial"]),*[(f"size {k}",v) for k,v in ledger["by_size"].items()]]:
+        rows.append(["Single 383-row cache",key,data["menus"],"n/a",data["strict"],data["gamma"],data["point_optimal"],
+                     "Singleton, zero excess by definition" if key=="size 1" else
+                     f"Maximum measured excess {data['max_native_excess']:.9f} nat"])
+    table("A fixed six-file catalogue, all post-read submenus, and independent checks of bounded storage",
+          ["Evidence","Scope","Cases","Intervals covering G","Strict","Excess <= 0.0001","Native-best",
+           "Conditions and measurements"],rows)
+
+
+def october_transfer(table):
+    repro=module("october_standalone",OCTOBER+"/verify.py")
+    with redirect_stdout(io.StringIO()):
+        repro.main()
+    pred=read(OCTOBER+"/predictions.json")
+    truth=read(OCTOBER+"/reveal.json")
+    weight=read(OCTOBER+"/weight.json")
+    capture=read(OCTOBER+"/forward.json")
+    check(capture["decode_calls"]==1 and capture["weight_sha256"]==weight["sha256"]==pred["candidate_bindings"]["A"]["weight_sha256"]
+          and capture["arrays"][0]["sha256"]==pred["candidate_bindings"]["A"]["array_sha256"],"new GGUF forward binding")
+    def endpoint(record,side):
+        tick=10**18*fraction(record)
+        integer=math.floor(tick) if side==ROUND_FLOOR else math.ceil(tick)
+        return f"{Decimal(integer).scaleb(-18):.18f}"
+    g=f"{float(fraction(truth['native_difference'])):+.12f}"
+    rows=[]
+    for role,r in pred["requests"].items():
+        outcome=truth["outcomes"][role]
+        b=r["bonferroni975"]
+        v=outcome["intervals"]["bonferroni975"]
+        condition=("Menu independence from the old coins is an assumption after earlier answers were available"
+                   if role=="primary" else "Fixed menu before independent new coins, conditional on prior history")
+        rows.append([role+" count message",r["bytes"],r["sha256"][:12],truth["predictions_commit"][:12],
+                     f"{r['point']['value']:+.12f}",g,endpoint(b["lower"],ROUND_FLOOR),endpoint(b["upper"],ROUND_CEILING),
+                     str(v["covers"]),v["strict"] or "abstain",v["released"] or "abstain",
+                     float(fraction(v["actual_excess"])) if v["actual_excess"] else "n/a",condition])
+    for name,explanation in (("public_full_corpus","October QuantDiff means on its own corpus"),
+                             ("larger_weight","Fixed larger-GGUF rule")):
+        out=truth["baselines"][name]
+        score=pred["baselines"]["external_mean_difference"] if name=="public_full_corpus" else "n/a"
+        rows.append([name,"n/a","n/a",truth["predictions_commit"][:12],score,g,"n/a","n/a","n/a",
+                     "n/a",out["choice"],float(fraction(out["excess"])),explanation])
+    table("One October file acquired after sealing, Bartowski minus Unsloth over 383 positions, 97.5% intervals",
+          ["Decision rule","Archive B","Archive SHA prefix","Prediction commit","Point G, nat","Native G, nat",
+           "Interval lower","Interval upper","Contains G","Strict winner","Released or baseline file",
+           "Realized excess, nat","Probability scope or baseline"],rows)
+
+
 def show(table, numbers):
-    methods = {27:random_accuracy,28:capacity,29:whole_archive,30:crossover}
-    if any(n>=31 for n in numbers):
+    methods = {27:random_accuracy,28:capacity,29:whole_archive,30:crossover,33:public_catalogue,34:october_transfer}
+    if any(n in (31,32) for n in numbers):
         buyer = module("public_buyer_tables","buyer_tables.py")
         methods.update({31:buyer.hard_caps,32:buyer.reader_decisions})
     for number in numbers:
