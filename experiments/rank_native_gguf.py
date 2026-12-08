@@ -19,7 +19,7 @@ def digest_file(path, offset=0, count=None):
     return digest.hexdigest()
 
 
-def inspect(path, *, tensor_table=False):
+def inspect(path, *, tensor_table=False, header_only=False):
     scalar = {0:'B', 1:'b', 2:'H', 3:'h', 4:'I', 5:'i', 6:'f', 7:'?', 10:'Q', 11:'q', 12:'d'}
     with path.open('rb') as f:
         def number(fmt):
@@ -61,6 +61,12 @@ def inspect(path, *, tensor_table=False):
             tensors[name] = (shape, number('I'), number('Q'))
         alignment = values.get('general.alignment', 32)
         base = (f.tell()+alignment-1)//alignment*alignment
+    counts = {}
+    for _, kind, _ in tensors.values():
+        counts[str(kind)] = counts.get(str(kind), 0) + 1
+    header = dict(tokenizer_sha256=tokenizer_hash.hexdigest(), tensors=nt, tensor_types=dict(sorted(counts.items(), key=lambda item: int(item[0]))))
+    if header_only:
+        return header
     key = 'output.weight' if 'output.weight' in tensors else 'token_embd.weight'
     shape, dtype, relative = tensors[key]
     # (elements per block, stored bytes); these are the types the frozen panel can emit.
@@ -81,8 +87,7 @@ def inspect(path, *, tensor_table=False):
     return dict(tensor=key, tied=('output.weight' not in tensors), shape=list(shape),
                 type=label, dtype='bf16_le' if label=='BF16' else label, offset=offset, bytes=n,
                 sha256=digest_file(path,offset,n), file=path.name,
-                tokenizer_sha256=tokenizer_hash.hexdigest(), tensors=nt,
-                tensor_types={str(i):sum(x[1]==i for x in tensors.values()) for i in sorted({x[1] for x in tensors.values()})})
+                **header)
 
 
 def load_head(path, head):

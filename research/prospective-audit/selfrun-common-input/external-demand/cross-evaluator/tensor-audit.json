@@ -1,0 +1,78 @@
+{
+  "bartowski": {
+    "original_log_sha256": "4b8b67db443806ff0ab3fffedfe8c5b48d5232077f14cbfd454f0206a8cd49f7",
+    "tensor_count": 426,
+    "tokenizer_sha256": "f90e1a59c3a82d38a2005e5d6e84281cc1d3c64a3225b3f2e120f207810d0182",
+    "type_counts": {
+      "f32": 225,
+      "q4_K": 136,
+      "q6_K": 53,
+      "q8_0": 12
+    },
+    "weight_sha256": "68c9c6bfeecee13dd3b3c1de7f73b2d86e5feadc100f0f50e5e11fd2388ca66d"
+  },
+  "naive": {
+    "original_log_sha256": "cacff82e1ad3068eacc63206866a6a98ff43f7b9d54326c417a7b90ae6b68b56",
+    "tensor_count": 426,
+    "tokenizer_sha256": "f90e1a59c3a82d38a2005e5d6e84281cc1d3c64a3225b3f2e120f207810d0182",
+    "type_counts": {
+      "f32": 177,
+      "q4_K": 216,
+      "q6_K": 33
+    },
+    "weight_sha256": "59d41025335b75dec6207742546b02b8f6b346ee73ab8c3f90e420e089830ee3"
+  },
+  "target": {
+    "original_log_sha256": "dc8e917aec0c24e9e3be74eedae197f85d971c1a8ec24748c98650650598bac8",
+    "tensor_count": 426,
+    "tokenizer_sha256": "f90e1a59c3a82d38a2005e5d6e84281cc1d3c64a3225b3f2e120f207810d0182",
+    "type_counts": {
+      "f32": 177,
+      "iq4_xs": 25,
+      "q4_K": 49,
+      "q5_K": 164,
+      "q6_K": 11
+    },
+    "weight_sha256": "017c00267458fc28614ec6b783e8e901f64e01b75bcb307fae658a9e1e4bd5be"
+  },
+  "target-B": {
+    "original_log_sha256": "6fbb75b1e8c1c33d3aeb5afcca71c9650aaa0354c3ef06f4eda5548f958135b6",
+    "tensor_count": 426,
+    "tokenizer_sha256": "f90e1a59c3a82d38a2005e5d6e84281cc1d3c64a3225b3f2e120f207810d0182",
+    "type_counts": {
+      "f32": 177,
+      "iq4_xs": 8,
+      "q4_K": 5,
+      "q5_K": 226,
+      "q6_K": 10
+    },
+    "weight_sha256": "bc37d128a084b7a45ccb7d1184eba2881f414be89e6253b049b32d96bf6f1ea1"
+  },
+  "target-U": {
+    "original_log_sha256": "79449da78aca16ff4e009f49c66e241b49ffdac69bbf1e7df2cd0ef4df8ab551",
+    "tensor_count": 426,
+    "tokenizer_sha256": "f90e1a59c3a82d38a2005e5d6e84281cc1d3c64a3225b3f2e120f207810d0182",
+    "type_counts": {
+      "f32": 177,
+      "iq4_xs": 25,
+      "q4_K": 38,
+      "q5_K": 176,
+      "q6_K": 9,
+      "q8_0": 1
+    },
+    "weight_sha256": "7cbf259fe3ea8685721dd90f17ff57211c4f61cfbbac28a334e5ea4e5927124e"
+  },
+  "unsloth": {
+    "original_log_sha256": "f9942b68efeb3ac9416ffe6c65fd00b1b09f1a78dd061ef278790eca5454acd2",
+    "tensor_count": 426,
+    "tokenizer_sha256": "4e899bfef94025b46e5e1fe0dcd37265892d3cc8e41657ff94a8a86da4c99088",
+    "type_counts": {
+      "f32": 177,
+      "q4_K": 131,
+      "q5_K": 48,
+      "q6_K": 22,
+      "q8_0": 48
+    },
+    "weight_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4"
+  }
+}

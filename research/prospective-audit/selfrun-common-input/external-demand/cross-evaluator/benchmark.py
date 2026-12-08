@@ -40,7 +40,20 @@ def writer_bench(directory,c,jj,targets,v,mode):
     return dict(wall_s=perf_counter()-start,cpu_s=process_time()-cs)
 
 
-def run():
+def system_cpu():
+    """Return Windows aggregate busy and total 100 ns ticks, without process identities."""
+    import ctypes
+    import os
+    if os.name != "nt":
+        return None
+    values = [ctypes.c_ulonglong() for _ in range(3)]
+    if not ctypes.windll.kernel32.GetSystemTimes(*(ctypes.byref(x) for x in values)):
+        return None
+    idle,kernel,user = [x.value for x in values]
+    return kernel+user-idle,kernel+user
+
+
+def run(output_path=None):
     m,tokens=load_frame()
     v=m["vocabulary"]
     names=[n for pair in PAIRS for n in pair]
@@ -52,6 +65,7 @@ def run():
         obj=load(HERE/"scores"/(n+".json"))
         truths[n]={(a["chunk"],a["position"]):a for a in obj["rows"]}
     results=[]
+    cpu_begin=system_cpu()
     with compiled_oracle() as oracle, TemporaryDirectory(dir=RAW,prefix="service-timing-") as tmp:
         from pathlib import Path
         output_dir=Path(tmp)
@@ -94,10 +108,21 @@ def run():
                         results.append(dict(repeat=rep,chunk=c,mode=mode,reuse=reuse,writer=writer,
                                             wall_s=wall,cpu_s=cpu,candidate_scores=len(ran)))
             print("Finished timed repetition",rep+1,flush=True)
-        save(HERE/"timing"/"actual-menu.json",dict(cpu_threads_per_scoring_call=1,mode="warm buffered local I/O",
+        cpu_end=system_cpu()
+        host_busy=(None if not cpu_begin or not cpu_end or cpu_end[1]<=cpu_begin[1] else
+                   (cpu_end[0]-cpu_begin[0])/(cpu_end[1]-cpu_begin[1]))
+        if output_path is None:
+            output_path=HERE/"timing"/"actual-menu.json"
+            if output_path.exists():
+                from datetime import datetime
+                output_path=RAW/"timing"/("actual-menu-repeat-"+datetime.now().strftime("%Y%m%d-%H%M%S")+".json")
+        save(output_path,dict(host_busy_fraction=host_busy,cpu_threads_per_scoring_call=1,mode="warm buffered local I/O",
             repetitions=repeat,seed=20261208,oracle=oracle.metadata,runs=results))
-    print(len(results),"paired batch timings")
+    print(len(results),"paired batch timings",output_path)
 
 
 if __name__=="__main__":
-    run()
+    from pathlib import Path
+    parser=argparse.ArgumentParser()
+    parser.add_argument("--output",type=Path)
+    run(parser.parse_args().output)

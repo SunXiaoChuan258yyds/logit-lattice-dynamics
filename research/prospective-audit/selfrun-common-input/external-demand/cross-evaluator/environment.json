@@ -1,0 +1,29 @@
+{
+  "host_os": "Windows 10",
+  "os_build": "10.0.26300",
+  "cpu": "Intel Core Ultra 9 185H",
+  "physical_cores": 16,
+  "logical_processors": 22,
+  "installed_memory_kib": 32945348,
+  "local_accelerator": "NVIDIA GeForce RTX 4060 Laptop (unused by these CPU forwards)",
+  "python": "3.10.10",
+  "numpy": "2.2.6",
+  "requests": "2.32.3",
+  "llama_cpp_build": "b13032",
+  "cuda_layers": 0,
+  "fwd_threads": 4,
+  "context": 768,
+  "seed": 20261208,
+  "model_order": [
+    "target",
+    "naive",
+    "target-B",
+    "bartowski",
+    "target-U",
+    "unsloth"
+  ],
+  "scores": "native scalar oracle and released CLI checked on the full registered block",
+  "resampling": "10,000 paired chunk resamples, 16 units; complete-block sensitivity has 383 positions",
+  "source_reference": "Hub native archive 73,424,632,836 bytes; source row payload 220,015,064 bytes, plus header and token table",
+  "run_cost": "Measured durations are in timings, no electricity or cloud compute tariff was observed."
+}
