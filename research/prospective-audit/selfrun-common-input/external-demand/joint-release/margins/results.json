@@ -1,0 +1,1969 @@
+{
+  "source": "b3cd541a084fd786d8b9e9c15da40f0fc4150e3d61ea41f628458ce5548ec2f7",
+  "position_floor": {
+    "min": 6.379048572009683e-09,
+    "median": 0.10413661048021168,
+    "max": 0.6929757020249024,
+    "exact_zeros": 0
+  },
+  "block_summary": {
+    "total": 96,
+    "protected_at_allowance": 0,
+    "protected_at_actual": 0,
+    "finite_floors": 96,
+    "min_floor": -0.09028580918302383,
+    "max_floor": -0.013859610042281529,
+    "min_distance_to_allowance": 0.021659610042281528,
+    "min_distance_to_observation": 0.009020971708291551,
+    "max_absolute_native_change_error": 3.6480277374243125e-07,
+    "native_kl_pass_joint_fail": 26
+  },
+  "pooled_summary": {
+    "total": 6,
+    "protected_at_allowance": 0,
+    "protected_at_actual": 0,
+    "finite_floors": 6,
+    "min_floor": -0.03296733493390079,
+    "max_floor": -0.027780467809551776,
+    "min_distance_to_allowance": 0.03558046780955178,
+    "min_distance_to_observation": 0.017241899390659687,
+    "max_absolute_native_change_error": 5.785137957396713e-08,
+    "native_kl_pass_joint_fail": 3
+  },
+  "blocks": [
+    {
+      "block": 82,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 31,
+        "naive": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.0768160122628059,
+      "mathematical_change": 0.04324956850532659,
+      "native_change": 0.043249565690517765,
+      "floor": -0.07672867915256174,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": false,
+      "native_joint_pass": false,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 82,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 32,
+        "bartowski": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.090549226156203,
+      "mathematical_change": -0.04274706832519432,
+      "native_change": -0.04274693485551584,
+      "floor": -0.09028580918302383,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.0625
+    },
+    {
+      "block": 82,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 31,
+        "unsloth": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.08832314705607718,
+      "mathematical_change": 0.009829843927531178,
+      "native_change": 0.009829801582967944,
+      "floor": -0.088235813945833,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": false,
+      "native_joint_pass": false,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 82,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 29,
+        "unsloth": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.08832314705607718,
+      "mathematical_change": -0.016143199477180365,
+      "native_change": -0.01614317978780511,
+      "floor": -0.088235813945833,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.0625
+    },
+    {
+      "block": 82,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 29,
+        "i1": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.06113354506332671,
+      "mathematical_change": 0.0110464025155701,
+      "native_change": 0.011046398813756311,
+      "floor": -0.06104621195308253,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": false,
+      "native_joint_pass": false,
+      "agreement_loss": 0.0625
+    },
+    {
+      "block": 82,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 31,
+        "i1": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.06113354506332671,
+      "mathematical_change": 0.027189601992750466,
+      "native_change": 0.02718957860156142,
+      "floor": -0.06104621195308253,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": false,
+      "native_joint_pass": false,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 328,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 31,
+        "naive": 32
+      },
+      "required_mismatches": 1,
+      "reference_excess": 0.016513522661301995,
+      "mathematical_change": -0.005067745568340701,
+      "native_change": -0.00506759808880519,
+      "floor": -0.01651210568301409,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.03125
+    },
+    {
+      "block": 328,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 30,
+        "bartowski": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.0138791158251791,
+      "mathematical_change": -0.0037748282667334643,
+      "native_change": -0.0037747054861726743,
+      "floor": -0.013859610042281529,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.03125
+    },
+    {
+      "block": 328,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 32,
+        "unsloth": 32
+      },
+      "required_mismatches": 1,
+      "reference_excess": 0.022439873617725,
+      "mathematical_change": -0.010872419079405244,
+      "native_change": -0.01087231571414018,
+      "floor": -0.022438456639437093,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 328,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 31,
+        "unsloth": 32
+      },
+      "required_mismatches": 1,
+      "reference_excess": 0.022439873617725,
+      "mathematical_change": -0.00901682093794196,
+      "native_change": -0.009016714391592831,
+      "floor": -0.022438456639437093,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.03125
+    },
+    {
+      "block": 328,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 31,
+        "i1": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.025275987675204243,
+      "mathematical_change": -0.011852934995421201,
+      "native_change": -0.011852868044965213,
+      "floor": -0.02525648189230667,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 328,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 32,
+        "i1": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.025275987675204243,
+      "mathematical_change": -0.0028361140574792412,
+      "native_change": -0.002836153653372382,
+      "floor": -0.02525648189230667,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 156,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 29,
+        "naive": 27
+      },
+      "required_mismatches": 6,
+      "reference_excess": 0.03568462106087628,
+      "mathematical_change": -0.002860787401132441,
+      "native_change": -0.002860797212970073,
+      "floor": -0.03435112537374312,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.0625
+    },
+    {
+      "block": 156,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 29,
+        "bartowski": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.03169578540278265,
+      "mathematical_change": -0.012542567871192123,
+      "native_change": -0.012542755054549121,
+      "floor": -0.0315159898080235,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.03125
+    },
+    {
+      "block": 156,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 30,
+        "unsloth": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.03858837558829564,
+      "mathematical_change": -0.00554545136102736,
+      "native_change": -0.005545501984507795,
+      "floor": -0.038153655115453815,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 156,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 30,
+        "unsloth": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.03858837558829564,
+      "mathematical_change": -0.008529034144431744,
+      "native_change": -0.0085290155663684,
+      "floor": -0.038153655115453815,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 156,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 30,
+        "i1": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.048813976506566756,
+      "mathematical_change": -0.01875463506270286,
+      "native_change": -0.018754516040727146,
+      "floor": -0.048379256033724935,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 156,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 29,
+        "i1": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.048813976506566756,
+      "mathematical_change": -0.010225600918271115,
+      "native_change": -0.010225500474358745,
+      "floor": -0.048379256033724935,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 96,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 30,
+        "naive": 32
+      },
+      "required_mismatches": 1,
+      "reference_excess": 0.013887969557625949,
+      "mathematical_change": 0.009025387338888205,
+      "native_change": 0.009025226587088533,
+      "floor": -0.01388236102943283,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": false,
+      "native_joint_pass": false,
+      "agreement_loss": 0.0625
+    },
+    {
+      "block": 96,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 30,
+        "bartowski": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.03763590065368778,
+      "mathematical_change": -0.019157786911032083,
+      "native_change": -0.019157611152545603,
+      "floor": -0.03760534695492144,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.03125
+    },
+    {
+      "block": 96,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 30,
+        "unsloth": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.024730716539670534,
+      "mathematical_change": -0.013819590080764525,
+      "native_change": -0.013819558320234921,
+      "floor": -0.024700162840904198,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.03125
+    },
+    {
+      "block": 96,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 31,
+        "unsloth": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.024730716539670534,
+      "mathematical_change": 0.07886685448796077,
+      "native_change": 0.078866963201858,
+      "floor": -0.024700162840904198,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": false,
+      "native_joint_pass": false,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 96,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 31,
+        "i1": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.04592263798402747,
+      "mathematical_change": 0.057674933043603833,
+      "native_change": 0.05767483600473489,
+      "floor": -0.04589208428526114,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": false,
+      "native_joint_pass": false,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 96,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 31,
+        "i1": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.04592263798402747,
+      "mathematical_change": -0.021191921444356943,
+      "native_change": -0.021192127197123108,
+      "floor": -0.04589208428526114,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 78,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 30,
+        "naive": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.018995324306543646,
+      "mathematical_change": -0.0031245389755316295,
+      "native_change": -0.003124770774455109,
+      "floor": -0.01894784948682905,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 78,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 30,
+        "bartowski": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.014788768680418608,
+      "mathematical_change": -0.005720322152412459,
+      "native_change": -0.005720279146906973,
+      "floor": -0.01474129386070401,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 78,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 31,
+        "unsloth": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.018121058397123194,
+      "mathematical_change": -0.002900219308530044,
+      "native_change": -0.0029000297564489496,
+      "floor": -0.018073583577408597,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 78,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 30,
+        "unsloth": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.018121058397123194,
+      "mathematical_change": -0.0033488462636883797,
+      "native_change": -0.0033488279650745307,
+      "floor": -0.018073583577408597,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 78,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 30,
+        "i1": 28
+      },
+      "required_mismatches": 5,
+      "reference_excess": 0.01925830102422464,
+      "mathematical_change": -0.004486088890789827,
+      "native_change": -0.004486048296948605,
+      "floor": -0.018783818804701983,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.0625
+    },
+    {
+      "block": 78,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 30,
+        "i1": 28
+      },
+      "required_mismatches": 5,
+      "reference_excess": 0.01925830102422464,
+      "mathematical_change": -0.001137242627101448,
+      "native_change": -0.0011372203318740744,
+      "floor": -0.018783818804701983,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.0625
+    },
+    {
+      "block": 208,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 28,
+        "naive": 28
+      },
+      "required_mismatches": 5,
+      "reference_excess": 0.030243672449447794,
+      "mathematical_change": -0.010425374003183142,
+      "native_change": -0.010425258658873044,
+      "floor": -0.03006214035639808,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 208,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 29,
+        "bartowski": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.02487160057402269,
+      "mathematical_change": -0.013279054503420604,
+      "native_change": -0.013279046311914205,
+      "floor": -0.02479797747604245,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 208,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 27,
+        "unsloth": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.031205837243760626,
+      "mathematical_change": -0.012223678261954276,
+      "native_change": -0.012223489101620154,
+      "floor": -0.031132214145780383,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.0625
+    },
+    {
+      "block": 208,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 29,
+        "unsloth": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.031205837243760626,
+      "mathematical_change": -0.00826679204950081,
+      "native_change": -0.008266768730760566,
+      "floor": -0.031132214145780383,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 208,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 29,
+        "i1": 28
+      },
+      "required_mismatches": 5,
+      "reference_excess": 0.03134519492484772,
+      "mathematical_change": -0.0084061497305879,
+      "native_change": -0.00840609532083211,
+      "floor": -0.031163662831798004,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 208,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 29,
+        "i1": 28
+      },
+      "required_mismatches": 5,
+      "reference_excess": 0.03134519492484772,
+      "mathematical_change": -0.00013935768108709148,
+      "native_change": -0.0001393265900715451,
+      "floor": -0.031163662831798004,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 192,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 27,
+        "naive": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.0385053470955975,
+      "mathematical_change": -0.015694472820206647,
+      "native_change": -0.01569475344229766,
+      "floor": -0.03846640672657818,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.09375
+    },
+    {
+      "block": 192,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 32,
+        "bartowski": 32
+      },
+      "required_mismatches": 1,
+      "reference_excess": 0.02390193185714432,
+      "mathematical_change": -0.01192909339163255,
+      "native_change": -0.011928981705329775,
+      "floor": -0.023900142759326948,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 192,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 30,
+        "unsloth": 32
+      },
+      "required_mismatches": 1,
+      "reference_excess": 0.02200848177006433,
+      "mathematical_change": -0.0020281630056439583,
+      "native_change": -0.002027864011560161,
+      "floor": -0.02200669267224696,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.0625
+    },
+    {
+      "block": 192,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 32,
+        "unsloth": 32
+      },
+      "required_mismatches": 1,
+      "reference_excess": 0.02200848177006433,
+      "mathematical_change": -0.0003996990848998616,
+      "native_change": -0.0003996452506449094,
+      "floor": -0.02200669267224696,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 192,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 32,
+        "i1": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.035522230320886534,
+      "mathematical_change": -0.013913447635722062,
+      "native_change": -0.013913394954778528,
+      "floor": -0.03540109094830126,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.09375
+    },
+    {
+      "block": 192,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 32,
+        "i1": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.035522230320886534,
+      "mathematical_change": -0.013513748550822201,
+      "native_change": -0.013513749704133618,
+      "floor": -0.03540109094830126,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.09375
+    },
+    {
+      "block": 301,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 28,
+        "naive": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.021741205335514643,
+      "mathematical_change": -0.0013054243811111504,
+      "native_change": -0.0013052267206742133,
+      "floor": -0.021616209567454497,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.03125
+    },
+    {
+      "block": 301,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 31,
+        "bartowski": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.01793297448350278,
+      "mathematical_change": -0.00623806500713631,
+      "native_change": -0.006238327246898008,
+      "floor": -0.017902980601504945,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 301,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 27,
+        "unsloth": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.01796643484919566,
+      "mathematical_change": 0.0013976681337001591,
+      "native_change": 0.0013978171357038863,
+      "floor": -0.017901013432109647,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.09375
+    },
+    {
+      "block": 301,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 31,
+        "unsloth": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.01796643484919566,
+      "mathematical_change": -0.0026273295587582687,
+      "native_change": -0.0026272229765503473,
+      "floor": -0.017901013432109647,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 301,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 31,
+        "i1": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.017885338201157747,
+      "mathematical_change": -0.002546232910720352,
+      "native_change": -0.0025462026173864263,
+      "floor": -0.01781991678407173,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 301,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 30,
+        "i1": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.017885338201157747,
+      "mathematical_change": 8.109664803791692e-05,
+      "native_change": 8.102035916392104e-05,
+      "floor": -0.01781991678407173,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 62,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 24,
+        "naive": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.02517331121721862,
+      "mathematical_change": 0.003614463063558022,
+      "native_change": 0.003614367948403307,
+      "floor": -0.02513332349091068,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.1875
+    },
+    {
+      "block": 62,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 28,
+        "bartowski": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.021082005109251185,
+      "mathematical_change": -0.0018448242809188753,
+      "native_change": -0.001844834588861839,
+      "floor": -0.021062453467282374,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.09375
+    },
+    {
+      "block": 62,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 24,
+        "unsloth": 27
+      },
+      "required_mismatches": 6,
+      "reference_excess": 0.022506476571594377,
+      "mathematical_change": 0.0029544886455526026,
+      "native_change": 0.0029545337221216247,
+      "floor": -0.022384304234217518,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.09375
+    },
+    {
+      "block": 62,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 32,
+        "unsloth": 27
+      },
+      "required_mismatches": 6,
+      "reference_excess": 0.022506476571594377,
+      "mathematical_change": -0.0011104816174665386,
+      "native_change": -0.0011103141430713064,
+      "floor": -0.022384304234217518,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.15625
+    },
+    {
+      "block": 62,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 32,
+        "i1": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.029311250475402346,
+      "mathematical_change": -0.007915255521274507,
+      "native_change": -0.007915242127722849,
+      "floor": -0.02925061594587777,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.09375
+    },
+    {
+      "block": 62,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 27,
+        "i1": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.029311250475402346,
+      "mathematical_change": -0.006804773903807969,
+      "native_change": -0.006804927984651542,
+      "floor": -0.02925061594587777,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.0625
+    },
+    {
+      "block": 180,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 30,
+        "naive": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.02866896961748839,
+      "mathematical_change": -0.007011851846531416,
+      "native_change": -0.007012044768705002,
+      "floor": -0.02844087259838018,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 180,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 30,
+        "bartowski": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.029215709993847788,
+      "mathematical_change": -0.015889618174539818,
+      "native_change": -0.01588956875345302,
+      "floor": -0.0288308094809038,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 180,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 30,
+        "unsloth": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.026192390717834056,
+      "mathematical_change": -0.007269239904180961,
+      "native_change": -0.00726940612778025,
+      "floor": -0.025964293698725847,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 180,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 30,
+        "unsloth": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.026192390717834056,
+      "mathematical_change": -0.002048108463317721,
+      "native_change": -0.0020481426395473163,
+      "floor": -0.025964293698725847,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 180,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 30,
+        "i1": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.031761712220667294,
+      "mathematical_change": -0.007617429966150959,
+      "native_change": -0.0076173278677933364,
+      "floor": -0.03153361520155908,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 180,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 30,
+        "i1": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.031761712220667294,
+      "mathematical_change": -0.005569321502833238,
+      "native_change": -0.005569185228246021,
+      "floor": -0.03153361520155908,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 24,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 30,
+        "naive": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.025661502089574177,
+      "mathematical_change": -0.0012697099016127072,
+      "native_change": -0.0012698849600717161,
+      "floor": -0.025579861948525896,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 24,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 30,
+        "bartowski": 32
+      },
+      "required_mismatches": 1,
+      "reference_excess": 0.018017251383754804,
+      "mathematical_change": -5.71344189527248e-05,
+      "native_change": -5.701917193252585e-05,
+      "floor": -0.018017132560968388,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.0625
+    },
+    {
+      "block": 24,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 31,
+        "unsloth": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.022882980561005798,
+      "mathematical_change": -0.002315014702053546,
+      "native_change": -0.002315026770912648,
+      "floor": -0.02280134041995752,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 24,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 32,
+        "unsloth": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.022882980561005798,
+      "mathematical_change": -0.008471550206529215,
+      "native_change": -0.008471809475544585,
+      "floor": -0.02280134041995752,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.0625
+    },
+    {
+      "block": 24,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 32,
+        "i1": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.023387631234749646,
+      "mathematical_change": -0.008976200880273063,
+      "native_change": -0.008976445164204134,
+      "floor": -0.023305991093701368,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.0625
+    },
+    {
+      "block": 24,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 30,
+        "i1": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.023387631234749646,
+      "mathematical_change": -0.0005046506737438474,
+      "native_change": -0.0005046356886595486,
+      "floor": -0.023305991093701368,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 57,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 29,
+        "naive": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.02229637724948528,
+      "mathematical_change": -0.002748766053679625,
+      "native_change": -0.0027489096509562307,
+      "floor": -0.02216024714657074,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.03125
+    },
+    {
+      "block": 57,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 31,
+        "bartowski": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.01687329915234094,
+      "mathematical_change": -0.0042656783855882915,
+      "native_change": -0.004265324260702172,
+      "floor": -0.016816947686682102,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 57,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 29,
+        "unsloth": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.020691853418046566,
+      "mathematical_change": -0.0015459015917326634,
+      "native_change": -0.0015458192438671848,
+      "floor": -0.020635501952387728,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.0625
+    },
+    {
+      "block": 57,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 31,
+        "unsloth": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.020691853418046566,
+      "mathematical_change": -0.0048648869665489135,
+      "native_change": -0.004864750798610783,
+      "floor": -0.020635501952387728,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 57,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 31,
+        "i1": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.02274680891976955,
+      "mathematical_change": -0.006919842468271898,
+      "native_change": -0.006919895990588767,
+      "floor": -0.02261067881685501,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 57,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 31,
+        "i1": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.02274680891976955,
+      "mathematical_change": -0.0020549555017229846,
+      "native_change": -0.0020551451919779847,
+      "floor": -0.02261067881685501,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 21,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 31,
+        "naive": 32
+      },
+      "required_mismatches": 1,
+      "reference_excess": 0.029972422852897647,
+      "mathematical_change": -0.0036728111091532084,
+      "native_change": -0.0036729598990226904,
+      "floor": -0.02996344320472692,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.03125
+    },
+    {
+      "block": 21,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 31,
+        "bartowski": 31
+      },
+      "required_mismatches": 2,
+      "reference_excess": 0.029936713508379578,
+      "mathematical_change": -0.008114390165256951,
+      "native_change": -0.008114223530625892,
+      "floor": -0.029877451924914412,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 21,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 30,
+        "unsloth": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.030058381531308374,
+      "mathematical_change": -0.005076441403220461,
+      "native_change": -0.005076565500809331,
+      "floor": -0.02992771035583345,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 21,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 30,
+        "unsloth": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.030058381531308374,
+      "mathematical_change": -0.0023218103121548906,
+      "native_change": -0.0023219514305928006,
+      "floor": -0.02992771035583345,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 21,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 30,
+        "i1": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.04745791082752786,
+      "mathematical_change": -0.019721339608374376,
+      "native_change": -0.01972136296021429,
+      "floor": -0.04732723965205293,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 21,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 30,
+        "i1": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.04745791082752786,
+      "mathematical_change": -0.017399529296219483,
+      "native_change": -0.01739941152962149,
+      "floor": -0.04732723965205293,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 292,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 28,
+        "naive": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.030656808110654604,
+      "mathematical_change": -0.000892614768056522,
+      "native_change": -0.0008927535560318934,
+      "floor": -0.030535752304912425,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.03125
+    },
+    {
+      "block": 292,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 28,
+        "bartowski": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.02852965044306725,
+      "mathematical_change": -0.00976599936588119,
+      "native_change": -0.009766072365384508,
+      "floor": -0.028480259154053084,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.0625
+    },
+    {
+      "block": 292,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 29,
+        "unsloth": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.03172987627474885,
+      "mathematical_change": -0.0031985624226034326,
+      "native_change": -0.003198636609377414,
+      "floor": -0.031608820469006677,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 292,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 30,
+        "unsloth": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.03172987627474885,
+      "mathematical_change": 4.000001479584584e-05,
+      "native_change": 3.9938672620604975e-05,
+      "floor": -0.031608820469006677,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 292,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 30,
+        "i1": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.029604352487937153,
+      "mathematical_change": 0.0021655238016075463,
+      "native_change": 0.0021655794978276822,
+      "floor": -0.029483296682194977,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 292,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 29,
+        "i1": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.029604352487937153,
+      "mathematical_change": 0.0021255237868117007,
+      "native_change": 0.002125640825207077,
+      "floor": -0.029483296682194977,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 314,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 27,
+        "naive": 28
+      },
+      "required_mismatches": 5,
+      "reference_excess": 0.033488709082841094,
+      "mathematical_change": 0.0004817402630009413,
+      "native_change": 0.00048210506577468375,
+      "floor": -0.0334550179604612,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.03125
+    },
+    {
+      "block": 314,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 29,
+        "bartowski": 30
+      },
+      "required_mismatches": 3,
+      "reference_excess": 0.023696521052640418,
+      "mathematical_change": -0.006135541165935105,
+      "native_change": -0.006135460194805686,
+      "floor": -0.023692556198538686,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.03125
+    },
+    {
+      "block": 314,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 26,
+        "unsloth": 26
+      },
+      "required_mismatches": 7,
+      "reference_excess": 0.027709752473701537,
+      "mathematical_change": 0.0008998369699849016,
+      "native_change": 0.0008998517728293253,
+      "floor": -0.027490109098737715,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 314,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 29,
+        "unsloth": 26
+      },
+      "required_mismatches": 7,
+      "reference_excess": 0.027709752473701537,
+      "mathematical_change": -0.003686041739843342,
+      "native_change": -0.0036859668875244968,
+      "floor": -0.027490109098737715,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.09375
+    },
+    {
+      "block": 314,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 29,
+        "i1": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.03248320100084916,
+      "mathematical_change": -0.008459490266990966,
+      "native_change": -0.008459339211940468,
+      "floor": -0.03246704926172007,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 314,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 26,
+        "i1": 29
+      },
+      "required_mismatches": 4,
+      "reference_excess": 0.03248320100084916,
+      "mathematical_change": -0.004773448527147624,
+      "native_change": -0.004773372324415971,
+      "floor": -0.03246704926172007,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.09375
+    },
+    {
+      "block": 4,
+      "pair": "target/naive",
+      "rows": 32,
+      "matches": {
+        "target": 27,
+        "naive": 28
+      },
+      "required_mismatches": 5,
+      "reference_excess": 0.026583557094280216,
+      "mathematical_change": -0.0037923959856579173,
+      "native_change": -0.0037924402168785466,
+      "floor": -0.02645097366856565,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.03125
+    },
+    {
+      "block": 4,
+      "pair": "target-B/bartowski",
+      "rows": 32,
+      "matches": {
+        "target-B": 31,
+        "bartowski": 28
+      },
+      "required_mismatches": 5,
+      "reference_excess": 0.022052068082891913,
+      "mathematical_change": -0.007155122316446551,
+      "native_change": -0.007155025254602412,
+      "floor": -0.02191948465717735,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.09375
+    },
+    {
+      "block": 4,
+      "pair": "target-U/unsloth",
+      "rows": 32,
+      "matches": {
+        "target-U": 28,
+        "unsloth": 27
+      },
+      "required_mismatches": 6,
+      "reference_excess": 0.027104365972126284,
+      "mathematical_change": -0.006368002852943673,
+      "native_change": -0.006368053113466719,
+      "floor": -0.026872127066185483,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.03125
+    },
+    {
+      "block": 4,
+      "pair": "oct-bartowski/unsloth",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 27,
+        "unsloth": 27
+      },
+      "required_mismatches": 6,
+      "reference_excess": 0.027104365972126284,
+      "mathematical_change": -0.0029295916915535133,
+      "native_change": -0.002929625268398749,
+      "floor": -0.026872127066185483,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 4,
+      "pair": "oct-bartowski/i1",
+      "rows": 32,
+      "matches": {
+        "oct-bartowski": 27,
+        "i1": 27
+      },
+      "required_mismatches": 6,
+      "reference_excess": 0.026192124233292244,
+      "mathematical_change": -0.002017349952719473,
+      "native_change": -0.0020171806626697432,
+      "floor": -0.025959885327351443,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    },
+    {
+      "block": 4,
+      "pair": "unsloth/i1",
+      "rows": 32,
+      "matches": {
+        "unsloth": 27,
+        "i1": 27
+      },
+      "required_mismatches": 6,
+      "reference_excess": 0.026192124233292244,
+      "mathematical_change": 0.0009122417388340402,
+      "native_change": 0.0009124446057290057,
+      "floor": -0.025959885327351443,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": 0.0
+    }
+  ],
+  "pooled": [
+    {
+      "pair": "target/naive",
+      "rows": 512,
+      "matches": {
+        "target": 460,
+        "naive": 476
+      },
+      "required_mismatches": 39,
+      "reference_excess": 0.02968058325275961,
+      "mathematical_change": -9.345835271395944e-05,
+      "native_change": -9.350829112231743e-05,
+      "floor": -0.0296537689031579,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.03125
+    },
+    {
+      "pair": "target-B/bartowski",
+      "rows": 512,
+      "matches": {
+        "target-B": 481,
+        "bartowski": 486
+      },
+      "required_mismatches": 29,
+      "reference_excess": 0.027791157647444675,
+      "mathematical_change": -0.01053856841889209,
+      "native_change": -0.010538510567512515,
+      "floor": -0.027780467809551776,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.009765625
+    },
+    {
+      "pair": "target-U/unsloth",
+      "rows": 512,
+      "matches": {
+        "target-U": 465,
+        "unsloth": 474
+      },
+      "required_mismatches": 41,
+      "reference_excess": 0.029516250161392376,
+      "mathematical_change": -0.0036300528935807063,
+      "native_change": -0.003630016377568933,
+      "floor": -0.029485111614684218,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": false,
+      "agreement_loss": 0.017578125
+    },
+    {
+      "pair": "oct-bartowski/unsloth",
+      "rows": 512,
+      "matches": {
+        "oct-bartowski": 484,
+        "unsloth": 474
+      },
+      "required_mismatches": 41,
+      "reference_excess": 0.029516250161392376,
+      "mathematical_change": 0.0003214163743088185,
+      "native_change": 0.0003214354101494924,
+      "floor": -0.029485111614684218,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.01953125
+    },
+    {
+      "pair": "oct-bartowski/i1",
+      "rows": 512,
+      "matches": {
+        "oct-bartowski": 484,
+        "i1": 471
+      },
+      "required_mismatches": 44,
+      "reference_excess": 0.03300638769377732,
+      "mathematical_change": -0.0031687211580761227,
+      "native_change": -0.0031686940590282954,
+      "floor": -0.03296733493390079,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.025390625
+    },
+    {
+      "pair": "unsloth/i1",
+      "rows": 512,
+      "matches": {
+        "unsloth": 474,
+        "i1": 471
+      },
+      "required_mismatches": 44,
+      "reference_excess": 0.03300638769377732,
+      "mathematical_change": -0.0034901375323849416,
+      "native_change": -0.003490129469177788,
+      "floor": -0.03296733493390079,
+      "guarantees_at_allowance": false,
+      "guarantees_at_observed_change": false,
+      "native_kl_pass": true,
+      "native_joint_pass": true,
+      "agreement_loss": -0.005859375
+    }
+  ]
+}
