@@ -2,9 +2,11 @@
 import ctypes
 from decimal import Decimal as D, getcontext
 from fractions import Fraction as Q
+import hashlib
 import itertools
 import math
-import struct
+import os
+from pathlib import Path
 
 getcontext().prec=78
 V,N=248320,147838
@@ -28,6 +30,25 @@ def type_log(m):
     lo=(base+(D(2)*D("3.14159265358979323846264")).ln()/2+1/(12*x+1))/D(2).ln()-D("1e-60")
     up=(base+(D(2)*D("3.14159265358979323846265")).ln()/2+1/(12*x))/D(2).ln()+D("1e-60")
     assert int(lo)==int(up)
+    # Cross-check the floor by prime valuations and a balanced integer product.
+    sieve=bytearray([1])*(V+1)
+    for p in range(2,math.isqrt(V)+1):
+        if sieve[p]:sieve[p*p::p]=bytes((V-p*p)//p+1)
+    def valuation(n,p):
+        total=0
+        while n:
+            n//=p
+            total+=n
+        return total
+    powers=[]
+    for p in range(2,V+1):
+        if sieve[p]:
+            exponent=valuation(V,p)-hi*valuation(k+1,p)-(m-hi)*valuation(k,p)
+            assert exponent>=0
+            if exponent:powers.append(p**exponent)
+    while len(powers)>1:
+        powers=[powers[j]*powers[j+1] for j in range(0,len(powers)-1,2)]+(powers[-1:] if len(powers)%2 else [])
+    assert powers[0].bit_length()-1==int(lo)
     return lo,up
 
 
@@ -132,7 +153,9 @@ def small_geometry():
 
 
 if __name__=="__main__":
-    assert crt.fegetround()==0
+    binary=Path(os.environ["SystemRoot"])/"System32/ucrtbase.dll"
+    assert hashlib.sha256(binary.read_bytes()).hexdigest()=="dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+    assert crt.fegetround()==0 and crt._controlfp(0,0)==0x8001f
     print("unrestricted floor/total/step/gap",unrestricted())
     print("bounded rate/total/partition-upper/log-inputs/f32-log/gap/half",bounded())
     print("six-coordinate ordered assignments/minimum top-half ratio",small_geometry())
