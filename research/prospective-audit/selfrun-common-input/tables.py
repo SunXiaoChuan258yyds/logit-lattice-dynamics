@@ -200,7 +200,7 @@ def third_purchase():
             r["robust_teacher_calls"]] for key,group in times.items() for k,r in group.items()])
 
 
-def main():
+def main(*, public_menu=True, public_timing=True):
     rows, contrasts = controlled.read_stats(controlled.STATS)
     controlled.require(controlled.digest(calibration.HERE / "PROTOCOL.md") == calibration.PROTOCOL,
                        "Calibration protocol differs")
@@ -246,6 +246,7 @@ def main():
     third_purchase()
     publisher_table()
     load_replay("released_result_tables", "released-results.py").show(HERE, table, load_replay)
+    load_replay("public_workload_tables", "external-demand/paper_tables.py").show(HERE, table, load_replay, menu=public_menu, timing=public_timing)
 
 
 if __name__ == "__main__":
