@@ -1,0 +1,144 @@
+{
+  "menu_lock_sha256": "c23288a77f4c6da6e46ac8c77aebe09ef11f0c96cd2215c74ea154e03ef43c99",
+  "software_sha256": {
+    "llama-quantize.exe": "83d3375aba61ec5b13f957e59fe94ea7ee4177a39a4a3b619a00e810eb1834e2",
+    "llama-quantize-impl.dll": "4a7c0e56f1c9a2d47d5c9efd891995d4801a0c507eef44c2094357717a98c389",
+    "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171"
+  },
+  "families": {
+    "smol135": {
+      "reference_sha256": "f535f83ec568d040f88ddc04a199fa6da90923bbb41d4dcaed02caa924d6ef57",
+      "files": {
+        "early": {
+          "name": "smol135-early.gguf",
+          "bytes": 84649024,
+          "sha256": "0337422e0afaa49be4b0d2431fa1a161c6759625e08b7218ae2982391e745d8f",
+          "promoted_blocks": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "promoted_matrices": 28,
+          "promoted_elements": 14155776,
+          "tensor_types": {
+            "F32": 61,
+            "Q4_0": 183,
+            "Q8_0": 28
+          },
+          "tensor_payload_bytes": 82863360
+        },
+        "middle": {
+          "name": "smol135-middle.gguf",
+          "bytes": 84649024,
+          "sha256": "9e9739783f436d6005da7ce009dd2aecf9b33118313a4bfb1b857f88b2066280",
+          "promoted_blocks": [
+            13,
+            14,
+            15,
+            16
+          ],
+          "promoted_matrices": 28,
+          "promoted_elements": 14155776,
+          "tensor_types": {
+            "F32": 61,
+            "Q4_0": 183,
+            "Q8_0": 28
+          },
+          "tensor_payload_bytes": 82863360
+        },
+        "late": {
+          "name": "smol135-late.gguf",
+          "bytes": 84649024,
+          "sha256": "63928469e91384d802548acfa3ca8ffdc4f2bda37ec65d2be7af44cee81a9029",
+          "promoted_blocks": [
+            24,
+            25,
+            26,
+            27
+          ],
+          "promoted_matrices": 28,
+          "promoted_elements": 14155776,
+          "tensor_types": {
+            "F32": 61,
+            "Q4_0": 183,
+            "Q8_0": 28
+          },
+          "tensor_payload_bytes": 82863360
+        }
+      },
+      "pairwise_changed_named_payloads": {
+        "early-middle": 56,
+        "early-late": 56,
+        "middle-late": 56
+      }
+    },
+    "qwen05": {
+      "reference_sha256": "f1ad9d1174ce6ab47b584d522634c47e411b75bffdffd9a4e106e21e882392e5",
+      "files": {
+        "early": {
+          "name": "qwen05-early.gguf",
+          "bytes": 313906496,
+          "sha256": "1337668afae01e70c1d4ca6574d40fb67b42cb1711af7b0558877f92c30eb62a",
+          "promoted_blocks": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "promoted_matrices": 28,
+          "promoted_elements": 59637760,
+          "tensor_types": {
+            "F32": 121,
+            "Q4_0": 141,
+            "Q8_0": 28
+          },
+          "tensor_payload_bytes": 307958272
+        },
+        "middle": {
+          "name": "qwen05-middle.gguf",
+          "bytes": 313906496,
+          "sha256": "69ce693e9b91221a09dd1359dd77c325dc187296e1098b138d077398eaf323cb",
+          "promoted_blocks": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "promoted_matrices": 28,
+          "promoted_elements": 59637760,
+          "tensor_types": {
+            "F32": 121,
+            "Q4_0": 141,
+            "Q8_0": 28
+          },
+          "tensor_payload_bytes": 307958272
+        },
+        "late": {
+          "name": "qwen05-late.gguf",
+          "bytes": 313906496,
+          "sha256": "e7ab609d3b268b67e5b38e4e2022bee4ec1248266990720725dde763ace362dc",
+          "promoted_blocks": [
+            16,
+            17,
+            18,
+            19
+          ],
+          "promoted_matrices": 28,
+          "promoted_elements": 59637760,
+          "tensor_types": {
+            "F32": 121,
+            "Q4_0": 141,
+            "Q8_0": 28
+          },
+          "tensor_payload_bytes": 307958272
+        }
+      },
+      "pairwise_changed_named_payloads": {
+        "early-middle": 56,
+        "early-late": 56,
+        "middle-late": 56
+      }
+    }
+  }
+}
