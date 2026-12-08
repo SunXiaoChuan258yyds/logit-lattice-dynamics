@@ -1,0 +1,173 @@
+{
+  "C_hex": "0x1.7756a40000000p+3",
+  "active_mass": "4294967455/4294967296",
+  "candidate_negative": -60.625,
+  "compile_flags": [
+    "clang",
+    "-target",
+    "x86_64-pc-windows-msvc",
+    "-nostdinc",
+    "-ffreestanding",
+    "-fno-exceptions",
+    "-fno-rtti",
+    "-fno-fast-math",
+    "-ffp-contract=off",
+    "-O1",
+    "-c",
+    "score.cpp",
+    "-o",
+    "score.obj"
+  ],
+  "decoded_active_hex": "-0x1.7756a40000000p+3",
+  "exp_active_hex": "0x1.0e40660000000p-17",
+  "exp_negative_hex": "0x1.73581c0000000p-88",
+  "fixtures": [
+    {
+      "candidate_sha256": [
+        "f25e1219303f870524a894f1bd738120ab688a8c23ee100d974c59e8967bb83a",
+        "f2880df9382e64c380d7828f907bfd6a147bfd4ca97214b38df77a602fde4806"
+      ],
+      "counts": [
+        124160,
+        0
+      ],
+      "header_hex": "80008039a9d5ddc1",
+      "name": "all matches",
+      "native_kld": [
+        "485/8",
+        "0"
+      ],
+      "neutral": 0,
+      "row_sha256": "3a40e84405d079a594112726e0443212c22bd6d338cfcab9197a30f005304b08"
+    },
+    {
+      "candidate_sha256": [
+        "f2880df9382e64c380d7828f907bfd6a147bfd4ca97214b38df77a602fde4806",
+        "f25e1219303f870524a894f1bd738120ab688a8c23ee100d974c59e8967bb83a"
+      ],
+      "counts": [
+        0,
+        124160
+      ],
+      "header_hex": "80008039a9d5ddc1",
+      "name": "no matches",
+      "native_kld": [
+        "0",
+        "485/8"
+      ],
+      "neutral": 0,
+      "row_sha256": "3a40e84405d079a594112726e0443212c22bd6d338cfcab9197a30f005304b08"
+    },
+    {
+      "candidate_sha256": [
+        "c08991d462a57fda3dd59a2eeea32c26d5ff1e7e4a5b5ac5442d92a9e90b293c",
+        "64865c12a47f64e6fa75419deb90ef7d4eb4fd069f610ec103ffceb17bc08496"
+      ],
+      "counts": [
+        62080,
+        62080
+      ],
+      "header_hex": "80008039a9d5ddc1",
+      "name": "alternating agreements",
+      "native_kld": [
+        "485/16",
+        "485/16"
+      ],
+      "neutral": 0,
+      "row_sha256": "3a40e84405d079a594112726e0443212c22bd6d338cfcab9197a30f005304b08"
+    }
+  ],
+  "lambda_exact": "485/8",
+  "max_exact_sum_rows": 72545097090,
+  "max_post_division_contrast_error": "485/72057594037927936",
+  "pairs_per_row": 124160,
+  "scorer_dll_sha256": "49b9a940d370366d4b9614a18b2cc1843e631f0d8fb6acbcc49e49742d055e8b",
+  "term_at_negative": "1/2048",
+  "term_at_zero": "0",
+  "tiled": {
+    "d": 7,
+    "exact_mean_contrast": "53211/2048",
+    "menu_bits": [
+      1,
+      0,
+      1,
+      0,
+      1,
+      0,
+      1
+    ],
+    "remainder": 3,
+    "repeat": 53211,
+    "rows": [
+      {
+        "candidate_sha256": [
+          "6166ebe1fe0a6783cc0de7f7367d795d74c4205f0f62dce1231f0a661f5ab053",
+          "912f1a1c6e7fd8f154b415caa8d12d5ce48e3959db5e9f230c222c171e3a6b28"
+        ],
+        "counts": [
+          17738,
+          106422
+        ],
+        "header_hex": "80008039a9d5ddc1",
+        "name": "tiled row 1",
+        "native_kld": [
+          "8869/1024",
+          "53211/1024"
+        ],
+        "neutral": 0,
+        "row_sha256": "1f42111a93bd743dda651bbc5738660bba114b292636086da29e544f39797471"
+      },
+      {
+        "candidate_sha256": [
+          "4adc75412dc0ffc1d7a4a4a4782c00eacba3463833f1efb5eba963ef49e82518",
+          "ce70adfc1694d5c06f723d487828eb77d62a31bd144743f8de1b3c8a59af2ca8"
+        ],
+        "counts": [
+          124160,
+          0
+        ],
+        "header_hex": "80008039a9d5ddc1",
+        "name": "tiled row 2",
+        "native_kld": [
+          "485/8",
+          "0"
+        ],
+        "neutral": 0,
+        "row_sha256": "4d9d6ab7bdb7abb63fff0a942f17a69055c971beec58521ea709cc80b7e0bd81"
+      },
+      {
+        "candidate_sha256": [
+          "9866e39e11eae9fd3a0b47314d6c7be03367eaa5ff7d207af6fe8639012dd12a",
+          "a83ca43695ff8f947316e6ccc6448cb19f0163de8fbfc1a72d0f1b94e7ea0b76"
+        ],
+        "counts": [
+          124157,
+          0
+        ],
+        "header_hex": "80008039a9d5ddc1",
+        "name": "tiled row 3",
+        "native_kld": [
+          "124157/2048",
+          "0"
+        ],
+        "neutral": 3,
+        "row_sha256": "48f2421db9080777af2d846ff441de1149e85c2dd79ac5f995ddb8a7ebf82fe0"
+      }
+    ],
+    "sign_inner_product": 3,
+    "teacher_bits": [
+      0,
+      1,
+      1,
+      0,
+      1,
+      0,
+      1
+    ]
+  },
+  "ucrt_sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca",
+  "upper_bound_suppressed": "2950789955/5070602400912917605986812821504",
+  "upstream_sha256": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+  "vocabulary": 248320,
+  "writer_dll_sha256": "c98a335ab34b589bcfe23b4f3fc69e8d53bbf97f2ce6846577a6128057d792b1"
+}
