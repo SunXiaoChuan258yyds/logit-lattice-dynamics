@@ -1,5 +1,5 @@
 """Common-input tables 27–30, generated from compact checked records with the standard library."""
-from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR
+from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR, localcontext
 from fractions import Fraction
 import csv
 import gzip
@@ -19,9 +19,12 @@ CROSSOVER = "cross-evaluator/ephemeral/crossover"
 REQUIRED = {
     27: [f"{RANDOM}/{name}" for name in ("results.json","verification.json","archives.json","stochastic.rwc","nearest.rwc")],
     28: [f"{BOUNDS}/{name}" for name in ("bounded-machine.json","bounded-packing.json",
-                                         "random-writer/certificate.json","random-writer/random-lower/certificate.json")],
-    29: [f"{WHOLE}/{name}" for name in ("result.json","zstd.json","prediction.json","rows.csv.gz","chunks.json")],
-    30: [f"{CROSSOVER}/{name}" for name in ("measured.json","summary.json")],
+                                         "random-writer/certificate.json","random-writer/independent_check.py",
+                                         "random-writer/random-lower/certificate.json","random-writer/random-lower/audit.py")],
+    29: [f"{WHOLE}/{name}" for name in ("result.json","zstd.json","prediction.json","rows.csv.gz","chunks.json")]
+        + ["native-holdout/demand-evidence.json.gz"],
+    30: [f"{CROSSOVER}/{name}" for name in ("measured.json","summary.json","replay.py")]
+        + ["cross-evaluator/ephemeral/measured.json","cross-evaluator/ephemeral/compare.py","cross-evaluator/benchmark.py"],
 }
 
 
@@ -38,8 +41,31 @@ def check(ok, why):
         raise ValueError(why)
 
 
+def module(name, relative):
+    spec = importlib.util.spec_from_file_location(name,HERE/relative)
+    loaded = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(loaded)
+    return loaded
+
+
 def fraction(record):
     return Fraction(int(record["numerator"]),int(record["denominator"]))
+
+
+def integer_count_bits(n,k):
+    # Robbins' upper and lower bounds on log(n!). Both enclose the same integer bit count.
+    n,k,r = map(Decimal,(n,k,n-k))
+    pi = Decimal("3.141592653589793238462643383279")
+    core = sum(sign*(m+Decimal(".5"))*m.ln() for m,sign in ((n,1),(k,-1),(r,-1)))
+    def correction(x):
+        return Decimal(1)/x
+    floor = core-(2*(pi+Decimal("1e-30"))).ln()/2+correction(12*n+1)-correction(12*k)-correction(12*r)
+    ceil = core-(2*pi).ln()/2+correction(12*n)-correction(12*k+1)-correction(12*r+1)
+    # Decimal.ln is correctly rounded; at precision 80 these expressions are below 10^8 in magnitude.
+    lo = (floor/Decimal(2).ln()-Decimal("1e-50")).to_integral_value(rounding=ROUND_CEILING)
+    hi = (ceil/Decimal(2).ln()+Decimal("1e-50")).to_integral_value(rounding=ROUND_CEILING)
+    check(lo==hi,"binomial capacity integer is unresolved")
+    return int(lo)
 
 
 def random_accuracy(table):
@@ -99,11 +125,26 @@ def random_accuracy(table):
 def capacity(table):
     physical = read(f"{BOUNDS}/bounded-machine.json")
     packing = read(f"{BOUNDS}/bounded-packing.json")["deterministic"]
-    upper = read(f"{BOUNDS}/random-writer/certificate.json")["rates"]["310400"]
+    upper_cert = read(f"{BOUNDS}/random-writer/certificate.json")
+    upper = upper_cert["rates"]["310400"]
     randomized = read(f"{BOUNDS}/random-writer/random-lower/certificate.json")
     n,v = randomized["N"],randomized["V"]
     check((n,v)==(physical["rows"],physical["vocab"])==(147838,248320), "capacity witness dimensions")
     check(physical["archive_fixed_bits_lower"]==packing["joint_archive_bits_lower"],"deterministic capacity")
+    rate_check = module("core_count_certificate",f"{BOUNDS}/random-writer/independent_check.py")
+    with localcontext() as ctx:
+        ctx.prec = 80
+        q = 310400
+        cap = 101*q//100+v
+        rank_bits = integer_count_bits(v+cap,v)
+        sigma = (Decimal(71**2*v)/Decimal(4*q*q*n)).sqrt()
+        expected = Decimal(upper_cert["two_action_machine_bias"])+sigma/2
+        check((cap,rank_bits,rank_bits+64)==(upper["largest_sum"],upper["rank_bits"],upper["bits_per_row_with_mass64"])
+              and abs(expected-Decimal(upper["cantelli_expected_regret"]))<Decimal("1e-65") and
+              int(rate_check.packing_rate()*n*v)==packing["joint_archive_bits_lower"],"recomputed packing or integer code")
+    lower_check = module("core_random_lower",f"{BOUNDS}/random-writer/random-lower/audit.py")
+    delta = 2*lower_check.LAMBDA*Fraction(n+2,2**53-(n+2))
+    check(lower_check.bound(delta)==randomized["rounded_average"],"recomputed randomized lower bound")
     width = read("cross-evaluator/ranges.json")["row_bytes"]*8
     check(width==16*(v+v%2)+64, "native word/header accounting")
     low = randomized["rounded_average"]["smoothed_entropy"]["bits_at_least"]
@@ -183,9 +224,7 @@ def whole_archive(table):
 
 
 def crossover(table):
-    spec = importlib.util.spec_from_file_location("registered_crossover",HERE/CROSSOVER/"replay.py")
-    replay = importlib.util.module_from_spec(spec)
-    spec.loader.exec_module(replay)
+    replay = module("registered_crossover",f"{CROSSOVER}/replay.py")
     receipt = replay.reproduce()
     check(receipt==read(f"{CROSSOVER}/summary.json"), "crossed timing report differs from arm-level replay")
     def cell(x):

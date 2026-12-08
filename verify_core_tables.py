@@ -17,6 +17,7 @@ LEGACY = "fafd73c43c65d9ef77ab6202e0daed5b645ae8f8aa1d7a5bad4562a39a81f3f5"
 FIRST_24 = "9ca735da49d2355fa8340b468906f3a773ea580944fad9aa661a9e8ed45402d5"
 FIRST_26 = "e0bdfbd942107ae8952f8a856710efc29856606871cc3e754c6876e25402a9d8"
 FIRST_28 = "963b4c5ffd68f2069d2947fb7b1cf56bce18d40fd69faa4568973fdb3289b61e"
+CROSSOVER_TABLE = "7e7ff72aa57847774113de77f442f6606fda463a913a8ef3870687bcb41001f6"
 FIELDS = ("kld", "kld_history", "nll", "nll_base", "p_diff", "same_top",
           "nll2", "nll_base2", "nll_nll_base", "kld2", "p_diff2", "p_diff4")
 
@@ -133,6 +134,8 @@ def verify(through=30):
             check(digest(b"".join(sections[:28]))==FIRST_28,"the 28-table output changed")
     details = []
     for number,block in zip(numbers,sections):
+        if number==30:
+            check(digest(block)==CROSSOVER_TABLE,"crossed timing table output changed")
         title, *lines = block.decode("utf8").splitlines()
         rows = [line for line in lines if line.startswith("| ")]
         check(len(rows) >= 3 and all(line.endswith(" |") and line.count("|") == rows[0].count("|") for line in rows),
