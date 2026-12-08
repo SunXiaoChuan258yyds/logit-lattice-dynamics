@@ -1,0 +1,158 @@
+{
+  "context_size": 418,
+  "layouts": {
+    "IQ4_NL": {
+      "architecture": "gemma3",
+      "data_section_bytes": 235436544,
+      "data_section_sha256": "2662a5f7b891e349eefc70e0356a6a5c27e7ec5d7ac9abbd1aabe7d1af2b4947",
+      "shapes_sha256": "ace30eb0948735f30527ac91c151c8084db466d024b3358d83ce76998573da6f",
+      "tensor_count": 236,
+      "tensor_types_by_id": {
+        "0": 109,
+        "20": 108,
+        "7": 18,
+        "8": 1
+      },
+      "tokenizer_keys_sha256": "a29fcde937cc39b12848731ccb9a10023875a84764d53db0e6637371d95383f9"
+    },
+    "IQ4_XS": {
+      "architecture": "gemma3",
+      "data_section_bytes": 234330624,
+      "data_section_sha256": "dd211b38461e34a4968c7d8deb67d48f50a0aa34e697a2809e73e2a3e6da9817",
+      "shapes_sha256": "ace30eb0948735f30527ac91c151c8084db466d024b3358d83ce76998573da6f",
+      "tensor_count": 236,
+      "tensor_types_by_id": {
+        "0": 109,
+        "20": 72,
+        "23": 36,
+        "7": 18,
+        "8": 1
+      },
+      "tokenizer_keys_sha256": "a29fcde937cc39b12848731ccb9a10023875a84764d53db0e6637371d95383f9"
+    },
+    "Q3_K_M": {
+      "architecture": "gemma3",
+      "data_section_bytes": 235436544,
+      "data_section_sha256": "22632af57fe15901e737e04f50bbaae1d1ea322fbc56de2e294180991a6bd7ed",
+      "shapes_sha256": "ace30eb0948735f30527ac91c151c8084db466d024b3358d83ce76998573da6f",
+      "tensor_count": 236,
+      "tensor_types_by_id": {
+        "0": 109,
+        "12": 35,
+        "13": 1,
+        "20": 72,
+        "6": 16,
+        "7": 2,
+        "8": 1
+      },
+      "tokenizer_keys_sha256": "a29fcde937cc39b12848731ccb9a10023875a84764d53db0e6637371d95383f9"
+    },
+    "Q4_0": {
+      "architecture": "gemma3",
+      "data_section_bytes": 235047424,
+      "data_section_sha256": "395456ed8bf6b91d01458e0bdc96c02705e9e55110e9e4a37a1267cd132ac360",
+      "shapes_sha256": "ace30eb0948735f30527ac91c151c8084db466d024b3358d83ce76998573da6f",
+      "tensor_count": 236,
+      "tensor_types_by_id": {
+        "0": 109,
+        "2": 124,
+        "3": 2,
+        "8": 1
+      },
+      "tokenizer_keys_sha256": "a29fcde937cc39b12848731ccb9a10023875a84764d53db0e6637371d95383f9"
+    },
+    "Q4_1": {
+      "architecture": "gemma3",
+      "data_section_bytes": 241150464,
+      "data_section_sha256": "587c32d2f261cedad6ce335ca51407486af5a8f8a3fb619a52a9384918d21170",
+      "shapes_sha256": "ace30eb0948735f30527ac91c151c8084db466d024b3358d83ce76998573da6f",
+      "tensor_count": 236,
+      "tensor_types_by_id": {
+        "0": 109,
+        "3": 126,
+        "8": 1
+      },
+      "tokenizer_keys_sha256": "a29fcde937cc39b12848731ccb9a10023875a84764d53db0e6637371d95383f9"
+    },
+    "Q4_K_M": {
+      "architecture": "gemma3",
+      "data_section_bytes": 246587904,
+      "data_section_sha256": "ee21a4e483ebc715493a390809ce2207122cccec0c33aff9e6ff6731f7743734",
+      "shapes_sha256": "ace30eb0948735f30527ac91c151c8084db466d024b3358d83ce76998573da6f",
+      "tensor_count": 236,
+      "tensor_types_by_id": {
+        "0": 109,
+        "12": 27,
+        "14": 9,
+        "6": 81,
+        "8": 10
+      },
+      "tokenizer_keys_sha256": "a29fcde937cc39b12848731ccb9a10023875a84764d53db0e6637371d95383f9"
+    },
+    "Q4_K_S": {
+      "architecture": "gemma3",
+      "data_section_bytes": 243362304,
+      "data_section_sha256": "8001628819ada4f75c0028fbda75a128fec5532436577cb3b97a78c4941e4b6b",
+      "shapes_sha256": "ace30eb0948735f30527ac91c151c8084db466d024b3358d83ce76998573da6f",
+      "tensor_count": 236,
+      "tensor_types_by_id": {
+        "0": 109,
+        "12": 34,
+        "13": 2,
+        "6": 86,
+        "7": 4,
+        "8": 1
+      },
+      "tokenizer_keys_sha256": "a29fcde937cc39b12848731ccb9a10023875a84764d53db0e6637371d95383f9"
+    },
+    "teacher": {
+      "architecture": "gemma3",
+      "data_section_bytes": 536308224,
+      "data_section_sha256": "cf1f1672c29fc3cdb540e90d06761186bf3c2eacec690f42c2693c8eb4aff349",
+      "shapes_sha256": "ace30eb0948735f30527ac91c151c8084db466d024b3358d83ce76998573da6f",
+      "tensor_count": 236,
+      "tensor_types_by_id": {
+        "0": 109,
+        "30": 127
+      },
+      "tokenizer_keys_sha256": "a29fcde937cc39b12848731ccb9a10023875a84764d53db0e6637371d95383f9"
+    }
+  },
+  "native_binding_sha256": "f65fac783b50485e912d299e0e69df3775e01d77b13e4aed5f59a7aab6ba45bd",
+  "registration": "ab04696274d202a4fc8ce19fc82e6451434c62e1",
+  "rows_sha256": "7fa70ead5121fff1ccc719ccfb23097c7239b2368b4d65006431db5915d35ce3",
+  "runtime_binaries": {
+    "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+    "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+    "ggml-cpu-cannonlake.dll": "8e72e300bb239d2a9a628ccb628cc4e05945a831ebac994f4b7f1e083eada52d",
+    "ggml-cpu-cascadelake.dll": "7af1da01da550b3ef4cca7e4f15fb4bd600c6bb1eade1f59b1cfcb0c43cbf4bb",
+    "ggml-cpu-cooperlake.dll": "be675fef48f53a9d5eb9d0d320811e83749e98acf22a1c92b1be5d87e685c30f",
+    "ggml-cpu-haswell.dll": "8bf81f933ad049045fbf474c2dd42cc3b1dc90fc0d856a68be140af5794a87cc",
+    "ggml-cpu-icelake.dll": "7b834a8292817ef9da38afe304e8c8bcac87507682427823316beccfede49be7",
+    "ggml-cpu-ivybridge.dll": "bbc0d5a66692c327aa8edd4c0bb066362d684dd26aae45b587594368d7934441",
+    "ggml-cpu-piledriver.dll": "e788e7d601ce10b495dd0ce6a56ed8778cd9d080da3f1fdd0288bb36d1c08662",
+    "ggml-cpu-sandybridge.dll": "ec91aa79b0a2476617c9cc820e889cfc7e293d32b066403cd0bd6ad8933005d6",
+    "ggml-cpu-sapphirerapids.dll": "405ce9a4896629d6255ded59a7c428106f358a3e0169563156298b657df01969",
+    "ggml-cpu-skylakex.dll": "aa89e9345897ba7a09ce8eade983e84a776f0490fb22ce1a1813156411411a6f",
+    "ggml-cpu-sse42.dll": "0c706ae366f7a99d8a1a64ac3d401eba5235858c6620979e7a59d8afa7ef3001",
+    "ggml-cpu-x64.dll": "23b78297b65ed6b60f9dd1e561717ab2de6ea73c9e53ac60aa6edbb9133636d8",
+    "ggml-cpu-zen4.dll": "7e28a5b7d930a50bde57743e093c54b9bbf9683f209f22458267ac164563abb8",
+    "ggml-rpc.dll": "b26dbe20ebf387d536963e6d1d302c8040f4a437f793445bd41a623c9f051616",
+    "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+    "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40",
+    "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171"
+  },
+  "runtime_version": "b13032",
+  "sources_sha256": "21a71957a0227f80a45fb9e9cbbee4cb20dcc875f63f13acb2fd414aa7e933d0",
+  "vocabulary_only": true,
+  "weights": {
+    "IQ4_NL": "2933877d6d04b7aed75438e37aa63d5c4c510cd1c7090f966ca0ed17d16d2b90",
+    "IQ4_XS": "15839ef3bc3955fb4c69e6d67305fe72317e3871259e60cc3dd1e89905cc9979",
+    "Q3_K_M": "7ea83938f262937babbb29826de77f62d1418863d07b8450c8137aafde893ce0",
+    "Q4_0": "54e0b1fa1ea1e7418ff02c581d9f8ed55955a7948effcd119efd2f8181843393",
+    "Q4_1": "7aaf22d09ffdb38640bcf9aa2e92974fc127fd4ac9ff0b013be967b77cb98bdc",
+    "Q4_K_M": "c866c9f113f2e9aa2225c5997ede437392b8fa844ba5db9e4c77e315ffe20800",
+    "Q4_K_S": "51c2976fbe4eef7b9f73c9c1e8b28c067a0e04e640b548d735c8002eebb9ccd9",
+    "teacher": "12431770d3b3f56ecb6db14c3160a3119f1ded99b129ef656e9f05043ef12b8c"
+  }
+}
