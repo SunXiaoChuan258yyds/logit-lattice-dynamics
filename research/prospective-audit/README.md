@@ -6,7 +6,7 @@
 
 完整 35B 原生参考的逐行压缩实测从 665.91 MB 减至 371.88 MB。六份固定 4B 文件的全部 15 个候选对，都能从一份 917,536 字节的随机缓存认证赢家；另取十月发布的权重，先封存的数值预测与原生实测仅相差 1.62×10⁻⁷ nat，免费榜单也判对赢家。不同评分约定和来源文档的影响见[一页摘要](研究摘要.md)。
 
-历史冻结版本的前 34 张表可用 `--through 34` 重放。以 UTF-8、LF 换行输出时为 25,192 字节，SHA-256 为 `64e1878a3f29080d3ab267da8a788dd3e2ed5440c05b0e8bfc98265717277307`。从仓库根目录运行 `python -I -S -B -X utf8 verify_core_tables.py --tables` 可从归档数据重算核心表。[英文论文](../../paper/main.pdf) · [中文报告](中文报告.pdf) · [详细数据与复算](selfrun-common-input/REPORT.md) · [待复核问题](../../REVIEW_ISSUES.md)
+当前共 45 张核心表，UTF-8、LF 共 33,641 字节，SHA-256 为 `25d34476925413732a810a61933ec72f0832b1e18c5fa0b19ec390c6cebe89c4`。历史冻结版本的前 34 张表可用 `--through 34` 重放。以 UTF-8、LF 换行输出时为 25,192 字节，SHA-256 为 `64e1878a3f29080d3ab267da8a788dd3e2ed5440c05b0e8bfc98265717277307`。从仓库根目录运行 `python -I -S -B -X utf8 verify_core_tables.py --tables` 可从归档数据重算核心表。[英文论文](../../paper/main.pdf) · [中文报告](中文报告.pdf) · [详细数据与复算](selfrun-common-input/REPORT.md) · [待复核问题](../../REVIEW_ISSUES.md)
 
 ## 上一份 22 页冻结稿
 

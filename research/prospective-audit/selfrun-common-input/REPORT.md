@@ -21,6 +21,8 @@
 
 512 行教师输出都有唯一的首选词。单行改变首选词所需的最小 KL 超额中位数为 0.1041 nat，但如果候选可以在各位置独立变化，门槛只约束平均 KL，它能把错误集中到最便宜的若干行。减去参照模型本身相对最优分布的误差后，96 项逐段和 6 项合并对比，无一能由 KL 门槛推出一致率达标。96 项实际模型比较中有 26 项通过 KL、未通过一致率。[精确条件与逐项数据](external-demand/joint-release/margins/README.md)
 
+核心表可由 Python 标准库从归档数据复算，45 表共 33,641 字节，SHA-256 为 `25d34476925413732a810a61933ec72f0832b1e18c5fa0b19ec390c6cebe89c4`。[复算入口](../../../verify_core_tables.py) · [付费先导预报失败及逐遍读取](external-demand/native-holdout/paid-pilot/RESULTS.md) · [首次计时丢失与恢复](external-demand/native-holdout/paid-pilot/recovery-timing.json)
+
 ## 完整归档的实测成本
 
 完整 35B 参考含 25,500 个位置，原生文件 12,664,728,820 字节。下表各数均来自实际写入并完整逆向核验的文件。

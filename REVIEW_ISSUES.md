@@ -12,6 +12,8 @@
 
 - **少量抽查的强对照是什么。** 除恒保留、立即转换，还须算第一遍必需读取时免费测量转换尺寸、第二遍再决定的方案。27B 完整新档上，付费抽查在第 256 行才做决定，比按既有三次阈值免费转换多用 8,814,275 字节。把准确判断和抽查本身的净收益分别报告。[注册方案和各项成本](research/prospective-audit/selfrun-common-input/external-demand/native-holdout/paid-pilot/PROTOCOL.md)
 
+- **首次完整转换和计数的精确耗时。** 在完整逐行账本写出后，汇总步骤把已读取的文件长度当作函数调用，导致进程退出。原始档案、保评分档案、逐行包长和先导决策均已保存。首次运行的精确阶段耗时未保存，文件字节数仍可由实物及逐行账本独立核对。恢复时单独保存完整还原和逐遍读取回执。[运行与恢复说明](research/prospective-audit/selfrun-common-input/external-demand/native-holdout/paid-pilot/RUN.md)
+
 ## 25 页稿的两个实质问题
 
 两位回访评审均给 5/6，置信度 4/5，对应同一冻结提交 `b660d5744ae3f52b58c50b50f7b4be6311b9632a`。两份原评分别给出本地独立重算、未检查的实验及评分依据。[第一份原评](research/prospective-audit/reviews/2021585-returning-decision.md) · [第二份原评](research/prospective-audit/reviews/2021585-returning-menu.md)

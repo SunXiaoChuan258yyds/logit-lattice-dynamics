@@ -1,7 +1,7 @@
 """Paired gates and mismatch prices from the saved 512 mathematical-score rows; standard library."""
 from fractions import Fraction as F
 from hashlib import sha256
-from math import log1p
+from math import log1p, ulp
 from pathlib import Path
 from statistics import median
 import json
@@ -32,7 +32,9 @@ def summarize():
     for row in allrows:
         p,q = map(float.fromhex,row["top"])
         t=(p-q)/(p+q)
-        assert p>=q>0 and float.fromhex(row["kappa"])==p*log1p(t)+q*log1p(-t)
+        recomputed = p*log1p(t) + q*log1p(-t)
+        # Independent libm implementations may differ in the last rounded bit.
+        assert p>=q>0 and abs(float.fromhex(row["kappa"])-recomputed) <= 8*ulp(p+q)
     def certificate(pair,rows,orig):
         n=len(rows)
         a,b=pair.split("/")
