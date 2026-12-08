@@ -18,6 +18,7 @@ import numpy as np
 
 from acquire_whole import OID, SOURCE, STORE, digest, message
 from predict import DEMAND, HERE, ROOT, archive
+from stream_input import PREFIX as INGRESS_PREFIX, RAW_PREFIX, CHUNK, ingress, rawfile, release_chunk
 
 
 PARTS=STORE/"parts"
@@ -77,6 +78,22 @@ def check_build():
 
 def byte_range(offset,size):
     while True:
+        if (STORE/"migration.json").is_file():
+            if offset+size<=RAW_PREFIX:
+                with INGRESS_PREFIX.open("rb") as stream:
+                    stream.seek(offset)
+                    return archive.take(stream,size)
+            if offset<RAW_PREFIX or (offset-RAW_PREFIX)%CHUNK or size!=CHUNK:
+                raise ValueError("Unexpected chunk spool request")
+            index=(offset-RAW_PREFIX)//CHUNK
+            candidate=rawfile(index)
+            if candidate.is_file() and ingress(index).is_file():
+                data=candidate.read_bytes()
+                if len(data)!=size or hashlib.sha256(data).hexdigest()!=json.loads(ingress(index).read_bytes())["sha256"]:
+                    raise ValueError("Received chunk differs from its ingestion hash")
+                return data
+            time.sleep(3)
+            continue
         for path in (SOURCE,STORE/"source.download.part"):
             try:
                 if path.stat().st_size < offset+size:
@@ -100,6 +117,8 @@ def encode_chunk(dims,table,chunk,dll):
         rec=json.loads(meta.read_bytes())
         if all(path.stat().st_size==rec[m+"_bytes"] and digest(path)==rec[m+"_packet_sha256"]
                for path,m in zip(paths,MODELS)):
+            if (STORE/"migration.json").is_file():
+                release_chunk(chunk,rec)
             return rec
         raise ValueError(f"Invalid completed fragment {chunk}")
     size=dims.positions*dims.row_size
@@ -145,6 +164,8 @@ def encode_chunk(dims,table,chunk,dll):
         rec[m+"_packet_sha256"]=digest(path)
         rec[m+"_bytes"]=path.stat().st_size
     put(meta,rec)
+    if (STORE/"migration.json").is_file():
+        release_chunk(chunk,rec)
     message("chunk_encoded",chunk=chunk,rows=len(rows),f=rec["lossless_bytes"],e=rec["effective_bytes"],
             elapsed=rec["encode_wall"])
     return rec
@@ -190,7 +211,7 @@ def verify_restore(mode,head,table,dims,recs,expected):
     yield_to_benchmark()
     archive_path=STORE/(mode+".nka")
     restored=STORE/"verified-restore.native"
-    if shutil.disk_usage(STORE).free < dims.native_size+(512<<20):
+    if (STORE/"migration.json").is_file() or shutil.disk_usage(STORE).free < dims.native_size+(512<<20):
         # Keep the unchanged production parser, decompressor, footer and file
         # checks; replace only the destination transport with a checking stream.
         prefix=head+table
@@ -284,16 +305,28 @@ def main():
     assert np.all(ids>=0) and np.all(ids<dims.vocab)
     message("encoder_start",logical_cpu=cpu,tool_sha256=digest(APP),kernel_sha256=digest(STORE/"word-check.dll"))
     recs=[encode_chunk(dims,table,c,dll) for c in range(dims.chunks)]
-    while not SOURCE.is_file():
-        time.sleep(5)
-    if digest(SOURCE)!=OID:
-        raise ValueError("Source hash at close does not match the registered object")
+    if (STORE/"migration.json").is_file():
+        marker=STORE/"ingress-complete.json"
+        while not marker.is_file():
+            time.sleep(3)
+        received=json.loads(marker.read_bytes())
+        if (received["prefix_sha256"]!=hashlib.sha256(head+table).hexdigest() or received["bytes"]!=dims.native_size
+                or [r["sha256"] for r in received["chunks"]]!=[r["source_sha256"] for r in recs]):
+            raise ValueError("Acquisition and encoding records do not agree")
+    else:
+        while not SOURCE.is_file():
+            time.sleep(5)
+        if digest(SOURCE)!=OID:
+            raise ValueError("Source hash at close does not match the registered object")
     published={}
     for mode in MODELS:
         message("assembly",mode=mode)
         expected=assemble(mode,head,table,dims,recs)
         published[mode]=verify_restore(mode,head,table,dims,recs,expected)
         message("restored_verified",mode=mode,**expected)
+        if mode=="lossless" and (STORE/"migration.json").is_file():
+            message("original_verified",bytes=dims.native_size,sha256=OID,
+                    method="All ingress hashes matched; concatenated lossless restoration matched published complete SHA-256")
     from summarize import report
     report(recs,published,cpu,digest(STORE/"word-check.dll"))
 

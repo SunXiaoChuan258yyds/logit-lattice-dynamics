@@ -100,7 +100,7 @@ The observed strict payback thresholds are **{a['compressed_conversion_threshold
 |---:|---:|---:|---:|
 {chr(10).join(costs)}
 
-The pinned 1.1 portable reader restored both complete files. The restored lossless SHA-256 matched the published `{OID}`. The effective native restoration has SHA-256 `{data['archives']['effective']['restored_sha256']}`. All 25,500 positions passed byte-exact lossless reconstruction and the effective checks of row header, labeled target, padding, active IDs/values and first decoded maximum under separate FP32 operations, true FP32 FMA and the encoder's widened surrogate. The reference contained {data['active']['minimum']:,} to {data['active']['maximum']:,} unfused active coordinates per row. The row ledger reports all three active counts and first maxima. The test used the historical candidates only for the published demand count. [Physical file receipts](result.json), [100 chunk receipts](chunks.json), [all row checks](rows.csv.gz).
+Both physical archives were reopened. The v1.1 production restore function decoded every row into a separate per-chunk and whole-file SHA-256 sink. The restored lossless SHA-256 matched the published `{OID}`. The effective native restoration has SHA-256 `{data['archives']['effective']['restored_sha256']}`. All 25,500 positions passed byte-exact lossless reconstruction and the effective checks of row header, labeled target, padding, active IDs/values and first decoded maximum under separate FP32 operations, true FP32 FMA and the encoder's widened surrogate. The reference contained {data['active']['minimum']:,} to {data['active']['maximum']:,} unfused active coordinates per row. The row ledger reports all three active counts and first maxima. The test used the historical candidates only for the published demand count. [Physical file receipts](result.json), [100 chunk receipts](chunks.json), [all row checks](rows.csv.gz).
 
 Encoding and immediate row verification used {data['timing']['encode_cpu_s']:.1f} CPU seconds on one logical CPU, with {data['timing']['encode_wall_s']:.1f} seconds inside the chunk operations. These timings include both encoders and the extra decodes and sufficient-information checks. Verification and acquisition are outside the modeled serving-byte totals. [Reproduction code](whole.py).
 """
@@ -114,6 +114,11 @@ def report(recs,archives,cpu,kernel_sha):
                 tool_sha256=json.loads((HERE/"prediction.json").read_bytes())["tool_sha256"],
                 timing=dict(encode_cpu_s=sum(r["encode_cpu"] for r in recs),encode_wall_s=sum(r["encode_wall"] for r in recs),
                             transfer=next(r for r in reversed(events) if r["event"]=="original_verified")))
+    if (STORE/"migration.json").is_file():
+        data["ingestion"]=dict(migration=json.loads((STORE/"migration.json").read_bytes()),
+                               full_ingress=next(e for e in events if e["event"]=="ingress_complete"),
+                               consumed_chunk_duplicate_bytes=sum(e["bytes"] for e in events if e["event"]=="raw_chunk_released"),
+                               maximum_complete_raw_chunks_waiting=2)
     write_json(HERE/"result.json",data)
     render(data)
     finish_cleanup(recs,data)
