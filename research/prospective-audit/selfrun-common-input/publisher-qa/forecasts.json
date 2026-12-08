@@ -1,0 +1,673 @@
+{
+  "families": {
+    "lfm350": {
+      "candidate_sha256": {
+        "bartowski": "5ba3a685056a946ae9ae1a2fa492534ae82a4f38a22230cd34a1931830442de7",
+        "mradermacher": "1756d7c16397e68f5f91ae2d9218df67d792326db1b505c565bca39b83e07ce5",
+        "quantfactory": "5c7b5538e7e4b2da065d0f910e0a67d3e161ff3946a69a20adf1042945e5840e"
+      },
+      "capability": "AVX2",
+      "forecast_script_sha256": "46f1e6a0aa7f239ae71624127395891994ec12b3050b2a1f9760f7e91d3c04e3",
+      "packets_sha256": "9c6a0669f7ecc7b580414b1051ffa8499f181eeba342d58df61cb99481427b5f",
+      "reader_sha256": "c18d91b1b52bdec952b2a59e58bdc445d69e112a04ab4d11ba4d18aa3b1d981b",
+      "row_forecasts_sha256": "f6ec14d802186e63302e48185df4bbae4782198a0d4dbcd89319b286f5e6d23e",
+      "rows_sha256": "2f06f415bcd13513c4ce45391f332d8298ec2a1fac59c749ae2708610f45ee51",
+      "sparse_reader_sha256": "4a688e1a9eac43fad37e40ad44c5a008ad4e9e2c0338e0639523c349c5359af7",
+      "tiers": {
+        "4": {
+          "menu": {
+            "all_pairs_required": 3,
+            "anchor_pairs_required": 2,
+            "names": [
+              "bartowski",
+              "mradermacher",
+              "quantfactory"
+            ],
+            "picks": {
+              "anchored_midpoint": null,
+              "matched_qeval": "mradermacher",
+              "midpoint": "mradermacher",
+              "paired": null,
+              "separate": null,
+              "uniform_tail": "mradermacher"
+            },
+            "upper_regret": {
+              "paired": {
+                "bartowski": 0.3526498499913045,
+                "mradermacher": 0.16881147658253515,
+                "quantfactory": 1.0283834222332
+              },
+              "separate": {
+                "bartowski": 1.8774198618309594,
+                "mradermacher": 1.7019311199063825,
+                "quantfactory": 2.2863365602139702
+              }
+            }
+          },
+          "n": 48,
+          "native_bytes": 1575360,
+          "paired": {
+            "bartowski/mradermacher": [
+              -0.16881147658253515,
+              0.3526498499913045
+            ],
+            "bartowski/quantfactory": [
+              -0.9420611443497018,
+              -0.016345839574648052
+            ],
+            "mradermacher/quantfactory": [
+              -1.0283834222332,
+              -0.1057412258477906
+            ]
+          },
+          "point_contrasts": {
+            "matched_qeval": {
+              "bartowski/mradermacher": 0.08501371968892313,
+              "bartowski/quantfactory": -0.5220477345035953,
+              "mradermacher/quantfactory": -0.6070614541925184
+            },
+            "midpoint": {
+              "bartowski/mradermacher": 0.0886640426877241,
+              "bartowski/quantfactory": -0.3645415996200514,
+              "mradermacher/quantfactory": -0.4532056423077755
+            },
+            "uniform_tail": {
+              "bartowski/mradermacher": 0.08646305325577242,
+              "bartowski/quantfactory": -0.5261241515801665,
+              "mradermacher/quantfactory": -0.6125872048359389
+            }
+          },
+          "points": {
+            "matched_qeval": {
+              "bartowski": 0.6130627156134997,
+              "mradermacher": 0.5280489959245765,
+              "quantfactory": 1.135110450117095
+            },
+            "midpoint": {
+              "bartowski": 4.7702212203107806,
+              "mradermacher": 4.6815571776230565,
+              "quantfactory": 5.134762819930832
+            },
+            "uniform_tail": {
+              "bartowski": 4.343048156900615,
+              "mradermacher": 4.256585103644842,
+              "quantfactory": 4.869172308480781
+            }
+          },
+          "separate": {
+            "bartowski/mradermacher": [
+              -1.7019311199063825,
+              1.8774198618309594
+            ],
+            "bartowski/quantfactory": [
+              -2.1951833202311146,
+              1.2479985178712367
+            ],
+            "mradermacher/quantfactory": [
+              -2.2863365602139702,
+              1.1636630159295154
+            ]
+          },
+          "single_ce": {
+            "bartowski": [
+              3.5328333875807725,
+              5.319100009428876
+            ],
+            "mradermacher": [
+              3.441680147597917,
+              5.234764507487155
+            ],
+            "quantfactory": [
+              4.07110149155764,
+              5.728016707811887
+            ]
+          },
+          "sparse": {
+            "avx2": {
+              "bounds": {
+                "bartowski/mradermacher": [
+                  0.025445281177792316,
+                  0.14755496712165203
+                ],
+                "bartowski/quantfactory": [
+                  -0.6278869080354988,
+                  -0.42398775293702634
+                ],
+                "mradermacher/quantfactory": [
+                  -0.7127271723540409,
+                  -0.5121994661578647
+                ]
+              },
+              "pick": "mradermacher",
+              "status": "conditional",
+              "upper": {
+                "bartowski": 0.14755496712165203,
+                "mradermacher": 0.0,
+                "quantfactory": 0.7127271723540409
+              }
+            },
+            "offset": {
+              "bounds": {
+                "bartowski/mradermacher": [
+                  -0.08826185764462026,
+                  0.23231032905926824
+                ],
+                "bartowski/quantfactory": [
+                  -0.6734968296678147,
+                  -0.07474501399245226
+                ],
+                "mradermacher/quantfactory": [
+                  -0.749333766697148,
+                  -0.14121807464472994
+                ]
+              },
+              "pick": null,
+              "status": "ok",
+              "upper": {
+                "bartowski": 0.23231032905926824,
+                "mradermacher": 0.08826185764462026,
+                "quantfactory": 0.749333766697148
+              }
+            }
+          },
+          "topk_bytes": 1575360
+        },
+        "8": {
+          "menu": {
+            "all_pairs_required": 3,
+            "anchor_pairs_required": 2,
+            "names": [
+              "bartowski",
+              "mradermacher",
+              "quantfactory"
+            ],
+            "picks": {
+              "anchored_midpoint": "mradermacher",
+              "matched_qeval": "mradermacher",
+              "midpoint": "mradermacher",
+              "paired": "mradermacher",
+              "separate": null,
+              "uniform_tail": "mradermacher"
+            },
+            "upper_regret": {
+              "paired": {
+                "bartowski": 0.10138707306426499,
+                "mradermacher": 0.0,
+                "quantfactory": 0.6438819477846511
+              },
+              "separate": {
+                "bartowski": 0.21087445346349656,
+                "mradermacher": 0.03836166342299397,
+                "quantfactory": 0.7362916999297547
+              }
+            }
+          },
+          "n": 48,
+          "native_bytes": 3148224,
+          "paired": {
+            "bartowski/mradermacher": [
+              0.07109215978967254,
+              0.10138707306426499
+            ],
+            "bartowski/quantfactory": [
+              -0.5576903582730824,
+              -0.5039868734566649
+            ],
+            "mradermacher/quantfactory": [
+              -0.6438819477846511,
+              -0.5902438486069963
+            ]
+          },
+          "point_contrasts": {
+            "matched_qeval": {
+              "bartowski/mradermacher": 0.08569865474067395,
+              "bartowski/quantfactory": -0.5260945085690268,
+              "mradermacher/quantfactory": -0.6117931633097008
+            },
+            "midpoint": {
+              "bartowski/mradermacher": 0.08622719904062404,
+              "bartowski/quantfactory": -0.5219581583307331,
+              "mradermacher/quantfactory": -0.6081853573713571
+            },
+            "uniform_tail": {
+              "bartowski/mradermacher": 0.08659915344181535,
+              "bartowski/quantfactory": -0.5292313360388761,
+              "mradermacher/quantfactory": -0.6158304894806914
+            }
+          },
+          "points": {
+            "matched_qeval": {
+              "bartowski": 0.621136281346038,
+              "mradermacher": 0.5354376266053641,
+              "quantfactory": 1.1472307899150649
+            },
+            "midpoint": {
+              "bartowski": 4.276525545124362,
+              "mradermacher": 4.190298346083738,
+              "quantfactory": 4.798483703455095
+            },
+            "uniform_tail": {
+              "bartowski": 4.2911865086909815,
+              "mradermacher": 4.204587355249166,
+              "quantfactory": 4.820417844729858
+            }
+          },
+          "separate": {
+            "bartowski/mradermacher": [
+              -0.03836166342299397,
+              0.21087445346349656
+            ],
+            "bartowski/quantfactory": [
+              -0.6497148319317577,
+              -0.4118910410299054
+            ],
+            "mradermacher/quantfactory": [
+              -0.7362916999297547,
+              -0.497826963072411
+            ]
+          },
+          "single_ce": {
+            "bartowski": [
+              4.18668239653423,
+              4.310979981999729
+            ],
+            "mradermacher": [
+              4.100105528536233,
+              4.225044059957224
+            ],
+            "quantfactory": [
+              4.722871023029635,
+              4.836397228465987
+            ]
+          },
+          "sparse": {
+            "avx2": {
+              "bounds": {
+                "bartowski/mradermacher": [
+                  0.053875603387113384,
+                  0.11929549257754155
+                ],
+                "bartowski/quantfactory": [
+                  -0.5836530407235755,
+                  -0.47422971339532544
+                ],
+                "mradermacher/quantfactory": [
+                  -0.6693888943902133,
+                  -0.5616979794873779
+                ]
+              },
+              "pick": "mradermacher",
+              "status": "conditional",
+              "upper": {
+                "bartowski": 0.11929549257754155,
+                "mradermacher": 0.0,
+                "quantfactory": 0.6693888943902133
+              }
+            },
+            "offset": {
+              "bounds": {
+                "bartowski/mradermacher": [
+                  0.007815439148497859,
+                  0.15417202752531883
+                ],
+                "bartowski/quantfactory": [
+                  -0.5996881509081622,
+                  -0.3227139962632175
+                ],
+                "mradermacher/quantfactory": [
+                  -0.6820522239018771,
+                  -0.4018940431280566
+                ]
+              },
+              "pick": "mradermacher",
+              "status": "ok",
+              "upper": {
+                "bartowski": 0.15417202752531883,
+                "mradermacher": 0.0,
+                "quantfactory": 0.6820522239018771
+              }
+            }
+          },
+          "topk_bytes": 3147840
+        }
+      },
+      "torch": "2.6.0+cpu",
+      "width": 65536
+    },
+    "smol360": {
+      "candidate_sha256": {
+        "bartowski": "49a1226007408549b9cac6aef9314e53f1666679e94f1ecadd0c9326e8a8ad08",
+        "mradermacher": "cc7367f093fdd8959a4a210f9b376bfd4188396abff0eef67fe2e0e73a317dcc",
+        "quantfactory": "ad1a8988795af9fb78628541fe45da9f3dabfd87d1ee41ae3c20d7eb4d48a1a6"
+      },
+      "capability": "AVX2",
+      "forecast_script_sha256": "46f1e6a0aa7f239ae71624127395891994ec12b3050b2a1f9760f7e91d3c04e3",
+      "packets_sha256": "59fb92df818f999fab25a049d2f554ec17b3d40314a80d9e025fd28a61b324ed",
+      "reader_sha256": "c18d91b1b52bdec952b2a59e58bdc445d69e112a04ab4d11ba4d18aa3b1d981b",
+      "row_forecasts_sha256": "a3451250fa8d66083faa8ebdc5744ce022d66c991b9d37781b38cb2ce9fe08e7",
+      "rows_sha256": "332cc3cc2b025cdb7e10c876ec265957d624b2da2987a54737c7b93c5679b05a",
+      "sparse_reader_sha256": "4a688e1a9eac43fad37e40ad44c5a008ad4e9e2c0338e0639523c349c5359af7",
+      "tiers": {
+        "4": {
+          "menu": {
+            "all_pairs_required": 3,
+            "anchor_pairs_required": 2,
+            "names": [
+              "bartowski",
+              "mradermacher",
+              "quantfactory"
+            ],
+            "picks": {
+              "anchored_midpoint": "bartowski",
+              "matched_qeval": "bartowski",
+              "midpoint": "bartowski",
+              "paired": "bartowski",
+              "separate": null,
+              "uniform_tail": "bartowski"
+            },
+            "upper_regret": {
+              "paired": {
+                "bartowski": 0.0,
+                "mradermacher": 1.1850841231123685,
+                "quantfactory": 0.39075430011769996
+              },
+              "separate": {
+                "bartowski": 1.2814462414676073,
+                "mradermacher": 2.5211753566141155,
+                "quantfactory": 1.6847215566848621
+              }
+            }
+          },
+          "n": 48,
+          "native_bytes": 1182144,
+          "paired": {
+            "bartowski/mradermacher": [
+              -1.1850841231123685,
+              -0.557158729491374
+            ],
+            "bartowski/quantfactory": [
+              -0.39075430011769996,
+              -0.00031469185965036367
+            ],
+            "mradermacher/quantfactory": [
+              0.3619332562468216,
+              0.9984591226336021
+            ]
+          },
+          "point_contrasts": {
+            "matched_qeval": {
+              "bartowski/mradermacher": -0.835373112911249,
+              "bartowski/quantfactory": -0.19049019572341805,
+              "mradermacher/quantfactory": 0.644882917187831
+            },
+            "midpoint": {
+              "bartowski/mradermacher": -0.9924821280009373,
+              "bartowski/quantfactory": -0.21220456275877408,
+              "mradermacher/quantfactory": 0.7802775652421632
+            },
+            "uniform_tail": {
+              "bartowski/mradermacher": -0.8390873826413916,
+              "bartowski/quantfactory": -0.19233295727248612,
+              "mradermacher/quantfactory": 0.6467544253689055
+            }
+          },
+          "points": {
+            "matched_qeval": {
+              "bartowski": 0.13191239969438714,
+              "mradermacher": 0.9672855126056362,
+              "quantfactory": 0.3224025954178052
+            },
+            "midpoint": {
+              "bartowski": 3.30941755758124,
+              "mradermacher": 4.301899685582177,
+              "quantfactory": 3.521622120340014
+            },
+            "uniform_tail": {
+              "bartowski": 2.8384234633615346,
+              "mradermacher": 3.677510846002926,
+              "quantfactory": 3.0307564206340207
+            }
+          },
+          "separate": {
+            "bartowski/mradermacher": [
+              -2.5211753566141155,
+              0.7726299077368158
+            ],
+            "bartowski/quantfactory": [
+              -1.6847215566848621,
+              1.2814462414676073
+            ],
+            "mradermacher/quantfactory": [
+              -1.0074796741341505,
+              2.3527498077941953
+            ]
+          },
+          "single_ce": {
+            "bartowski": [
+              2.2060650162165207,
+              3.655936806504048
+            ],
+            "mradermacher": [
+              2.8833068987672323,
+              4.727240372830636
+            ],
+            "quantfactory": [
+              2.374490565036441,
+              3.8907865729013826
+            ]
+          },
+          "sparse": {
+            "avx2": {
+              "bounds": {
+                "bartowski/mradermacher": [
+                  -0.8686455089784755,
+                  -0.810260046280688
+                ],
+                "bartowski/quantfactory": [
+                  -0.2196536990926339,
+                  -0.1655480946735705
+                ],
+                "mradermacher/quantfactory": [
+                  0.610862794289848,
+                  0.6828787902970124
+                ]
+              },
+              "pick": "bartowski",
+              "status": "conditional",
+              "upper": {
+                "bartowski": 0.0,
+                "mradermacher": 0.8686455089784755,
+                "quantfactory": 0.2196536990926339
+              }
+            },
+            "offset": {
+              "bounds": {
+                "bartowski/mradermacher": [
+                  -1.0161691162441535,
+                  -0.7643519324919591
+                ],
+                "bartowski/quantfactory": [
+                  -0.2835855442659344,
+                  -0.0795139834447179
+                ],
+                "mradermacher/quantfactory": [
+                  0.5693199338730115,
+                  0.8489247518556087
+                ]
+              },
+              "pick": "bartowski",
+              "status": "ok",
+              "upper": {
+                "bartowski": 0.0,
+                "mradermacher": 1.0161691162441535,
+                "quantfactory": 0.2835855442659344
+              }
+            }
+          },
+          "topk_bytes": 1181952
+        },
+        "8": {
+          "menu": {
+            "all_pairs_required": 3,
+            "anchor_pairs_required": 2,
+            "names": [
+              "bartowski",
+              "mradermacher",
+              "quantfactory"
+            ],
+            "picks": {
+              "anchored_midpoint": "bartowski",
+              "matched_qeval": "bartowski",
+              "midpoint": "bartowski",
+              "paired": "bartowski",
+              "separate": "bartowski",
+              "uniform_tail": "bartowski"
+            },
+            "upper_regret": {
+              "paired": {
+                "bartowski": 0.0,
+                "mradermacher": 0.8613228230164403,
+                "quantfactory": 0.20562878425001213
+              },
+              "separate": {
+                "bartowski": 0.0,
+                "mradermacher": 0.9783672581287629,
+                "quantfactory": 0.31903028576347664
+              }
+            }
+          },
+          "n": 48,
+          "native_bytes": 2361792,
+          "paired": {
+            "bartowski/mradermacher": [
+              -0.8613228230164403,
+              -0.8239509464346595
+            ],
+            "bartowski/quantfactory": [
+              -0.20562878425001213,
+              -0.18108133855966835
+            ],
+            "mradermacher/quantfactory": [
+              0.6298553756814729,
+              0.6687318701075087
+            ]
+          },
+          "point_contrasts": {
+            "matched_qeval": {
+              "bartowski/mradermacher": -0.8381663137163824,
+              "bartowski/quantfactory": -0.1919639698466113,
+              "mradermacher/quantfactory": 0.646202343869771
+            },
+            "midpoint": {
+              "bartowski/mradermacher": -0.8511319189888731,
+              "bartowski/quantfactory": -0.19445331711591685,
+              "mradermacher/quantfactory": 0.6566786018729562
+            },
+            "uniform_tail": {
+              "bartowski/mradermacher": -0.8399454957131738,
+              "bartowski/quantfactory": -0.1930542816662264,
+              "mradermacher/quantfactory": 0.6468912140469474
+            }
+          },
+          "points": {
+            "matched_qeval": {
+              "bartowski": 0.13279743287165935,
+              "mradermacher": 0.9709637465880417,
+              "quantfactory": 0.32476140271827064
+            },
+            "midpoint": {
+              "bartowski": 2.808012035553127,
+              "mradermacher": 3.659143954542,
+              "quantfactory": 3.0024653526690437
+            },
+            "uniform_tail": {
+              "bartowski": 2.797490971082827,
+              "mradermacher": 3.6374364667960006,
+              "quantfactory": 2.9905452527490533
+            }
+          },
+          "separate": {
+            "bartowski/mradermacher": [
+              -0.9783672581287629,
+              -0.7070005678126371
+            ],
+            "bartowski/quantfactory": [
+              -0.31903028576347664,
+              -0.06786550177347504
+            ],
+            "mradermacher/quantfactory": [
+              0.5121376393334901,
+              0.7863343990709583
+            ]
+          },
+          "single_ce": {
+            "bartowski": [
+              2.7196177189203015,
+              2.843785076204631
+            ],
+            "mradermacher": [
+              3.5507856440172683,
+              3.6979849770490643
+            ],
+            "quantfactory": [
+              2.911650577978106,
+              3.038648004683778
+            ]
+          },
+          "sparse": {
+            "avx2": {
+              "bounds": {
+                "bartowski/mradermacher": [
+                  -0.8541230368254534,
+                  -0.8263256612039482
+                ],
+                "bartowski/quantfactory": [
+                  -0.2060471730290689,
+                  -0.18024200703644694
+                ],
+                "mradermacher/quantfactory": [
+                  0.6299744711490687,
+                  0.6642609693319594
+                ]
+              },
+              "pick": "bartowski",
+              "status": "conditional",
+              "upper": {
+                "bartowski": 0.0,
+                "mradermacher": 0.8541230368254534,
+                "quantfactory": 0.2060471730290689
+              }
+            },
+            "offset": {
+              "bounds": {
+                "bartowski/mradermacher": [
+                  -0.9058731988122528,
+                  -0.8090710667568433
+                ],
+                "bartowski/quantfactory": [
+                  -0.22756121509417576,
+                  -0.14901822252681912
+                ],
+                "mradermacher/quantfactory": [
+                  0.6158778063592576,
+                  0.7226094127351781
+                ]
+              },
+              "pick": "bartowski",
+              "status": "ok",
+              "upper": {
+                "bartowski": 0.0,
+                "mradermacher": 0.9058731988122528,
+                "quantfactory": 0.22756121509417576
+              }
+            }
+          },
+          "topk_bytes": 2361600
+        }
+      },
+      "torch": "2.6.0+cpu",
+      "width": 49152
+    }
+  },
+  "inputs_sha256": "048e622588303af62a4a9ea8d5cff9dfe1d7a0990196ad7b716f0bb7b533ccf4"
+}
