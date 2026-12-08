@@ -56,11 +56,16 @@ def old_rows():
             i=j-r["first"];data[j]=memoryview(blob)[i*W:(i+1)*W]
     assert len(data)==32;return data,charge
 
-def evaluate(name):
+def evaluate(name,compare=False):
     sample=read(HERE/"sample.json");source=read(HERE/"source.json");obj=sample["candidates"][name]
     receipt=HERE/(name+".json")
+    expected={}
     if receipt.exists():
-        previous=read(receipt);assert file_hash(HERE/previous["ledger"])==previous["ledger_sha256"];return
+        previous=read(receipt);path=HERE/previous["ledger"]
+        assert file_hash(path)==previous["ledger_sha256"]
+        if not compare:return
+        expected={b["chunk"]:b for b in json.loads(gzip.decompress(path.read_bytes()))}
+    elif compare:raise ValueError("Forward verification needs the recorded score ledger")
     weight=BLOCK/"raw/i1.gguf" if name=="i1" else OCT/"raw/october-bartowski.gguf" if name=="oct-bartowski" else DEPOT/"weights"/(obj["sha256"]+".gguf")
     assert weight.stat().st_size==obj["size"] and file_hash(weight)==obj["sha256"]
     backend=ROOT.parent/"native-cache/bin"
@@ -104,7 +109,7 @@ def evaluate(name):
             del oldz,ys
             for c in sample["blocks"]:
                 ck=folder/f"{c}.json"
-                if ck.exists():
+                if ck.exists() and not compare:
                     previous=read(ck);assert previous["model_sha256"]==obj["sha256"];chunks.append(previous);continue
                 js=sample["positions"][str(c)];segs=sorted((s for s in source["segments"] if s["chunk"]==c),key=lambda s:s["first"])
                 assert [s["first"] for s in segs]==js[::4]
@@ -124,9 +129,14 @@ def evaluate(name):
                 assert [r["position"] for r in observations]==js
                 rec=dict(chunk=c,model_sha256=obj["sha256"],decode_wall=wall,decode_cpu=cpu,scoring_wall=perf_counter()-t,
                          scoring_cpu=process_time()-p,native_encoded_read_bytes=encoded,independent_scalar_checks=12,positions=observations)
-                freeze(ck,rec);chunks.append(rec);print(name,c,round(wall,2),flush=True)
+                if compare:
+                    if rec["positions"]!=expected[c]["positions"]:raise ValueError(f"Frozen per-position fields or hashes differ for {name}/{c}")
+                else:freeze(ck,rec)
+                chunks.append(rec);print(name,c,round(wall,2),flush=True)
             machine_meta=machine.metadata
     finally:model.close()
+    if compare:
+        print("Verified every full-precision row hash and native scalar for",name,flush=True);return
     body=json.dumps(chunks,separators=(",",":"),allow_nan=False).encode();path=HERE/(name+"-rows.json.gz")
     comp=gzip.compress(body,compresslevel=9,mtime=0)
     if path.exists():assert gzip.decompress(path.read_bytes())==body
@@ -147,6 +157,8 @@ if __name__=="__main__":
     process=C.c_void_p(-1)
     if not kernel.SetPriorityClass(process,0x4000) or kernel.GetPriorityClass(process)!=0x4000:
         raise OSError("Could not select below-normal process priority")
-    for name in sys.argv[1:] or NAMES:
+    args=sys.argv[1:];compare="--verify-forward" in args
+    if compare:args.remove("--verify-forward")
+    for name in args or NAMES:
         if name not in NAMES:raise ValueError(name)
-        evaluate(name)
+        evaluate(name,compare=compare)

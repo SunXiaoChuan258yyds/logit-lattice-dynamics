@@ -23,8 +23,9 @@ def restore(blob):
 def download():
     sample=read(HERE/"sample.json");spec=(HERE/"sample.json").relative_to(ROOT).as_posix()
     assert subprocess.check_output(["git","show","ff6b8d7:"+spec],cwd=ROOT)==(HERE/"sample.json").read_bytes()
-    if (HERE/"source.json").exists():
-        manifest=read(HERE/"source.json")
+    manifest=read(HERE/"source.json") if (HERE/"source.json").exists() else None
+    pinned={r["file"]:r for r in manifest["segments"]} if manifest else {}
+    if manifest and all((STORE/r["file"]).exists() for r in manifest["segments"]):
         for row in manifest["segments"]:
             payload=(STORE/row["file"]).read_bytes();native=restore(payload)
             assert sha256(payload).hexdigest()==row["compressed_sha256"]
@@ -65,6 +66,10 @@ def download():
         if receipt.exists():
             r=read(receipt);assert file_hash(file)==r["compressed_sha256"] and sha256(restore(file.read_bytes())).hexdigest()==r["native_sha256"]
             return r
+        if file.exists() and name in pinned:
+            r=pinned[name];blob=file.read_bytes()
+            assert sha256(blob).hexdigest()==r["compressed_sha256"] and sha256(restore(blob)).hexdigest()==r["native_sha256"]
+            return r
         if file.exists():raise ValueError("Unreceipted native fragment retained")
         native=fetch(c,j,a,b);t=time.perf_counter()
         encoded=min((b"N"+zlib.compress(native,6), b"P"+zlib.compress(native[::2]+native[1::2],6)),key=len)
@@ -72,10 +77,18 @@ def download():
         temp=file.with_suffix(".tmp");temp.write_bytes(encoded);temp.replace(file)
         r=dict(chunk=c,first=j,offset=a,bytes=len(native),native_sha256=sha256(native).hexdigest(),
                file=name,compressed_bytes=len(encoded),compressed_sha256=sha256(encoded).hexdigest(),coding_wall=time.perf_counter()-t)
+        if manifest:
+            original=pinned[name]
+            for k in ("native_sha256","compressed_sha256","offset","bytes","compressed_bytes"):assert original[k]==r[k]
+            r=original
         freeze(receipt,r);return r
     t=time.perf_counter();cpu=time.process_time()
     tasks=[(c,j) for c in sample["blocks"] for j in sample["positions"][str(c)][::4]]
     with ThreadPoolExecutor(4) as pool:rows=list(pool.map(get,tasks))
+    if manifest:
+        assert rows==manifest["segments"]
+        print("Missing source ranges reacquired against all frozen hashes.")
+        return
     e=[json.loads(l) for l in events.read_text().splitlines()]
     assert len(rows)==256 and len(set(a["offset"] for a in rows))==256 and sum(x["bytes"] for x in rows)==508567552
     freeze(HERE/"source.json",dict(sample_commit="ff6b8d7",source_oid=source["sha256"],segments=rows,
