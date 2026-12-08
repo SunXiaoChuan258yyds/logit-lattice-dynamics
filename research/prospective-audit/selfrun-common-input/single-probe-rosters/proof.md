@@ -1,0 +1,16 @@
+# Exact pooling loss on a fixed workload
+
+There are $D$ equally probable documents and $m$ requests on each document. Each request is certified by mixed only, pure only, both or neither. Write $(a,b,t,w)$ for these pooled integer counts, which sum to $Dm$. A batch draws $k$ distinct requests without replacement on a single uniformly chosen document. It pays one teacher rerun exactly when some request fails. Define $\Delta_k$ as expected pure calls minus expected mixed calls. The buyer observes the entire population table for a single paired request, along with $D,m$, but does not know which entries are grouped into documents.
+
+**Proposition.** Write $y_+=\max(0,y)$. Set
+$$
+ U(a,b,t,w)=\max_{0\le x\le\min(D,a,\lfloor(a+t)/m\rfloor)}
+ \left[x-\left\lceil\frac{(b-(m-1)[a+w-\max(x,mx-t)])_+}{m}\right\rceil\right],
+$$
+where $x$ ranges over integers. Then the sharp full-batch endpoints are $-U(b,a,t,w)/D$ and $U(a,b,t,w)/D$. Values between the endpoints need not all be attainable for fixed $D$. For one request the difference is known exactly and equals $(a-b)/(Dm)$.
+
+**Proof.** A document contributes $+1$ to the full-batch numerator when all its requests are accepted by mixed and at least one is accepted only by mixed. A negative document has the opposite property. Suppose an actual allocation has $x$ positive documents. Their $mx$ entries use at least $i=\max(x,mx-t)$ mixed-only cells. In the other documents, at most $s=a+w-i$ entries can protect a pure-only cell from falling in a negative document. Each protected document with $h$ such entries has room for at most $m-h\le (m-1)h$ pure-only cells. Thus at least $\lceil(b-(m-1)s)_+/m\rceil$ documents must be negative.
+
+For the reverse inequality take any admissible $x$. Put exactly $i$ mixed-only entries and $mx-i$ both entries into $x$ documents with at least one mixed-only entry in each. Spread the $s$ remaining protective entries (mixed-only or neither) over as many of the other $D-x$ documents as possible. If $s\ge D-x$ all are protected. Otherwise each of $s$ protected documents can absorb $m-1$ pure-only cells. Fill as many available places in the protected documents as necessary with pure-only cells, then pack the excess pure-only cells into as few unprotected documents as possible. Fill all remaining places with both entries. This attains the stated minimum number of negative documents and at least $x$ positives. Maximizing gives the upper bound exactly. Swapping readers proves the lower bound. The constructions also cover $m=1$, empty groups and tied readers.
+
+For any $1\le k\le m$ a document of type $(a_j,b_j,t_j,w_j)$ contributes $g_k=\binom{a_j+t_j}{k}-\binom{b_j+t_j}{k}$ in units of $1/[D\binom{m}{k}]$, with $\binom{r}{k}=0$ for $r<k$. Among four-part compositions of $m$, choose one type, subtract it from the remaining tally, and optimize $g_k$ plus the result for the remaining documents. Induction proves this finite recurrence is sharp in both directions and its chosen rows exhibit attainability. The full-batch formula costs $O(D)$ integer operations and is checked independently against exhaustive attainable tallies. Correlated requests and exact equal document weights are allowed. The result measures fallback incidence, regardless of the cost of one forward or of downstream model quality.
