@@ -96,17 +96,21 @@ def run(output_path=None):
                         start,cs=perf_counter(),process_time()
                         opened=([open_packet(mode,q.read_bytes(),v) for q in paths] if reuse=="shared" else None)
                         ran=[]
+                        single_client_s={}
                         for n in names:
+                            client_start=perf_counter()
                             for k,(j,t,q) in enumerate(zip(jj,targets,paths)):
                                 record=opened[k] if opened is not None else open_packet(mode,q.read_bytes(),v)
                                 ran.append((n,j,score(oracle,mode,record,zs[n][k],t)))
+                            single_client_s[n]=perf_counter()-client_start
                         wall,cpu=perf_counter()-start,process_time()-cs
                         for n,j,found in ran:
                             expected=truths[n][c,j]
                             if any(np.float64(x).tobytes()!=np.float64(expected[k]).tobytes() for k,x in found.items()):
                                 raise ValueError("Timed scorer changed output")
                         results.append(dict(repeat=rep,chunk=c,mode=mode,reuse=reuse,writer=writer,
-                                            wall_s=wall,cpu_s=cpu,candidate_scores=len(ran)))
+                                            wall_s=wall,cpu_s=cpu,candidate_scores=len(ran),
+                                            client_wall_s=single_client_s))
             print("Finished timed repetition",rep+1,flush=True)
         cpu_end=system_cpu()
         host_busy=(None if not cpu_begin or not cpu_end or cpu_end[1]<=cpu_begin[1] else

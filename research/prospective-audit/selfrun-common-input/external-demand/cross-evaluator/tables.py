@@ -39,10 +39,31 @@ def q95(xs):
     return [q(.025),q(.975)]
 
 
+def public_metrics():
+    manifest=read("objects.json")
+    suffixes=("q4_k","q4_k_m","q4_k-b","q4_k_m-bartowski","q4_k-u","q4_k_m-unsloth")
+    rows={}
+    for name,suffix in zip((name for pair in PAIRS for name in pair),suffixes,strict=True):
+        record=manifest["records"][f"scores/Qwen3.5-4B-{suffix}.ppx"]
+        lines=record["metrics"]
+        def historical(prefix):
+            line,=(s for s in lines if s.startswith(prefix))
+            return float(line.split(":",1)[1].split()[0].strip("%"))
+        rows[name]=dict(kld=historical("Mean    KLD"),ppl=historical("Mean PPL(Q)"),
+                        nll_pearson=historical("Cor(")/100,
+                        weight_bytes=manifest["objects"][name]["size"],source=record["url"])
+    return rows
+
+
+def winner(a, b, v, w):
+    return a if v < w else b if w < v else None
+
+
 def results():
     frame=read("ranges.json")
     chunks=frame["chunks"]
     rows={}
+    historical=public_metrics()
     for pair in PAIRS:
         for n in pair:
             obj=read("scores/"+n+".json")
@@ -69,8 +90,13 @@ def results():
             bb=metrics(add(rows[b][c] for c in idx))
             bs.append([x-y for x,y in zip(aa,bb)])
         ci=[q95(xs) for xs in zip(*bs)]
-        table.append(dict(pair=[a,b],metrics=["native_kld","ppl","nll_pearson","top1"],sample=[ma,mb],
-              difference=delta,paired_chunk_95=ci,full=[metrics(rows[a]["full"]),metrics(rows[b]["full"])]))
+        pa,pb=historical[a],historical[b]
+        full=[metrics(rows[a]["full"]),metrics(rows[b]["full"])]
+        decisions=dict(sample=winner(a,b,ma[0],mb[0]),one_chunk=winner(a,b,full[0][0],full[1][0]),
+                       full_corpus_lookup=winner(a,b,pa["kld"],pb["kld"]),all_targeted=a,
+                       larger_file=winner(a,b,-pa["weight_bytes"],-pb["weight_bytes"]))
+        table.append(dict(pair=[a,b],historical=[pa,pb],decisions=decisions,metrics=["native_kld","ppl","nll_pearson","top1"],sample=[ma,mb],
+              difference=delta,paired_chunk_95=ci,full=full))
     return table
 
 
@@ -83,6 +109,7 @@ def costs():
     for reuse in ("separate","shared"):
         for mode in ("native","effective","service"):
             rec=[]
+            single=[]
             for c in chunks:
                 ds=[];ws=[];bs=[];ms=[]
                 for rep in range(3):
@@ -92,12 +119,28 @@ def costs():
                     ds.append(gap)
                     ws.append(rm["writer"]["wall_s"])
                     bs.append(base["wall_s"]);ms.append(rm["wall_s"])
+                if reuse=="separate":
+                    # The six clients each pay their own read and decode in this arm.
+                    # Each individual endpoint compares one request with paying one whole writer.
+                    for name in by[0,c,mode,reuse]["client_wall_s"]:
+                        values=[]
+                        for rep in range(3):
+                            base=by[rep,c,"raw",reuse]
+                            arm=by[rep,c,mode,reuse]
+                            values.append(base["client_wall_s"][name]-arm["client_wall_s"][name]-arm["writer"]["wall_s"])
+                        single.append(median(values))
                 gain=median([a-b for a,b in zip(ds,ws)])
                 rec.append(dict(chunk=c,gain_s=gain,recurrent_s=median(ds),writer_s=median(ws),
                                 raw_s=median(bs),format_s=median(ms)))
             r=random.Random(20261208)
             ci=q95([median(x["gain_s"] for x in r.choices(rec,k=len(rec))) for _ in range(10000)])
-            printed.append(dict(reuse=reuse,layout=mode,positives=sum(x["gain_s"]>0 for x in rec),n=len(rec),
+            scan_s=math.fsum(x["recurrent_s"] for x in rec)
+            writer_s=math.fsum(x["writer_s"] for x in rec)
+            cycles=(math.floor(writer_s/scan_s)+1 if scan_s>0 else None)
+            printed.append(dict(reuse=reuse,layout=mode,summed_recurrent_advantage_s=scan_s,
+                first_positive_six_candidate_cycles_pooled=cycles,
+                single_client=(dict(median_net_s=median(single),positive=sum(x>0 for x in single),
+                   total=len(single)) if single else None),positives=sum(x["gain_s"]>0 for x in rec),n=len(rec),
                 median_net_s=median(x["gain_s"] for x in rec),paired_chunk_95=ci,
                 sum_median_read_s=sum(x["format_s"] for x in rec),sum_median_direct_s=sum(x["raw_s"] for x in rec),
                 sum_median_writer_s=sum(x["writer_s"] for x in rec),units="one six-candidate batch per four-position chunk"))
