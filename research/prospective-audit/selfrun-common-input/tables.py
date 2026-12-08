@@ -109,6 +109,39 @@ def mixed_table_row(scope, counts):
 
 
 
+def paid_header_table():
+    bitmap = load_replay("identity_control", "census/mixed-record/bitmap/replay.py")
+    native = load_replay("paid_header_control", "census/native-header-control/replay.py")
+    rows = []
+    for family in controlled.FAMILIES:
+        matched = bitmap.collect("census", family)
+        decisions, _ = native.collect("census", family)
+        methods = native.summarize(decisions)["methods"]
+        for mode in ("offset", "avx2"):
+            counts = [sum(row[i] <= controlled.GAMMA for row in matched["all", mode]) for i in range(4)]
+            rows.append([family, mode, len(decisions), methods["native"]["old"], methods["native"]["new"],
+                         counts[0], counts[1], methods["indexed_"+mode]["new"],
+                         counts[2], counts[3], methods["bitmap_"+mode]["new"]])
+    table("Eight-bit storage with compact token IDs and the paid normalizer",
+          ["Family", "Sparse kernel", "Menus", "Native scale", "Native two fields", "Sparse ID64",
+           "Mixed ID64 scale", "Mixed ID64 two fields", "Sparse bitmap", "Mixed bitmap scale",
+           "Mixed bitmap two fields"], rows)
+
+
+def heldout_layout_table():
+    study = load_replay("heldout_layout", "heldout-layout/header-control/portable.py")
+    decisions = study.original_menu_rows()
+    keys = ("bitmap.offset", "bitmapmix.offset", "bitmap.avx2", "bitmapmix.avx2", "native8")
+    rows = []
+    for family in study.FAMILIES:
+        for panel in study.PANELS:
+            group = [r for r in decisions if (r["family"], r["panel"]) == (family, panel)]
+            counts = [sum(bool(r["eligible"][key]) for r in group) for key in keys]
+            rows.append([family, panel, len(group), *counts])
+    table("Registered transfer to nine feed-forward projection recipes",
+          ["Teacher", "Source", "Menus", "Pure offset", "Mixed offset", "Pure AVX2", "Mixed AVX2", "Native"], rows)
+
+
 def publisher_table():
     records = json.loads((HERE / "publisher-qa/rows-results.json").read_bytes())
     results = json.loads((HERE / "publisher-qa/results.json").read_bytes())
@@ -168,6 +201,8 @@ def main():
           ["Family", "Bits", "Menus", "Packet + 0 files", "Packet + 3 files", "Packet + 6 files",
            "Only measured, 0 / 3 / 6 files"], calibrated)
     packet_tables()
+    paid_header_table()
+    heldout_layout_table()
     publisher_table()
 
 

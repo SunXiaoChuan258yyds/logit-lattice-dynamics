@@ -66,7 +66,16 @@ def plot(initial, output):
     from matplotlib.ticker import FixedLocator
     plt.rcParams.update({"font.size":8.5,"axes.spines.right":False,"axes.spines.top":False,
                          "pdf.fonttype":42,"font.family":"DejaVu Sans"})
-    palette=[("native","#555555",":"),("sparse","#0072B2","--"),("mixed","#A33813","-")]
+    palette=[("sparse","#0072B2","--","Sparse, 64-bit IDs"),
+             ("mixed","#AD5020","--","Mixed, 64-bit IDs"),
+             ("bitmap_pure","#0072B2","-","Sparse, bitmap"),
+             ("bitmap_mixed","#AD5020",":","Mixed, bitmap")]
+    for family,rows in initial.items():
+        encoded=read(HERE/"bitmap"/("census-"+family+".json"))["thresholds"]["all"]
+        for key,row in rows.items():
+            for kind in ("pure","mixed"):
+                for contract in ("offset","avx2"):
+                    row["bitmap_"+kind+"_"+contract]=encoded[key][kind][contract]
     fig,axes=plt.subplots(2,2,figsize=(6.65,3.8),sharex=True,sharey=True)
     max_x = max(v for family in initial.values() for row in family.values() for v in row.values())
     left=0.;right=10**math.ceil(math.log10(max_x))
@@ -74,26 +83,33 @@ def plot(initial, output):
         n=len(data)
         axes[0,col].set_title(("SmolLM2-135M" if col==0 else "Qwen2.5-0.5B")+f"   ({n} menus)",fontsize=9.5)
         for ax,m in zip(axes[:,col],("offset","avx2")):
-            for name,color,style in palette:
-                key=name if name=="native" else name+"_"+m
+            for name,color,style,description in palette:
+                key=name+"_"+m
                 vals=sorted(row[key] for row in data.values())
                 steps=[(v,len(list(g))) for v,g in groupby(vals)]
-                cumulative=0;xs=[left];ys=[0.]
+                cumulative=sum(hits for x,hits in steps if x==0.)
+                xs=[left];ys=[n-cumulative]
                 for x,hits in steps:
-                    cumulative+=hits;xs.append(x);ys.append(100.*cumulative/n)
-                xs.append(right);ys.append(100.)
-                ax.step(xs,ys,where="post",label={"native":"Native","sparse":"Sparse","mixed":"Mixed"}[name],
+                    if x==0.:
+                        continue
+                    cumulative+=hits;xs.append(x);ys.append(n-cumulative)
+                xs.append(right);ys.append(ys[-1])
+                ax.step(xs,ys,where="post",label=description,
                         color=color,linestyle=style,linewidth=1.4)
             ax.axvline(1e-4,color="#222222",linewidth=.65,alpha=.7,zorder=0)
             ax.set_xscale("symlog",linthresh=1e-4,linscale=.8)
-            ax.set_xlim(left,right);ax.set_ylim(-2,102)
-            ax.set_yticks([0,25,50,75,100]);ax.grid(axis="y",linewidth=.35,color=".83")
+            ax.set_xlim(left,right)
+            ax.set_yscale("symlog",linthresh=1,linscale=.7)
+            ax.set_ylim(-.18,180)
+            counts=[0,1,5,20,100]
+            ax.set_yticks(counts,[str(x) for x in counts])
+            ax.grid(axis="y",linewidth=.35,color=".83")
             ticks=[x for x in (0.,1e-4,1e-3,1e-2,1e-1,1.) if x<=right];ax.xaxis.set_major_locator(FixedLocator(ticks))
             ax.set_xticks(ticks,["0" if x==0 else f"$10^{{{round(math.log10(x))}}}$" for x in ticks])
-    axes[0,0].set_ylabel("Offset only\nCertified (%)");axes[1,0].set_ylabel("AVX2 contract\nCertified (%)")
+    axes[0,0].set_ylabel("Offset only\nUncertified menus");axes[1,0].set_ylabel("AVX2 contract\nUncertified menus")
     fig.supxlabel("Allowed excess forward KL (nat / position)",fontsize=9,y=.09)
     handles,labels=axes[0,0].get_legend_handles_labels()
-    fig.legend(handles,labels,loc="lower center",bbox_to_anchor=(.51,-.01),ncol=3,frameon=False)
+    fig.legend(handles,labels,loc="lower center",bbox_to_anchor=(.51,-.01),ncol=4,frameon=False)
     fig.subplots_adjust(left=.13,right=.961,top=.91,bottom=.25,wspace=.16,hspace=.19)
     fig.savefig(output,metadata={"Title":"Fixed-budget certificate coverage over all regret tolerances",
                                 "Author":"","CreationDate":None,"ModDate":None})

@@ -1,0 +1,1265 @@
+{
+  "audit": {
+    "census/qwen05": {
+      "checked_final_scope_pair_intervals": 375,
+      "checked_row_pair_intervals": 9000,
+      "pairs_per_row": 75,
+      "row_minimum_dense_slack": {
+        "bitmap_avx2": 6.699009506203751e-06,
+        "bitmap_offset": 6.699009506203751e-06,
+        "indexed_avx2": 1.679676110867903e-05,
+        "indexed_offset": 1.679676110867903e-05,
+        "native": 0.000953821291966377
+      },
+      "rows": 24,
+      "rows_by_format_and_header_condition": {
+        "bitmap": {
+          "admitted": 24
+        },
+        "indexed": {
+          "admitted": 24
+        },
+        "native": {
+          "admitted": 24
+        }
+      },
+      "scope_widths": {
+        "bitmap_avx2": {
+          "pair_scopes": 75,
+          "strictly_narrower": 75
+        },
+        "bitmap_offset": {
+          "pair_scopes": 75,
+          "strictly_narrower": 75
+        },
+        "indexed_avx2": {
+          "pair_scopes": 75,
+          "strictly_narrower": 75
+        },
+        "indexed_offset": {
+          "pair_scopes": 75,
+          "strictly_narrower": 75
+        },
+        "native": {
+          "pair_scopes": 75,
+          "strictly_narrower": 75
+        }
+      },
+      "seconds": {
+        "cpu": 187.84375,
+        "wall": 192.70362769999974
+      },
+      "total_record_bytes": {
+        "bitmap": 3647184,
+        "indexed": 3646992,
+        "native": 3647184
+      }
+    },
+    "census/smol135": {
+      "checked_final_scope_pair_intervals": 735,
+      "checked_row_pair_intervals": 17640,
+      "pairs_per_row": 147,
+      "row_minimum_dense_slack": {
+        "bitmap_avx2": 2.2788151243250277e-05,
+        "bitmap_offset": 2.2788151243250277e-05,
+        "indexed_avx2": 6.311909806003442e-05,
+        "indexed_offset": 6.311909806003442e-05,
+        "native": 0.0007227487655341348
+      },
+      "rows": 24,
+      "rows_by_format_and_header_condition": {
+        "bitmap": {
+          "admitted": 24
+        },
+        "indexed": {
+          "admitted": 24
+        },
+        "native": {
+          "admitted": 24
+        }
+      },
+      "scope_widths": {
+        "bitmap_avx2": {
+          "pair_scopes": 147,
+          "strictly_narrower": 147
+        },
+        "bitmap_offset": {
+          "pair_scopes": 147,
+          "strictly_narrower": 147
+        },
+        "indexed_avx2": {
+          "pair_scopes": 147,
+          "strictly_narrower": 147
+        },
+        "indexed_offset": {
+          "pair_scopes": 147,
+          "strictly_narrower": 147
+        },
+        "native": {
+          "pair_scopes": 147,
+          "strictly_narrower": 147
+        }
+      },
+      "seconds": {
+        "cpu": 62.03125,
+        "wall": 63.52459100000033
+      },
+      "total_record_bytes": {
+        "bitmap": 1180368,
+        "indexed": 1180368,
+        "native": 1180368
+      }
+    },
+    "panel1/qwen05": {
+      "checked_final_scope_pair_intervals": 195,
+      "checked_row_pair_intervals": 360,
+      "pairs_per_row": 3,
+      "row_minimum_dense_slack": {
+        "bitmap_avx2": 2.9204061744897945e-05,
+        "bitmap_offset": 2.9204061744897945e-05,
+        "indexed_avx2": 7.39830586638018e-05,
+        "indexed_offset": 7.39830586638018e-05,
+        "native": 0.0007407462724705388
+      },
+      "rows": 24,
+      "rows_by_format_and_header_condition": {
+        "bitmap": {
+          "admitted": 24
+        },
+        "indexed": {
+          "admitted": 24
+        },
+        "native": {
+          "admitted": 24
+        }
+      },
+      "scope_widths": {
+        "bitmap_avx2": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "bitmap_offset": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "indexed_avx2": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "indexed_offset": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "native": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        }
+      },
+      "seconds": {
+        "cpu": 12.75,
+        "wall": 12.928494299999329
+      },
+      "total_record_bytes": {
+        "bitmap": 3647184,
+        "indexed": 3646992,
+        "native": 3647184
+      }
+    },
+    "panel1/smol135": {
+      "checked_final_scope_pair_intervals": 195,
+      "checked_row_pair_intervals": 360,
+      "pairs_per_row": 3,
+      "row_minimum_dense_slack": {
+        "bitmap_avx2": 1.485488462877444e-05,
+        "bitmap_offset": 1.485488462877444e-05,
+        "indexed_avx2": 4.5702236104956445e-05,
+        "indexed_offset": 4.5702236104956445e-05,
+        "native": 0.00024085475946030582
+      },
+      "rows": 24,
+      "rows_by_format_and_header_condition": {
+        "bitmap": {
+          "admitted": 24
+        },
+        "indexed": {
+          "admitted": 24
+        },
+        "native": {
+          "admitted": 24
+        }
+      },
+      "scope_widths": {
+        "bitmap_avx2": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "bitmap_offset": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "indexed_avx2": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "indexed_offset": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "native": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        }
+      },
+      "seconds": {
+        "cpu": 2.140625,
+        "wall": 2.1688332000003356
+      },
+      "total_record_bytes": {
+        "bitmap": 1180368,
+        "indexed": 1180368,
+        "native": 1180368
+      }
+    },
+    "panel2/qwen05": {
+      "checked_final_scope_pair_intervals": 195,
+      "checked_row_pair_intervals": 360,
+      "pairs_per_row": 3,
+      "row_minimum_dense_slack": {
+        "bitmap_avx2": 3.833280209780145e-07,
+        "bitmap_offset": 3.833280209780145e-07,
+        "indexed_avx2": 1.3174054114689095e-06,
+        "indexed_offset": 1.3174054114689095e-06,
+        "native": 8.514390187311312e-05
+      },
+      "rows": 24,
+      "rows_by_format_and_header_condition": {
+        "bitmap": {
+          "admitted": 24
+        },
+        "indexed": {
+          "admitted": 24
+        },
+        "native": {
+          "admitted": 24
+        }
+      },
+      "scope_widths": {
+        "bitmap_avx2": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "bitmap_offset": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "indexed_avx2": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "indexed_offset": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "native": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        }
+      },
+      "seconds": {
+        "cpu": 13.453125,
+        "wall": 13.828595799999675
+      },
+      "total_record_bytes": {
+        "bitmap": 3647184,
+        "indexed": 3646992,
+        "native": 3647184
+      }
+    },
+    "panel2/smol135": {
+      "checked_final_scope_pair_intervals": 195,
+      "checked_row_pair_intervals": 360,
+      "pairs_per_row": 3,
+      "row_minimum_dense_slack": {
+        "bitmap_avx2": 4.446808707459578e-09,
+        "bitmap_offset": 4.446808707459578e-09,
+        "indexed_avx2": 1.405448430700292e-08,
+        "indexed_offset": 1.405448430700292e-08,
+        "native": 2.7053180544975387e-05
+      },
+      "rows": 24,
+      "rows_by_format_and_header_condition": {
+        "bitmap": {
+          "admitted": 24
+        },
+        "indexed": {
+          "admitted": 24
+        },
+        "native": {
+          "admitted": 24
+        }
+      },
+      "scope_widths": {
+        "bitmap_avx2": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "bitmap_offset": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "indexed_avx2": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "indexed_offset": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        },
+        "native": {
+          "pair_scopes": 39,
+          "strictly_narrower": 39
+        }
+      },
+      "seconds": {
+        "cpu": 2.234375,
+        "wall": 2.298916400000053
+      },
+      "total_record_bytes": {
+        "bitmap": 1180368,
+        "indexed": 1180368,
+        "native": 1180368
+      }
+    }
+  },
+  "gamma": "1/10000",
+  "groups": {
+    "census": {
+      "menus": 468,
+      "methods": {
+        "bitmap_avx2": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 462,
+          "old": 462,
+          "unresolved": 6
+        },
+        "bitmap_offset": {
+          "extra_eligible_actions": 7,
+          "gains": 7,
+          "losses": 0,
+          "new": 462,
+          "old": 455,
+          "unresolved": 6
+        },
+        "indexed_avx2": {
+          "extra_eligible_actions": 4,
+          "gains": 4,
+          "losses": 0,
+          "new": 455,
+          "old": 451,
+          "unresolved": 13
+        },
+        "indexed_offset": {
+          "extra_eligible_actions": 18,
+          "gains": 18,
+          "losses": 0,
+          "new": 455,
+          "old": 437,
+          "unresolved": 13
+        },
+        "native": {
+          "extra_eligible_actions": 13,
+          "gains": 13,
+          "losses": 0,
+          "new": 386,
+          "old": 373,
+          "unresolved": 82
+        }
+      },
+      "pure_comparators": {
+        "pure_bitmap_avx2": 462,
+        "pure_bitmap_offset": 460,
+        "pure_indexed_avx2": 431,
+        "pure_indexed_offset": 330
+      },
+      "vs_native_two_headers": {
+        "bitmap_avx2": {
+          "both": 386,
+          "comparator_only": 0,
+          "mixed_only": 76,
+          "neither": 6
+        },
+        "bitmap_offset": {
+          "both": 386,
+          "comparator_only": 0,
+          "mixed_only": 76,
+          "neither": 6
+        },
+        "indexed_avx2": {
+          "both": 386,
+          "comparator_only": 0,
+          "mixed_only": 69,
+          "neither": 13
+        },
+        "indexed_offset": {
+          "both": 386,
+          "comparator_only": 0,
+          "mixed_only": 69,
+          "neither": 13
+        }
+      },
+      "vs_pure_same_layout": {
+        "bitmap_avx2": {
+          "both": 462,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 6
+        },
+        "bitmap_offset": {
+          "both": 460,
+          "comparator_only": 0,
+          "mixed_only": 2,
+          "neither": 6
+        },
+        "indexed_avx2": {
+          "both": 431,
+          "comparator_only": 0,
+          "mixed_only": 24,
+          "neither": 13
+        },
+        "indexed_offset": {
+          "both": 330,
+          "comparator_only": 0,
+          "mixed_only": 125,
+          "neither": 13
+        }
+      }
+    },
+    "census/qwen05": {
+      "menus": 125,
+      "methods": {
+        "bitmap_avx2": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 125,
+          "old": 125,
+          "unresolved": 0
+        },
+        "bitmap_offset": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 125,
+          "old": 125,
+          "unresolved": 0
+        },
+        "indexed_avx2": {
+          "extra_eligible_actions": 4,
+          "gains": 4,
+          "losses": 0,
+          "new": 125,
+          "old": 121,
+          "unresolved": 0
+        },
+        "indexed_offset": {
+          "extra_eligible_actions": 16,
+          "gains": 16,
+          "losses": 0,
+          "new": 125,
+          "old": 109,
+          "unresolved": 0
+        },
+        "native": {
+          "extra_eligible_actions": 4,
+          "gains": 4,
+          "losses": 0,
+          "new": 100,
+          "old": 96,
+          "unresolved": 25
+        }
+      },
+      "pure_comparators": {
+        "pure_bitmap_avx2": 125,
+        "pure_bitmap_offset": 125,
+        "pure_indexed_avx2": 125,
+        "pure_indexed_offset": 121
+      },
+      "vs_native_two_headers": {
+        "bitmap_avx2": {
+          "both": 100,
+          "comparator_only": 0,
+          "mixed_only": 25,
+          "neither": 0
+        },
+        "bitmap_offset": {
+          "both": 100,
+          "comparator_only": 0,
+          "mixed_only": 25,
+          "neither": 0
+        },
+        "indexed_avx2": {
+          "both": 100,
+          "comparator_only": 0,
+          "mixed_only": 25,
+          "neither": 0
+        },
+        "indexed_offset": {
+          "both": 100,
+          "comparator_only": 0,
+          "mixed_only": 25,
+          "neither": 0
+        }
+      },
+      "vs_pure_same_layout": {
+        "bitmap_avx2": {
+          "both": 125,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "bitmap_offset": {
+          "both": 125,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "indexed_avx2": {
+          "both": 125,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "indexed_offset": {
+          "both": 121,
+          "comparator_only": 0,
+          "mixed_only": 4,
+          "neither": 0
+        }
+      }
+    },
+    "census/smol135": {
+      "menus": 343,
+      "methods": {
+        "bitmap_avx2": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 337,
+          "old": 337,
+          "unresolved": 6
+        },
+        "bitmap_offset": {
+          "extra_eligible_actions": 7,
+          "gains": 7,
+          "losses": 0,
+          "new": 337,
+          "old": 330,
+          "unresolved": 6
+        },
+        "indexed_avx2": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 330,
+          "old": 330,
+          "unresolved": 13
+        },
+        "indexed_offset": {
+          "extra_eligible_actions": 2,
+          "gains": 2,
+          "losses": 0,
+          "new": 330,
+          "old": 328,
+          "unresolved": 13
+        },
+        "native": {
+          "extra_eligible_actions": 9,
+          "gains": 9,
+          "losses": 0,
+          "new": 286,
+          "old": 277,
+          "unresolved": 57
+        }
+      },
+      "pure_comparators": {
+        "pure_bitmap_avx2": 337,
+        "pure_bitmap_offset": 335,
+        "pure_indexed_avx2": 306,
+        "pure_indexed_offset": 209
+      },
+      "vs_native_two_headers": {
+        "bitmap_avx2": {
+          "both": 286,
+          "comparator_only": 0,
+          "mixed_only": 51,
+          "neither": 6
+        },
+        "bitmap_offset": {
+          "both": 286,
+          "comparator_only": 0,
+          "mixed_only": 51,
+          "neither": 6
+        },
+        "indexed_avx2": {
+          "both": 286,
+          "comparator_only": 0,
+          "mixed_only": 44,
+          "neither": 13
+        },
+        "indexed_offset": {
+          "both": 286,
+          "comparator_only": 0,
+          "mixed_only": 44,
+          "neither": 13
+        }
+      },
+      "vs_pure_same_layout": {
+        "bitmap_avx2": {
+          "both": 337,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 6
+        },
+        "bitmap_offset": {
+          "both": 335,
+          "comparator_only": 0,
+          "mixed_only": 2,
+          "neither": 6
+        },
+        "indexed_avx2": {
+          "both": 306,
+          "comparator_only": 0,
+          "mixed_only": 24,
+          "neither": 13
+        },
+        "indexed_offset": {
+          "both": 209,
+          "comparator_only": 0,
+          "mixed_only": 121,
+          "neither": 13
+        }
+      }
+    },
+    "natural-documents": {
+      "menus": 48,
+      "methods": {
+        "bitmap_avx2": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 48,
+          "old": 48,
+          "unresolved": 0
+        },
+        "bitmap_offset": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 48,
+          "old": 48,
+          "unresolved": 0
+        },
+        "indexed_avx2": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 48,
+          "old": 48,
+          "unresolved": 0
+        },
+        "indexed_offset": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 48,
+          "old": 48,
+          "unresolved": 0
+        },
+        "native": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 40,
+          "old": 40,
+          "unresolved": 8
+        }
+      },
+      "pure_comparators": {
+        "pure_bitmap_avx2": 48,
+        "pure_bitmap_offset": 48,
+        "pure_indexed_avx2": 47,
+        "pure_indexed_offset": 42
+      },
+      "vs_native_two_headers": {
+        "bitmap_avx2": {
+          "both": 40,
+          "comparator_only": 0,
+          "mixed_only": 8,
+          "neither": 0
+        },
+        "bitmap_offset": {
+          "both": 40,
+          "comparator_only": 0,
+          "mixed_only": 8,
+          "neither": 0
+        },
+        "indexed_avx2": {
+          "both": 40,
+          "comparator_only": 0,
+          "mixed_only": 8,
+          "neither": 0
+        },
+        "indexed_offset": {
+          "both": 40,
+          "comparator_only": 0,
+          "mixed_only": 8,
+          "neither": 0
+        }
+      },
+      "vs_pure_same_layout": {
+        "bitmap_avx2": {
+          "both": 48,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "bitmap_offset": {
+          "both": 48,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "indexed_avx2": {
+          "both": 47,
+          "comparator_only": 0,
+          "mixed_only": 1,
+          "neither": 0
+        },
+        "indexed_offset": {
+          "both": 42,
+          "comparator_only": 0,
+          "mixed_only": 6,
+          "neither": 0
+        }
+      }
+    },
+    "natural-documents/qwen05": {
+      "menus": 24,
+      "methods": {
+        "bitmap_avx2": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 24,
+          "old": 24,
+          "unresolved": 0
+        },
+        "bitmap_offset": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 24,
+          "old": 24,
+          "unresolved": 0
+        },
+        "indexed_avx2": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 24,
+          "old": 24,
+          "unresolved": 0
+        },
+        "indexed_offset": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 24,
+          "old": 24,
+          "unresolved": 0
+        },
+        "native": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 19,
+          "old": 19,
+          "unresolved": 5
+        }
+      },
+      "pure_comparators": {
+        "pure_bitmap_avx2": 24,
+        "pure_bitmap_offset": 24,
+        "pure_indexed_avx2": 24,
+        "pure_indexed_offset": 24
+      },
+      "vs_native_two_headers": {
+        "bitmap_avx2": {
+          "both": 19,
+          "comparator_only": 0,
+          "mixed_only": 5,
+          "neither": 0
+        },
+        "bitmap_offset": {
+          "both": 19,
+          "comparator_only": 0,
+          "mixed_only": 5,
+          "neither": 0
+        },
+        "indexed_avx2": {
+          "both": 19,
+          "comparator_only": 0,
+          "mixed_only": 5,
+          "neither": 0
+        },
+        "indexed_offset": {
+          "both": 19,
+          "comparator_only": 0,
+          "mixed_only": 5,
+          "neither": 0
+        }
+      },
+      "vs_pure_same_layout": {
+        "bitmap_avx2": {
+          "both": 24,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "bitmap_offset": {
+          "both": 24,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "indexed_avx2": {
+          "both": 24,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "indexed_offset": {
+          "both": 24,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        }
+      }
+    },
+    "natural-documents/smol135": {
+      "menus": 24,
+      "methods": {
+        "bitmap_avx2": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 24,
+          "old": 24,
+          "unresolved": 0
+        },
+        "bitmap_offset": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 24,
+          "old": 24,
+          "unresolved": 0
+        },
+        "indexed_avx2": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 24,
+          "old": 24,
+          "unresolved": 0
+        },
+        "indexed_offset": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 24,
+          "old": 24,
+          "unresolved": 0
+        },
+        "native": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 21,
+          "old": 21,
+          "unresolved": 3
+        }
+      },
+      "pure_comparators": {
+        "pure_bitmap_avx2": 24,
+        "pure_bitmap_offset": 24,
+        "pure_indexed_avx2": 23,
+        "pure_indexed_offset": 18
+      },
+      "vs_native_two_headers": {
+        "bitmap_avx2": {
+          "both": 21,
+          "comparator_only": 0,
+          "mixed_only": 3,
+          "neither": 0
+        },
+        "bitmap_offset": {
+          "both": 21,
+          "comparator_only": 0,
+          "mixed_only": 3,
+          "neither": 0
+        },
+        "indexed_avx2": {
+          "both": 21,
+          "comparator_only": 0,
+          "mixed_only": 3,
+          "neither": 0
+        },
+        "indexed_offset": {
+          "both": 21,
+          "comparator_only": 0,
+          "mixed_only": 3,
+          "neither": 0
+        }
+      },
+      "vs_pure_same_layout": {
+        "bitmap_avx2": {
+          "both": 24,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "bitmap_offset": {
+          "both": 24,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "indexed_avx2": {
+          "both": 23,
+          "comparator_only": 0,
+          "mixed_only": 1,
+          "neither": 0
+        },
+        "indexed_offset": {
+          "both": 18,
+          "comparator_only": 0,
+          "mixed_only": 6,
+          "neither": 0
+        }
+      }
+    },
+    "natural-panels": {
+      "menus": 4,
+      "methods": {
+        "bitmap_avx2": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 4,
+          "old": 4,
+          "unresolved": 0
+        },
+        "bitmap_offset": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 4,
+          "old": 4,
+          "unresolved": 0
+        },
+        "indexed_avx2": {
+          "extra_eligible_actions": 1,
+          "gains": 1,
+          "losses": 0,
+          "new": 4,
+          "old": 3,
+          "unresolved": 0
+        },
+        "indexed_offset": {
+          "extra_eligible_actions": 1,
+          "gains": 1,
+          "losses": 0,
+          "new": 4,
+          "old": 3,
+          "unresolved": 0
+        },
+        "native": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 2,
+          "old": 2,
+          "unresolved": 2
+        }
+      },
+      "pure_comparators": {
+        "pure_bitmap_avx2": 4,
+        "pure_bitmap_offset": 4,
+        "pure_indexed_avx2": 3,
+        "pure_indexed_offset": 3
+      },
+      "vs_native_two_headers": {
+        "bitmap_avx2": {
+          "both": 2,
+          "comparator_only": 0,
+          "mixed_only": 2,
+          "neither": 0
+        },
+        "bitmap_offset": {
+          "both": 2,
+          "comparator_only": 0,
+          "mixed_only": 2,
+          "neither": 0
+        },
+        "indexed_avx2": {
+          "both": 2,
+          "comparator_only": 0,
+          "mixed_only": 2,
+          "neither": 0
+        },
+        "indexed_offset": {
+          "both": 2,
+          "comparator_only": 0,
+          "mixed_only": 2,
+          "neither": 0
+        }
+      },
+      "vs_pure_same_layout": {
+        "bitmap_avx2": {
+          "both": 4,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "bitmap_offset": {
+          "both": 4,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "indexed_avx2": {
+          "both": 3,
+          "comparator_only": 0,
+          "mixed_only": 1,
+          "neither": 0
+        },
+        "indexed_offset": {
+          "both": 3,
+          "comparator_only": 0,
+          "mixed_only": 1,
+          "neither": 0
+        }
+      }
+    },
+    "natural-panels/qwen05": {
+      "menus": 2,
+      "methods": {
+        "bitmap_avx2": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 2,
+          "old": 2,
+          "unresolved": 0
+        },
+        "bitmap_offset": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 2,
+          "old": 2,
+          "unresolved": 0
+        },
+        "indexed_avx2": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 2,
+          "old": 2,
+          "unresolved": 0
+        },
+        "indexed_offset": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 2,
+          "old": 2,
+          "unresolved": 0
+        },
+        "native": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 1,
+          "old": 1,
+          "unresolved": 1
+        }
+      },
+      "pure_comparators": {
+        "pure_bitmap_avx2": 2,
+        "pure_bitmap_offset": 2,
+        "pure_indexed_avx2": 2,
+        "pure_indexed_offset": 2
+      },
+      "vs_native_two_headers": {
+        "bitmap_avx2": {
+          "both": 1,
+          "comparator_only": 0,
+          "mixed_only": 1,
+          "neither": 0
+        },
+        "bitmap_offset": {
+          "both": 1,
+          "comparator_only": 0,
+          "mixed_only": 1,
+          "neither": 0
+        },
+        "indexed_avx2": {
+          "both": 1,
+          "comparator_only": 0,
+          "mixed_only": 1,
+          "neither": 0
+        },
+        "indexed_offset": {
+          "both": 1,
+          "comparator_only": 0,
+          "mixed_only": 1,
+          "neither": 0
+        }
+      },
+      "vs_pure_same_layout": {
+        "bitmap_avx2": {
+          "both": 2,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "bitmap_offset": {
+          "both": 2,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "indexed_avx2": {
+          "both": 2,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "indexed_offset": {
+          "both": 2,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        }
+      }
+    },
+    "natural-panels/smol135": {
+      "menus": 2,
+      "methods": {
+        "bitmap_avx2": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 2,
+          "old": 2,
+          "unresolved": 0
+        },
+        "bitmap_offset": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 2,
+          "old": 2,
+          "unresolved": 0
+        },
+        "indexed_avx2": {
+          "extra_eligible_actions": 1,
+          "gains": 1,
+          "losses": 0,
+          "new": 2,
+          "old": 1,
+          "unresolved": 0
+        },
+        "indexed_offset": {
+          "extra_eligible_actions": 1,
+          "gains": 1,
+          "losses": 0,
+          "new": 2,
+          "old": 1,
+          "unresolved": 0
+        },
+        "native": {
+          "extra_eligible_actions": 0,
+          "gains": 0,
+          "losses": 0,
+          "new": 1,
+          "old": 1,
+          "unresolved": 1
+        }
+      },
+      "pure_comparators": {
+        "pure_bitmap_avx2": 2,
+        "pure_bitmap_offset": 2,
+        "pure_indexed_avx2": 1,
+        "pure_indexed_offset": 1
+      },
+      "vs_native_two_headers": {
+        "bitmap_avx2": {
+          "both": 1,
+          "comparator_only": 0,
+          "mixed_only": 1,
+          "neither": 0
+        },
+        "bitmap_offset": {
+          "both": 1,
+          "comparator_only": 0,
+          "mixed_only": 1,
+          "neither": 0
+        },
+        "indexed_avx2": {
+          "both": 1,
+          "comparator_only": 0,
+          "mixed_only": 1,
+          "neither": 0
+        },
+        "indexed_offset": {
+          "both": 1,
+          "comparator_only": 0,
+          "mixed_only": 1,
+          "neither": 0
+        }
+      },
+      "vs_pure_same_layout": {
+        "bitmap_avx2": {
+          "both": 2,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "bitmap_offset": {
+          "both": 2,
+          "comparator_only": 0,
+          "mixed_only": 0,
+          "neither": 0
+        },
+        "indexed_avx2": {
+          "both": 1,
+          "comparator_only": 0,
+          "mixed_only": 1,
+          "neither": 0
+        },
+        "indexed_offset": {
+          "both": 1,
+          "comparator_only": 0,
+          "mixed_only": 1,
+          "neither": 0
+        }
+      }
+    }
+  },
+  "protocol": "8d26b67ff960944eac63d709c112f81221eaf6c6"
+}
