@@ -1,2 +1,25 @@
-\paragraph{Checking the scoring implementation.}
-On all 443 distinct native rows, a zero-logit and a deterministic nonuniform probe gave bit-identical values for all twelve recorded fields from the original scalar routine and the compact service. The native source and compiler options were pinned. The direct serving wire uses literal sorted IDs or a token-ID bitmap, choosing the smaller physical representation for each row.
+\paragraph{The six real candidates.}
+Each of the six historical GGUF files passed its full SHA-256 check, and all six tensor-type counts matched their public loader records. Using the original WikiText token IDs and four CPU threads, we ran the three matched-bit-width pairs from the Qwen3.5-4B card. All $6\times443$ candidate-position evaluations reproduced every one of twelve binary fields on all four read paths. Two deterministic diagnostic probes gave the same equality. This checks the indicated scalar arithmetic on captured candidate logits. The April evaluator's original hardware and full-corpus forward were not rerun.
+
+\begin{table}[t]
+\small\centering
+\caption{Native mean KLD in nat per position. In each row the targeted recipe is compared with its named control. Differences and paired 95\% intervals use 16 chunks with four positions each. The last column uses all 383 positions of a single chunk.}
+\label{tab:real-native-menus}
+\setlength{\tabcolsep}{1.6pt}
+\begin{tabular}{@{}lrrrr@{}}
+\toprule
+Pair & Target & Other & Difference [95\%] & 383 rows\\
+\midrule
+Naive & .01883 & .01854 & $+.00029$ [$-.00394,.00420$] & $+.00079$\\
+Bartowski & .01109 & .01452 & $-.00343$ [$-.00759,.00089$] & $-.00631$\\
+Unsloth & .01879 & .02258 & $-.00379$ [$-.01214,.00500$] & $+.00261$\\
+\bottomrule
+\end{tabular}
+\end{table}
+All three paired chunk intervals contain zero (Table~\ref{tab:real-native-menus}). Taking the targeted recipe, or looking up the full-corpus winner, picked two of the three local point winners. Taking the larger file picked one. The full 383-position chunk and the 64-position sample also disagree on the matched Unsloth pair. For that pair the targeted file has smaller mean KLD on the sample but larger perplexity, 8.987 versus 8.551. Exact cache replay leaves this dependence on the sample and the score intact.
+
+\paragraph{Approximating only the decision.}
+We also encoded integer teacher weights for the three real pairs without candidate access. The first stochastic packet used 243,836 bytes. Its deterministic nearest-rounding control used fewer, 194,194 bytes. Both gave the exact three point choices, and none of 128 stochastic writes per pair changed a choice. Mean absolute contrast errors for the random writer were $3.58$, $3.82$, and $4.04$ in units of $10^{-6}$ nat, compared with $45.40$, $31.65$, and $67.67$ for nearest rounding. An independent reader recovered all six contrasts from the physical files in exact rational arithmetic. These packets answer approximate comparisons on sampled positions. They do not reproduce the twelve original diagnostics. The three pairs were fixed in the external study; this random-code test was designed after the exact-cache measurements.
+
+\paragraph{Did six candidates repay the writer?}
+We preregistered a positive median time saving for one six-candidate batch after charging for the active-ID writer. The test failed on all sixteen four-position chunks. With one warm read per candidate, the writer plus direct sparse scoring cost 25.7 ms more per chunk than the original native service (paired chunk-bootstrap 95\% interval 19.1--29.2 ms). If all six clients shared a read, the added time was 12.4 ms (8.6--14.6 ms). The sparse \emph{read and score} was faster in aggregate, saving 0.104 s across all chunks with separate reads and 0.293 s with shared reads. The one-time writer cost 0.484 s. At those measured rates, five or two complete six-file batches, respectively, would first repay the writer. None of the 96 single-file chunk requests repaid it. Both compressed layouts that restored a full native row also took longer than the raw service on this machine. Each format produced identical scores in all 384 timed batches. These are three rotated repetitions on a nonexclusive CPU; the observed aggregate host busy fraction was 76.5\%.

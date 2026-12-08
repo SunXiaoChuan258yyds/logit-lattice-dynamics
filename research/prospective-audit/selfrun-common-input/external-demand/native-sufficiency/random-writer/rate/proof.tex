@@ -1,0 +1,45 @@
+\subsection{How cost changes with evaluation length}\label{app:native-rate}
+
+Fix the scorer's vocabulary width \(V=248320\), put \(H=V/2\), and keep the bounded native inputs in Proposition~\ref{prop:private-writer}. Allow the number \(N\) of labeled positions to vary. Let \(C_{\rm pub}(N,\gamma)\) be the least worst-case message length in bits of a public-coin writer guaranteeing expected excess at most \(\gamma\) for every fixed panel and subsequent pair. The reader receives the candidates but has no further teacher access. Put \(g_k=k/(2^{53}-k)\), \(\lambda=60.625\), and
+\[
+ \delta_N=170\{g_V+(1+g_V)g_{N+2}\},\qquad
+ d=\min\{NH,\lfloor\lambda^2/(768\gamma^2)\rfloor\}.
+\]
+
+\begin{thm}\label{thm:native-rate}
+For \(1\le N\le 300\,000\,000\) and \(0<\gamma\le1\),
+\[
+ {d\over24\log_e2}\ \le\ C_{\rm pub}(N,\gamma)
+ \le\ \min\{N(16V+64),\,620000/\gamma^2\}.
+\]
+When \(\delta_N\le\gamma/4\), the sampling upper bound sharpens to \(50s\) bits, where \(s=\lceil(85/\gamma)^2\rceil\). A private writer can use the same two alternatives, adding only \(2\lceil\log_2 q\rceil\) bits to the sampling alternative, where \(q\) is any prime at least \(\max\{s,340N/\gamma,2\}\). The companion result below proves the order \(\min\{NV,\gamma^{-2}\}\) at fixed width for the exact mean of the executed row scores, for all evaluation lengths. The numerical constants in the two bounds differ substantially.
+\end{thm}
+
+\begin{proof}
+A faithful copy of all original headers and 16-bit entries suffices. For the other encoder, use public randomness to select \(s\) independent row indices uniformly with replacement. On each selected row write \(p_j\) for its active binary32 exponential weight and \(m=\sum_jp_j\). Set \(b_0=101/100\). Draw index \(j\) with probability \(p_j/b_0\) and a dummy index with probability \(1-m/b_0\). The dummy includes an all-inactive row. Transmit the index including its dummy value (18 bits) and the decoded binary32 log value (32 bits, zero for a dummy). The pinned exponential routine recovers the exact positive weight of a real index. All probabilities have common denominator \(101\cdot2^{47}\), so a uniform integer below that denominator suffices.
+
+Let \(t_j(A)\) be the actual binary32 product at this token in the native KLD loop for file \(A\); the reader can compute it using the transmitted value and the candidate's own full-row log normalizer. For one draw the reader uses
+\[
+       W=b_0\,{t_j(A)-t_j(B)\over p_j},
+\]
+or zero on a dummy draw. Conditional on the row, its expectation is exactly the sum of the differences of the executed products. This equality includes the binary32 additions, products and library exponentials. Before rounding, the difference divided by \(p_j\) is bounded by \(71+13=84\). For each product, the change from the two binary32 additions and the product rounding, divided by \(p_j\), is at most \(2^{-17}+85\,2^{-24}+2^{-126}\). Hence \(|W|<85\), using \(b_0=1.01\). By the binary64 summation bound in Appendix~\ref{app:private-writer}, the native contrast differs from \(\mathbb E W\) by at most \(\delta_N\). Unlike an estimator of a real-arithmetic logit contrast, this estimator has no additional bias from unexecuted binary32 terms.
+
+The sign of the average of the \(s\) draws decides the action. Its centered error has variance at most \(85^2/s\). The one-sided bound used in Proposition~\ref{prop:private-writer} gives expected excess at most \(\delta_N+85/(2\sqrt{s})\). This meets the tolerance when \(\delta_N\le\gamma/4\). If \(\gamma<4\delta_N\), the original file suffices and \(N(16V+64)\gamma^2<N(16V+64)(4\delta_N)^2<620000\). Both factors on the right increase with \(N\); the last strict inequality is a rational check at \(N=300\,000\,000\). Also \(50\lceil(85/\gamma)^2\rceil\le361300/\gamma^2\) for \(\gamma\le1\). Each sampled value and probability is rational, so this is a finite message protocol even if the final rational comparison takes substantial computation. The storage bound counts the file; it makes no claim of fast decoding.
+
+For a private writer, send two independent uniform residues \(a,b\) modulo \(q\). Draw number \(k\), \(0\le k<s\), uses the row numbered \(\lfloor N((ak+b)\bmod q)/q\rfloor\), counting rows from zero. Distinct residues \(k\) give pairwise independent uniform residues under the affine map because \(q\) is prime. Each row probability differs from \(1/N\) by at most \(1/q\). The resulting mean changes by at most \(85N/q\le\gamma/4\). Independent conditional token draws retain pairwise independence; this suffices for the same variance bound. The two biases and the standard deviation term sum to at most \(\gamma\). Bertrand's postulate permits \(q\) within a factor of two of the ceiling of the specified maximum.
+
+For the lower bound use the two-slot construction of Appendix~\ref{app:native-random-lower}, changing the low candidate logit from \(-70\) to \(-60.625\). In each slot pair the teacher has one high logit and one suppressed logit. Every row of each candidate has exactly \(H\) zeros and \(H\) suppressed terms. The rounded normalizer remains \(C=11.7293262481689453125\); the active teacher log value is \(-C\). The executed binary32 products are now exactly zero and \(2^{-11}\). The executable certificate evaluates both extremes and a mixed row. Thus \(\lambda=H2^{-11}\). Every partial sum of these row values is an integer multiple of \(2^{-11}\) with numerator at most \(NH<2^{53}\) throughout the stated range. Any order of binary64 additions therefore gives the exact sum. The final means and their difference have total absolute rounding error at most \(\eta=4\lambda 2^{-53}\).
+
+Enumerate all \(NH\) slot pairs in row order. Assign \(k=\lfloor NH/d\rfloor\) distinct pairs to each of \(d\) independent sign coordinates. Use one teacher sign \(X_j\) and one menu sign \(Y_j\) throughout its assigned pairs. In each unused pair give both candidates the same logits \((0,-60.625)\) and the teacher the first high slot. This leaves the per-row normalization unchanged even for a group straddling two rows. With \(\kappa=kd/(NH)\ge1/2\) and \(S=\sum_{j=1}^d X_jY_j\), the exact mean of the executed row contrasts is \(\kappa\lambda S/d\).
+
+If the choice sign is \(J\), the excess risk bound implies
+\[
+ \mathbb E[JS]\ \ge\ \mathbb E|S|-{2d(\gamma+\eta)\over\kappa\lambda}
+ \ \ge\ {\sqrt d\over 2\sqrt3}.
+\]
+Indeed, \(\mathbb ES^2=d,\ \mathbb ES^4\le3d^2\), and interpolation gives \(\mathbb E|S|\ge\sqrt{d/3}\). The definition of \(d\) gives \(\sqrt d\,\gamma\le\lambda/(16\sqrt3)\); also \(\sqrt{NH}\,\eta\le\lambda/(16\sqrt3)\) throughout the stated range. Together with \(\kappa\ge1/2\), these pay for the second term. With \(R\) denoting the shared coins and \(M\) the message, set \(\mu_j=\mathbb E[X_j\mid M,R]\). Cauchy--Schwarz over the independent menu signs bounds \(\mathbb E[JS]\) by \((\mathbb E\sum_j\mu_j^2)^{1/2}\). Binary entropy subadditivity and \(1-h_2((1+u)/2)\ge u^2/(2\log_e2)\) then force at least \(d/(24\log_e2)\) message bits. This proof permits any private coins at either end. Since \(\lambda^2/(768\gamma^2)\ge 1\), taking its floor costs at most a factor of two in the rate comparison.
+\end{proof}
+
+If the target is the exact mean of the same binary64 \emph{row} scores, the same order holds at fixed \(V\) for every \(N\ge1\) and \(0<\gamma\le1\), without a reduction floor. For the lower bound the witness rows sum exactly, so take \(\eta=0\) even for larger \(N\). For the upper bound one additional, more expensive protocol samples whole rows at public uniform indices and transmits their original words. Each executed row contrast has magnitude below 86, since its unrounded sum of executed products has magnitude below 85 and the two row sums add at most \(170g_V\) error. Computing the exact rational mean on \(\lceil(43/\gamma)^2\rceil\) sampled rows has expected excess at most \(\gamma\) by the same one-sided variance bound. Taking the cheaper of this protocol and retaining every row proves the order with a constant depending on the fixed vocabulary width. The exact mean of row scores and the executable's final rounded reduction are distinct targets.
+
+The inverse-square dependence has classical precedents in mean estimation and the one-way Gap-Hamming problem (\href{https://theoryofcomputing.org/articles/v004a006/}{Jayram, Kumar and Sivakumar, 2008}, Theorem~1 and its discussion). The content here is the finite reduction on executable teacher rows and an estimator for the rounded products, under expected decision excess. Neither the long-panel asymptotic interpretation nor the numerical sampling constant improves the sharper two-sided bounds at the observed \(N=147838\). There the grid writer is markedly smaller than this sampling upper bound. The result establishes a change of regime in worst-case storage, over the stated numerical domain, without predicting the cheapest file for a trained teacher.
