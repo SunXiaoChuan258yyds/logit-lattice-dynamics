@@ -1,0 +1,973 @@
+{
+  "post_hoc_design": "a4eb163",
+  "fit_commit": "b9e8f75",
+  "fit_sha256": "e0e805517d4419f56d1121afc0ae6ed27fb9d41f14a983e9b440c72c2cdbffc7",
+  "published_transfer_sha256": "efa062c37dcb44e5d353b3066a4b29303532c647111ff217824506903cb84233",
+  "heldout_ledger_index_sha256": "ac6a0ea93571f9bbe7495c4656ae9654bb723d3d79b83e3d2333fa100293d674",
+  "roster": [
+    "bartowski",
+    "naive",
+    "october-bartowski",
+    "target",
+    "target-B",
+    "target-U",
+    "unsloth"
+  ],
+  "published_partition": [
+    [
+      "bartowski",
+      "naive",
+      "october-bartowski"
+    ],
+    [
+      "target-B"
+    ],
+    [
+      "target",
+      "target-U"
+    ],
+    [
+      "unsloth"
+    ]
+  ],
+  "matched_partition": [
+    [
+      "bartowski",
+      "october-bartowski"
+    ],
+    [
+      "naive",
+      "unsloth"
+    ],
+    [
+      "target"
+    ],
+    [
+      "target-B",
+      "target-U"
+    ]
+  ],
+  "threshold": "1/10000",
+  "block_menu_inputs": 399,
+  "blocks": [
+    {
+      "block": 82,
+      "matched_frozen": {
+        "worst": "6308943241726065897/73786976294838206464",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "bartowski",
+          "target-U"
+        ],
+        "chosen": "bartowski"
+      },
+      "matched_conditional_oracle": {
+        "worst": "154623066991480787/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "bartowski",
+        "menu": [
+          "naive",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      },
+      "published_frozen": {
+        "worst": "12535938009671189897/147573952589676412928",
+        "pass_threshold": false,
+        "teacher": "target",
+        "menu": [
+          "bartowski",
+          "october-bartowski"
+        ],
+        "chosen": "bartowski"
+      },
+      "published_conditional_oracle": {
+        "worst": "101812530213413891/18446744073709551616",
+        "pass_threshold": false,
+        "teacher": "naive",
+        "menu": [
+          "october-bartowski",
+          "unsloth"
+        ],
+        "chosen": "october-bartowski"
+      },
+      "published_cells_matched_actions": {
+        "worst": "6308943241726065897/73786976294838206464",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "bartowski",
+          "target-U"
+        ],
+        "chosen": "bartowski"
+      }
+    },
+    {
+      "block": 328,
+      "matched_frozen": {
+        "worst": "692437430778937657/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "target-U",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      },
+      "matched_conditional_oracle": {
+        "worst": "111679500090775943/73786976294838206464",
+        "pass_threshold": false,
+        "teacher": "unsloth",
+        "menu": [
+          "target-B",
+          "target-U"
+        ],
+        "chosen": "target-B"
+      },
+      "published_frozen": {
+        "worst": "285489170131168157/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "october-bartowski",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      },
+      "published_conditional_oracle": {
+        "worst": "35249799110252903/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "bartowski",
+        "menu": [
+          "target-B",
+          "target-U"
+        ],
+        "chosen": "target-B"
+      },
+      "published_cells_matched_actions": {
+        "worst": "692437430778937657/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "target-U",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      }
+    },
+    {
+      "block": 156,
+      "matched_frozen": {
+        "worst": "1035916083797277631/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      },
+      "matched_conditional_oracle": {
+        "worst": "107721923991492977/73786976294838206464",
+        "pass_threshold": false,
+        "teacher": "unsloth",
+        "menu": [
+          "bartowski",
+          "october-bartowski"
+        ],
+        "chosen": "bartowski"
+      },
+      "published_frozen": {
+        "worst": "333510641210109781/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-U",
+        "menu": [
+          "naive",
+          "october-bartowski"
+        ],
+        "chosen": "naive"
+      },
+      "published_conditional_oracle": {
+        "worst": "45202515159474979/73786976294838206464",
+        "pass_threshold": false,
+        "teacher": "target",
+        "menu": [
+          "naive",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      },
+      "published_cells_matched_actions": {
+        "worst": "1035916083797277631/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      }
+    },
+    {
+      "block": 96,
+      "matched_frozen": {
+        "worst": "4010267085041306553/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "naive",
+        "menu": [
+          "october-bartowski",
+          "target-U"
+        ],
+        "chosen": "october-bartowski"
+      },
+      "matched_conditional_oracle": {
+        "worst": "321967816185751311/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "unsloth",
+        "menu": [
+          "bartowski",
+          "target-U"
+        ],
+        "chosen": "target-U"
+      },
+      "published_frozen": {
+        "worst": "4010267085041306553/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "naive",
+        "menu": [
+          "october-bartowski",
+          "target-U"
+        ],
+        "chosen": "october-bartowski"
+      },
+      "published_conditional_oracle": {
+        "worst": "6530133841947264837/295147905179352825856",
+        "pass_threshold": false,
+        "teacher": "october-bartowski",
+        "menu": [
+          "bartowski",
+          "target-U"
+        ],
+        "chosen": "target-U"
+      },
+      "published_cells_matched_actions": {
+        "worst": "4010267085041306553/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "naive",
+        "menu": [
+          "october-bartowski",
+          "target-U"
+        ],
+        "chosen": "october-bartowski"
+      }
+    },
+    {
+      "block": 78,
+      "matched_frozen": {
+        "worst": "150939520655866115/9223372036854775808",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      },
+      "matched_conditional_oracle": {
+        "worst": "6623593999187265/18446744073709551616",
+        "pass_threshold": false,
+        "teacher": "naive",
+        "menu": [
+          "target",
+          "target-B"
+        ],
+        "chosen": "target-B"
+      },
+      "published_frozen": {
+        "worst": "117803335144724207/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "bartowski",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      },
+      "published_conditional_oracle": {
+        "worst": "6623593999187265/18446744073709551616",
+        "pass_threshold": false,
+        "teacher": "naive",
+        "menu": [
+          "target",
+          "target-B"
+        ],
+        "chosen": "target-B"
+      },
+      "published_cells_matched_actions": {
+        "worst": "150939520655866115/9223372036854775808",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      }
+    },
+    {
+      "block": 208,
+      "matched_frozen": {
+        "worst": "7215833624904309839/295147905179352825856",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "target-U",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      },
+      "matched_conditional_oracle": {
+        "worst": "0",
+        "pass_threshold": true,
+        "teacher": "bartowski",
+        "menu": [
+          "naive",
+          "october-bartowski"
+        ],
+        "chosen": "october-bartowski"
+      },
+      "published_frozen": {
+        "worst": "924420536770079917/73786976294838206464",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "october-bartowski",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      },
+      "published_conditional_oracle": {
+        "worst": "13866785206385147/9223372036854775808",
+        "pass_threshold": false,
+        "teacher": "naive",
+        "menu": [
+          "october-bartowski",
+          "unsloth"
+        ],
+        "chosen": "october-bartowski"
+      },
+      "published_cells_matched_actions": {
+        "worst": "7215833624904309839/295147905179352825856",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "target-U",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      }
+    },
+    {
+      "block": 192,
+      "matched_frozen": {
+        "worst": "946007786535630401/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      },
+      "matched_conditional_oracle": {
+        "worst": "59712291776462009/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "october-bartowski",
+        "menu": [
+          "target",
+          "target-B"
+        ],
+        "chosen": "target"
+      },
+      "published_frozen": {
+        "worst": "573022204655377041/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-U",
+        "menu": [
+          "bartowski",
+          "naive"
+        ],
+        "chosen": "naive"
+      },
+      "published_conditional_oracle": {
+        "worst": "59712291776462009/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "october-bartowski",
+        "menu": [
+          "target",
+          "target-B"
+        ],
+        "chosen": "target"
+      },
+      "published_cells_matched_actions": {
+        "worst": "946007786535630401/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      }
+    },
+    {
+      "block": 301,
+      "matched_frozen": {
+        "worst": "324843801438168143/18446744073709551616",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      },
+      "matched_conditional_oracle": {
+        "worst": "29464787836561309/73786976294838206464",
+        "pass_threshold": false,
+        "teacher": "unsloth",
+        "menu": [
+          "target",
+          "target-B"
+        ],
+        "chosen": "target"
+      },
+      "published_frozen": {
+        "worst": "234325799800927527/73786976294838206464",
+        "pass_threshold": false,
+        "teacher": "unsloth",
+        "menu": [
+          "bartowski",
+          "naive"
+        ],
+        "chosen": "bartowski"
+      },
+      "published_conditional_oracle": {
+        "worst": "42313320985850137/18446744073709551616",
+        "pass_threshold": false,
+        "teacher": "october-bartowski",
+        "menu": [
+          "target",
+          "target-B"
+        ],
+        "chosen": "target"
+      },
+      "published_cells_matched_actions": {
+        "worst": "324843801438168143/18446744073709551616",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      }
+    },
+    {
+      "block": 62,
+      "matched_frozen": {
+        "worst": "323759958046649763/18446744073709551616",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "target-U",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      },
+      "matched_conditional_oracle": {
+        "worst": "7322983681777479/9223372036854775808",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "bartowski",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      },
+      "published_frozen": {
+        "worst": "37790365371847155/9223372036854775808",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "bartowski",
+          "october-bartowski"
+        ],
+        "chosen": "october-bartowski"
+      },
+      "published_conditional_oracle": {
+        "worst": "820679196060031/36893488147419103232",
+        "pass_threshold": true,
+        "teacher": "target-U",
+        "menu": [
+          "bartowski",
+          "naive"
+        ],
+        "chosen": "naive"
+      },
+      "published_cells_matched_actions": {
+        "worst": "323759958046649763/18446744073709551616",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "target-U",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      }
+    },
+    {
+      "block": 180,
+      "matched_frozen": {
+        "worst": "189521656783541567/9223372036854775808",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      },
+      "matched_conditional_oracle": {
+        "worst": "92672632416592373/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-U",
+        "menu": [
+          "bartowski",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      },
+      "published_frozen": {
+        "worst": "53936827502672977/9223372036854775808",
+        "pass_threshold": false,
+        "teacher": "target",
+        "menu": [
+          "naive",
+          "october-bartowski"
+        ],
+        "chosen": "naive"
+      },
+      "published_conditional_oracle": {
+        "worst": "11466566379793531/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "naive",
+        "menu": [
+          "target-B",
+          "target-U"
+        ],
+        "chosen": "target-U"
+      },
+      "published_cells_matched_actions": {
+        "worst": "189521656783541567/9223372036854775808",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      }
+    },
+    {
+      "block": 24,
+      "matched_frozen": {
+        "worst": "1671928706748289975/73786976294838206464",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "target-U",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      },
+      "matched_conditional_oracle": {
+        "worst": "47236670287067277/18446744073709551616",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "bartowski",
+          "naive"
+        ],
+        "chosen": "naive"
+      },
+      "published_frozen": {
+        "worst": "407206016836916839/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-U",
+        "menu": [
+          "october-bartowski",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      },
+      "published_conditional_oracle": {
+        "worst": "123794092898928629/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "bartowski",
+        "menu": [
+          "target",
+          "target-B"
+        ],
+        "chosen": "target"
+      },
+      "published_cells_matched_actions": {
+        "worst": "1671928706748289975/73786976294838206464",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "target-U",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      }
+    },
+    {
+      "block": 57,
+      "matched_frozen": {
+        "worst": "170091997255550931/9223372036854775808",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      },
+      "matched_conditional_oracle": {
+        "worst": "11806818288732405/73786976294838206464",
+        "pass_threshold": false,
+        "teacher": "target-U",
+        "menu": [
+          "bartowski",
+          "october-bartowski"
+        ],
+        "chosen": "october-bartowski"
+      },
+      "published_frozen": {
+        "worst": "189464088530361785/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-U",
+        "menu": [
+          "bartowski",
+          "naive"
+        ],
+        "chosen": "naive"
+      },
+      "published_conditional_oracle": {
+        "worst": "0",
+        "pass_threshold": true,
+        "teacher": "bartowski",
+        "menu": [
+          "naive",
+          "october-bartowski"
+        ],
+        "chosen": "october-bartowski"
+      },
+      "published_cells_matched_actions": {
+        "worst": "170091997255550931/9223372036854775808",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      }
+    },
+    {
+      "block": 21,
+      "matched_frozen": {
+        "worst": "2253267340482708439/73786976294838206464",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "bartowski",
+          "target-U"
+        ],
+        "chosen": "bartowski"
+      },
+      "matched_conditional_oracle": {
+        "worst": "846070359414481229/147573952589676412928",
+        "pass_threshold": false,
+        "teacher": "target-U",
+        "menu": [
+          "naive",
+          "october-bartowski"
+        ],
+        "chosen": "naive"
+      },
+      "published_frozen": {
+        "worst": "2535021927041595179/147573952589676412928",
+        "pass_threshold": false,
+        "teacher": "bartowski",
+        "menu": [
+          "target-B",
+          "target-U"
+        ],
+        "chosen": "target-B"
+      },
+      "published_conditional_oracle": {
+        "worst": "28006393970301467/9223372036854775808",
+        "pass_threshold": false,
+        "teacher": "naive",
+        "menu": [
+          "target",
+          "target-B"
+        ],
+        "chosen": "target"
+      },
+      "published_cells_matched_actions": {
+        "worst": "2253267340482708439/73786976294838206464",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "bartowski",
+          "target-U"
+        ],
+        "chosen": "bartowski"
+      }
+    },
+    {
+      "block": 292,
+      "matched_frozen": {
+        "worst": "634729618025418537/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      },
+      "matched_conditional_oracle": {
+        "worst": "0",
+        "pass_threshold": true,
+        "teacher": "bartowski",
+        "menu": [
+          "naive",
+          "october-bartowski"
+        ],
+        "chosen": "october-bartowski"
+      },
+      "published_frozen": {
+        "worst": "234887776711279075/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target",
+        "menu": [
+          "naive",
+          "october-bartowski"
+        ],
+        "chosen": "naive"
+      },
+      "published_conditional_oracle": {
+        "worst": "140890168427093165/147573952589676412928",
+        "pass_threshold": false,
+        "teacher": "naive",
+        "menu": [
+          "october-bartowski",
+          "unsloth"
+        ],
+        "chosen": "october-bartowski"
+      },
+      "published_cells_matched_actions": {
+        "worst": "634729618025418537/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      }
+    },
+    {
+      "block": 314,
+      "matched_frozen": {
+        "worst": "916201324480146103/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      },
+      "matched_conditional_oracle": {
+        "worst": "100305972988725539/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "october-bartowski",
+          "unsloth"
+        ],
+        "chosen": "unsloth"
+      },
+      "published_frozen": {
+        "worst": "51669318675537815/18446744073709551616",
+        "pass_threshold": false,
+        "teacher": "bartowski",
+        "menu": [
+          "target",
+          "target-U"
+        ],
+        "chosen": "target"
+      },
+      "published_conditional_oracle": {
+        "worst": "196058412877523833/147573952589676412928",
+        "pass_threshold": false,
+        "teacher": "naive",
+        "menu": [
+          "target",
+          "target-U"
+        ],
+        "chosen": "target-U"
+      },
+      "published_cells_matched_actions": {
+        "worst": "916201324480146103/36893488147419103232",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      }
+    },
+    {
+      "block": 4,
+      "matched_frozen": {
+        "worst": "13901189794223091505/590295810358705651712",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      },
+      "matched_conditional_oracle": {
+        "worst": "5266400671255111/9223372036854775808",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "bartowski",
+          "unsloth"
+        ],
+        "chosen": "bartowski"
+      },
+      "published_frozen": {
+        "worst": "398646731021103943/73786976294838206464",
+        "pass_threshold": false,
+        "teacher": "target",
+        "menu": [
+          "bartowski",
+          "naive"
+        ],
+        "chosen": "naive"
+      },
+      "published_conditional_oracle": {
+        "worst": "0",
+        "pass_threshold": true,
+        "teacher": "bartowski",
+        "menu": [
+          "naive",
+          "october-bartowski"
+        ],
+        "chosen": "october-bartowski"
+      },
+      "published_cells_matched_actions": {
+        "worst": "13901189794223091505/590295810358705651712",
+        "pass_threshold": false,
+        "teacher": "target-B",
+        "menu": [
+          "naive",
+          "target-U"
+        ],
+        "chosen": "naive"
+      }
+    }
+  ],
+  "aggregate": {
+    "matched_frozen": {
+      "passed": 0,
+      "passing_blocks": [],
+      "median_worst": "27276619448209411305/1180591620717411303424",
+      "maximum_worst": "4010267085041306553/36893488147419103232",
+      "maximum_blocks": [
+        96
+      ]
+    },
+    "matched_conditional_oracle": {
+      "passed": 2,
+      "passing_blocks": [
+        208,
+        292
+      ],
+      "median_worst": "27425178010283615/18446744073709551616",
+      "maximum_worst": "321967816185751311/36893488147419103232",
+      "maximum_blocks": [
+        96
+      ]
+    },
+    "published_frozen": {
+      "passed": 0,
+      "passing_blocks": [],
+      "median_worst": "4065444897206619/576460752303423488",
+      "maximum_worst": "4010267085041306553/36893488147419103232",
+      "maximum_blocks": [
+        96
+      ]
+    },
+    "published_conditional_oracle": {
+      "passed": 3,
+      "passing_blocks": [
+        62,
+        57,
+        4
+      ],
+      "median_worst": "337057609318535445/295147905179352825856",
+      "maximum_worst": "6530133841947264837/295147905179352825856",
+      "maximum_blocks": [
+        96
+      ]
+    },
+    "published_cells_matched_actions": {
+      "passed": 0,
+      "passing_blocks": [],
+      "median_worst": "27276619448209411305/1180591620717411303424",
+      "maximum_worst": "4010267085041306553/36893488147419103232",
+      "maximum_blocks": [
+        96
+      ]
+    }
+  },
+  "pass_changes": {
+    "matched_frozen": {
+      "newly_passing": [],
+      "newly_failing": []
+    },
+    "matched_conditional_oracle": {
+      "newly_passing": [
+        208,
+        292
+      ],
+      "newly_failing": [
+        62,
+        57,
+        4
+      ]
+    }
+  }
+}
