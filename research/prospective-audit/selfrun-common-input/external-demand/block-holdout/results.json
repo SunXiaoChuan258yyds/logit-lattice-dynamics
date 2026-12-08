@@ -1,0 +1,4667 @@
+{
+  "registration": "d263a65",
+  "blocks": [
+    {
+      "chunk": 82,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "8776619819896964797/73786976294838206464",
+            "naive": "2792682570764341271/36893488147419103232"
+          },
+          "optimum": "naive",
+          "policies": {
+            "public": "target",
+            "operational": "naive",
+            "point": "naive",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "naive",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "naive",
+            "native_full": "naive",
+            "native_1": "naive",
+            "native_4": "naive",
+            "native_16": "naive",
+            "native_32": "naive",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "3191254678368282255/73786976294838206464",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "3191254678368282255/73786976294838206464",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "3191254678368282255/73786976294838206464",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "3191254678368282255/73786976294838206464"
+          },
+          "public_to_operational": "3191254678368282255/73786976294838206464",
+          "strict": true,
+          "gamma": true,
+          "decision": "switch",
+          "pairs": {
+            "target/naive": {
+              "truth": 0.043249565690517765,
+              "estimate": 0.043223155195190335,
+              "interval": [
+                0.04295741304888725,
+                0.043488897341493415
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "215282647000002467/4611686018427387904",
+            "bartowski": "3299344710430489841/36893488147419103232"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "target-B",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "bartowski",
+            "native_full": "target-B",
+            "native_1": "bartowski",
+            "native_4": "target-B",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "1577083534430470105/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "1577083534430470105/36893488147419103232",
+            "native_full": "0",
+            "native_1": "1577083534430470105/36893488147419103232",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.04274693485551584,
+              "estimate": -0.042753846603512925,
+              "interval": [
+                -0.042991664470363615,
+                -0.04251602873666224
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "3579878596034657041/36893488147419103232",
+            "unsloth": "3217222927841947639/36893488147419103232"
+          },
+          "optimum": "unsloth",
+          "policies": {
+            "public": "target-U",
+            "operational": "unsloth",
+            "point": "unsloth",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "unsloth",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "target-U",
+            "native_full": "unsloth",
+            "native_1": "target-U",
+            "native_4": "unsloth",
+            "native_16": "unsloth",
+            "native_32": "unsloth",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "181327834096354701/18446744073709551616",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "181327834096354701/18446744073709551616",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "181327834096354701/18446744073709551616",
+            "literal_common_cap": "181327834096354701/18446744073709551616",
+            "native_full": "0",
+            "native_1": "181327834096354701/18446744073709551616",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "181327834096354701/18446744073709551616"
+          },
+          "public_to_operational": "181327834096354701/18446744073709551616",
+          "strict": true,
+          "gamma": true,
+          "decision": "switch",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": 0.009829801582967944,
+              "estimate": 0.00982755404616256,
+              "interval": [
+                0.009571135160939156,
+                0.010083972931385965
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "2621644715678904243/36893488147419103232",
+            "unsloth": "3217222927841947639/36893488147419103232",
+            "i1": "4428209063943842611/73786976294838206464"
+          },
+          "optimum": "i1",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "i1",
+            "point": "i1",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "unsloth",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "unsloth",
+            "native_full": "i1",
+            "native_1": "unsloth",
+            "native_4": "unsloth",
+            "native_16": "i1",
+            "native_32": "i1",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "815080367413965875/73786976294838206464",
+            "operational": "0",
+            "point": "0",
+            "large_file": "815080367413965875/73786976294838206464",
+            "old_block_pilot": "815080367413965875/73786976294838206464",
+            "exact_same_bytes": "2006236791740052667/73786976294838206464",
+            "literal_same_bytes": "815080367413965875/73786976294838206464",
+            "literal_common_cap": "2006236791740052667/73786976294838206464",
+            "native_full": "0",
+            "native_1": "2006236791740052667/73786976294838206464",
+            "native_4": "2006236791740052667/73786976294838206464",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "815080367413965875/73786976294838206464",
+            "always_unsloth": "2006236791740052667/73786976294838206464",
+            "always_i1": "0"
+          },
+          "public_to_operational": "815080367413965875/73786976294838206464",
+          "strict": true,
+          "gamma": true,
+          "decision": "switch",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": -0.01614317978780511,
+              "estimate": -0.016145592879457375,
+              "interval": [
+                -0.01632393396555633,
+                -0.01596725179335842
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": 0.011046398813756311,
+              "estimate": 0.011043261050091131,
+              "interval": [
+                0.010827566787414625,
+                0.011258955312767637
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": 0.02718957860156142,
+              "estimate": 0.027188853929548507,
+              "interval": [
+                0.026988281703749874,
+                0.02738942615534714
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "2365823191083833467/147573952589676412928",
+      "oracle_reversal": true,
+      "mean_absolute_point_error": 6.974217910044555e-06,
+      "exact_prefix": 4,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 328,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "778738646927229323/73786976294838206464",
+            "naive": "288165346744416329/18446744073709551616"
+          },
+          "optimum": "target",
+          "policies": {
+            "public": "target",
+            "operational": "target",
+            "point": "target",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "target",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "target",
+            "native_full": "target",
+            "native_1": "target",
+            "native_4": "target",
+            "native_16": "target",
+            "native_32": "target",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "373922740050435993/73786976294838206464",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target/naive": {
+              "truth": -0.00506759808880519,
+              "estimate": -0.005067187628392601,
+              "interval": [
+                -0.005290856025918494,
+                -0.004843519230866709
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "10621323311044781/1152921504606846976",
+            "bartowski": "479144398067542415/36893488147419103232"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "target-B",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "target-B",
+            "native_full": "target-B",
+            "native_1": "target-B",
+            "native_4": "target-B",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "139262052114109423/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.0037747054861726743,
+              "estimate": -0.003782919069827025,
+              "interval": [
+                -0.0040495449240774,
+                -0.00351629321557665
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "393862593675672563/36893488147419103232",
+            "unsloth": "6359841956882414213/295147905179352825856"
+          },
+          "optimum": "target-U",
+          "policies": {
+            "public": "target-U",
+            "operational": "target-U",
+            "point": "target-U",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "target-U",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "target-U",
+            "native_full": "target-U",
+            "native_1": "target-U",
+            "native_4": "target-U",
+            "native_16": "target-U",
+            "native_32": "target-U",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "3208941207477033709/295147905179352825856",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": -0.01087231571414018,
+              "estimate": -0.010879440525458082,
+              "interval": [
+                -0.011140718908833351,
+                -0.010618162142082813
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "462322199075408409/36893488147419103232",
+            "unsloth": "6359841956882414213/295147905179352825856",
+            "i1": "1799231691610510265/73786976294838206464"
+          },
+          "optimum": "oct-bartowski",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "oct-bartowski",
+            "point": "oct-bartowski",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "oct-bartowski",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "oct-bartowski",
+            "native_full": "oct-bartowski",
+            "native_1": "oct-bartowski",
+            "native_4": "oct-bartowski",
+            "native_16": "oct-bartowski",
+            "native_32": "oct-bartowski",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "0",
+            "always_unsloth": "2661264364279146941/295147905179352825856",
+            "always_i1": "874587293459693447/73786976294838206464"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": -0.009016714391592831,
+              "estimate": -0.009015274486005476,
+              "interval": [
+                -0.009285192670826354,
+                -0.008745356301184597
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": -0.011852868044965213,
+              "estimate": -0.011842962204907317,
+              "interval": [
+                -0.012082198840666407,
+                -0.011603725569148227
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": -0.002836153653372382,
+              "estimate": -0.0028276877189018423,
+              "interval": [
+                -0.0030744569376427674,
+                -0.0025809185001609168
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "0",
+      "oracle_reversal": false,
+      "mean_absolute_point_error": 5.926755916772147e-06,
+      "exact_prefix": 4,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 156,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "1171714771254331565/36893488147419103232",
+            "naive": "638629779661606275/18446744073709551616"
+          },
+          "optimum": "target",
+          "policies": {
+            "public": "target",
+            "operational": "target",
+            "point": "target",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "target",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "naive",
+            "native_full": "target",
+            "native_1": "naive",
+            "native_4": "target",
+            "native_16": "target",
+            "native_32": "target",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "105544788068880985/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "105544788068880985/36893488147419103232",
+            "native_full": "0",
+            "native_1": "105544788068880985/36893488147419103232",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target/naive": {
+              "truth": -0.002860797212970073,
+              "estimate": -0.0028686596044329316,
+              "interval": [
+                -0.0030783888204409873,
+                -0.002658930388424876
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "41709282021681567/2305843009213693952",
+            "bartowski": "2260188994575788317/73786976294838206464"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "target-B",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "target-B",
+            "native_full": "target-B",
+            "native_1": "target-B",
+            "native_4": "target-B",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "925491969881978173/73786976294838206464",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.012542755054549121,
+              "estimate": -0.012548523168737004,
+              "interval": [
+                -0.01274857738576282,
+                -0.01234846895171119
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "2359584235753102181/73786976294838206464",
+            "unsloth": "692192514806739273/18446744073709551616"
+          },
+          "optimum": "target-U",
+          "policies": {
+            "public": "target-U",
+            "operational": "target-U",
+            "point": "target-U",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "target-U",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "target-U",
+            "native_full": "target-U",
+            "native_1": "target-U",
+            "native_4": "target-U",
+            "native_16": "target-U",
+            "native_32": "target-U",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "409185823473854911/73786976294838206464",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": -0.005545501984507795,
+              "estimate": -0.00555054615916879,
+              "interval": [
+                -0.005771045556842988,
+                -0.005330046761494592
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "2139439789813025925/73786976294838206464",
+            "unsloth": "692192514806739273/18446744073709551616",
+            "i1": "110102463135353833/2305843009213693952"
+          },
+          "optimum": "oct-bartowski",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "oct-bartowski",
+            "point": "oct-bartowski",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "oct-bartowski",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "i1",
+            "native_full": "oct-bartowski",
+            "native_1": "i1",
+            "native_4": "oct-bartowski",
+            "native_16": "oct-bartowski",
+            "native_32": "oct-bartowski",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "1383839030518296731/73786976294838206464",
+            "native_full": "0",
+            "native_1": "1383839030518296731/73786976294838206464",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "0",
+            "always_unsloth": "629330269413931167/73786976294838206464",
+            "always_i1": "1383839030518296731/73786976294838206464"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": -0.0085290155663684,
+              "estimate": -0.008518352694211364,
+              "interval": [
+                -0.008671702929719522,
+                -0.008365002458703204
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": -0.018754516040727146,
+              "estimate": -0.018736131376900455,
+              "interval": [
+                -0.018904419561414344,
+                -0.018567843192386566
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": -0.010225500474358745,
+              "estimate": -0.010217778682689091,
+              "interval": [
+                -0.010390208497535611,
+                -0.010045348867842573
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "0",
+      "oracle_reversal": false,
+      "mean_absolute_point_error": 9.240667994186112e-06,
+      "exact_prefix": 5,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 96,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "414044603558849941/18446744073709551616",
+            "naive": "247558558499588673/18446744073709551616"
+          },
+          "optimum": "naive",
+          "policies": {
+            "public": "target",
+            "operational": "naive",
+            "point": "naive",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "target",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "target",
+            "native_full": "naive",
+            "native_1": "target",
+            "native_4": "target",
+            "native_16": "naive",
+            "native_32": "naive",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "41621511264815317/4611686018427387904",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "41621511264815317/4611686018427387904",
+            "exact_same_bytes": "41621511264815317/4611686018427387904",
+            "literal_same_bytes": "41621511264815317/4611686018427387904",
+            "literal_common_cap": "41621511264815317/4611686018427387904",
+            "native_full": "0",
+            "native_1": "41621511264815317/4611686018427387904",
+            "native_4": "41621511264815317/4611686018427387904",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "41621511264815317/4611686018427387904"
+          },
+          "public_to_operational": "41621511264815317/4611686018427387904",
+          "strict": true,
+          "gamma": true,
+          "decision": "switch",
+          "pairs": {
+            "target/naive": {
+              "truth": 0.009025226587088533,
+              "estimate": 0.009023630702118427,
+              "interval": [
+                0.008838638973718276,
+                0.009208622430518579
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "1328919883299377383/73786976294838206464",
+            "bartowski": "171406380204874237/4611686018427387904"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "target-B",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "target-B",
+            "native_full": "target-B",
+            "native_1": "target-B",
+            "native_4": "target-B",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "1413582199978610409/73786976294838206464",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.019157611152545603,
+              "estimate": -0.019160114604788506,
+              "interval": [
+                -0.019336931663537577,
+                -0.01898329754603944
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "192642317357526621/18446744073709551616",
+            "unsloth": "895136345805207369/36893488147419103232"
+          },
+          "optimum": "target-U",
+          "policies": {
+            "public": "target-U",
+            "operational": "target-U",
+            "point": "target-U",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "unsloth",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "unsloth",
+            "native_full": "target-U",
+            "native_1": "unsloth",
+            "native_4": "target-U",
+            "native_16": "target-U",
+            "native_32": "target-U",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "509851711090154127/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "509851711090154127/36893488147419103232",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "509851711090154127/36893488147419103232",
+            "native_full": "0",
+            "native_1": "509851711090154127/36893488147419103232",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": -0.013819558320234921,
+              "estimate": -0.013824157130149214,
+              "interval": [
+                -0.014017071261010249,
+                -0.013631242999288178
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "1902406858957947045/18446744073709551616",
+            "unsloth": "895136345805207369/36893488147419103232",
+            "i1": "1676987839370866749/36893488147419103232"
+          },
+          "optimum": "unsloth",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "unsloth",
+            "point": "unsloth",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "oct-bartowski",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "unsloth",
+            "native_full": "unsloth",
+            "native_1": "unsloth",
+            "native_4": "oct-bartowski",
+            "native_16": "unsloth",
+            "native_32": "unsloth",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "2909677372110686721/36893488147419103232",
+            "operational": "0",
+            "point": "0",
+            "large_file": "2909677372110686721/36893488147419103232",
+            "old_block_pilot": "2909677372110686721/36893488147419103232",
+            "exact_same_bytes": "2909677372110686721/36893488147419103232",
+            "literal_same_bytes": "2909677372110686721/36893488147419103232",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "2909677372110686721/36893488147419103232",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "2909677372110686721/36893488147419103232",
+            "always_unsloth": "0",
+            "always_i1": "195462873391414845/9223372036854775808"
+          },
+          "public_to_operational": "2909677372110686721/36893488147419103232",
+          "strict": true,
+          "gamma": true,
+          "decision": "switch",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": 0.078866963201858,
+              "estimate": 0.07886434040547484,
+              "interval": [
+                0.07872155372121005,
+                0.07900712708973961
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": 0.05767483600473489,
+              "estimate": 0.05767504659598866,
+              "interval": [
+                0.05752031498854343,
+                0.057829778203433886
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": -0.021192127197123108,
+              "estimate": -0.021189293809486174,
+              "interval": [
+                -0.021336955170379927,
+                -0.02104163244859242
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "3242649462229209257/147573952589676412928",
+      "oracle_reversal": true,
+      "mean_absolute_point_error": 2.3941537335284186e-06,
+      "exact_prefix": 6,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 78,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "34619745660333697/2305843009213693952",
+            "naive": "334599812048050163/18446744073709551616"
+          },
+          "optimum": "target",
+          "policies": {
+            "public": "target",
+            "operational": "target",
+            "point": "target",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "target",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "target",
+            "native_full": "target",
+            "native_1": "target",
+            "native_4": "target",
+            "native_16": "target",
+            "native_32": "target",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "57641846765380587/18446744073709551616",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target/naive": {
+              "truth": -0.003124770774455109,
+              "estimate": -0.0031245287374007833,
+              "interval": [
+                -0.003328236065181548,
+                -0.0029208214096200186
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "302964876964636761/36893488147419103232",
+            "bartowski": "32125370491936113/2305843009213693952"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "target-B",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "target-B",
+            "native_full": "target-B",
+            "native_1": "target-B",
+            "native_4": "target-B",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "211041050906341047/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.005720279146906973,
+              "estimate": -0.005717671043931531,
+              "interval": [
+                -0.005909566655194494,
+                -0.005525775432668568
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "529952550855606111/36893488147419103232",
+            "unsloth": "318472382151159073/18446744073709551616"
+          },
+          "optimum": "target-U",
+          "policies": {
+            "public": "target-U",
+            "operational": "target-U",
+            "point": "target-U",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "target-U",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "target-U",
+            "native_full": "target-U",
+            "native_1": "target-U",
+            "native_4": "target-U",
+            "native_16": "target-U",
+            "native_32": "target-U",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "106992213446712035/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": -0.0029000297564489496,
+              "estimate": -0.0029037691496344572,
+              "interval": [
+                -0.0031045691795447833,
+                -0.0027029691197241307
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "128348704866273829/9223372036854775808",
+            "unsloth": "318472382151159073/18446744073709551616",
+            "i1": "678900789137318331/36893488147419103232"
+          },
+          "optimum": "oct-bartowski",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "oct-bartowski",
+            "point": "oct-bartowski",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "unsloth",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "unsloth",
+            "native_full": "oct-bartowski",
+            "native_1": "unsloth",
+            "native_4": "unsloth",
+            "native_16": "oct-bartowski",
+            "native_32": "oct-bartowski",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "61774972418611415/18446744073709551616",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "61774972418611415/18446744073709551616",
+            "native_full": "0",
+            "native_1": "61774972418611415/18446744073709551616",
+            "native_4": "61774972418611415/18446744073709551616",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "0",
+            "always_unsloth": "61774972418611415/18446744073709551616",
+            "always_i1": "165505969672223015/36893488147419103232"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": -0.0033488279650745307,
+              "estimate": -0.0033530039351181568,
+              "interval": [
+                -0.0034954298578245852,
+                -0.0032105780124117283
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": -0.004486048296948605,
+              "estimate": -0.004490936445954328,
+              "interval": [
+                -0.004637706661389281,
+                -0.004344166230519374
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": -0.0011372203318740744,
+              "estimate": -0.001137932510836171,
+              "interval": [
+                -0.001290931161900892,
+                -0.0009849338597714501
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "0",
+      "oracle_reversal": false,
+      "mean_absolute_point_error": 2.727638537786688e-06,
+      "exact_prefix": 3,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 208,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "685809421634706501/36893488147419103232",
+            "naive": "267608394599904391/9223372036854775808"
+          },
+          "optimum": "target",
+          "policies": {
+            "public": "target",
+            "operational": "target",
+            "point": "target",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "naive",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "target",
+            "native_full": "target",
+            "native_1": "target",
+            "native_4": "naive",
+            "native_16": "target",
+            "native_32": "target",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "384624156764911063/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "384624156764911063/36893488147419103232",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "384624156764911063/36893488147419103232",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target/naive": {
+              "truth": -0.010425258658873044,
+              "estimate": -0.010416947449840269,
+              "interval": [
+                -0.010672725097035556,
+                -0.010161169802644983
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "95582754718257645/9223372036854775808",
+            "bartowski": "872241356590666703/36893488147419103232"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "target-B",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "bartowski",
+            "native_full": "target-B",
+            "native_1": "bartowski",
+            "native_4": "target-B",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "489910337717636123/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "489910337717636123/36893488147419103232",
+            "native_full": "0",
+            "native_1": "489910337717636123/36893488147419103232",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.013279046311914205,
+              "estimate": -0.013269045799116246,
+              "interval": [
+                -0.01346156560508931,
+                -0.013076525993143179
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "327483378282337745/18446744073709551616",
+            "unsloth": "1105933906855405187/36893488147419103232"
+          },
+          "optimum": "target-U",
+          "policies": {
+            "public": "target-U",
+            "operational": "target-U",
+            "point": "target-U",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "target-U",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "target-U",
+            "native_full": "target-U",
+            "native_1": "target-U",
+            "native_4": "target-U",
+            "native_16": "target-U",
+            "native_32": "target-U",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "450967150290729697/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": -0.012223489101620154,
+              "estimate": -0.012215149607366875,
+              "interval": [
+                -0.012472850366209813,
+                -0.011957448848523938
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "6407551781357083381/295147905179352825856",
+            "unsloth": "1105933906855405187/36893488147419103232",
+            "i1": "4444296603019320225/147573952589676412928"
+          },
+          "optimum": "oct-bartowski",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "oct-bartowski",
+            "point": "oct-bartowski",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "oct-bartowski",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "oct-bartowski",
+            "native_full": "oct-bartowski",
+            "native_1": "oct-bartowski",
+            "native_4": "oct-bartowski",
+            "native_16": "oct-bartowski",
+            "native_32": "oct-bartowski",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "0",
+            "always_unsloth": "2439919473486158115/295147905179352825856",
+            "always_i1": "2481041424681557069/295147905179352825856"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": -0.008266768730760566,
+              "estimate": -0.008268081067288087,
+              "interval": [
+                -0.0084414092613651,
+                -0.008094752873211073
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": -0.00840609532083211,
+              "estimate": -0.008404680412127198,
+              "interval": [
+                -0.008580819644853039,
+                -0.008228541179401357
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": -0.0001393265900715451,
+              "estimate": -0.00013659934483911248,
+              "interval": [
+                -0.00033032328850146354,
+                5.7124598823238545e-05
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "0",
+      "oracle_reversal": false,
+      "mean_absolute_point_error": 5.350951091480076e-06,
+      "exact_prefix": 8,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 192,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "796687894988260669/36893488147419103232",
+            "naive": "343930523772083637/9223372036854775808"
+          },
+          "optimum": "target",
+          "policies": {
+            "public": "target",
+            "operational": "target",
+            "point": "target",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "naive",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "target",
+            "native_full": "target",
+            "native_1": "target",
+            "native_4": "naive",
+            "native_16": "target",
+            "native_32": "target",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "579034200100073879/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "579034200100073879/36893488147419103232",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "579034200100073879/36893488147419103232",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target/naive": {
+              "truth": -0.01569475344229766,
+              "estimate": -0.01568196262782926,
+              "interval": [
+                -0.015872746759115573,
+                -0.015491178496542954
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "396841277731585333/36893488147419103232",
+            "bartowski": "1673886045775897453/73786976294838206464"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "target-B",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "target-B",
+            "native_full": "target-B",
+            "native_1": "target-B",
+            "native_4": "target-B",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "880203490312726787/73786976294838206464",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.011928981705329775,
+              "estimate": -0.011922124515212058,
+              "interval": [
+                -0.012096906735777416,
+                -0.0117473422946467
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "173067053876285167/9223372036854775808",
+            "unsloth": "767083192380213231/36893488147419103232"
+          },
+          "optimum": "target-U",
+          "policies": {
+            "public": "target-U",
+            "operational": "target-U",
+            "point": "target-U",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "unsloth",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "unsloth",
+            "native_full": "target-U",
+            "native_1": "unsloth",
+            "native_4": "unsloth",
+            "native_16": "target-U",
+            "native_32": "target-U",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "74814976875072563/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "74814976875072563/36893488147419103232",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "74814976875072563/36893488147419103232",
+            "native_full": "0",
+            "native_1": "74814976875072563/36893488147419103232",
+            "native_4": "74814976875072563/36893488147419103232",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": -0.002027864011560161,
+              "estimate": -0.0020185043157771557,
+              "interval": [
+                -0.002208631479962545,
+                -0.0018283771515917667
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "752338885062372929/36893488147419103232",
+            "unsloth": "767083192380213231/36893488147419103232",
+            "i1": "632826278458427641/18446744073709551616"
+          },
+          "optimum": "oct-bartowski",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "oct-bartowski",
+            "point": "oct-bartowski",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "unsloth",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "unsloth",
+            "native_full": "oct-bartowski",
+            "native_1": "unsloth",
+            "native_4": "unsloth",
+            "native_16": "oct-bartowski",
+            "native_32": "oct-bartowski",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "7372153658920151/18446744073709551616",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "7372153658920151/18446744073709551616",
+            "native_full": "0",
+            "native_1": "7372153658920151/18446744073709551616",
+            "native_4": "7372153658920151/18446744073709551616",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "0",
+            "always_unsloth": "7372153658920151/18446744073709551616",
+            "always_i1": "513313671854482353/36893488147419103232"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": -0.0003996452506449094,
+              "estimate": -0.00040029575246983856,
+              "interval": [
+                -0.0005421137873424787,
+                -0.00025847771759719836
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": -0.013913394954778528,
+              "estimate": -0.013907673747045707,
+              "interval": [
+                -0.014055331714157049,
+                -0.013760015779934368
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": -0.013513749704133618,
+              "estimate": -0.013507377994575869,
+              "interval": [
+                -0.013663592602620137,
+                -0.013351163386531601
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "0",
+      "oracle_reversal": false,
+      "mean_absolute_point_error": 6.958519914102833e-06,
+      "exact_prefix": 6,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 301,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "358952703791761665/18446744073709551616",
+            "naive": "766059774132412119/36893488147419103232"
+          },
+          "optimum": "target",
+          "policies": {
+            "public": "target",
+            "operational": "target",
+            "point": "target",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "target",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "naive",
+            "native_full": "target",
+            "native_1": "naive",
+            "native_4": "target",
+            "native_16": "target",
+            "native_32": "target",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "48154366548888789/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "48154366548888789/36893488147419103232",
+            "native_full": "0",
+            "native_1": "48154366548888789/36893488147419103232",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target/naive": {
+              "truth": -0.0013052267206742133,
+              "estimate": -0.0013093374536286805,
+              "interval": [
+                -0.0014834462622566784,
+                -0.0011352286450006827
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "395416358870112833/36893488147419103232",
+            "bartowski": "625570011213266155/36893488147419103232"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "target-B",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "target-B",
+            "native_full": "target-B",
+            "native_1": "target-B",
+            "native_4": "target-B",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "115076826171576661/18446744073709551616",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.006238327246898008,
+              "estimate": -0.0062422168369096935,
+              "interval": [
+                -0.0064062292979529594,
+                -0.006078204375866428
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "678370157052079103/36893488147419103232",
+            "unsloth": "156699951780932113/9223372036854775808"
+          },
+          "optimum": "unsloth",
+          "policies": {
+            "public": "target-U",
+            "operational": "unsloth",
+            "point": "unsloth",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "target-U",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "unsloth",
+            "native_full": "unsloth",
+            "native_1": "unsloth",
+            "native_4": "target-U",
+            "native_16": "unsloth",
+            "native_32": "unsloth",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "51570349928350651/36893488147419103232",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "51570349928350651/36893488147419103232",
+            "exact_same_bytes": "51570349928350651/36893488147419103232",
+            "literal_same_bytes": "51570349928350651/36893488147419103232",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "51570349928350651/36893488147419103232",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "51570349928350651/36893488147419103232"
+          },
+          "public_to_operational": "51570349928350651/36893488147419103232",
+          "strict": true,
+          "gamma": true,
+          "decision": "switch",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": 0.0013978171357038863,
+              "estimate": 0.001387538305017834,
+              "interval": [
+                0.0012046389974796155,
+                0.0015704376125560522
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "132468096844435269/9223372036854775808",
+            "unsloth": "156699951780932113/9223372036854775808",
+            "i1": "1247621366926429385/73786976294838206464"
+          },
+          "optimum": "oct-bartowski",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "oct-bartowski",
+            "point": "oct-bartowski",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "i1",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "i1",
+            "native_full": "oct-bartowski",
+            "native_1": "i1",
+            "native_4": "i1",
+            "native_16": "oct-bartowski",
+            "native_32": "oct-bartowski",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "187876592170947233/73786976294838206464",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "187876592170947233/73786976294838206464",
+            "native_full": "0",
+            "native_1": "187876592170947233/73786976294838206464",
+            "native_4": "187876592170947233/73786976294838206464",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "0",
+            "always_unsloth": "6057963734124211/2305843009213693952",
+            "always_i1": "187876592170947233/73786976294838206464"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": -0.0026272229765503473,
+              "estimate": -0.002636587373683077,
+              "interval": [
+                -0.002763524603252464,
+                -0.0025096501441136897
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": -0.0025462026173864263,
+              "estimate": -0.002550732335530122,
+              "interval": [
+                -0.002687324214890308,
+                -0.002414140456169936
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": 8.102035916392104e-05,
+              "estimate": 8.585503815295487e-05,
+              "interval": [
+                -5.278720326457614e-05,
+                0.0002244972795704859
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "51570349928350651/147573952589676412928",
+      "oracle_reversal": true,
+      "mean_absolute_point_error": 6.167991319610697e-06,
+      "exact_prefix": 4,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 62,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "256471936663054849/9223372036854775808",
+            "naive": "55783819099211905/2305843009213693952"
+          },
+          "optimum": "naive",
+          "policies": {
+            "public": "target",
+            "operational": "naive",
+            "point": "naive",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "naive",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "target",
+            "native_full": "naive",
+            "native_1": "target",
+            "native_4": "naive",
+            "native_16": "target",
+            "native_32": "naive",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "33336660266207229/9223372036854775808",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "33336660266207229/9223372036854775808",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "33336660266207229/9223372036854775808",
+            "literal_common_cap": "33336660266207229/9223372036854775808",
+            "native_full": "0",
+            "native_1": "33336660266207229/9223372036854775808",
+            "native_4": "0",
+            "native_16": "33336660266207229/9223372036854775808",
+            "native_32": "0",
+            "targeted_publisher": "33336660266207229/9223372036854775808"
+          },
+          "public_to_operational": "33336660266207229/9223372036854775808",
+          "strict": true,
+          "gamma": true,
+          "decision": "switch",
+          "pairs": {
+            "target/naive": {
+              "truth": 0.003614367948403307,
+              "estimate": 0.003624595074581656,
+              "interval": [
+                0.003446534012758123,
+                0.0038026561364051894
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "1347051026043421423/73786976294838206464",
+            "bartowski": "370793948029916881/18446744073709551616"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "bartowski",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "target-B",
+            "native_full": "target-B",
+            "native_1": "target-B",
+            "native_4": "bartowski",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "136124766076246101/73786976294838206464",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "136124766076246101/73786976294838206464",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "136124766076246101/73786976294838206464",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.001844834588861839,
+              "estimate": -0.00183506239683937,
+              "interval": [
+                -0.0020029973520053683,
+                -0.001667127441673371
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "1806293377583598219/73786976294838206464",
+            "unsloth": "397071816966777451/18446744073709551616"
+          },
+          "optimum": "unsloth",
+          "policies": {
+            "public": "target-U",
+            "operational": "unsloth",
+            "point": "unsloth",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "unsloth",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "unsloth",
+            "native_full": "unsloth",
+            "native_1": "unsloth",
+            "native_4": "unsloth",
+            "native_16": "target-U",
+            "native_32": "unsloth",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "218006109716488415/73786976294838206464",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "218006109716488415/73786976294838206464",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "218006109716488415/73786976294838206464",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "218006109716488415/73786976294838206464",
+            "native_32": "0",
+            "targeted_publisher": "218006109716488415/73786976294838206464"
+          },
+          "public_to_operational": "218006109716488415/73786976294838206464",
+          "strict": true,
+          "gamma": true,
+          "decision": "switch",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": 0.0029545337221216247,
+              "estimate": 0.002960420135259709,
+              "interval": [
+                0.002778519607793494,
+                0.0031423206627259237
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "753180272256241859/36893488147419103232",
+            "unsloth": "397071816966777451/18446744073709551616",
+            "i1": "522600581939668577/18446744073709551616"
+          },
+          "optimum": "oct-bartowski",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "oct-bartowski",
+            "point": "oct-bartowski",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "oct-bartowski",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "oct-bartowski",
+            "native_full": "oct-bartowski",
+            "native_1": "oct-bartowski",
+            "native_4": "oct-bartowski",
+            "native_16": "oct-bartowski",
+            "native_32": "oct-bartowski",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "0",
+            "always_unsloth": "40963361677313043/36893488147419103232",
+            "always_i1": "292020891623095295/36893488147419103232"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": -0.0011103141430713064,
+              "estimate": -0.0011129912408043576,
+              "interval": [
+                -0.0012427407727591292,
+                -0.000983241708849586
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": -0.007915242127722849,
+              "estimate": -0.007918342783592705,
+              "interval": [
+                -0.008061184946501225,
+                -0.007775500620684184
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": -0.006804927984651542,
+              "estimate": -0.006805351542788347,
+              "interval": [
+                -0.006943340063367412,
+                -0.006667363022209282
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "484699391846146247/295147905179352825856",
+      "oracle_reversal": true,
+      "mean_absolute_point_error": 5.347840513102157e-06,
+      "exact_prefix": 4,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 180,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "378761714165642503/18446744073709551616",
+            "naive": "508111109447337559/18446744073709551616"
+          },
+          "optimum": "target",
+          "policies": {
+            "public": "target",
+            "operational": "target",
+            "point": "target",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "naive",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "naive",
+            "native_full": "target",
+            "native_1": "naive",
+            "native_4": "target",
+            "native_16": "target",
+            "native_32": "target",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "8084337205105941/1152921504606846976",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "8084337205105941/1152921504606846976",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "8084337205105941/1152921504606846976",
+            "native_full": "0",
+            "native_1": "8084337205105941/1152921504606846976",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target/naive": {
+              "truth": -0.007012044768705002,
+              "estimate": -0.007011406740597036,
+              "interval": [
+                -0.007214139422653211,
+                -0.006808674058540861
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "112542288290863743/9223372036854775808",
+            "bartowski": "129548846204571863/4611686018427387904"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "target-B",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "target-B",
+            "native_full": "target-B",
+            "native_1": "target-B",
+            "native_4": "target-B",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "146555404118279983/9223372036854775808",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.01588956875345302,
+              "estimate": -0.015892258944637562,
+              "interval": [
+                -0.01608538405133201,
+                -0.015699133837943115
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "656662105060039019/36893488147419103232",
+            "unsloth": "14450872716782429/576460752303423488"
+          },
+          "optimum": "target-U",
+          "policies": {
+            "public": "target-U",
+            "operational": "target-U",
+            "point": "target-U",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "target-U",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "target-U",
+            "native_full": "target-U",
+            "native_1": "target-U",
+            "native_4": "target-U",
+            "native_16": "target-U",
+            "native_32": "target-U",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "268193748814036437/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": -0.00726940612778025,
+              "estimate": -0.00727649115425812,
+              "interval": [
+                -0.007484710313195207,
+                -0.007068271995321032
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "1698585455355425743/73786976294838206464",
+            "unsloth": "14450872716782429/576460752303423488",
+            "i1": "565161261541575787/18446744073709551616"
+          },
+          "optimum": "oct-bartowski",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "oct-bartowski",
+            "point": "oct-bartowski",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "unsloth",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "unsloth",
+            "native_full": "oct-bartowski",
+            "native_1": "unsloth",
+            "native_4": "unsloth",
+            "native_16": "oct-bartowski",
+            "native_32": "oct-bartowski",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "151126252392725169/73786976294838206464",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "151126252392725169/73786976294838206464",
+            "native_full": "0",
+            "native_1": "151126252392725169/73786976294838206464",
+            "native_4": "151126252392725169/73786976294838206464",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "0",
+            "always_unsloth": "151126252392725169/73786976294838206464",
+            "always_i1": "562059590810877405/73786976294838206464"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": -0.0020481426395473163,
+              "estimate": -0.002055558239232495,
+              "interval": [
+                -0.002205491823445821,
+                -0.0019056246550191688
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": -0.0076173278677933364,
+              "estimate": -0.007622360624505825,
+              "interval": [
+                -0.007788007174144172,
+                -0.00745671407486748
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": -0.005569185228246021,
+              "estimate": -0.005566802385273331,
+              "interval": [
+                -0.005727018760589327,
+                -0.005406586009957334
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "0",
+      "oracle_reversal": false,
+      "mean_absolute_point_error": 4.207407523455923e-06,
+      "exact_prefix": 3,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 24,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "107793654053011851/4611686018427387904",
+            "naive": "56824982384192903/2305843009213693952"
+          },
+          "optimum": "target",
+          "policies": {
+            "public": "target",
+            "operational": "target",
+            "point": "target",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "naive",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "naive",
+            "native_full": "target",
+            "native_1": "naive",
+            "native_4": "target",
+            "native_16": "naive",
+            "native_32": "target",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "5856310715373955/4611686018427387904",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "5856310715373955/4611686018427387904",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "5856310715373955/4611686018427387904",
+            "native_full": "0",
+            "native_1": "5856310715373955/4611686018427387904",
+            "native_4": "0",
+            "native_16": "5856310715373955/4611686018427387904",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target/naive": {
+              "truth": -0.0012698849600717161,
+              "estimate": -0.0012716967910548526,
+              "interval": [
+                -0.0014689512890557548,
+                -0.0010744422930539506
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "1250129760665293247/73786976294838206464",
+            "bartowski": "313584258238257459/18446744073709551616"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "target-B",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "target-B",
+            "native_full": "target-B",
+            "native_1": "target-B",
+            "native_4": "target-B",
+            "native_16": "bartowski",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "4207272287736589/73786976294838206464",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "4207272287736589/73786976294838206464",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": false,
+          "gamma": false,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -5.701917193252585e-05,
+              "estimate": -4.9430939285334095e-05,
+              "interval": [
+                -0.0002615439565416379,
+                0.00016268207797096967
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "360637849434088225/18446744073709551616",
+            "unsloth": "403342555800900071/18446744073709551616"
+          },
+          "optimum": "target-U",
+          "policies": {
+            "public": "target-U",
+            "operational": "target-U",
+            "point": "target-U",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "target-U",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "unsloth",
+            "native_full": "target-U",
+            "native_1": "unsloth",
+            "native_4": "target-U",
+            "native_16": "target-U",
+            "native_32": "target-U",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "21352353183405923/9223372036854775808",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "21352353183405923/9223372036854775808",
+            "native_full": "0",
+            "native_1": "21352353183405923/9223372036854775808",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": -0.002315026770912648,
+              "estimate": -0.0023064672112201004,
+              "interval": [
+                -0.002510329941504584,
+                -0.0021026044809356165
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "1976522036514412615/147573952589676412928",
+            "unsloth": "403342555800900071/18446744073709551616",
+            "i1": "412651441200062937/18446744073709551616"
+          },
+          "optimum": "oct-bartowski",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "oct-bartowski",
+            "point": "oct-bartowski",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "oct-bartowski",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "i1",
+            "native_full": "oct-bartowski",
+            "native_1": "i1",
+            "native_4": "oct-bartowski",
+            "native_16": "oct-bartowski",
+            "native_32": "oct-bartowski",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "1324689493086090881/147573952589676412928",
+            "native_full": "0",
+            "native_1": "1324689493086090881/147573952589676412928",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "0",
+            "always_unsloth": "1250218409892787953/147573952589676412928",
+            "always_i1": "1324689493086090881/147573952589676412928"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": -0.008471809475544585,
+              "estimate": -0.008464312661793622,
+              "interval": [
+                -0.008627885372225454,
+                -0.00830073995136179
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": -0.008976445164204134,
+              "estimate": -0.00897232256064144,
+              "interval": [
+                -0.009139223811136512,
+                -0.008805421310146371
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": -0.0005046356886595486,
+              "estimate": -0.0005080098988478204,
+              "interval": [
+                -0.0006557929431070516,
+                -0.00036022685458858913
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "0",
+      "oracle_reversal": false,
+      "mean_absolute_point_error": 5.492208470800489e-06,
+      "exact_prefix": 6,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 57,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "338173226246309553/18446744073709551616",
+            "naive": "777763318118498785/36893488147419103232"
+          },
+          "optimum": "target",
+          "policies": {
+            "public": "target",
+            "operational": "target",
+            "point": "target",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "target",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "naive",
+            "native_full": "target",
+            "native_1": "naive",
+            "native_4": "target",
+            "native_16": "target",
+            "native_32": "target",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "101416865625879679/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "101416865625879679/36893488147419103232",
+            "native_full": "0",
+            "native_1": "101416865625879679/36893488147419103232",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target/naive": {
+              "truth": -0.0027489096509562307,
+              "estimate": -0.002747330180933159,
+              "interval": [
+                -0.002918423285950347,
+                -0.0025762370759159717
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "210155364962978059/18446744073709551616",
+            "bartowski": "1155346839966141659/73786976294838206464"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "target-B",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "target-B",
+            "native_full": "target-B",
+            "native_1": "target-B",
+            "native_4": "target-B",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "314725380114229423/73786976294838206464",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.004265324260702172,
+              "estimate": -0.004272678941182082,
+              "interval": [
+                -0.0044327363141433325,
+                -0.004112621568220832
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "1323054626595324151/73786976294838206464",
+            "unsloth": "359278988624664211/18446744073709551616"
+          },
+          "optimum": "target-U",
+          "policies": {
+            "public": "target-U",
+            "operational": "target-U",
+            "point": "target-U",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "unsloth",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "target-U",
+            "native_full": "target-U",
+            "native_1": "target-U",
+            "native_4": "unsloth",
+            "native_16": "unsloth",
+            "native_32": "target-U",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "114061327903332693/73786976294838206464",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "114061327903332693/73786976294838206464",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "114061327903332693/73786976294838206464",
+            "native_16": "114061327903332693/73786976294838206464",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": -0.0015458192438671848,
+              "estimate": -0.0015344673250013332,
+              "interval": [
+                -0.001710323224399664,
+                -0.0013586114256030025
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "539080351320633907/36893488147419103232",
+            "unsloth": "359278988624664211/18446744073709551616",
+            "i1": "794379452030793557/36893488147419103232"
+          },
+          "optimum": "oct-bartowski",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "oct-bartowski",
+            "point": "oct-bartowski",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "oct-bartowski",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "oct-bartowski",
+            "native_full": "oct-bartowski",
+            "native_1": "oct-bartowski",
+            "native_4": "oct-bartowski",
+            "native_16": "oct-bartowski",
+            "native_32": "oct-bartowski",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "0",
+            "always_unsloth": "179477625928694515/36893488147419103232",
+            "always_i1": "127649550355079825/18446744073709551616"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": -0.004864750798610783,
+              "estimate": -0.004859399351706257,
+              "interval": [
+                -0.004982597944707694,
+                -0.004736200758704821
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": -0.006919895990588767,
+              "estimate": -0.0069149420486515146,
+              "interval": [
+                -0.0070499120349823904,
+                -0.006779972062320639
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": -0.0020551451919779847,
+              "estimate": -0.0020555426969452568,
+              "interval": [
+                -0.0021878101810506724,
+                -0.0019232752128398407
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "0",
+      "oracle_reversal": false,
+      "mean_absolute_point_error": 5.1648271963138325e-06,
+      "exact_prefix": 4,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 21,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "460907490283543875/18446744073709551616",
+            "naive": "1057323283067627041/36893488147419103232"
+          },
+          "optimum": "target",
+          "policies": {
+            "public": "target",
+            "operational": "target",
+            "point": "target",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "target",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "target",
+            "native_full": "target",
+            "native_1": "target",
+            "native_4": "target",
+            "native_16": "target",
+            "native_32": "target",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "135508302500539291/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target/naive": {
+              "truth": -0.0036729598990226904,
+              "estimate": -0.0036830258151744587,
+              "interval": [
+                -0.0039008304142812388,
+                -0.0034652212160676786
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "756636700614990147/36893488147419103232",
+            "bartowski": "527999355133822845/18446744073709551616"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "target-B",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "target-B",
+            "native_full": "target-B",
+            "native_1": "target-B",
+            "native_4": "target-B",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "299362009652655543/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.008114223530625892,
+              "estimate": -0.00810429727039724,
+              "interval": [
+                -0.008312338301213789,
+                -0.00789625623958069
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "218299866695494781/9223372036854775808",
+            "unsloth": "1060491675915684901/36893488147419103232"
+          },
+          "optimum": "target-U",
+          "policies": {
+            "public": "target-U",
+            "operational": "target-U",
+            "point": "target-U",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "target-U",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "target-U",
+            "native_full": "target-U",
+            "native_1": "target-U",
+            "native_4": "target-U",
+            "native_16": "target-U",
+            "native_32": "target-U",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "187292209133705777/36893488147419103232",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": -0.005076565500809331,
+              "estimate": -0.005076623227079857,
+              "interval": [
+                -0.005300612276587835,
+                -0.004852634177571879
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "3899307153328906323/147573952589676412928",
+            "unsloth": "1060491675915684901/36893488147419103232",
+            "i1": "851208329477921293/18446744073709551616"
+          },
+          "optimum": "oct-bartowski",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "oct-bartowski",
+            "point": "oct-bartowski",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "oct-bartowski",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "oct-bartowski",
+            "native_full": "oct-bartowski",
+            "native_1": "oct-bartowski",
+            "native_4": "oct-bartowski",
+            "native_16": "oct-bartowski",
+            "native_32": "oct-bartowski",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "0",
+            "always_unsloth": "342659550333833281/147573952589676412928",
+            "always_i1": "2910359482494464021/147573952589676412928"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": -0.0023219514305928006,
+              "estimate": -0.002324645283179659,
+              "interval": [
+                -0.0024948371405670335,
+                -0.0021544534257922844
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": -0.01972136296021429,
+              "estimate": -0.019727201421512318,
+              "interval": [
+                -0.01990713190789126,
+                -0.01954727093513338
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": -0.01739941152962149,
+              "estimate": -0.01740255613833266,
+              "interval": [
+                -0.017570821824994066,
+                -0.017234290451671252
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "0",
+      "oracle_reversal": false,
+      "mean_absolute_point_error": 5.287804207834467e-06,
+      "exact_prefix": 6,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 292,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "519218062147949673/18446744073709551616",
+            "naive": "4285491668135713047/147573952589676412928"
+          },
+          "optimum": "target",
+          "policies": {
+            "public": "target",
+            "operational": "target",
+            "point": "target",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "target",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "target",
+            "native_full": "target",
+            "native_1": "target",
+            "native_4": "target",
+            "native_16": "naive",
+            "native_32": "target",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "131747170952115663/147573952589676412928",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "131747170952115663/147573952589676412928",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target/naive": {
+              "truth": -0.0008927535560318934,
+              "estimate": -0.0008922520339866363,
+              "interval": [
+                -0.0010823361332389112,
+                -0.0007021679347343613
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "632595015499900267/36893488147419103232",
+            "bartowski": "1985798981118101689/73786976294838206464"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "bartowski",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "target-B",
+            "native_full": "target-B",
+            "native_1": "target-B",
+            "native_4": "bartowski",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "720608950118301155/73786976294838206464",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "720608950118301155/73786976294838206464",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "720608950118301155/73786976294838206464",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.009766072365384508,
+              "estimate": -0.009759252457638867,
+              "interval": [
+                -0.010035514399969121,
+                -0.009482990515308612
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "248239088819349973/9223372036854775808",
+            "unsloth": "8887721736906930663/295147905179352825856"
+          },
+          "optimum": "target-U",
+          "policies": {
+            "public": "target-U",
+            "operational": "target-U",
+            "point": "target-U",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "target-U",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "target-U",
+            "native_full": "target-U",
+            "native_1": "target-U",
+            "native_4": "target-U",
+            "native_16": "target-U",
+            "native_32": "target-U",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "944070894687731527/295147905179352825856",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": -0.003198636609377414,
+              "estimate": -0.003195689561401305,
+              "interval": [
+                -0.0033876193689343797,
+                -0.00300375975386823
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "2224877388116636549/73786976294838206464",
+            "unsloth": "8887721736906930663/295147905179352825856",
+            "i1": "1032542912522918871/36893488147419103232"
+          },
+          "optimum": "i1",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "i1",
+            "point": "i1",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "oct-bartowski",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "unsloth",
+            "native_full": "i1",
+            "native_1": "unsloth",
+            "native_4": "oct-bartowski",
+            "native_16": "i1",
+            "native_32": "i1",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "159791563070798807/73786976294838206464",
+            "operational": "0",
+            "point": "0",
+            "large_file": "159791563070798807/73786976294838206464",
+            "old_block_pilot": "159791563070798807/73786976294838206464",
+            "exact_same_bytes": "159791563070798807/73786976294838206464",
+            "literal_same_bytes": "159791563070798807/73786976294838206464",
+            "literal_common_cap": "627378436723579695/295147905179352825856",
+            "native_full": "0",
+            "native_1": "627378436723579695/295147905179352825856",
+            "native_4": "159791563070798807/73786976294838206464",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "159791563070798807/73786976294838206464",
+            "always_unsloth": "627378436723579695/295147905179352825856",
+            "always_i1": "0"
+          },
+          "public_to_operational": "159791563070798807/73786976294838206464",
+          "strict": true,
+          "gamma": true,
+          "decision": "switch",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": 3.9938672620604975e-05,
+              "estimate": 3.589085285299306e-05,
+              "interval": [
+                -0.00010973624544288052,
+                0.00018151795114886664
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": 0.0021655794978276822,
+              "estimate": 0.002161582186528649,
+              "interval": [
+                0.002011622186329267,
+                0.002311542186728031
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": 0.002125640825207077,
+              "estimate": 0.002125691333675656,
+              "interval": [
+                0.0019726229163792154,
+                0.002278759750972096
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "159791563070798807/295147905179352825856",
+      "oracle_reversal": true,
+      "mean_absolute_point_error": 3.060686217038411e-06,
+      "exact_prefix": 5,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 314,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "1190632622129217347/36893488147419103232",
+            "naive": "2345692169198496691/73786976294838206464"
+          },
+          "optimum": "naive",
+          "policies": {
+            "public": "target",
+            "operational": "naive",
+            "point": "naive",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "naive",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "target",
+            "native_full": "naive",
+            "native_1": "target",
+            "native_4": "naive",
+            "native_16": "target",
+            "native_32": "naive",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "35573075059938003/73786976294838206464",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "35573075059938003/73786976294838206464",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "35573075059938003/73786976294838206464",
+            "literal_common_cap": "35573075059938003/73786976294838206464",
+            "native_full": "0",
+            "native_1": "35573075059938003/73786976294838206464",
+            "native_4": "0",
+            "native_16": "35573075059938003/73786976294838206464",
+            "native_32": "0",
+            "targeted_publisher": "35573075059938003/73786976294838206464"
+          },
+          "public_to_operational": "35573075059938003/73786976294838206464",
+          "strict": true,
+          "gamma": true,
+          "decision": "switch",
+          "pairs": {
+            "target/naive": {
+              "truth": 0.00048210506577468375,
+              "estimate": 0.000466380993477211,
+              "interval": [
+                0.00027407334029980185,
+                0.0006586886466546201
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "1170450008091783177/73786976294838206464",
+            "bartowski": "101447941502739609/4611686018427387904"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "bartowski",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "bartowski",
+            "native_full": "target-B",
+            "native_1": "bartowski",
+            "native_4": "bartowski",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "452717055952050567/73786976294838206464",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "452717055952050567/73786976294838206464",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "452717055952050567/73786976294838206464",
+            "native_full": "0",
+            "native_1": "452717055952050567/73786976294838206464",
+            "native_4": "452717055952050567/73786976294838206464",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.006135460194805686,
+              "estimate": -0.006136214933683944,
+              "interval": [
+                -0.006306971596946587,
+                -0.005965458270421301
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "3971391828633515293/147573952589676412928",
+            "unsloth": "959649286443066045/36893488147419103232"
+          },
+          "optimum": "unsloth",
+          "policies": {
+            "public": "target-U",
+            "operational": "unsloth",
+            "point": "unsloth",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "unsloth",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "target-U",
+            "native_full": "unsloth",
+            "native_1": "target-U",
+            "native_4": "unsloth",
+            "native_16": "target-U",
+            "native_32": "unsloth",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "132794682861251113/147573952589676412928",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "132794682861251113/147573952589676412928",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "132794682861251113/147573952589676412928",
+            "literal_common_cap": "132794682861251113/147573952589676412928",
+            "native_full": "0",
+            "native_1": "132794682861251113/147573952589676412928",
+            "native_4": "0",
+            "native_16": "132794682861251113/147573952589676412928",
+            "native_32": "0",
+            "targeted_publisher": "132794682861251113/147573952589676412928"
+          },
+          "public_to_operational": "132794682861251113/147573952589676412928",
+          "strict": true,
+          "gamma": true,
+          "decision": "switch",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": 0.0008998517728293253,
+              "estimate": 0.0008888712858454027,
+              "interval": [
+                0.0006981934988609695,
+                0.001079549072829836
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "6589288886131213899/295147905179352825856",
+            "unsloth": "959649286443066045/36893488147419103232",
+            "i1": "141969455214640633/4611686018427387904"
+          },
+          "optimum": "oct-bartowski",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "oct-bartowski",
+            "point": "oct-bartowski",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "oct-bartowski",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "i1",
+            "native_full": "oct-bartowski",
+            "native_1": "i1",
+            "native_4": "oct-bartowski",
+            "native_16": "oct-bartowski",
+            "native_32": "oct-bartowski",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "2496756247605786613/295147905179352825856",
+            "native_full": "0",
+            "native_1": "2496756247605786613/295147905179352825856",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "always_oct-bartowski": "0",
+            "always_unsloth": "1087905405413314461/295147905179352825856",
+            "always_i1": "2496756247605786613/295147905179352825856"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": -0.0036859668875244968,
+              "estimate": -0.0036890453218680953,
+              "interval": [
+                -0.003822701266371993,
+                -0.003555389377364198
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": -0.008459339211940468,
+              "estimate": -0.008468411616431883,
+              "interval": [
+                -0.008611305515724697,
+                -0.00832551771713907
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": -0.004773372324415971,
+              "estimate": -0.0047793662945637885,
+              "interval": [
+                -0.004923314086637067,
+                -0.00463541850249051
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "203940832981127119/590295810358705651712",
+      "oracle_reversal": true,
+      "mean_absolute_point_error": 7.600684523747309e-06,
+      "exact_prefix": 4,
+      "literal_prefix": 0
+    },
+    {
+      "chunk": 4,
+      "menus": [
+        {
+          "menu": 0,
+          "truth": {
+            "target": "789363769047271025/36893488147419103232",
+            "naive": "14868481875815603391/590295810358705651712"
+          },
+          "optimum": "target",
+          "policies": {
+            "public": "target",
+            "operational": "target",
+            "point": "target",
+            "large_file": "naive",
+            "old_block_pilot": "target",
+            "exact_same_bytes": "target",
+            "literal_same_bytes": "target",
+            "literal_common_cap": "target",
+            "native_full": "target",
+            "native_1": "target",
+            "native_4": "naive",
+            "native_16": "target",
+            "native_32": "target",
+            "targeted_publisher": "target"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "2238661571059266991/590295810358705651712",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "2238661571059266991/590295810358705651712",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target/naive": {
+              "truth": -0.0037924402168785466,
+              "estimate": -0.0038058939605029136,
+              "interval": [
+                -0.0039863070339616925,
+                -0.0036254808870441347
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 1,
+          "truth": {
+            "target-B": "996231776210405753/73786976294838206464",
+            "bartowski": "762089727530361317/36893488147419103232"
+          },
+          "optimum": "target-B",
+          "policies": {
+            "public": "target-B",
+            "operational": "target-B",
+            "point": "target-B",
+            "large_file": "bartowski",
+            "old_block_pilot": "target-B",
+            "exact_same_bytes": "bartowski",
+            "literal_same_bytes": "target-B",
+            "literal_common_cap": "bartowski",
+            "native_full": "target-B",
+            "native_1": "bartowski",
+            "native_4": "target-B",
+            "native_16": "target-B",
+            "native_32": "target-B",
+            "targeted_publisher": "target-B"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "527947678850316881/73786976294838206464",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "527947678850316881/73786976294838206464",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "527947678850316881/73786976294838206464",
+            "native_full": "0",
+            "native_1": "527947678850316881/73786976294838206464",
+            "native_4": "0",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-B/bartowski": {
+              "truth": -0.007155025254602412,
+              "estimate": -0.007164439730868475,
+              "interval": [
+                -0.007334457132305518,
+                -0.006994422329431431
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 2,
+          "truth": {
+            "target-U": "713552810805574859/36893488147419103232",
+            "unsloth": "948492502869394583/36893488147419103232"
+          },
+          "optimum": "target-U",
+          "policies": {
+            "public": "target-U",
+            "operational": "target-U",
+            "point": "target-U",
+            "large_file": "unsloth",
+            "old_block_pilot": "target-U",
+            "exact_same_bytes": "unsloth",
+            "literal_same_bytes": "target-U",
+            "literal_common_cap": "unsloth",
+            "native_full": "target-U",
+            "native_1": "unsloth",
+            "native_4": "unsloth",
+            "native_16": "target-U",
+            "native_32": "target-U",
+            "targeted_publisher": "target-U"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "58734923015954931/9223372036854775808",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "58734923015954931/9223372036854775808",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "58734923015954931/9223372036854775808",
+            "native_full": "0",
+            "native_1": "58734923015954931/9223372036854775808",
+            "native_4": "58734923015954931/9223372036854775808",
+            "native_16": "0",
+            "native_32": "0",
+            "targeted_publisher": "0"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "target-U/unsloth": {
+              "truth": -0.006368053113466719,
+              "estimate": -0.0063722237485454815,
+              "interval": [
+                -0.006565935290039742,
+                -0.0061785122070512205
+              ],
+              "covered": true
+            }
+          }
+        },
+        {
+          "menu": 3,
+          "truth": {
+            "oct-bartowski": "105051050969168229/4611686018427387904",
+            "unsloth": "948492502869394583/36893488147419103232",
+            "i1": "114353654827844377/4611686018427387904"
+          },
+          "optimum": "oct-bartowski",
+          "policies": {
+            "public": "oct-bartowski",
+            "operational": "oct-bartowski",
+            "point": "oct-bartowski",
+            "large_file": "oct-bartowski",
+            "old_block_pilot": "oct-bartowski",
+            "exact_same_bytes": "oct-bartowski",
+            "literal_same_bytes": "oct-bartowski",
+            "literal_common_cap": "oct-bartowski",
+            "native_full": "oct-bartowski",
+            "native_1": "oct-bartowski",
+            "native_4": "i1",
+            "native_16": "i1",
+            "native_32": "oct-bartowski",
+            "always_oct-bartowski": "oct-bartowski",
+            "always_unsloth": "unsloth",
+            "always_i1": "i1"
+          },
+          "excess": {
+            "public": "0",
+            "operational": "0",
+            "point": "0",
+            "large_file": "0",
+            "old_block_pilot": "0",
+            "exact_same_bytes": "0",
+            "literal_same_bytes": "0",
+            "literal_common_cap": "0",
+            "native_full": "0",
+            "native_1": "0",
+            "native_4": "2325650964669037/1152921504606846976",
+            "native_16": "2325650964669037/1152921504606846976",
+            "native_32": "0",
+            "always_oct-bartowski": "0",
+            "always_unsloth": "108084095116048751/36893488147419103232",
+            "always_i1": "2325650964669037/1152921504606846976"
+          },
+          "public_to_operational": "0",
+          "strict": true,
+          "gamma": true,
+          "decision": "agreement",
+          "pairs": {
+            "oct-bartowski/unsloth": {
+              "truth": -0.002929625268398749,
+              "estimate": -0.0029161076410658786,
+              "interval": [
+                -0.003046928738369605,
+                -0.0027852865437621517
+              ],
+              "covered": true
+            },
+            "oct-bartowski/i1": {
+              "truth": -0.0020171806626697432,
+              "estimate": -0.002010920896523175,
+              "interval": [
+                -0.0021519709274072586,
+                -0.0018698708656390915
+              ],
+              "covered": true
+            },
+            "unsloth/i1": {
+              "truth": 0.0009124446057290057,
+              "estimate": 0.0009051867445427033,
+              "interval": [
+                0.0007655754861374804,
+                0.0010447980029479262
+              ],
+              "covered": true
+            }
+          }
+        }
+      ],
+      "net": "0",
+      "oracle_reversal": false,
+      "mean_absolute_point_error": 9.012351605822134e-06,
+      "exact_prefix": 2,
+      "literal_prefix": 0
+    }
+  ],
+  "paired": {
+    "public_improvements": 6,
+    "public_worsenings": 0,
+    "ties": 10,
+    "mean": 0.0025551907971695167,
+    "median": 0.0,
+    "positive_fraction": {
+      "successes": 6,
+      "total": 370,
+      "sample": 16,
+      "integer_limits": [
+        58,
+        237
+      ],
+      "fraction_limits": [
+        0.15675675675675677,
+        0.6405405405405405
+      ]
+    },
+    "oracle_reversals": {
+      "successes": 6,
+      "total": 370,
+      "sample": 16,
+      "integer_limits": [
+        58,
+        237
+      ],
+      "fraction_limits": [
+        0.15675675675675677,
+        0.6405405405405405
+      ]
+    },
+    "leave_one_out_means": [
+      0.0016567740821934508,
+      0.0027255368503141513,
+      0.0027255368503141513,
+      0.0012606670204983756,
+      0.0027255368503141513,
+      0.0027255368503141513,
+      0.0027255368503141513,
+      0.0027022398980524197,
+      0.0026160551558054024,
+      0.0027255368503141513,
+      0.0027255368503141513,
+      0.0027255368503141513,
+      0.0027255368503141513,
+      0.00268944385868369,
+      0.0027025042363374176,
+      0.0027255368503141513
+    ],
+    "descriptive_iid_fair_sign_two_sided": 0.03125
+  },
+  "switches": 11,
+  "withheld": 0,
+  "strict": 63,
+  "gamma": 63,
+  "improving_switches": 11,
+  "pair_interval_counts": {
+    "covered": 96
+  },
+  "physical_bytes": {
+    "writer_source_bytes": 254283776,
+    "bytes": 1947871,
+    "exact_bytes": 1443471,
+    "exact_examined_source_bytes": 44698320
+  },
+  "results": {
+    "all": {
+      "public": {
+        "n": 64,
+        "correct": 53,
+        "mean_excess": 0.0025551907971695167,
+        "worst_excess": 0.078866963201858
+      },
+      "operational": {
+        "n": 64,
+        "correct": 64,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "point": {
+        "n": 64,
+        "correct": 64,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "large_file": {
+        "n": 64,
+        "correct": 21,
+        "mean_excess": 0.006120699606220458,
+        "worst_excess": 0.078866963201858
+      },
+      "old_block_pilot": {
+        "n": 64,
+        "correct": 53,
+        "mean_excess": 0.0025551907971695167,
+        "worst_excess": 0.078866963201858
+      },
+      "exact_same_bytes": {
+        "n": 64,
+        "correct": 43,
+        "mean_excess": 0.003282072069053493,
+        "worst_excess": 0.078866963201858
+      },
+      "literal_same_bytes": {
+        "n": 64,
+        "correct": 53,
+        "mean_excess": 0.0025551907971695167,
+        "worst_excess": 0.078866963201858
+      },
+      "literal_common_cap": {
+        "n": 64,
+        "correct": 37,
+        "mean_excess": 0.0032303675534335477,
+        "worst_excess": 0.04274693485551584
+      },
+      "native_full": {
+        "n": 64,
+        "correct": 64,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "native_1": {
+        "n": 64,
+        "correct": 37,
+        "mean_excess": 0.0032303675534335477,
+        "worst_excess": 0.04274693485551584
+      },
+      "native_4": {
+        "n": 64,
+        "correct": 45,
+        "mean_excess": 0.0029157143749274656,
+        "worst_excess": 0.078866963201858
+      },
+      "native_16": {
+        "n": 64,
+        "correct": 55,
+        "mean_excess": 0.00021458618912034382,
+        "worst_excess": 0.003614367948403307
+      },
+      "native_32": {
+        "n": 64,
+        "correct": 64,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "targeted_publisher": {
+        "n": 48,
+        "correct": 40,
+        "mean_excess": 0.0014886097813626472,
+        "worst_excess": 0.043249565690517765
+      },
+      "always_oct-bartowski": {
+        "n": 16,
+        "correct": 13,
+        "mean_excess": 0.005754933844590125,
+        "worst_excess": 0.078866963201858
+      },
+      "always_unsloth": {
+        "n": 16,
+        "correct": 1,
+        "mean_excess": 0.005433498434440632,
+        "worst_excess": 0.02718957860156142
+      },
+      "always_i1": {
+        "n": 16,
+        "correct": 2,
+        "mean_excess": 0.00892362790361842,
+        "worst_excess": 0.021192127197123108
+      }
+    },
+    "april": {
+      "public": {
+        "n": 48,
+        "correct": 40,
+        "mean_excess": 0.0014886097813626472,
+        "worst_excess": 0.043249565690517765
+      },
+      "operational": {
+        "n": 48,
+        "correct": 48,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "point": {
+        "n": 48,
+        "correct": 48,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "large_file": {
+        "n": 48,
+        "correct": 8,
+        "mean_excess": 0.006242621526763903,
+        "worst_excess": 0.04274693485551584
+      },
+      "old_block_pilot": {
+        "n": 48,
+        "correct": 40,
+        "mean_excess": 0.0014886097813626472,
+        "worst_excess": 0.043249565690517765
+      },
+      "exact_same_bytes": {
+        "n": 48,
+        "correct": 34,
+        "mean_excess": 0.0019476598467817348,
+        "worst_excess": 0.01569475344229766
+      },
+      "literal_same_bytes": {
+        "n": 48,
+        "correct": 40,
+        "mean_excess": 0.0014886097813626472,
+        "worst_excess": 0.043249565690517765
+      },
+      "literal_common_cap": {
+        "n": 48,
+        "correct": 30,
+        "mean_excess": 0.0027686496896552836,
+        "worst_excess": 0.04274693485551584
+      },
+      "native_full": {
+        "n": 48,
+        "correct": 48,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "native_1": {
+        "n": 48,
+        "correct": 30,
+        "mean_excess": 0.0027686496896552836,
+        "worst_excess": 0.04274693485551584
+      },
+      "native_4": {
+        "n": 48,
+        "correct": 37,
+        "mean_excess": 0.0014171583241414118,
+        "worst_excess": 0.01569475344229766
+      },
+      "native_16": {
+        "n": 48,
+        "correct": 40,
+        "mean_excess": 0.00024409032168817212,
+        "worst_excess": 0.003614367948403307
+      },
+      "native_32": {
+        "n": 48,
+        "correct": 48,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "targeted_publisher": {
+        "n": 48,
+        "correct": 40,
+        "mean_excess": 0.0014886097813626472,
+        "worst_excess": 0.043249565690517765
+      }
+    },
+    "october": {
+      "public": {
+        "n": 16,
+        "correct": 13,
+        "mean_excess": 0.005754933844590125,
+        "worst_excess": 0.078866963201858
+      },
+      "operational": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "point": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "large_file": {
+        "n": 16,
+        "correct": 13,
+        "mean_excess": 0.005754933844590125,
+        "worst_excess": 0.078866963201858
+      },
+      "old_block_pilot": {
+        "n": 16,
+        "correct": 13,
+        "mean_excess": 0.005754933844590125,
+        "worst_excess": 0.078866963201858
+      },
+      "exact_same_bytes": {
+        "n": 16,
+        "correct": 9,
+        "mean_excess": 0.007285308735868768,
+        "worst_excess": 0.078866963201858
+      },
+      "literal_same_bytes": {
+        "n": 16,
+        "correct": 13,
+        "mean_excess": 0.005754933844590125,
+        "worst_excess": 0.078866963201858
+      },
+      "literal_common_cap": {
+        "n": 16,
+        "correct": 7,
+        "mean_excess": 0.004615521144768339,
+        "worst_excess": 0.02718957860156142
+      },
+      "native_full": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "native_1": {
+        "n": 16,
+        "correct": 7,
+        "mean_excess": 0.004615521144768339,
+        "worst_excess": 0.02718957860156142
+      },
+      "native_4": {
+        "n": 16,
+        "correct": 8,
+        "mean_excess": 0.007411382527285627,
+        "worst_excess": 0.078866963201858
+      },
+      "native_16": {
+        "n": 16,
+        "correct": 15,
+        "mean_excess": 0.00012607379141685895,
+        "worst_excess": 0.0020171806626697432
+      },
+      "native_32": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "always_oct-bartowski": {
+        "n": 16,
+        "correct": 13,
+        "mean_excess": 0.005754933844590125,
+        "worst_excess": 0.078866963201858
+      },
+      "always_unsloth": {
+        "n": 16,
+        "correct": 1,
+        "mean_excess": 0.005433498434440632,
+        "worst_excess": 0.02718957860156142
+      },
+      "always_i1": {
+        "n": 16,
+        "correct": 2,
+        "mean_excess": 0.00892362790361842,
+        "worst_excess": 0.021192127197123108
+      }
+    },
+    "april1": {
+      "public": {
+        "n": 16,
+        "correct": 12,
+        "mean_excess": 0.003523204080736518,
+        "worst_excess": 0.043249565690517765
+      },
+      "operational": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "point": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "large_file": {
+        "n": 16,
+        "correct": 4,
+        "mean_excess": 0.0036167123718588356,
+        "worst_excess": 0.01569475344229766
+      },
+      "old_block_pilot": {
+        "n": 16,
+        "correct": 12,
+        "mean_excess": 0.003523204080736518,
+        "worst_excess": 0.043249565690517765
+      },
+      "exact_same_bytes": {
+        "n": 16,
+        "correct": 11,
+        "mean_excess": 0.0027141980260647473,
+        "worst_excess": 0.01569475344229766
+      },
+      "literal_same_bytes": {
+        "n": 16,
+        "correct": 12,
+        "mean_excess": 0.003523204080736518,
+        "worst_excess": 0.043249565690517765
+      },
+      "literal_common_cap": {
+        "n": 16,
+        "correct": 8,
+        "mean_excess": 0.001769910182165235,
+        "worst_excess": 0.009025226587088533
+      },
+      "native_full": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "native_1": {
+        "n": 16,
+        "correct": 8,
+        "mean_excess": 0.001769910182165235,
+        "worst_excess": 0.009025226587088533
+      },
+      "native_4": {
+        "n": 16,
+        "correct": 12,
+        "mean_excess": 0.0024336049315711113,
+        "worst_excess": 0.01569475344229766
+      },
+      "native_16": {
+        "n": 16,
+        "correct": 12,
+        "mean_excess": 0.0003911944706426,
+        "worst_excess": 0.003614367948403307
+      },
+      "native_32": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "targeted_publisher": {
+        "n": 16,
+        "correct": 12,
+        "mean_excess": 0.003523204080736518,
+        "worst_excess": 0.043249565690517765
+      }
+    },
+    "april2": {
+      "public": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "operational": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "point": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "large_file": {
+        "n": 16,
+        "correct": 0,
+        "mean_excess": 0.010538510567512515,
+        "worst_excess": 0.04274693485551584
+      },
+      "old_block_pilot": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "exact_same_bytes": {
+        "n": 16,
+        "correct": 12,
+        "mean_excess": 0.0015563370252284028,
+        "worst_excess": 0.009766072365384508
+      },
+      "literal_same_bytes": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "literal_common_cap": {
+        "n": 16,
+        "correct": 12,
+        "mean_excess": 0.004332279163552384,
+        "worst_excess": 0.04274693485551584
+      },
+      "native_full": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "native_1": {
+        "n": 16,
+        "correct": 12,
+        "mean_excess": 0.004332279163552384,
+        "worst_excess": 0.04274693485551584
+      },
+      "native_4": {
+        "n": 16,
+        "correct": 13,
+        "mean_excess": 0.001109147946815752,
+        "worst_excess": 0.009766072365384508
+      },
+      "native_16": {
+        "n": 16,
+        "correct": 15,
+        "mean_excess": 3.5636982457828657e-06,
+        "worst_excess": 5.701917193252585e-05
+      },
+      "native_32": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "targeted_publisher": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      }
+    },
+    "april3": {
+      "public": {
+        "n": 16,
+        "correct": 12,
+        "mean_excess": 0.0009426252633514238,
+        "worst_excess": 0.009829801582967944
+      },
+      "operational": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "point": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "large_file": {
+        "n": 16,
+        "correct": 4,
+        "mean_excess": 0.004572641640920356,
+        "worst_excess": 0.013819558320234921
+      },
+      "old_block_pilot": {
+        "n": 16,
+        "correct": 12,
+        "mean_excess": 0.0009426252633514238,
+        "worst_excess": 0.009829801582967944
+      },
+      "exact_same_bytes": {
+        "n": 16,
+        "correct": 11,
+        "mean_excess": 0.0015724444890520546,
+        "worst_excess": 0.013819558320234921
+      },
+      "literal_same_bytes": {
+        "n": 16,
+        "correct": 12,
+        "mean_excess": 0.0009426252633514238,
+        "worst_excess": 0.009829801582967944
+      },
+      "literal_common_cap": {
+        "n": 16,
+        "correct": 10,
+        "mean_excess": 0.0022037597232482326,
+        "worst_excess": 0.013819558320234921
+      },
+      "native_full": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "native_1": {
+        "n": 16,
+        "correct": 10,
+        "mean_excess": 0.0022037597232482326,
+        "worst_excess": 0.013819558320234921
+      },
+      "native_4": {
+        "n": 16,
+        "correct": 12,
+        "mean_excess": 0.000708722094037372,
+        "worst_excess": 0.006368053113466719
+      },
+      "native_16": {
+        "n": 16,
+        "correct": 13,
+        "mean_excess": 0.0003375127961761334,
+        "worst_excess": 0.0029545337221216247
+      },
+      "native_32": {
+        "n": 16,
+        "correct": 16,
+        "mean_excess": 0.0,
+        "worst_excess": 0.0
+      },
+      "targeted_publisher": {
+        "n": 16,
+        "correct": 12,
+        "mean_excess": 0.0009426252633514238,
+        "worst_excess": 0.009829801582967944
+      }
+    }
+  }
+}
