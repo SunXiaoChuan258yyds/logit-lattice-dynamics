@@ -1,0 +1,1728 @@
+{
+  "buyer_sha256": "5ac0d7ee68494dbe20d2e1a223c5c57ce6808e2d6c5d08f6923426dec8fd3f38",
+  "pair_coverage": 15,
+  "pair_misses": [],
+  "pair_results": {
+    "bartowski/naive": {
+      "native": {
+        "numerator": "-11134855600261162397",
+        "denominator": "3532551490115379134464",
+        "value": -0.0031520717055131954
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.0031520717055131954,
+      "strict_sign": true
+    },
+    "bartowski/target": {
+      "native": {
+        "numerator": "-6964028834279383481",
+        "denominator": "1766275745057689567232",
+        "value": -0.00394277555685504
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.00394277555685504,
+      "strict_sign": true
+    },
+    "bartowski/target-B": {
+      "native": {
+        "numerator": "22297048263559323675",
+        "denominator": "3532551490115379134464",
+        "value": 0.00631188202803268
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.00631188202803268,
+      "strict_sign": true
+    },
+    "bartowski/target-U": {
+      "native": {
+        "numerator": "-7189277081725232801",
+        "denominator": "1766275745057689567232",
+        "value": -0.004070302783606655
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.004070302783606655,
+      "strict_sign": true
+    },
+    "bartowski/unsloth": {
+      "native": {
+        "numerator": "-2586409288336758971",
+        "denominator": "1766275745057689567232",
+        "value": -0.0014643292790346744
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.0014643292790346744,
+      "strict_sign": true
+    },
+    "naive/target": {
+      "native": {
+        "numerator": "-2793202068297604565",
+        "denominator": "3532551490115379134464",
+        "value": -0.0007907038513418452
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.0007907038513418452,
+      "strict_sign": true
+    },
+    "naive/target-B": {
+      "native": {
+        "numerator": "4178987982977560759",
+        "denominator": "441568936264422391808",
+        "value": 0.009463953733545876
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.009463953733545876,
+      "strict_sign": true
+    },
+    "naive/target-U": {
+      "native": {
+        "numerator": "-3243698563189303205",
+        "denominator": "3532551490115379134464",
+        "value": -0.00091823107809346
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.00091823107809346,
+      "strict_sign": true
+    },
+    "naive/unsloth": {
+      "native": {
+        "numerator": "5962037023587644455",
+        "denominator": "3532551490115379134464",
+        "value": 0.0016877424264785208
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.0016877424264785208,
+      "strict_sign": true
+    },
+    "target/target-B": {
+      "native": {
+        "numerator": "36225105932118090637",
+        "denominator": "3532551490115379134464",
+        "value": 0.01025465758488772
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.01025465758488772,
+      "strict_sign": true
+    },
+    "target/target-U": {
+      "native": {
+        "numerator": "-28156030930731165",
+        "denominator": "220784468132211195904",
+        "value": -0.00012752722675161477
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.00012752722675161477,
+      "strict_sign": true
+    },
+    "target/unsloth": {
+      "native": {
+        "numerator": "2188809772971312255",
+        "denominator": "883137872528844783616",
+        "value": 0.002478446277820366
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.002478446277820366,
+      "strict_sign": true
+    },
+    "target-B/target-U": {
+      "native": {
+        "numerator": "-36675602427009789277",
+        "denominator": "3532551490115379134464",
+        "value": -0.010382184811639335
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.010382184811639335,
+      "strict_sign": true
+    },
+    "target-B/unsloth": {
+      "native": {
+        "numerator": "-27469866840232841617",
+        "denominator": "3532551490115379134464",
+        "value": -0.007776211307067354
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.007776211307067354,
+      "strict_sign": true
+    },
+    "target-U/unsloth": {
+      "native": {
+        "numerator": "2301433896694236915",
+        "denominator": "883137872528844783616",
+        "value": 0.0026059735045719807
+      },
+      "covered": true,
+      "point_correct": true,
+      "absolute_native_gap": 0.0026059735045719807,
+      "strict_sign": true
+    }
+  },
+  "native_scores": {
+    "bartowski": {
+      "numerator": "30518824142501908877",
+      "denominator": "1766275745057689567232",
+      "value": 0.017278629471020174
+    },
+    "naive": {
+      "numerator": "72172503885264980151",
+      "denominator": "3532551490115379134464",
+      "value": 0.020430701176533367
+    },
+    "target": {
+      "numerator": "18741426488390646179",
+      "denominator": "883137872528844783616",
+      "value": 0.021221405027875215
+    },
+    "target-B": {
+      "numerator": "38740600021444494079",
+      "denominator": "3532551490115379134464",
+      "value": 0.010966747442987493
+    },
+    "target-U": {
+      "numerator": "18854050612113570839",
+      "denominator": "883137872528844783616",
+      "value": 0.021348932254626828
+    },
+    "unsloth": {
+      "numerator": "4138154178854833481",
+      "denominator": "220784468132211195904",
+      "value": 0.01874295875005485
+    }
+  },
+  "counts": {
+    "menus": 63,
+    "strict": 63,
+    "gamma": 63,
+    "point_optimal": 63,
+    "max_native_excess": 0.0,
+    "max_excess_upper": 0.0
+  },
+  "nontrivial": {
+    "menus": 57,
+    "strict": 57,
+    "gamma": 57,
+    "point_optimal": 57,
+    "max_native_excess": 0.0,
+    "max_excess_upper": 0.0
+  },
+  "by_size": {
+    "1": {
+      "menus": 6,
+      "strict": 6,
+      "gamma": 6,
+      "point_optimal": 6,
+      "max_native_excess": 0.0,
+      "max_excess_upper": 0.0
+    },
+    "2": {
+      "menus": 15,
+      "strict": 15,
+      "gamma": 15,
+      "point_optimal": 15,
+      "max_native_excess": 0.0,
+      "max_excess_upper": 0.0
+    },
+    "3": {
+      "menus": 20,
+      "strict": 20,
+      "gamma": 20,
+      "point_optimal": 20,
+      "max_native_excess": 0.0,
+      "max_excess_upper": 0.0
+    },
+    "4": {
+      "menus": 15,
+      "strict": 15,
+      "gamma": 15,
+      "point_optimal": 15,
+      "max_native_excess": 0.0,
+      "max_excess_upper": 0.0
+    },
+    "5": {
+      "menus": 6,
+      "strict": 6,
+      "gamma": 6,
+      "point_optimal": 6,
+      "max_native_excess": 0.0,
+      "max_excess_upper": 0.0
+    },
+    "6": {
+      "menus": 1,
+      "strict": 1,
+      "gamma": 1,
+      "point_optimal": 1,
+      "max_native_excess": 0.0,
+      "max_excess_upper": 0.0
+    }
+  },
+  "point_ties": 0,
+  "strict_unresolved": [],
+  "gamma_unresolved": [],
+  "native_validation_failures": [],
+  "menus": [
+    {
+      "menu": [
+        "bartowski"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive"
+      ],
+      "selected": "naive",
+      "native_argmin": "naive",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "target"
+      ],
+      "selected": "target",
+      "native_argmin": "target",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "target-B"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "target-U"
+      ],
+      "selected": "target-U",
+      "native_argmin": "target-U",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "unsloth"
+      ],
+      "selected": "unsloth",
+      "native_argmin": "unsloth",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "target"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "target-B"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "target-U"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "unsloth"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "target"
+      ],
+      "selected": "naive",
+      "native_argmin": "naive",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "target-B"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "target-U"
+      ],
+      "selected": "naive",
+      "native_argmin": "naive",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "unsloth"
+      ],
+      "selected": "unsloth",
+      "native_argmin": "unsloth",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "target",
+        "target-B"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "target",
+        "target-U"
+      ],
+      "selected": "target",
+      "native_argmin": "target",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "target",
+        "unsloth"
+      ],
+      "selected": "unsloth",
+      "native_argmin": "unsloth",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "target-B",
+        "target-U"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "target-B",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "unsloth",
+      "native_argmin": "unsloth",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "target"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "target-B"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "target-U"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "unsloth"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "target",
+        "target-B"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "target",
+        "target-U"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "target",
+        "unsloth"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "target-B",
+        "target-U"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "target-B",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "target",
+        "target-B"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "target",
+        "target-U"
+      ],
+      "selected": "naive",
+      "native_argmin": "naive",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "target",
+        "unsloth"
+      ],
+      "selected": "unsloth",
+      "native_argmin": "unsloth",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "target-B",
+        "target-U"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "target-B",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "unsloth",
+      "native_argmin": "unsloth",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "target",
+        "target-B",
+        "target-U"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "target",
+        "target-B",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "target",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "unsloth",
+      "native_argmin": "unsloth",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "target-B",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "target",
+        "target-B"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "target",
+        "target-U"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "target",
+        "unsloth"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "target-B",
+        "target-U"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "target-B",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "target",
+        "target-B",
+        "target-U"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "target",
+        "target-B",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "target",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "target-B",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "target",
+        "target-B",
+        "target-U"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "target",
+        "target-B",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "target",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "unsloth",
+      "native_argmin": "unsloth",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "target-B",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "target",
+        "target-B",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "target",
+        "target-B",
+        "target-U"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "target",
+        "target-B",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "target",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "bartowski",
+      "native_argmin": "bartowski",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "target-B",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "target",
+        "target-B",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "naive",
+        "target",
+        "target-B",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    },
+    {
+      "menu": [
+        "bartowski",
+        "naive",
+        "target",
+        "target-B",
+        "target-U",
+        "unsloth"
+      ],
+      "selected": "target-B",
+      "native_argmin": "target-B",
+      "point_optimal": true,
+      "strict": true,
+      "gamma": true,
+      "native_excess": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "excess_upper": {
+        "numerator": "0",
+        "denominator": "1",
+        "value": 0.0
+      },
+      "failures": []
+    }
+  ]
+}
