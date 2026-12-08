@@ -139,19 +139,27 @@ def run():
     eff=DATA/"effective.nka"
     event("canonical_census_started",sealed_index_sha256=sha(seal))
     true,rows=pass_from_full(full,True)
+    put(DATA/"conversion-receipt.json",true)
     original=json.loads((DATA/"stock.json").read_bytes())
     count_only,comparison=pass_from_full(full,False)
+    put(DATA/"count-receipt.json",count_only)
     if count_only["file_sha256"]!=true["file_sha256"] or rows!=comparison:
         raise ValueError("Count-only waiting control differs from actual conversion")
     af=restore_check(full,OBJ["sha256"])
+    put(DATA/"verified-full-restore.json",af)
     ae=restore_check(eff,true["canonical_sha256"])
+    put(DATA/"verified-effective-restore.json",ae)
     file=HERE/"row-sizes.csv.gz"
     with file.open("wb") as o,gzip.GzipFile(filename="",mode="wb",fileobj=o,mtime=0) as z:
         with io.TextIOWrapper(z,encoding="ascii",newline="") as t:
             w=csv.writer(t,lineterminator="\n")
             w.writerow(["row","full","effective"])
             w.writerows((i,f,e) for i,(f,e) in enumerate(rows))
-    result=dict(A=OBJ["size"],F=full.stat().st_size(),E=eff.stat().st_size(),N=N,full_verify=af,effective_verify=ae,
+    finish(full,eff,rows,file,seal,true,count_only,af,ae,original)
+
+
+def finish(full,eff,rows,file,seal,true,count_only,af,ae,original):
+    result=dict(A=OBJ["size"],F=full.stat().st_size,E=eff.stat().st_size,N=N,full_verify=af,effective_verify=ae,
                 index=original["index"],creation_cpu_s=original["writer_cpu_s"],
                 conversion=true,count_only=count_only,charged_scans={},row_sizes_sha256=sha(file),
                 raw_seal_sha256=sha(HERE/"raw-seal.json"),index_seal_sha256=sha(seal))
@@ -159,8 +167,22 @@ def run():
         raise ValueError("Packet census does not match disk")
     put(DATA/"validation-in-progress.json",result)
     for label,path,sweep in (("full",full,14),("effective",eff,13)):
-        result["charged_scans"][label]=serve(path,sha(path),sweep)
-        put(DATA/"validation-in-progress.json",result)
+        receipt=DATA/(label+"-complete-scans.json")
+        ref=af["archive_sha256"] if label=="full" else ae["archive_sha256"]
+        if receipt.exists():
+            prior=json.loads(receipt.read_bytes())
+            if prior["archive_sha256"]!=ref:raise ValueError("Stale scan receipt")
+            done=prior["scans"]
+            assert len(done)<=sweep and all(x[0]==i+1 and x[1]==path.stat().st_size for i,x in enumerate(done))
+        else:done=[]
+        while len(done)<sweep:
+            r=serve(path,ref,1)[0]
+            r[0]=len(done)+1
+            done.append(r)
+            put(receipt,dict(archive_sha256=ref,scans=done))
+            result["charged_scans"][label]=done
+            put(DATA/"validation-in-progress.json",result)
+        result["charged_scans"][label]=done
     records=[json.loads(s) for s in (DATA/"progress.ndjson").read_bytes().splitlines()]
     network={k:sum(r["received"] for r in records if r["event"]=="http" and r["kind"]==k)
              for k in ("prefix","pilot","remaining")}

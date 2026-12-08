@@ -1,0 +1,58 @@
+{
+  "unevaluated_first_point_timers": true,
+  "original_pid": 44584,
+  "timezone": "Asia/Shanghai",
+  "failure": "After both verified restores and writing the full row ledger, receipt assembly called integer Path.stat().st_size as a method. Python raised TypeError and exited 1 before saving the two per-pass timer values.",
+  "cpu_bound_basis": "One pinned logical processor. CPU time of a pass is at most its elapsed wall time, up to timer granularity. Any observed increase in cumulative Windows UserModeTime during a pass lower-bounds its user-plus-kernel CPU. Conservative integer endpoints leave ample room for clock resolution and asynchronous process inspection.",
+  "observed": [
+    [
+      "2026-12-09T00:15:42.216472",
+      "Conversion-start event."
+    ],
+    [
+      "2026-12-09T00:19:09",
+      "Process UserModeTime 179.468750 s during conversion, compressed input read counter 80858427."
+    ],
+    [
+      "2026-12-09T00:55:07",
+      "Final effective.nka path still absent."
+    ],
+    [
+      "2026-12-09T00:56:07",
+      "Atomic effective.nka existed, 580333116 bytes."
+    ],
+    [
+      "2026-12-09T01:07:51",
+      "Process UserModeTime 2599.734375 s while 1355557295 input bytes had been read (inside count-only second pass)."
+    ],
+    [
+      "2026-12-09T01:35:00",
+      "Process UserModeTime 3980.281250 s inside the same second pass, 2080999855 input bytes read."
+    ],
+    [
+      "2026-12-09T01:42:20",
+      "Final rows.csv.gz close time. It is written only after both full restores and comparison of both count/write ledgers."
+    ]
+  ],
+  "derivation": "The first post-write observation is within 2,500 s of the conversion start. From the early conversion CPU observation to the early count-only observation user CPU rose by 2,420.265625 s. At most 800 s of it can fall after conversion (effective absent at 00:55:07, count-only snapshot around 01:07:51), so 1,500 s safely lower-bounds the conversion. The two interior count-only snapshots directly give over 1,380 s of user CPU; 1,300 s is an outward lower bound. Earliest possible count-only start after 00:55:07 and final row ledger written by 01:42:20 give an outward 2,900 s wall upper bound. No endpoint is used as a point estimate.",
+  "conversion": {
+    "cpu_bounds_s": [
+      1500,
+      2500
+    ],
+    "wall_bounds_s": [
+      1500,
+      2500
+    ]
+  },
+  "count_only": {
+    "cpu_bounds_s": [
+      1300,
+      2900
+    ],
+    "wall_bounds_s": [
+      1300,
+      2900
+    ]
+  }
+}

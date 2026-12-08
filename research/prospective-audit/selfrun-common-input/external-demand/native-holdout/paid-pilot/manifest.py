@@ -8,7 +8,7 @@ HERE=Path(__file__).resolve().parent
 NAMES=("PROTOCOL.md","SOURCES.md","THEORY.md","RUN.md","RESULTS.md","order.json","raw-seal.json",
        "ttindall-indexed-seal.json","devvexus-indexed-seal.json","independent-checks.json","row-sizes.csv.gz",
        "census.json","policy-results.json","draw.py","decision.py","input.py","pilot_eval.py","stock.py",
-       "indexed.py","validate_stock.py","report.py","independent_checks.py","manifest.py")
+       "indexed.py","validate_stock.py","report.py","independent_checks.py","manifest.py","resume.py","recovery-timing.json")
 
 
 def digest(path):

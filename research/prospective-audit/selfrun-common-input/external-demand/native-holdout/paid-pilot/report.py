@@ -78,19 +78,30 @@ def generate():
         k=r["K"]
         f_cpu=[s[2] for s in new["charged_scans"]["full"]]
         e_cpu=[s[2] for s in new["charged_scans"]["effective"]]
-        counted=new["count_only"]["cpu_s"]
-        converted=new["conversion"]["cpu_s"]
+        def bounds(record):
+            if record.get("cpu_s") is not None:return [record["cpu_s"]]*2
+            return record["cpu_bounds_s"]
+        counted=bounds(new["count_only"])
+        converted=bounds(new["conversion"])
         if r["action"]=="convert":
-            service=converted+sum(e_cpu[:k-1])
+            service=[v+sum(e_cpu[:k-1]) for v in converted]
         elif r["action"]=="wait":
-            service=counted+(converted+sum(e_cpu[:k-2]) if r["wait_saved"]>0 else sum(f_cpu[:k-1]))
+            service=[counted[j]+(converted[j]+sum(e_cpu[:k-2]) if r["wait_saved"]>0 else sum(f_cpu[:k-1])) for j in (0,1)]
         else:
-            service=sum(f_cpu[:k])
-        r["composed_service_and_audit_cpu_s"]=service+r["physical_pilot_cpu_s"]+r["index_construction_cpu_extra_s"]
-        r["composed_service_cpu_s"]=service
+            service=[sum(f_cpu[:k])]*2
+        r["composed_service_and_audit_cpu_bounds_s"]=[s+r["physical_pilot_cpu_s"]+r["index_construction_cpu_extra_s"] for s in service]
+        r["composed_service_cpu_bounds_s"]=service
     primary=next(r for r in metrics if (r["source"],r["stock"],r["K"],r["method"])==
                  ("devvexus","indexed",14,"certificate"))
     hit=(primary["action"]=="convert" and primary["rows"]<256 and primary["net_over_wait"]>0)
+    if new["count_only"].get("cpu_s") is None:
+        timer_sentence=("The first count-only and canonical-writer timers were lost after validation when receipt "
+            "assembly failed. The surviving process observations give CPU ranges of 1,300–2,900 and 1,500–2,500 "
+            "seconds respectively, including validation in the writer. Both physical restores were repeated. "
+            "[Timer observations and bounds](recovery-timing.json).")
+    else:
+        timer_sentence=(f"The count-only pass used {new['count_only']['cpu_s']:.2f} CPU seconds and the "
+                        f"canonical write including validation used {new['conversion']['cpu_s']:.2f} CPU seconds.")
     lines=["# A paid pilot before fourteen separate reference requests","",
            f"On the new devvexus web reference, the existing-directory certificate chose **{primary['action']}** "
            f"after {primary['rows']} full packets. The pilot cost **{primary['pilot_bill']:,} bytes**. "
@@ -138,10 +149,9 @@ def generate():
         "The scans provide I/O service evidence. The published fourteen web results establish the count of named "
         "quality evaluations, with no observed physical cold reads or buyer spending. [Pilot response receipts](raw-seal.json).","",
         f"On one pinned low-priority logical CPU, creating and immediately checking the full packets took "
-        f"{new['creation_cpu_s']:.2f} CPU seconds across the chunks. Counting canonical bytes during the first "
-        f"complete lossless pass took {new['count_only']['cpu_s']:.2f} CPU seconds. An actual canonical write "
-        f"with immediate row roundtrip checks took {new['conversion']['cpu_s']:.2f} CPU seconds. "
-        "The latter includes validation work. The JSON reports actual CPU and elapsed per pilot and per reference scan. "
+        f"{new['creation_cpu_s']:.2f} CPU seconds across the chunks. {timer_sentence} "
+        "All charged serving sweeps have separately saved point timings. The JSON reports measured CPU and elapsed "
+        "per pilot and per reference scan. "
         "The compressed-inventory JSON also sums the measured pilot, index work, first-pass action and needed "
         "subsequent scans as a CPU comparison. Separate cold conditions and CPU prices were unobserved. For the raw "
         "inventory, repeated native reads have exact logical sizes; the raw object was never retained or read fourteen "
