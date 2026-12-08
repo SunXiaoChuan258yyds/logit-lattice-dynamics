@@ -1,0 +1,96 @@
+{
+  "block": 82,
+  "session": "October three-candidate menu",
+  "profiled_total_seconds": 3.406019899999999,
+  "note": "One diagnostic invocation. cProfile overhead is included; nested times do not add. Candidate files were already loaded.",
+  "functions": [
+    {
+      "file": "writer.py",
+      "line": 74,
+      "function": "read_varint",
+      "calls": 175192,
+      "self_seconds": 0.08881420000000001,
+      "inclusive_seconds": 0.1000463
+    },
+    {
+      "file": "writer.py",
+      "line": 110,
+      "function": "read",
+      "calls": 1,
+      "self_seconds": 0.0462819,
+      "inclusive_seconds": 0.1487628
+    },
+    {
+      "file": "runtime.py",
+      "line": 96,
+      "function": "normalizer",
+      "calls": 192,
+      "self_seconds": 0.2955146,
+      "inclusive_seconds": 0.30173120000000003
+    },
+    {
+      "file": "certificate.py",
+      "line": 36,
+      "function": "sum_int",
+      "calls": 96,
+      "self_seconds": 0.0645087,
+      "inclusive_seconds": 0.5825896
+    },
+    {
+      "file": "certificate.py",
+      "line": 53,
+      "function": "<genexpr>",
+      "calls": 864,
+      "self_seconds": 0.1502347,
+      "inclusive_seconds": 0.1504195
+    },
+    {
+      "file": "certificate.py",
+      "line": 42,
+      "function": "squared_norm",
+      "calls": 96,
+      "self_seconds": 0.7674054,
+      "inclusive_seconds": 0.9553928
+    },
+    {
+      "file": "certificate.py",
+      "line": 77,
+      "function": "<genexpr>",
+      "calls": 262884,
+      "self_seconds": 0.08474390000000001,
+      "inclusive_seconds": 0.08474390000000001
+    },
+    {
+      "file": "certificate.py",
+      "line": 87,
+      "function": "<genexpr>",
+      "calls": 288,
+      "self_seconds": 5.95e-05,
+      "inclusive_seconds": 5.95e-05
+    },
+    {
+      "file": "certificate.py",
+      "line": 57,
+      "function": "row_stats",
+      "calls": 96,
+      "self_seconds": 0.49807900000000005,
+      "inclusive_seconds": 3.1985668
+    },
+    {
+      "file": "certificate.py",
+      "line": 95,
+      "function": "<genexpr>",
+      "calls": 66,
+      "self_seconds": 7.87e-05,
+      "inclusive_seconds": 0.0006932
+    },
+    {
+      "file": "evaluate.py",
+      "line": 19,
+      "function": "ticks",
+      "calls": 192,
+      "self_seconds": 0.39588520000000005,
+      "inclusive_seconds": 0.6213327000000001
+    }
+  ]
+}

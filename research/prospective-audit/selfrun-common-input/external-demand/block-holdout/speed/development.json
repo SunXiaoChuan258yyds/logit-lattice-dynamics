@@ -1,0 +1,239 @@
+{
+  "registration": "12447f5",
+  "stage": "development",
+  "blocks": [
+    82,
+    328,
+    156,
+    96
+  ],
+  "first_trial_is_warmup": false,
+  "compiler": {
+    "dll_sha256": "4ad48b1c240b0b8abd7b8c4bc80b7b24f2e39ac66e935e1a5853c8b7fe9660f4",
+    "source_sha256": "94e2a3201b550cc89ff6e266f3cddd52a74bd2d48ece18156e31373af2443a4d",
+    "compiler": [
+      "clang",
+      "-target",
+      "x86_64-pc-windows-msvc",
+      "-nostdinc",
+      "-ffreestanding",
+      "-fno-exceptions",
+      "-fno-rtti",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-O2",
+      "-c"
+    ],
+    "flags": [
+      "lld-link",
+      "/dll",
+      "/noentry",
+      "/nodefaultlib",
+      "/timestamp:0",
+      "/export:candidate",
+      "/export:contrast",
+      "/export:decode_counts",
+      "/export:extract_native",
+      "/export:exact_kld",
+      "/out:k.dll",
+      "k.obj"
+    ]
+  },
+  "charges_before_service": {
+    "82": {
+      "staging": {
+        "source_read_bytes": 15892736,
+        "source_read_opens": 8,
+        "bytes": 15892736,
+        "wall": 0.05501659999572439,
+        "cpu": 0.0625
+      },
+      "compact_build": {
+        "source_read_bytes": 15892736,
+        "output_bytes": 3484876,
+        "wall": 0.04803350000292994,
+        "cpu": 0.046875
+      }
+    },
+    "328": {
+      "staging": {
+        "source_read_bytes": 15892736,
+        "source_read_opens": 8,
+        "bytes": 15892736,
+        "wall": 0.05846159999782685,
+        "cpu": 0.0625
+      },
+      "compact_build": {
+        "source_read_bytes": 15892736,
+        "output_bytes": 2323996,
+        "wall": 0.03865659999428317,
+        "cpu": 0.03125
+      }
+    },
+    "156": {
+      "staging": {
+        "source_read_bytes": 15892736,
+        "source_read_opens": 8,
+        "bytes": 15892736,
+        "wall": 0.054344800002581906,
+        "cpu": 0.03125
+      },
+      "compact_build": {
+        "source_read_bytes": 15892736,
+        "output_bytes": 3039800,
+        "wall": 0.0407924000028288,
+        "cpu": 0.03125
+      }
+    },
+    "96": {
+      "staging": {
+        "source_read_bytes": 15892736,
+        "source_read_opens": 8,
+        "bytes": 15892736,
+        "wall": 0.05354850000003353,
+        "cpu": 0.046875
+      },
+      "compact_build": {
+        "source_read_bytes": 15892736,
+        "output_bytes": 1264756,
+        "wall": 0.029397500002232846,
+        "cpu": 0.03125
+      }
+    }
+  },
+  "inputs": {
+    "82": {
+      "literal": "d98efc88cc1ca96111511d191d6941b65ab23be6173fba58054039e451b72b7b",
+      "compact": "5e0bf9a983ece874483dfb661972abbf632f52d1549efc3ca33692be8f180077"
+    },
+    "328": {
+      "literal": "e365270a2889e5fbb2e6427ad69501e9c6d3d13aeb1f30bfa19570145d264e2c",
+      "compact": "5aff2975ce558d5ca1da3cd06956704abd9a99bad97c1d767824b3d6e3f5b0ca"
+    },
+    "156": {
+      "literal": "37d9ade3ebbc31fcd02291c6842a0d210cbcbe9794d64d13b0bec983c91924b0",
+      "compact": "4d85233c40a38236655aa25b60f7ff47684ae8f1c45ba98de7c4cb849f5d0dde"
+    },
+    "96": {
+      "literal": "d42822bce392720ffa295412279b26c8c9c910fcc17911a366fab8843649579d",
+      "compact": "6175b659eea03574261c2a357ece300523594c5c300e887303acfd2d126ef9de"
+    }
+  },
+  "checks": {
+    "A": 24,
+    "B": 1152,
+    "C": 1152
+  },
+  "charge_scope": "Actual logical file payloads. Common model and token metadata bound outside timed requests. Windows warm cache.",
+  "trials": [
+    {
+      "index": 0,
+      "order": "ABC",
+      "host_before": {
+        "load": "unavailable"
+      },
+      "host_after": {
+        "load": "unavailable"
+      },
+      "runs": {
+        "A": [
+          {
+            "session": "april",
+            "wall": 3.192974099998537,
+            "cpu": 3.046875,
+            "charge": {
+              "candidate_bytes": 762842112,
+              "candidate_opens": 24,
+              "teacher_bytes": 353488,
+              "teacher_opens": 4,
+              "response_bytes": 200,
+              "response_writes": 1
+            },
+            "output_sha256": "f7ff375303ced93d00455c0f90996a85d9684714f8e317011776b55ef3315539",
+            "integer_fallbacks": 0
+          },
+          {
+            "session": "october",
+            "wall": 1.5392748000012944,
+            "cpu": 1.515625,
+            "charge": {
+              "candidate_bytes": 381421056,
+              "candidate_opens": 12,
+              "teacher_bytes": 353488,
+              "teacher_opens": 4,
+              "response_bytes": 94,
+              "response_writes": 1
+            },
+            "output_sha256": "75f453b482f17952c5f72781ee6cc95af2bade7c3464d2624b52d06aee0bc96d",
+            "integer_fallbacks": 0
+          }
+        ],
+        "B": [
+          {
+            "session": "april",
+            "wall": 2.338456400000723,
+            "cpu": 2.3125,
+            "charge": {
+              "candidate_bytes": 762842112,
+              "candidate_opens": 24,
+              "teacher_bytes": 63570944,
+              "teacher_opens": 4,
+              "response_bytes": 200,
+              "response_writes": 1
+            },
+            "output_sha256": "f7ff375303ced93d00455c0f90996a85d9684714f8e317011776b55ef3315539",
+            "integer_fallbacks": 0
+          },
+          {
+            "session": "october",
+            "wall": 1.1748014999975567,
+            "cpu": 1.1875,
+            "charge": {
+              "candidate_bytes": 381421056,
+              "candidate_opens": 12,
+              "teacher_bytes": 63570944,
+              "teacher_opens": 4,
+              "response_bytes": 94,
+              "response_writes": 1
+            },
+            "output_sha256": "75f453b482f17952c5f72781ee6cc95af2bade7c3464d2624b52d06aee0bc96d",
+            "integer_fallbacks": 0
+          }
+        ],
+        "C": [
+          {
+            "session": "april",
+            "wall": 2.0869945000013104,
+            "cpu": 2.046875,
+            "charge": {
+              "candidate_bytes": 762842112,
+              "candidate_opens": 24,
+              "teacher_bytes": 10113428,
+              "teacher_opens": 4,
+              "response_bytes": 200,
+              "response_writes": 1
+            },
+            "output_sha256": "f7ff375303ced93d00455c0f90996a85d9684714f8e317011776b55ef3315539",
+            "integer_fallbacks": 0
+          },
+          {
+            "session": "october",
+            "wall": 1.0546720999991521,
+            "cpu": 1.03125,
+            "charge": {
+              "candidate_bytes": 381421056,
+              "candidate_opens": 12,
+              "teacher_bytes": 10113428,
+              "teacher_opens": 4,
+              "response_bytes": 94,
+              "response_writes": 1
+            },
+            "output_sha256": "75f453b482f17952c5f72781ee6cc95af2bade7c3464d2624b52d06aee0bc96d",
+            "integer_fallbacks": 0
+          }
+        ]
+      }
+    }
+  ],
+  "platform": "Windows-10-10.0.26300-SP0"
+}
