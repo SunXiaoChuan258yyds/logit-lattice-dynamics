@@ -1,0 +1,230 @@
+{
+  "active": {
+    "max": 67348,
+    "median": 839.5,
+    "min": 45,
+    "target_outside": 0
+  },
+  "comparisons": {
+    "dense vs native": {
+      "document_gap": {
+        "at": "wiki2_r2",
+        "count": 10,
+        "left": 0.01004277630934125,
+        "max_abs": 0.0002086066013315506,
+        "order_changes": [],
+        "right": 0.0098341697080097
+      },
+      "per_candidate_loss": {
+        "at": "wiki2_r3/660/B",
+        "count": 80,
+        "left": 0.357349670252993,
+        "max_abs": 0.0036461026819866182,
+        "order_changes": [],
+        "right": 0.36099577293497964
+      },
+      "pooled_gap": -7.079367034525282e-05,
+      "row_gap": {
+        "at": "wiki2_r3/660",
+        "count": 40,
+        "left": 0.043157320852077574,
+        "max_abs": 0.0007471766609994379,
+        "order_changes": [],
+        "right": 0.042410144191078136
+      }
+    },
+    "dense vs radiance": {
+      "document_gap": {
+        "at": "wiki2_r3",
+        "count": 10,
+        "left": 0.053071627204012664,
+        "max_abs": 0.000541941396698678,
+        "order_changes": [],
+        "right": 0.052529685807313986
+      },
+      "per_candidate_loss": {
+        "at": "wiki2_r3/660/A",
+        "count": 80,
+        "left": 0.4005069911050706,
+        "max_abs": 0.016839823987312652,
+        "order_changes": [],
+        "right": 0.38366716711775795
+      },
+      "pooled_gap": -6.7900654660117e-05,
+      "row_gap": {
+        "at": "wiki2_r3/660",
+        "count": 40,
+        "left": 0.043157320852077574,
+        "max_abs": 0.0019039384045884677,
+        "order_changes": [],
+        "right": 0.041253382447489106
+      }
+    },
+    "native vs radiance": {
+      "document_gap": {
+        "at": "wiki2_r3",
+        "count": 10,
+        "left": 0.05291014984916222,
+        "max_abs": 0.0003804640418482372,
+        "order_changes": [],
+        "right": 0.052529685807313986
+      },
+      "per_candidate_loss": {
+        "at": "wiki2_r3/660/A",
+        "count": 80,
+        "left": 0.4034059171260578,
+        "max_abs": 0.019738750008299832,
+        "order_changes": [],
+        "right": 0.38366716711775795
+      },
+      "pooled_gap": 2.893015685135822e-06,
+      "row_gap": {
+        "at": "wiki2_r3/660",
+        "count": 40,
+        "left": 0.042410144191078136,
+        "max_abs": 0.0011567617435890298,
+        "order_changes": [],
+        "right": 0.041253382447489106
+      }
+    }
+  },
+  "input_once_s": {
+    "A": {
+      "cpu": 0.890625,
+      "wall": 0.9187348000014026
+    },
+    "B": {
+      "cpu": 0.90625,
+      "wall": 1.0458967999984452
+    },
+    "teacher": {
+      "cpu": 0.9375,
+      "wall": 0.9724432000002707
+    }
+  },
+  "literal_ratio": {
+    "effective": 0.023491804534159364,
+    "literal": 1.0,
+    "lossless": 0.03359697615223232,
+    "service": 0.05770422157685882
+  },
+  "median_s": {
+    "separate": {
+      "effective": {
+        "cpu": 0.8125,
+        "wall": 0.9146266999996442
+      },
+      "literal": {
+        "cpu": 0.78125,
+        "wall": 0.7825531999988016
+      },
+      "lossless": {
+        "cpu": 0.828125,
+        "wall": 0.846978500001569
+      },
+      "service": {
+        "cpu": 0.53125,
+        "wall": 0.5306481000006897
+      }
+    },
+    "shared": {
+      "effective": {
+        "cpu": 0.71875,
+        "wall": 0.7951222000010603
+      },
+      "literal": {
+        "cpu": 0.671875,
+        "wall": 0.7382591999994474
+      },
+      "lossless": {
+        "cpu": 0.765625,
+        "wall": 0.8886721000017133
+      },
+      "service": {
+        "cpu": 0.421875,
+        "wall": 0.4800046999989718
+      }
+    }
+  },
+  "native_field_bits_checked_per_format": 960,
+  "pooled_gap": {
+    "dense": 0.009211079324989397,
+    "native": 0.009140285654644144,
+    "radiance": 0.00914317867032928
+  },
+  "prices": {
+    "effective": 466255,
+    "literal": 19847560,
+    "lossless": 666818,
+    "service": 1145288
+  },
+  "source_output_all_fields_sha256": "e796253dd2276528a47b646e46347a7d792241cfbff67aa783b2ae74fb878da9",
+  "versions": {
+    "artifacts": {
+      "gen.u8": {
+        "bytes": 40,
+        "sha256": "2432dbb70926df292595fa1c2dee4933cf81130572a2e29a27256d3bdb8e07e5"
+      },
+      "kld.json": {
+        "bytes": 4092,
+        "sha256": "33f3d9cf9daccfabcb99ed1c553a02809b2c8e6b320aa2e2a767a4c9644103da"
+      },
+      "rows.f32": {
+        "bytes": 480,
+        "sha256": "a3cbffb7cda8478126135d13fdac8f2b0851ae0a4f0362e5bd72b383d0c42a87"
+      },
+      "tokens.i32": {
+        "bytes": 320,
+        "sha256": "d16bce8d72d267678cbde75ef966a3e293fa14014438de7a6c22349c08abe9d5"
+      },
+      "top.bin": {
+        "bytes": 163840,
+        "sha256": "c34c551a5c153891737e334d382d0e51bf8350f61393596c023c89ede2ab2c52"
+      }
+    },
+    "boundary_ties": 21,
+    "max_teacher_tail_mass": 0.07710201870460662,
+    "min_teacher_tail_mass": 4.101417032207808e-06,
+    "rows": 40,
+    "source_sha256": "bd818a5f7824e1798bcf809f2b98765343ca8600acd8823d96da4acd031308f7",
+    "tie_policy": "smallest valid ID first"
+  },
+  "writer_once_s": {
+    "effective": {
+      "cpu": 2.96875,
+      "wall": 3.373743899992405
+    },
+    "effective_disk": {
+      "cpu": 0.078125,
+      "wall": 0.08399320000535226
+    },
+    "literal": {
+      "cpu": 0.015625,
+      "wall": 0.005785800000012387
+    },
+    "literal_disk": {
+      "cpu": 0.15625,
+      "wall": 0.17790180000156397
+    },
+    "lossless": {
+      "cpu": 2.515625,
+      "wall": 2.766960900007689
+    },
+    "lossless_disk": {
+      "cpu": 0.109375,
+      "wall": 0.09285810000437777
+    },
+    "service": {
+      "cpu": 0.1875,
+      "wall": 0.13634890001776512
+    },
+    "service_disk": {
+      "cpu": 0.046875,
+      "wall": 0.03759969999737223
+    },
+    "source_writer": {
+      "cpu": 0.296875,
+      "wall": 0.2772788999900513
+    }
+  }
+}
