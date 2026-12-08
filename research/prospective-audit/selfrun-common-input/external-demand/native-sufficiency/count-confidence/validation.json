@@ -1,0 +1,636 @@
+{
+  "intervals_sha256": "44c462069e0657ae7f602568dbbe15613457297e1ab79183b4c2faf3bfd7302e",
+  "post_issue_truth_checks": {
+    "qwen/target-naive": {
+      "actual_native": 0.00029236431766325316,
+      "actual_linear": 0.0002923769099640402,
+      "actual_numerical_residual": 1.2592300787073244e-08,
+      "methods": {
+        "vocabulary_mean": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        },
+        "midranges": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        }
+      }
+    },
+    "qwen/target-B-bartowski": {
+      "actual_native": -0.003428744533536713,
+      "actual_linear": -0.0034287365445444915,
+      "actual_numerical_residual": 7.98899222194093e-09,
+      "methods": {
+        "vocabulary_mean": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        },
+        "midranges": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        }
+      }
+    },
+    "qwen/target-U-unsloth": {
+      "actual_native": -0.003788573407152346,
+      "actual_linear": -0.003788609532481994,
+      "actual_numerical_residual": -3.6125329648051617e-08,
+      "methods": {
+        "vocabulary_mean": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        },
+        "midranges": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        }
+      }
+    },
+    "flash/all": {
+      "actual_native": 0.009140285654644144,
+      "actual_linear": 0.009140322194463119,
+      "actual_numerical_residual": 3.653981897386581e-08,
+      "methods": {
+        "vocabulary_mean": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        },
+        "midranges": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        }
+      }
+    },
+    "flash/wiki2_r0": {
+      "actual_native": 0.025795791862643747,
+      "actual_linear": 0.025795784970852248,
+      "actual_numerical_residual": -6.891791498926456e-09,
+      "methods": {
+        "vocabulary_mean": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        },
+        "midranges": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        }
+      }
+    },
+    "flash/wiki2_r1": {
+      "actual_native": -0.011240045343921572,
+      "actual_linear": -0.01124004179894621,
+      "actual_numerical_residual": 3.5449753623952494e-09,
+      "methods": {
+        "vocabulary_mean": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        },
+        "midranges": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        }
+      }
+    },
+    "flash/wiki2_r2": {
+      "actual_native": 0.0098341697080097,
+      "actual_linear": 0.009834166003799936,
+      "actual_numerical_residual": -3.7042097642177767e-09,
+      "methods": {
+        "vocabulary_mean": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        },
+        "midranges": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        }
+      }
+    },
+    "flash/wiki2_r3": {
+      "actual_native": 0.05291014984916222,
+      "actual_linear": 0.052910312800420016,
+      "actual_numerical_residual": 1.6295125778980626e-07,
+      "methods": {
+        "vocabulary_mean": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        },
+        "midranges": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        }
+      }
+    },
+    "flash/wiki2_r4": {
+      "actual_native": -0.0033449843651074933,
+      "actual_linear": -0.0033448943859468224,
+      "actual_numerical_residual": 8.997916067088566e-08,
+      "methods": {
+        "vocabulary_mean": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        },
+        "midranges": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        }
+      }
+    },
+    "flash/wiki2_r5": {
+      "actual_native": 0.08774693919034485,
+      "actual_linear": 0.08774698609052757,
+      "actual_numerical_residual": 4.690018273620226e-08,
+      "methods": {
+        "vocabulary_mean": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        },
+        "midranges": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        }
+      }
+    },
+    "flash/wiki2_r6": {
+      "actual_native": 0.032092139053086395,
+      "actual_linear": 0.03209214236696269,
+      "actual_numerical_residual": 3.313876301638252e-09,
+      "methods": {
+        "vocabulary_mean": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        },
+        "midranges": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        }
+      }
+    },
+    "flash/wiki2_r7": {
+      "actual_native": -0.07895051696809095,
+      "actual_linear": -0.07895047356102303,
+      "actual_numerical_residual": 4.340706792999804e-08,
+      "methods": {
+        "vocabulary_mean": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        },
+        "midranges": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        }
+      }
+    },
+    "flash/wiki2_r8": {
+      "actual_native": -0.024597694211357983,
+      "actual_linear": -0.024597682098457373,
+      "actual_numerical_residual": 1.2112900611125806e-08,
+      "methods": {
+        "vocabulary_mean": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        },
+        "midranges": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        }
+      }
+    },
+    "flash/wiki2_r9": {
+      "actual_native": 0.0011569077716725384,
+      "actual_linear": 0.001156921556442138,
+      "actual_numerical_residual": 1.37847695997508e-08,
+      "methods": {
+        "vocabulary_mean": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        },
+        "midranges": {
+          "1": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "14": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          },
+          "28": {
+            "contains_actual": true,
+            "strict_choice_correct": true,
+            "actual_excess_if_released": 0.0
+          }
+        }
+      }
+    }
+  },
+  "summaries": {
+    "vocabulary_mean/1": {
+      "intervals": 14,
+      "covered": 14,
+      "strict": 14,
+      "released": 14,
+      "abstentions": 0,
+      "strict_errors": 0,
+      "over_gamma_on_release": 0
+    },
+    "vocabulary_mean/14": {
+      "intervals": 14,
+      "covered": 14,
+      "strict": 14,
+      "released": 14,
+      "abstentions": 0,
+      "strict_errors": 0,
+      "over_gamma_on_release": 0
+    },
+    "vocabulary_mean/28": {
+      "intervals": 14,
+      "covered": 14,
+      "strict": 14,
+      "released": 14,
+      "abstentions": 0,
+      "strict_errors": 0,
+      "over_gamma_on_release": 0
+    },
+    "midranges/1": {
+      "intervals": 14,
+      "covered": 14,
+      "strict": 14,
+      "released": 14,
+      "abstentions": 0,
+      "strict_errors": 0,
+      "over_gamma_on_release": 0
+    },
+    "midranges/14": {
+      "intervals": 14,
+      "covered": 14,
+      "strict": 14,
+      "released": 14,
+      "abstentions": 0,
+      "strict_errors": 0,
+      "over_gamma_on_release": 0
+    },
+    "midranges/28": {
+      "intervals": 14,
+      "covered": 14,
+      "strict": 14,
+      "released": 14,
+      "abstentions": 0,
+      "strict_errors": 0,
+      "over_gamma_on_release": 0
+    }
+  },
+  "sampled_support_only_counterexample_miss_probability": "3/16"
+}

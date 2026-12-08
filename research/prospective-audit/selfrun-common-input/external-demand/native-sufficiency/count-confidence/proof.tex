@@ -1,0 +1,76 @@
+% Standalone input; requires amsmath, amssymb, amsthm, hyperref, and prop.
+\subsection{Intervals available to the count-cache reader}
+\label{app:count-reader-confidence}
+Fix a teacher and a pair \(A,B\) of future candidate tables independently of the writer coins.
+In row \(i\), the active native binary32 weights are \(p_{ij}\); put \(p_{ij}=0\) on inactive coordinates.
+The cache contains the exact mass \(M_i=\sum_j p_{ij}\) and independent stochastic roundings
+\(Y_{ij}=\lfloor Qp_{ij}\rfloor+\mathrm{Bernoulli}(\{Qp_{ij}\})\).
+The positive counts determine the complete integer vector.
+Let \(z_{Aij},z_{Bij}\) denote candidate logits, \(C_{Ai},C_{Bi}\) their executed native normalizers, and
+\(u_{ij}=z_{Bij}-z_{Aij}\).
+The reader may use any \(c_i\) determined by the fixed inputs independently of the count realizations.
+For a request with \(n\) rows define
+\[
+ \widehat D=\frac1n\sum_i\left\{
+ M_i(C_{Ai}-C_{Bi}+c_i)+\frac1Q\sum_jY_{ij}(u_{ij}-c_i)\right\},
+ \qquad
+ W=\sum_{i,j}(u_{ij}-c_i)^2 .
+\]
+All quantities are available from the cache and the two candidates.
+In particular, the sum defining \(W\) runs over the full vocabulary.
+An active coordinate can round to zero.
+
+\begin{prop}
+Suppose the writer supplies an upper bound \(L\) on the active native log probabilities.
+Let \(G\) be the difference of mean scalar native KLDs.
+For \(m\) fixed request/center combinations, attach to each its quantities \(\widehat D,W,n\)
+and numerical guard \(\epsilon\) below. With probability at least \(1-\alpha\), all the resulting intervals contain their respective \(G\):
+\[
+ \widehat D\ \pm\left\{
+ \frac{\sqrt{W\log(2m/\alpha)}}{\sqrt{2}\,Q n}+\epsilon\right\}.
+\]
+The full-vocabulary mean \(c_i=V^{-1}\sum_j u_{ij}\) minimizes \(W\) over scalar centers.
+\end{prop}
+\begin{proof}
+The expectation of the estimator is
+\(D=n^{-1}\sum_i[M_i(C_{Ai}-C_{Bi})+\sum_jp_{ij}u_{ij}]\).
+The common entropy term cancels. Each independent rounding summand has range at most
+\(|u_{ij}-c_i|/(Qn)\). Applying two-sided Hoeffding followed by the union bound gives the displayed sampling radius about \(D\).
+The arithmetic mean minimizes the row sum of squared deviations by completing the square.
+The different requests may use overlapping rows or refer to the same physical count file.
+See \href{https://doi.org/10.1080/01621459.1963.10500830}{Hoeffding (1963), Theorem~2}.
+
+For the deterministic guard, consider one candidate and one row with scalar normalizer \(C\) and logit extrema \(a,b\).
+Use round-to-nearest binary32 with separate operations, gradual underflow and the pinned library.
+Set \(u=2^{-24}\), \(\eta=2^{-150}\), and evaluate the following extrema at the four endpoints \((\ell,z)\in\{-16,L\}\times\{a,b\}\):
+\[
+ B_1=\max|\ell-z|,\qquad B_2=\max|\ell-z+C|,\qquad
+ e_1=uB_1+\eta,\quad e_2=u(B_2+e_1)+\eta,\quad H=B_2+e_1+e_2 .
+\]
+The absolute deviations of the two operations preceding the native product are bounded by \(e_1,e_2\).
+Each product has rounding error at most \(up_{ij}H+\eta\).
+The sum of absolute rounded products is therefore at most \(S=M_iH(1+u)+V\eta\).
+All finite-operation bounds are checked before emitting an interval.
+With \(g_k=k/(2^{53}-k)\), the binary64 accumulation error is bounded by \(g_V S\).
+Allow also a binary64 corpus reduction, division, and final subtraction.
+A valid contribution for this candidate and row is
+\[
+ E=M_i(e_1+e_2+uH)+V\eta+
+ \{g_V+(1+g_V)g_{n+2}\}S .
+\]
+Indeed, there are at most \(n-1\) nontrivial additions on a reduction path, followed by a division and possibly the final difference.
+The absolute error at that last operation is bounded using the sum of the two absolute means.
+The native product values originate in binary32, and these dimension and finite-field limits also keep nonzero intermediate sums and the mean well inside binary64's exponent range. Set
+\(\epsilon=n^{-1}\sum_i(E_{Ai}+E_{Bi})\). Then \(|G-D|\le\epsilon\), completing the proof.
+\end{proof}
+
+The native cutoff supplies the lower endpoint \(-16\). The writer computes \(L\)
+using teacher data alone and stores it as one binary32 field per complete message.
+Its four bytes are charged and authenticated along with the counts.
+For an issued interval \([l,r]\), file \(A\) has excess strictly below \(\gamma\) if \(r<\gamma\);
+file \(B\) has that guarantee if \(l>-\gamma\).
+A strict winner requires \(r<0\) or \(l>0\).
+The probability statement holds for each fixed set of tables under independent writer rounding, with \(Q\) fixed.
+It permits choosing among the jointly covered centers after reception.
+Conditioning on the realized compressed length, or choosing a new unregistered menu after inspecting the cache, requires a separate argument.
+
