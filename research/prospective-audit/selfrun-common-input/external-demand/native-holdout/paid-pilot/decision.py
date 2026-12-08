@@ -12,7 +12,10 @@ def crossing(obs,total,n,limit,side):
         return side=="above"
     if total>seen+(n-len(obs))*limit:
         return side=="below"
-    capital=Fr(1)
+    # Try outward-rounded 52-bit fixed point first. It encloses the exact
+    # rational product. Only a threshold-straddling interval needs big ratios.
+    precision=1<<52
+    lo=hi=precision
     s=0
     for j,x in enumerate(obs):
         mu=Fr(total-s,n-j)
@@ -24,6 +27,19 @@ def crossing(obs,total,n,limit,side):
                 factor=Fr(1,10)+Fr(9,10)*Fr(limit-x,limit-mu)
         else:
             factor=Fr(1,10)+Fr(9,10)*Fr(x,mu)
+        factor=Fr(factor)
+        numerator,denominator=factor.as_integer_ratio()
+        lo=lo*numerator//denominator
+        hi=(hi*numerator+denominator-1)//denominator
+        s+=x
+    if lo>=40*precision:return True
+    if hi<40*precision:return False
+    capital=Fr(1)
+    s=0
+    for j,x in enumerate(obs):
+        mu=Fr(total-s,n-j)
+        if side=="below":factor=1 if mu==limit else Fr(1,10)+Fr(9,10)*Fr(limit-x,limit-mu)
+        else:factor=Fr(1,10)+Fr(9,10)*Fr(x,mu)
         capital*=factor
         s+=x
     return capital>=40
