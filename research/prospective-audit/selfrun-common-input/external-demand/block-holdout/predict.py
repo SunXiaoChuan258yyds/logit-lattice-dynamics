@@ -94,15 +94,14 @@ def buyer():
             answers[str(c)]=count_session(c,positions,plan["teacher"]["sha256"],range(4),public,arrays,norm,cs)
             print("completed block",c,flush=True)
     assert audit.seen==audit.allowed
-    return dict(protocol="d263a65",draw_commit="5d71471",record_and_baseline_commit="d59a753",
+    result=dict(protocol="d263a65",draw_commit="5d71471",record_and_baseline_commit="d59a753",
                 family=FAMILY,alpha=".05",gamma="1/10000",scope="Each published interval describes A minus B.",
                 blocks=answers,charge=cs,allowed_study_inputs=audit.record(),runtime=meta)
+    # Only after the last prediction and its read ledger are complete may a replay compare the previous output.
+    audit.allowed.add((HERE/"predictions.json").resolve())
+    return result
 
 if __name__=="__main__":
     out=buyer()
     destination=HERE/"predictions.json"
-    if destination.exists():
-        # No additional reads of study inputs are allowed after the audit; a previous prediction is immutable.
-        print("Replayed against the same inputs; checking by an external verifier is required.")
-        raise SystemExit(0)
     freeze(destination,out)
