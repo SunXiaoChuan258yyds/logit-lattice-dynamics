@@ -1,0 +1,325 @@
+{
+  "checksummed_native_logs": 13,
+  "comparison_files": 13,
+  "derived_groups_match_all_displayed": true,
+  "export_version": "v1.20261107",
+  "format_entries": 99,
+  "gguf": 94,
+  "gguf_missing_kld": 31,
+  "gguf_runs": 94,
+  "gguf_unique_files": 94,
+  "gguf_with_kld": 63,
+  "groups": {
+    "granite-4.2-8b/Q4_K_M": {
+      "ci_overlap": [
+        "bartowski"
+      ],
+      "day": "2026-10-21",
+      "point_winner": "bartowski",
+      "rows": [
+        {
+          "bytes": 5539283360,
+          "ci": [
+            "0.06720608",
+            "0.07867992"
+          ],
+          "mean": "0.072943",
+          "overlaps_best": true,
+          "point_winner": true,
+          "publisher": "bartowski",
+          "run": "20261021T064958_granite-4.2-8b--bartowski--q4_k_m",
+          "se": "0.002927"
+        },
+        {
+          "bytes": 5347918624,
+          "ci": [
+            "0.07944392",
+            "0.09168608"
+          ],
+          "mean": "0.085565",
+          "overlaps_best": false,
+          "point_winner": false,
+          "publisher": "mradermacher",
+          "run": "20261021T065903_granite-4.2-8b--mradermacher--i1-q4_k_m",
+          "se": "0.003123"
+        }
+      ],
+      "rule_choices": {
+        "bartowski": "bartowski",
+        "largest": "bartowski",
+        "mradermacher": "mradermacher",
+        "smallest": "mradermacher"
+      },
+      "smallest_overlapping": "bartowski"
+    },
+    "qwen3.5-4b/Q4_K_M": {
+      "ci_overlap": [
+        "bartowski"
+      ],
+      "day": "2026-10-21",
+      "point_winner": "bartowski",
+      "rows": [
+        {
+          "bytes": 2740937888,
+          "ci": [
+            "0.02856272",
+            "0.03294528"
+          ],
+          "mean": "0.030754",
+          "overlaps_best": false,
+          "point_winner": false,
+          "publisher": "unsloth",
+          "run": "20261021T081235_qwen3.5-4b--unsloth--q4_k_m",
+          "se": "0.001118"
+        },
+        {
+          "bytes": 3013027808,
+          "ci": [
+            "0.02386632",
+            "0.02771968"
+          ],
+          "mean": "0.025793",
+          "overlaps_best": true,
+          "point_winner": true,
+          "publisher": "bartowski",
+          "run": "20261021T081756_qwen3.5-4b--bartowski--q4_k_m",
+          "se": "0.000983"
+        },
+        {
+          "bytes": 2708805056,
+          "ci": [
+            "0.0317094",
+            "0.0360606"
+          ],
+          "mean": "0.033885",
+          "overlaps_best": false,
+          "point_winner": false,
+          "publisher": "mradermacher",
+          "run": "20261021T082213_qwen3.5-4b--mradermacher--i1-q4_k_m",
+          "se": "0.00111"
+        }
+      ],
+      "rule_choices": {
+        "bartowski": "bartowski",
+        "largest": "bartowski",
+        "mradermacher": "mradermacher",
+        "smallest": "mradermacher",
+        "unsloth": "unsloth"
+      },
+      "smallest_overlapping": "bartowski"
+    },
+    "qwen3.5-9b/IQ4_XS": {
+      "ci_overlap": [
+        "bartowski",
+        "mradermacher"
+      ],
+      "day": "2026-10-21",
+      "point_winner": "bartowski",
+      "rows": [
+        {
+          "bytes": 5501202464,
+          "ci": [
+            "0.03071096",
+            "0.03570504"
+          ],
+          "mean": "0.033208",
+          "overlaps_best": true,
+          "point_winner": true,
+          "publisher": "bartowski",
+          "run": "20261021T060058_qwen3.5-9b--bartowski--iq4_xs",
+          "se": "0.001274"
+        },
+        {
+          "bytes": 5070611968,
+          "ci": [
+            "0.0350952",
+            "0.0407008"
+          ],
+          "mean": "0.037898",
+          "overlaps_best": true,
+          "point_winner": false,
+          "publisher": "mradermacher",
+          "run": "20261021T060717_qwen3.5-9b--mradermacher--i1-iq4_xs",
+          "se": "0.00143"
+        }
+      ],
+      "rule_choices": {
+        "bartowski": "bartowski",
+        "largest": "bartowski",
+        "mradermacher": "mradermacher",
+        "smallest": "mradermacher"
+      },
+      "smallest_overlapping": "mradermacher"
+    },
+    "qwen3.5-9b/Q4_K_M": {
+      "ci_overlap": [
+        "bartowski"
+      ],
+      "day": "2026-10-21",
+      "point_winner": "bartowski",
+      "rows": [
+        {
+          "bytes": 5680522464,
+          "ci": [
+            "0.04210188",
+            "0.05032212"
+          ],
+          "mean": "0.046212",
+          "overlaps_best": false,
+          "point_winner": false,
+          "publisher": "unsloth",
+          "run": "20261021T053418_qwen3.5-9b--unsloth--q4_k_m",
+          "se": "0.002097"
+        },
+        {
+          "bytes": 6169341984,
+          "ci": [
+            "0.0201662",
+            "0.0236158"
+          ],
+          "mean": "0.021891",
+          "overlaps_best": true,
+          "point_winner": true,
+          "publisher": "bartowski",
+          "run": "20261021T054144_qwen3.5-9b--bartowski--q4_k_m",
+          "se": "0.00088"
+        },
+        {
+          "bytes": 5627045376,
+          "ci": [
+            "0.04395044",
+            "0.05222556"
+          ],
+          "mean": "0.048088",
+          "overlaps_best": false,
+          "point_winner": false,
+          "publisher": "mradermacher",
+          "run": "20261021T054826_qwen3.5-9b--mradermacher--i1-q4_k_m",
+          "se": "0.002111"
+        }
+      ],
+      "rule_choices": {
+        "bartowski": "bartowski",
+        "largest": "bartowski",
+        "mradermacher": "mradermacher",
+        "smallest": "mradermacher",
+        "unsloth": "unsloth"
+      },
+      "smallest_overlapping": "bartowski"
+    },
+    "spark-x2.6-4b/Q4_K_M": {
+      "ci_overlap": [
+        "XHToken"
+      ],
+      "day": "2026-10-25",
+      "point_winner": "XHToken",
+      "rows": [
+        {
+          "bytes": 2621104768,
+          "ci": [
+            "0.08633936",
+            "0.09147064"
+          ],
+          "mean": "0.088905",
+          "overlaps_best": false,
+          "point_winner": false,
+          "publisher": "bartowski",
+          "run": "20261025T011335_spark-x2.6-4b--bartowski--q4_k_m",
+          "se": "0.001309"
+        },
+        {
+          "bytes": 3543441312,
+          "ci": [
+            "0.07937512",
+            "0.08467888"
+          ],
+          "mean": "0.082027",
+          "overlaps_best": true,
+          "point_winner": true,
+          "publisher": "XHToken",
+          "run": "20261025T043207_spark-x2.6-4b--xhtoken--q4_k_m",
+          "se": "0.001353"
+        },
+        {
+          "bytes": 2600225824,
+          "ci": [
+            "0.11347700",
+            "0.12004300"
+          ],
+          "mean": "0.11676",
+          "overlaps_best": false,
+          "point_winner": false,
+          "publisher": "mradermacher",
+          "run": "20261025T045448_spark-x2.6-4b--mradermacher--i1-q4_k_m",
+          "se": "0.001675"
+        }
+      ],
+      "rule_choices": {
+        "XHToken": "XHToken",
+        "bartowski": "bartowski",
+        "largest": "XHToken",
+        "mradermacher": "mradermacher",
+        "smallest": "mradermacher"
+      },
+      "smallest_overlapping": "XHToken"
+    }
+  },
+  "historical_split": {
+    "earliest_day": "2026-10-21",
+    "eligible_later": 1,
+    "later_days": [
+      "2026-10-25"
+    ],
+    "number_later": 1,
+    "overlapping_later": 0,
+    "point_correct_later": 0,
+    "retrospective": true,
+    "selected_publisher": "bartowski",
+    "trained_counts": {
+      "bartowski": 4
+    }
+  },
+  "live_db_generated": "2026-11-19T22:24:05+00:00",
+  "models": 19,
+  "other_mlx": 5,
+  "other_multi_publisher_groups_missing_kld": {},
+  "same_model_quant_run_arrays": true,
+  "strategies": {
+    "XHToken": {
+      "appearances": 1,
+      "overlapping_winner": 1,
+      "point_correct": 1,
+      "smallest_overlapping_correct": 1
+    },
+    "bartowski": {
+      "appearances": 5,
+      "overlapping_winner": 4,
+      "point_correct": 4,
+      "smallest_overlapping_correct": 3
+    },
+    "largest": {
+      "appearances": 5,
+      "overlapping_winner": 5,
+      "point_correct": 5,
+      "smallest_overlapping_correct": 4
+    },
+    "mradermacher": {
+      "appearances": 5,
+      "overlapping_winner": 1,
+      "point_correct": 0,
+      "smallest_overlapping_correct": 1
+    },
+    "smallest": {
+      "appearances": 5,
+      "overlapping_winner": 1,
+      "point_correct": 0,
+      "smallest_overlapping_correct": 1
+    },
+    "unsloth": {
+      "appearances": 2,
+      "overlapping_winner": 0,
+      "point_correct": 0,
+      "smallest_overlapping_correct": 0
+    }
+  }
+}

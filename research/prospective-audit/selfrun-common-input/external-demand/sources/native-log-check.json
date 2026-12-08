@@ -1,0 +1,148 @@
+{
+  "live_db": {
+    "sha256": "ac5af4e1f97706980c759a5db3f24d0795eddb0c1317cb5f65bbdd7f74e626ac",
+    "url": "https://quantdiff.com/data/quantdiff.json"
+  },
+  "manifest": {
+    "data_date": "2026-11-07",
+    "dataset": "quantdiff",
+    "files": [
+      {
+        "bytes": 3933,
+        "name": "README.md",
+        "sha256": "d701b164cf6aea3a24fe1804eb97735c0a46300b82a76c6b107002905be1b678"
+      },
+      {
+        "bytes": 1265789,
+        "name": "quantdiff-full.json",
+        "sha256": "f958b9e857fc8b16db70ebc37bf2c18ac2673d351461b47ff0da3ca6ce58d9df"
+      },
+      {
+        "bytes": 49983,
+        "name": "quantdiff-quants.csv",
+        "sha256": "76af53b57ece0713c386cb1edc9062e47e6206dd52a1235273d743893cb84289"
+      },
+      {
+        "bytes": 118531,
+        "name": "quantdiff-quants.json",
+        "sha256": "90157b194863dc4c65aa0211fad95cb4cbf68574c4c03a80ad2bb75bfd54d74c"
+      },
+      {
+        "bytes": 14758,
+        "name": "quantdiff.schema.json",
+        "sha256": "b6b5a3e662adbc9e0ee4350d3811460075a38c6da8407887b68d296db66f854b"
+      }
+    ],
+    "license": "CC-BY-4.0",
+    "methodology": "https://quantdiff.com/methodology/",
+    "rows": 99,
+    "version": "v1.20261107"
+  },
+  "records": {
+    "20261021T053418_qwen3.5-9b--unsloth--q4_k_m": {
+      "file_sha256": "03b74727a860a56338e042c4420bb3f04b2fec5734175f4cb9fa853daf52b7e8",
+      "native_mean": "0.046212",
+      "native_se": "0.002097",
+      "raw_log_sha256": "e886896b5a6f8a9e98a82a6bf9e0ad8d2dce86202ad2a104a1e8daee2c2f9e2c",
+      "raw_log_url": "https://quantdiff.com/logs/20261021T053418_qwen3.5-9b--unsloth--q4_k_m/kld.log",
+      "weight_index_url": "https://huggingface.co/api/models/unsloth/Qwen3.5-9B-GGUF/revision/3885219b6810b007914f3a7950a8d1b469d598a5?blobs=true"
+    },
+    "20261021T054144_qwen3.5-9b--bartowski--q4_k_m": {
+      "file_sha256": "d784ce9eda1a5a7b51e8f705a9e6310844bf4f173654d115823c775fdea56d43",
+      "native_mean": "0.021891",
+      "native_se": "0.000880",
+      "raw_log_sha256": "14177629872cb11422078a45f7385a1655745eea73521ee1273ebef737cd4c03",
+      "raw_log_url": "https://quantdiff.com/logs/20261021T054144_qwen3.5-9b--bartowski--q4_k_m/kld.log",
+      "weight_index_url": "https://huggingface.co/api/models/bartowski/Qwen_Qwen3.5-9B-GGUF/revision/182be2fd6c7bc44887d88a91cb03ff009cc9f549?blobs=true"
+    },
+    "20261021T054826_qwen3.5-9b--mradermacher--i1-q4_k_m": {
+      "file_sha256": "611d3302fc059d0f1d9b72e3e25e389aa8549d71e1081b50b3dc0c6b99314741",
+      "native_mean": "0.048088",
+      "native_se": "0.002111",
+      "raw_log_sha256": "fdbf32d72c132cc12e2065e6a6459a44964ba5d0511d18db418ac7d11e03b062",
+      "raw_log_url": "https://quantdiff.com/logs/20261021T054826_qwen3.5-9b--mradermacher--i1-q4_k_m/kld.log",
+      "weight_index_url": "https://huggingface.co/api/models/mradermacher/Qwen3.5-9B-i1-GGUF/revision/c5044c600a7e15246d54d13e4532382bc44ef41b?blobs=true"
+    },
+    "20261021T060058_qwen3.5-9b--bartowski--iq4_xs": {
+      "file_sha256": "7d977cc96c2e08616016d967f232083e354691a8a16f345b26f7d782ee5c9601",
+      "native_mean": "0.033208",
+      "native_se": "0.001274",
+      "raw_log_sha256": "1cb30fe9c9f5d34a419252aa9346b6f0c09758cd8128835721958d278666326e",
+      "raw_log_url": "https://quantdiff.com/logs/20261021T060058_qwen3.5-9b--bartowski--iq4_xs/kld.log",
+      "weight_index_url": "https://huggingface.co/api/models/bartowski/Qwen_Qwen3.5-9B-GGUF/revision/182be2fd6c7bc44887d88a91cb03ff009cc9f549?blobs=true"
+    },
+    "20261021T060717_qwen3.5-9b--mradermacher--i1-iq4_xs": {
+      "file_sha256": "95ed3f9b8c28571d3aa5c4a426bd16664f0f7bdc5ff14a1438c5e9dcace6979d",
+      "native_mean": "0.037898",
+      "native_se": "0.001430",
+      "raw_log_sha256": "15bf82b1cc142db8666d363567a71e2862607f08cbe74dfa53169e427213de90",
+      "raw_log_url": "https://quantdiff.com/logs/20261021T060717_qwen3.5-9b--mradermacher--i1-iq4_xs/kld.log",
+      "weight_index_url": "https://huggingface.co/api/models/mradermacher/Qwen3.5-9B-i1-GGUF/revision/c5044c600a7e15246d54d13e4532382bc44ef41b?blobs=true"
+    },
+    "20261021T064958_granite-4.2-8b--bartowski--q4_k_m": {
+      "file_sha256": "142c0fe97ec32d9c9cbc66460761e1d3375ee679f60a6534ae0fd3189cc7f5ea",
+      "native_mean": "0.072943",
+      "native_se": "0.002927",
+      "raw_log_sha256": "023a0893b90c8471c9e350f8efef11c7632400a33d13bc32c85aa4a2e5ee27d4",
+      "raw_log_url": "https://quantdiff.com/logs/20261021T064958_granite-4.2-8b--bartowski--q4_k_m/kld.log",
+      "weight_index_url": "https://huggingface.co/api/models/bartowski/granite-4.2-8b-GGUF/revision/a592100df8fe4931c7cffbac7b28e8176a1d52da?blobs=true"
+    },
+    "20261021T065903_granite-4.2-8b--mradermacher--i1-q4_k_m": {
+      "file_sha256": "78174205d4ac501a1e79337c46cef73e1c9085d1b61cf41e74820d3214ee3a38",
+      "native_mean": "0.085565",
+      "native_se": "0.003123",
+      "raw_log_sha256": "688647280fc1e38a9babb9cd9325b7622eb88c866e5e0970f4ca31c341342159",
+      "raw_log_url": "https://quantdiff.com/logs/20261021T065903_granite-4.2-8b--mradermacher--i1-q4_k_m/kld.log",
+      "weight_index_url": "https://huggingface.co/api/models/mradermacher/granite-4.2-8b-i1-GGUF/revision/4e036f43e7e72a464093de36e41388a5b1d35076?blobs=true"
+    },
+    "20261021T081235_qwen3.5-4b--unsloth--q4_k_m": {
+      "file_sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+      "native_mean": "0.030754",
+      "native_se": "0.001118",
+      "raw_log_sha256": "fc4f394232625d5944698342691b699e14eb41e1b150d8a7472821688af3ea0f",
+      "raw_log_url": "https://quantdiff.com/logs/20261021T081235_qwen3.5-4b--unsloth--q4_k_m/kld.log",
+      "weight_index_url": "https://huggingface.co/api/models/unsloth/Qwen3.5-4B-GGUF/revision/e87f176479d0855a907a41277aca2f8ee7a09523?blobs=true"
+    },
+    "20261021T081756_qwen3.5-4b--bartowski--q4_k_m": {
+      "file_sha256": "13c16f426047e2de38cd075bdade4a7bcbc8c774384876f677740cda65f8a983",
+      "native_mean": "0.025793",
+      "native_se": "0.000983",
+      "raw_log_sha256": "c5857bd77ff3046c32e7913d9090e33b68c3b2a34c2d77126c51d650f866758d",
+      "raw_log_url": "https://quantdiff.com/logs/20261021T081756_qwen3.5-4b--bartowski--q4_k_m/kld.log",
+      "weight_index_url": "https://huggingface.co/api/models/bartowski/Qwen_Qwen3.5-4B-GGUF/revision/4168f45a16a1290d65a4ec0fa312ae917a4c15d6?blobs=true"
+    },
+    "20261021T082213_qwen3.5-4b--mradermacher--i1-q4_k_m": {
+      "file_sha256": "b373d4f4179d75d35a74170f058bc4d2136edbedd536e90b9aa01bda76ef96ef",
+      "native_mean": "0.033885",
+      "native_se": "0.001110",
+      "raw_log_sha256": "bd73739ef09d26a32b008cc634bf276cbcd4a516db8da3a83d69f373a2a6c817",
+      "raw_log_url": "https://quantdiff.com/logs/20261021T082213_qwen3.5-4b--mradermacher--i1-q4_k_m/kld.log",
+      "weight_index_url": "https://huggingface.co/api/models/mradermacher/Qwen3.5-4B-i1-GGUF/revision/8501a8b9bf0a85a86e4abce7b17870bcfad5d128?blobs=true"
+    },
+    "20261025T011335_spark-x2.6-4b--bartowski--q4_k_m": {
+      "file_sha256": "30b77e2ede85c37da7071048c91fcf47c3e8cbfad51971640530f8ba9753301a",
+      "native_mean": "0.088905",
+      "native_se": "0.001309",
+      "raw_log_sha256": "4f26108bb6e43c803f688ea2b082453d3014cf74d86788a06ac037db4d774c4f",
+      "raw_log_url": "https://quantdiff.com/logs/20261025T011335_spark-x2.6-4b--bartowski--q4_k_m/kld.log",
+      "weight_index_url": "https://huggingface.co/api/models/bartowski/Spark-X2.6-4B-GGUF/revision/17682e38297a4510899b12a95ab3d8dcebc674e5?blobs=true"
+    },
+    "20261025T043207_spark-x2.6-4b--xhtoken--q4_k_m": {
+      "file_sha256": "91cb2811aebb47ac916aa619d27d4cdd7f4143106b7917accb8ead4cd7f5cbd9",
+      "native_mean": "0.082027",
+      "native_se": "0.001353",
+      "raw_log_sha256": "196272fcef0c4716b0e54378661dd51d038dddad8da7d9b27ed9680b8205f9e3",
+      "raw_log_url": "https://quantdiff.com/logs/20261025T043207_spark-x2.6-4b--xhtoken--q4_k_m/kld.log",
+      "weight_index_url": "https://huggingface.co/api/models/XHToken/Spark-X2.6-4B-GGUF/revision/fe31f8d64890302cc3a1d365d700357b4b75ba77?blobs=true"
+    },
+    "20261025T045448_spark-x2.6-4b--mradermacher--i1-q4_k_m": {
+      "file_sha256": "37455964b1ab77845f0f415e2fbefd67c71eee8e5e57f09ca60cd31b923cb471",
+      "native_mean": "0.116760",
+      "native_se": "0.001675",
+      "raw_log_sha256": "cdbbaf7a0ac60b4618d0546fcf2c45589662c0cfd2bb0086a75eaf1c58a8dab3",
+      "raw_log_url": "https://quantdiff.com/logs/20261025T045448_spark-x2.6-4b--mradermacher--i1-q4_k_m/kld.log",
+      "weight_index_url": "https://huggingface.co/api/models/mradermacher/Spark-X2.6-4B-i1-GGUF/revision/953abbabe2328b85001e950fb3e521c5bcaf2853?blobs=true"
+    }
+  },
+  "snapshot": "v1.20261107"
+}
