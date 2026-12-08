@@ -200,7 +200,7 @@ def third_purchase():
             r["robust_teacher_calls"]] for key,group in times.items() for k,r in group.items()])
 
 
-def main(*, public_menu=True, public_timing=True, late_numbers=(27,28,29,30,31,32,33,34,35,36,37,38,39,40)):
+def main(*, public_menu=True, public_timing=True, late_numbers=(27,28,29,30,31,32,33,34,35,36,37,38,39,40,41,42)):
     late = None
     if late_numbers:
         late = load_replay("late_core_tables","external-demand/late_tables.py")
@@ -258,6 +258,6 @@ def main(*, public_menu=True, public_timing=True, late_numbers=(27,28,29,30,31,3
 if __name__ == "__main__":
     import argparse
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--through",type=int,choices=(26,28,30,32,34,36,40),default=40,
-                        help="render version 26, 28, 30, 32, 34, 36, or the full 40-table collection")
+    parser.add_argument("--through",type=int,choices=(26,28,30,32,34,36,40,41,42),default=42,
+                        help="render version 26, 28, 30, 32, 34, 36, 40, 41, or the full 42-table collection")
     main(late_numbers=range(27,parser.parse_args().through+1))

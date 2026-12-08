@@ -103,3 +103,31 @@ def pooled(table):
     table("One fixed file chosen for the entire first sample, retrospective pooling",
           ["Contrast (first minus second)","Published choice","Pooled native winner","Signed cache mean","Native mean",
            "Averaged simultaneous bounds: positions fixed","Survey SE over blocks"],rows)
+
+def release_gates(table):
+    folder=HERE/"joint-release"
+    case=module("joint_release_replay",folder/"replay.py").verify()
+    assert case==read(folder/"results.json")
+    rows=[]
+    for k,v in case["pooled"].items():
+        rows.append([k,f'{float(F(v["truth"])):+.7f}',
+                     f'{float(F(v["top_degradation"]))*100:+.4f}',v["kl"],v["joint"],v["native"]])
+    table("Two-metric release decisions on 512 recorded WikiText positions, retrospective external tolerances",
+          ["Candidate / reference","Native KLD degradation (nat)","Top-1 degradation (percentage points)",
+           "KL certificate","Joint certificate","Native joint truth"],rows)
+
+
+def prospective_single_file(table):
+    folder=HERE/"pooled-transfer"
+    replay=module("committed_one_file_lottery",folder/"mixture/transfer_lottery.py").evaluate()
+    assert replay==read(folder/"mixture/transfer.json")
+    # The independent comparison reads 3,072 per-position records and checks the published survey calculations.
+    launch=("import runpy,sys;from pathlib import Path;p=Path(sys.argv[1]).resolve();"
+            "sys.path.insert(0,str(p.parent));runpy.run_path(str(p),run_name='__main__')")
+    subprocess.run([sys.executable,"-I","-S","-B","-X","utf8","-c",launch,str(folder/"verify_pooled.py")],
+                   check=True,stdout=subprocess.DEVNULL)
+    rows=[[a["policy"],f'{float(F(a["mean_native"])):.9f}',f'{float(F(a["versus_best_fixed"])):.9f}',
+           f'{float(F(a["mean_versus_local"])):.9f}',f'{float(F(a["worst_versus_local"])):.9f}'] for a in replay["policies"]]
+    table("Frozen deployments on an independent thirty-two-block sample",
+          ["One file for every block","Mean native KLD (nat)","Regret to best fixed","Mean regret to local best",
+           "Worst expected local regret"],rows)

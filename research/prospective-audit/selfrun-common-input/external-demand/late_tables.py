@@ -78,6 +78,8 @@ REQUIRED.update({
     38:["heldout_tables.py"]+[BLOCK+"/"+s for s in ("block_tables.py","costs.json","speed/summarize_speed.py","speed/summary.json","timing.json","speed/timing.json")],
     39:["heldout_tables.py"]+[GAME+"/"+s for s in ("cross.json","transfer.py","transfer.json","cross_lower.py","cross-lower.json")],
     40:["heldout_tables.py",BLOCK+"/results.json",BLOCK+"/predictions.json"],
+    41:["joint-release/"+k for k in ("replay.py","results.json","candidate-tops.json","messages/82.topid")],
+    42:["pooled-transfer/"+k for k in ("results.json","verification.json","verify_pooled.py","mixture/transfer_lottery.py","mixture/frozen.json","mixture/transfer.json")],
 })
 
 def read(path):
@@ -429,9 +431,9 @@ def native_menu_geometry(table):
 def show(table, numbers):
     methods = {27:random_accuracy,28:capacity,29:whole_archive,30:crossover,33:public_catalogue,34:october_transfer,
                35:calibrated_native_game,36:native_menu_geometry}
-    if any(n in (37,38,39,40) for n in numbers):
+    if any(n in (37,38,39,40,41,42) for n in numbers):
         held=module("held_out_public_tables","heldout_tables.py")
-        methods.update({37:held.local_choices,38:held.service,39:held.source_transfer,40:held.pooled})
+        methods.update({37:held.local_choices,38:held.service,39:held.source_transfer,40:held.pooled,41:held.release_gates,42:held.prospective_single_file})
     if any(n in (31,32) for n in numbers):
         buyer = module("public_buyer_tables","buyer_tables.py")
         methods.update({31:buyer.hard_caps,32:buyer.reader_decisions})

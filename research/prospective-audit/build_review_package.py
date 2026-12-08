@@ -36,6 +36,8 @@ CHECKS = {
     EXTERNAL + "block-holdout/verify_block.py": "Sixteen previously unvisited WikiText blocks",
     EXTERNAL + "block-holdout/count-control/verify.py": "Independent compressed categorical controls",
     EXTERNAL + "finite-menu-game/game.py": "Rational certificates for seven released quantizations",
+    EXTERNAL + "joint-release/check_family.py": "Native threshold separation and exact information",
+    EXTERNAL + "joint-release/fixed_reference.py": "Physical known-comparator top-ID reconstruction",
     EXTERNAL + "finite-menu-game/cross_lower.py": "All 21 native hidden-identity separations",
     LIVE + "october/verify.py": "October candidate pair and two message instances",
 }
@@ -44,7 +46,7 @@ EXACT = {STUDY + "census/records/" + n + "-informed.bin" for n in ("qwen05", "sm
 SCOPES = ("paper/", BASE, "skills/ml-theory-paper/", "figures/", "tables/")
 SUFFIXES = {".py", ".md", ".tex", ".bib", ".bst", ".sty", ".cpp", ".yaml", ".json", ".csv",
             ".jsonl", ".gz", ".sha256", ".txt", ".pdf", ".png", ".rwc", ".mwc", ".qsa",
-            ".qcert", ".catcert", ".exact", ".pyz"}
+            ".qcert", ".catcert", ".exact", ".pyz", ".topid"}
 REQUIRED = {SKILL, ISSUES, HISTORY, CORE_RUNNER, "paper/main.tex", BASE + "chinese.tex",
             BASE + "manuscript.tex", BASE + "研究摘要.md", NATIVE + "count-confidence/proof.tex",
             NATIVE + "random-writer/rate/catalogue.tex", STUDY + "REPORT.md", *PAPERS}
