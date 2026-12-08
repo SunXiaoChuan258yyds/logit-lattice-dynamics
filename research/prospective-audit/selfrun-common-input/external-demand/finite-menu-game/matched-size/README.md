@@ -21,6 +21,7 @@ Rebuild from the tracked ledgers using only the standard library:
 ```powershell
 python -I -S fit_matched.py
 python -I -S matched_transfer.py
+python -I -S verify_matched.py
 ```
 
-The design was committed at `a4eb163`; the fitted partition and its full action table were committed at `b9e8f75`. Exact per-block results, witness menus and relevant source digests are retained in `results.json`.
+The design was committed at `a4eb163`; the fitted partition and its full action table were committed at `b9e8f75`. Exact per-block results, witness menus and relevant source digests are retained in `results.json`. A separate restricted-growth enumeration checked all 877 partitions and replayed 31,920 evaluation policy/input combinations, including the witnesses for all 80 block maxima.
