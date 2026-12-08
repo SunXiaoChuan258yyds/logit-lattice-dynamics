@@ -17,6 +17,10 @@ LEGACY = "fafd73c43c65d9ef77ab6202e0daed5b645ae8f8aa1d7a5bad4562a39a81f3f5"
 FIRST_24 = "9ca735da49d2355fa8340b468906f3a773ea580944fad9aa661a9e8ed45402d5"
 FIRST_26 = "e0bdfbd942107ae8952f8a856710efc29856606871cc3e754c6876e25402a9d8"
 FIRST_28 = "963b4c5ffd68f2069d2947fb7b1cf56bce18d40fd69faa4568973fdb3289b61e"
+FIRST_30 = "40f45997c1bcc6b16742b098bf6d7fee7e35ae92b104ce6f82817e9d90d16ccb"
+FIRST_32 = "76015948ca2ac406845df93441beaa64ad2951d72cc3eb562c8c5941eca822ea"
+FULL_34 = "64e1878a3f29080d3ab267da8a788dd3e2ed5440c05b0e8bfc98265717277307"
+WHOLE_TABLE = "fb46d29c0338b3661dda44606ebf14a5251072e58c80303e8c6972a5ee85c97e"
 CROSSOVER_TABLE = "7e7ff72aa57847774113de77f442f6606fda463a913a8ef3870687bcb41001f6"
 HARD_CAP_TABLE = "3c929b0b3679201128a04085c1a3201cb1b2523bca0eb48bab760dca29356aa5"
 READER_TABLE = "4ec3e73c81c7cb528801834482c4263ea569c188b564f3221da5c8d605c7221c"
@@ -134,11 +138,13 @@ def verify(through=34):
     check(digest(b"".join(sections[:24])) == FIRST_24, "a registered table differs in the first 24")
     if menu and timing:
         check(digest(b"".join(sections[:26]))==FIRST_26, "the original 26-table output changed")
-        if numbers[:28]==list(range(1,29)):
-            check(digest(b"".join(sections[:28]))==FIRST_28,"the 28-table output changed")
+        for n,expected in ((28,FIRST_28),(30,FIRST_30),(32,FIRST_32),(34,FULL_34)):
+            if numbers[:n]==list(range(1,n+1)):
+                check(digest(b"".join(sections[:n]))==expected,f"the {n}-table output changed")
     details = []
     for number,block in zip(numbers,sections):
-        snapshot = {30:CROSSOVER_TABLE,31:HARD_CAP_TABLE,32:READER_TABLE,33:CATALOGUE_TABLE,34:OCTOBER_TABLE}.get(number)
+        snapshot = {29:WHOLE_TABLE,30:CROSSOVER_TABLE,31:HARD_CAP_TABLE,32:READER_TABLE,
+                    33:CATALOGUE_TABLE,34:OCTOBER_TABLE}.get(number)
         if snapshot:
             check(digest(block)==snapshot,f"registered table {number} output changed")
         title, *lines = block.decode("utf8").splitlines()
