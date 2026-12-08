@@ -1,0 +1,89 @@
+{
+  "best_by_class_accounting": {
+    "at_K": {
+      "1": {
+        "both_fresh": 588069116,
+        "compressed_conversion": -743758484,
+        "raw_conversion": -12742573504
+      },
+      "2": {
+        "both_fresh": 882103674,
+        "compressed_conversion": -449723926,
+        "raw_conversion": -12448538946
+      },
+      "3": {
+        "both_fresh": 1176138232,
+        "compressed_conversion": -155689368,
+        "raw_conversion": -12154504388
+      },
+      "4": {
+        "both_fresh": 1470172790,
+        "compressed_conversion": 138345190,
+        "raw_conversion": -11860469830
+      }
+    },
+    "compressed_conversion_threshold": 4,
+    "delta": 294034558,
+    "effective_bytes": 371879242,
+    "full_bytes": 665913800,
+    "native_bytes": 12664728820,
+    "raw_conversion_threshold": 45,
+    "saved_fraction": 0.44155047995701546
+  },
+  "best_by_class_with_one_byte": {
+    "effective": 371879242,
+    "lossless": 665913800
+  },
+  "content_size_pledged": true,
+  "frame_checksum": true,
+  "frame_count_per_file": 1,
+  "level": 3,
+  "library_path": "zstd.dll",
+  "library_sha256": "3589a91e164f7f5a3279f1db37f55151bf29fe11fd19e4e1d7457ae3b785b93a",
+  "library_version": "1.5.7",
+  "logical_cpu": 21,
+  "options": {
+    "effective": {
+      "encode_both_and_decode_nka_cpu": 314.75,
+      "encode_both_and_decode_nka_wall": 321.68212720000156,
+      "outputs": {
+        "native": {
+          "bytes": 494188895,
+          "compressed_sha256": "3d6832e8fcd1ba3fc6e56d1f21eeed8f374bdd45604e5bf2bbdf7dc417aaa024",
+          "inverse_cpu": 46.859375,
+          "inverse_sha256": "71d73cfb5619dc1354e896f22c11a4dac5ec9207124256dae97c6c2b5a6cdcda",
+          "inverse_wall": 48.06505950000064
+        },
+        "planes": {
+          "bytes": 617310225,
+          "compressed_sha256": "b113798ce3540e2a2d9404dc8c7ac6d7a0ee1f9cbcf2426bb99cf502200427e9",
+          "inverse_cpu": 153.84375,
+          "inverse_sha256": "71d73cfb5619dc1354e896f22c11a4dac5ec9207124256dae97c6c2b5a6cdcda",
+          "inverse_wall": 156.89175480000267
+        }
+      }
+    },
+    "lossless": {
+      "encode_both_and_decode_nka_cpu": 295.0,
+      "encode_both_and_decode_nka_wall": 300.0676936999989,
+      "outputs": {
+        "native": {
+          "bytes": 884672945,
+          "compressed_sha256": "e7ffd71a01a54e9b4b6b1f76b7c4971bd1186644e097c8f5e0a6cca2c4e3a53f",
+          "inverse_cpu": 58.03125,
+          "inverse_sha256": "ca42cdb0a114c9192e6f854279725ed74be09ea43d91fbdcf082574b2d70f641",
+          "inverse_wall": 59.155821899999864
+        },
+        "planes": {
+          "bytes": 1040106988,
+          "compressed_sha256": "7536d0b1e69b0973fe146580b9828e232edca31f175b068ccc8efc68643fb225",
+          "inverse_cpu": 161.390625,
+          "inverse_sha256": "ca42cdb0a114c9192e6f854279725ed74be09ea43d91fbdcf082574b2d70f641",
+          "inverse_wall": 163.45225709999795
+        }
+      }
+    }
+  },
+  "ordinary_original_minus_effective_NKARCH1": 512793704,
+  "workers": 0
+}
