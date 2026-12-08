@@ -4,7 +4,7 @@ import gzip
 import json
 from pathlib import Path
 from input import DATA,HERE,OBJ,put,sha
-from decision import outcomes,value
+from decision import outcomes,value,choose
 
 
 def load(path):
@@ -51,6 +51,10 @@ def verify_seals(source):
         tt=[(int(x["lossless_bytes"]),int(x["effective_bytes"])) for x in csv.DictReader(f)]
     for fname,data in (("raw-seal",dev),("devvexus-indexed-seal",dev),("ttindall-indexed-seal",tt)):
         for t in load(HERE/(fname+".json"))["trials"]:
+            framing=(262164 if "devvexus"==t["label"] else 204820)+113
+            replay=choose(((x[2],x[1]) for x in t["records"]),t["Q"],len(data),framing,496653,
+                          t["K"],t["setup_bytes"],t["method"])
+            assert replay==t["decision"]
             for i,read,e in t["records"]:
                 assert data[i][1]==e
                 assert (496648 if t["stock"] in ("native","full-with-native-probes") else data[i][0])==read
