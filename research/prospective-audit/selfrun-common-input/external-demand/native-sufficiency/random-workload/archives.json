@@ -1,0 +1,60 @@
+{
+  "Q": 310400,
+  "V": 248320,
+  "rows": 64,
+  "source_sha256": "f5b0320cdcae0093d1c4c41f25baf8a361f3bd7c05087dcece74a34b25d1511e",
+  "archives": [
+    {
+      "file": "stochastic.rwc",
+      "bytes": 243836,
+      "sha256": "53cabeac33ded04679dbcd0c6cc12416cc3abeb0fc1cbba6f73ce613e384cc97",
+      "modes": {
+        "0": 64
+      }
+    },
+    {
+      "file": "nearest.rwc",
+      "bytes": 194194,
+      "sha256": "ee18123ba886d35e822c31cd630b310062c4bf96e77f213df66b8655bdbb3b59",
+      "modes": {
+        "0": 64
+      }
+    }
+  ],
+  "effective_native_bytes": 1538504,
+  "lossless_native_bytes": 2616901,
+  "runtime": {
+    "upstream_sha256": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+    "ucrt_sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca",
+    "translation_unit_sha256": "78c890398f16f403f71e9e99f9dee7da993bd1db254145e80719007b413209ee",
+    "dll_sha256": "4bb46f5d9afcfd14830baa3c047f2dfb21a91cb95dda4538b64b3f73f2286212",
+    "compiler_version": "0.13.0",
+    "compile_args": [
+      "clang",
+      "-target",
+      "x86_64-pc-windows-msvc",
+      "-nostdinc",
+      "-ffreestanding",
+      "-fno-exceptions",
+      "-fno-rtti",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-O1",
+      "-c",
+      "extract.cpp",
+      "-o",
+      "extract.obj"
+    ],
+    "link_args": [
+      "lld-link",
+      "/dll",
+      "/noentry",
+      "/nodefaultlib",
+      "/timestamp:0",
+      "/export:weights",
+      "/export:normalizer",
+      "/out:extract.dll",
+      "extract.obj"
+    ]
+  }
+}
