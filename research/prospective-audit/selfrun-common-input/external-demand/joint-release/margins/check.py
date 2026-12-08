@@ -1,5 +1,4 @@
 """Paired gates and mismatch prices from the saved 512 mathematical-score rows; standard library."""
-from collections import Counter
 from fractions import Fraction as F
 from hashlib import sha256
 from math import log1p

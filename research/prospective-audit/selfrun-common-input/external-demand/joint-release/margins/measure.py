@@ -1,8 +1,7 @@
 """Measure the mathematical KL margin floor on the signed 512-position Qwen frame."""
 from hashlib import sha256
-from math import fsum, log, log1p
+from math import log, log1p
 from pathlib import Path
-import json
 import os
 import sys
 
@@ -69,7 +68,7 @@ def main():
         float_format="binary64 hexadecimal", rows=output,
         source_sha256={p.name:sha256(p.read_bytes()).hexdigest() for p in (
             TRIAL/"teacher.json",TRIAL/"draw.json",JOINT/"candidate-tops.json",JOINT/"results.json")}))
-    
+
 
 if __name__ == "__main__":
     main()

@@ -10,6 +10,8 @@
 - **实际发布者究竟用哪种验收。** 发布记录包含两项指标、固定参照、显存外的主机内存条件和最后一次确认。另一次公开中性表中的均值均有显示精度；零相关假设和固定数值门槛可给出相同汇总、不同的未定文本。最强可复核事实是该发布者按两项门槛部署了一份文件。其未公布的内部文本、配对协方差和原始日志仍会影响对原决策的逐位置重现。[原始来源](research/prospective-audit/selfrun-common-input/external-demand/sources/grouped-decisions/SOURCE-NOTE.md) · [公开边际标准误的敏感性分析](research/prospective-audit/selfrun-common-input/external-demand/joint-release/se-sensitivity/README.md)
 - **真实模型是否也能因增加指标而需要更多信息。** 一对 Qwen 教师在 383 个位置上对每个共同可问的 KL 门槛给出相同答案，增加首选词要求后，单问 Bartowski 和 Unsloth 已能区分它们。七份真实权重使整张表所需的消息数从四增至七。其余 16 段有 11 段增加、5 段持平。隐藏身份和已标定的分数表是这个计数的前提。[独立原生重验](research/prospective-audit/selfrun-common-input/external-demand/joint-release/real-menus/INDEPENDENT.md)
 
+- **少量抽查的强对照是什么。** 除恒保留、立即转换，还须算第一遍必需读取时免费测量转换尺寸、第二遍再决定的方案。27B 完整新档上，付费抽查在第 256 行才做决定，比按既有三次阈值免费转换多用 8,814,275 字节。把准确判断和抽查本身的净收益分别报告。[注册方案和各项成本](research/prospective-audit/selfrun-common-input/external-demand/native-holdout/paid-pilot/PROTOCOL.md)
+
 ## 25 页稿的两个实质问题
 
 两位回访评审均给 5/6，置信度 4/5，对应同一冻结提交 `b660d5744ae3f52b58c50b50f7b4be6311b9632a`。两份原评分别给出本地独立重算、未检查的实验及评分依据。[第一份原评](research/prospective-audit/reviews/2021585-returning-decision.md) · [第二份原评](research/prospective-audit/reviews/2021585-returning-menu.md)

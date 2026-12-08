@@ -1,7 +1,6 @@
 """Re-extract both first-max streams with the registered native writer and signed FP32 inputs."""
 from hashlib import sha256
 from pathlib import Path
-import json
 import sys
 
 import numpy as np

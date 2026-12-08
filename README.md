@@ -6,6 +6,8 @@
 
 35B 教师的完整原生参考有 12,664,728,820 字节。相同逐行压缩方法下，保留每个原词码为 665,913,799 字节，保留指定原生评分为 371,879,241 字节。16 个先导位置预报节省 42.07%，25,500 个位置实测 44.16%；预报已有压缩输入需读 4 次才值得另行转换，整档同为 4 次。另读原生输入时，预报 35 次、实测 45 次。[完整档案与预测误差](research/prospective-audit/selfrun-common-input/external-demand/native-holdout/whole-archive/RESULTS.md) · [三个外部作业与计费口径](research/prospective-audit/selfrun-common-input/external-demand/native-holdout/halocline-runs/README.md)
 
+另一名发布者的 27B Web 教师参考有 32,640 个位置，原档 16.21 GB，保评分压缩为 580.33 MB。已有 1,059.69 MB 的无损包时，付费抽查直至第 256 行才决定转换，未命中主要预报。按 14 次分开读取，它比等第一次读取后再决定省 470.54 MB，比直接转换多用 8.81 MB。[第二份完整归档和全部对照](research/prospective-audit/selfrun-common-input/external-demand/native-holdout/paid-pilot/RESULTS.md)
+
 在 4B 模型的 383 个固定位置上，一份 917,536 字节的缓存认证了六个候选的全部 15 项分差。对后来才取得的一份同名新权重，预测先入 Git，实测原生分差为 −0.001637626 nat，原缓存点预测相差 0.000000162 nat。公开榜单也已选对赢家。对两个公开来源的 14 项比较，用计数压缩的常规抽样同样全部达到 0.0001 nat 的容差。[后到权重的预报和揭晓](research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/count-confidence/live/october/README.md) · [压缩采样对照](research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/count-confidence/CATEGORICAL.md) · [可移植归档工具](research/prospective-audit/selfrun-common-input/external-demand/native-archive/README.md)
 
 从仓库根目录复算论文核心表只需要 Python 标准库。

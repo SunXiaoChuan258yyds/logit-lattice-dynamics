@@ -38,7 +38,7 @@ def solve(vertices, edges, frozen):
     coloring = min(solutions)
     return dict(messages=len(coloring), bits=(len(coloring)-1).bit_length(),
                 coloring=[members(cell) for cell in coloring], optimal_partitions=len(solutions),
-                old_cells_valid=all(cell & mask in (valid|{0}) for cell in frozen),
+                old_cells_valid=all((cell & mask)==0 or (cell & mask) in valid for cell in frozen),
                 edges=[dict(teachers=list(pair), witness=w) for pair,w in sorted(edges.items())])
 
 

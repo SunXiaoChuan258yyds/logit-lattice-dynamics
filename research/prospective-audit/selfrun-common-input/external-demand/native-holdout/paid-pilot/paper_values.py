@@ -16,16 +16,21 @@ def main():
             ("devvexus","indexed",14,"certificate"))
     assert tr["F"]==ledger["F"] and tr["E"]==ledger["E"] and tr["action"]=="convert"
     assert tr["rows"]==256 and not survey["primary_met"]  # The cap was reached before measuring E.
+    assert ledger["full_verify"]["restored_sha256"] == "e5a83ad9a0eb98ae9d7341104faf274ff49133bfcc84b12e9c8a8d2212c66d2d"
+    assert ledger["effective_verify"]["restored_sha256"] == ledger["conversion"]["canonical_sha256"]
+    for kind, expected, count in (("full", tr["F"], 14), ("effective", tr["E"], 13)):
+        scans = ledger["charged_scans"][kind]
+        assert len(scans) == count and all(r[1] == expected for r in scans)
     sign="ahead of" if tr["net_over_wait"]>=0 else "behind"
     no=tr["early_saved"]-tr["net_saved"]
     en=(f"The complete reference had {ledger['N']:,} positions and occupied {ledger['A']/1e9:.2f} GB. "
         f"The full and score-preserving files were {tr['F']/1e6:,.2f} and {tr['E']/1e6:,.2f} MB. "
-        f"The registered existing-index pilot chose conversion at its 256th row after paying {tr['pilot_bill']/1e6:.2f} MB. "
+        f"The registered existing-index pilot chose conversion at its 256th row after reading {tr['pilot_bill']/1e6:.2f} MB for the pilot. "
         f"It finished {abs(tr['net_over_wait'])/1e6:.2f} MB {sign} exact waiting over fourteen separate reads, "
         f"and {no/1e6:.2f} MB behind converting immediately without a probe. "
         "The primary forecast required reaching a profitable decision before row 256. It failed. "
         "Both complete files were restored and independently hashed. A local reference reader then scanned the full "
-        "file fourteen times and the score-preserving file thirteen times. These are application reads under the specified schedule. "
+        "file fourteen times and the score-preserving file thirteen times. The operating system could cache these application reads. "
         "Together with the three logged jobs on the first archive, the second case shows why a physical saving "
         "or a correct convert decision alone cannot establish that a paid pilot was useful.\n")
     zh=(f"第二份公开参考含 {ledger['N']:,} 个位置，原文件 {ledger['A']/1e9:.2f} GB，完整压缩和保评分压缩分别为 "

@@ -1,5 +1,22 @@
 # Native and tokenizer-vocabulary replay
 
+## Reproduce the current paper
+
+Run the full table replay from the repository root with a standard Python installation. Its receipt reports the UTF-8 output size, SHA-256 and count of completed tables.
+
+```text
+python -I -S -B -X utf8 verify_core_tables.py --tables
+```
+
+| Finding | Independent compact check | Original inputs for a deeper audit |
+|---|---|---|
+| One file for 32 new passages | Run [verify_pooled.py](selfrun-common-input/external-demand/pooled-transfer/verify_pooled.py) with Python. It reads the 3,072 recorded candidate/position values and checks the finite-population estimates. | [Registration, draw and forward receipts](selfrun-common-input/external-demand/pooled-transfer/RESULTS.md) |
+| Seven released weights and a two-metric acceptance test | Run [independent_check.py](selfrun-common-input/external-demand/joint-release/real-menus/independent_check.py) with `python -I -S -B`. It reconstructs the exact counts and minimal encodings from 43,855 binary64 scores. | Run the same script with `python -B` and `--native` in the restored numerical workspace. It hashes 119 original arrays and teacher-word streams and rescored 1,666 endpoint comparisons. [Audit record](selfrun-common-input/external-demand/joint-release/real-menus/INDEPENDENT.md) |
+| When KL cannot certify the top-token gate | Run the [independent margin checker](selfrun-common-input/external-demand/joint-release/margins/independent_check.py) with `python -I -S -B`. | `python -B independent_check.py --raw` in its directory checks all 512 supports and regenerates 528 selected candidate excesses. [Study inputs](selfrun-common-input/external-demand/joint-release/margins/INDEPENDENT.md) |
+| Two full teacher archives | The table runner checks the per-packet census, sealed decisions and charged byte totals. | [35B original archive](selfrun-common-input/external-demand/native-holdout/whole-archive/RESULTS.md) · [27B writer, byte-counting control, restores and serving sweeps](selfrun-common-input/external-demand/native-holdout/paid-pilot/RUN.md) |
+
+The measured native teacher inputs were downloaded from their public, hash-pinned references. Rebuilding a teacher archive from released scores and rebuilding a teacher model's forward pass require different inputs. The replays specify which one they execute.
+
 ## Verify the published tables from a fresh checkout
 
 From the repository root, run the following with Python 3 and NumPy installed.
