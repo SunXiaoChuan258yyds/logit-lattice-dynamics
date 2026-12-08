@@ -1,0 +1,127 @@
+{
+  "alias": "teacher",
+  "array_sha256": {
+    "teacher": "babe8dc3f16f2d2744782fe2ec36db6a03bbbb5d4490da4bf24388c7db9ef4ee"
+  },
+  "backend": "llama.cpp CPU",
+  "bytes": 25165952,
+  "documents_sha256": "31c05eadf2f6c67d17f1469879e359197f397f6ef4ecb252c7e834efa2011c73",
+  "dtype": "<f4",
+  "family": "gemma270",
+  "file": "teacher.npy",
+  "input_lock": "07161a326355887144650ea2334e252b661a3a96",
+  "live_worker_sha256": "228bffadf45625a6c84c58289cd18c1e627765c94c4c550e7436a73ea8994caa",
+  "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+  "model_sha256": "12431770d3b3f56ecb6db14c3160a3119f1ded99b129ef656e9f05043ef12b8c",
+  "packet_lock": null,
+  "registration": "ab04696274d202a4fc8ce19fc82e6451434c62e1",
+  "rows_sha256": "7fa70ead5121fff1ccc719ccfb23097c7239b2368b4d65006431db5915d35ce3",
+  "runtime": {
+    "context": 418,
+    "documents": [
+      {
+        "cpu_s": 0.9375,
+        "id": "doc01",
+        "tokens": 75,
+        "wall_s": 0.2457905999999639
+      },
+      {
+        "cpu_s": 0.453125,
+        "id": "doc02",
+        "tokens": 70,
+        "wall_s": 0.12384920000022248
+      },
+      {
+        "cpu_s": 0.5,
+        "id": "doc03",
+        "tokens": 68,
+        "wall_s": 0.11360400000012305
+      },
+      {
+        "cpu_s": 0.4375,
+        "id": "doc04",
+        "tokens": 67,
+        "wall_s": 0.1103398000004745
+      },
+      {
+        "cpu_s": 0.421875,
+        "id": "doc05",
+        "tokens": 70,
+        "wall_s": 0.11597399999936897
+      },
+      {
+        "cpu_s": 0.4375,
+        "id": "doc06",
+        "tokens": 68,
+        "wall_s": 0.10858449999977893
+      },
+      {
+        "cpu_s": 0.4375,
+        "id": "doc07",
+        "tokens": 70,
+        "wall_s": 0.11048829999981535
+      },
+      {
+        "cpu_s": 0.4375,
+        "id": "doc08",
+        "tokens": 72,
+        "wall_s": 0.1137629000004381
+      },
+      {
+        "cpu_s": 0.5,
+        "id": "doc09",
+        "tokens": 72,
+        "wall_s": 0.12182850000044709
+      },
+      {
+        "cpu_s": 0.5,
+        "id": "doc10",
+        "tokens": 74,
+        "wall_s": 0.11991159999979573
+      },
+      {
+        "cpu_s": 0.5,
+        "id": "doc11",
+        "tokens": 77,
+        "wall_s": 0.12827829999969254
+      },
+      {
+        "cpu_s": 0.5,
+        "id": "doc12",
+        "tokens": 73,
+        "wall_s": 0.11606130000018311
+      }
+    ],
+    "model_close": {
+      "cpu_s": 0.4375,
+      "wall_s": 0.12255509999977221
+    },
+    "model_open": {
+      "cpu_s": 0.328125,
+      "wall_s": 0.3232969000000594
+    },
+    "pid": 20088,
+    "row_join": {
+      "cpu_s": 0.0625,
+      "wall_s": 0.0052055999994991
+    },
+    "runtime_init": {
+      "cpu_s": 0.015625,
+      "wall_s": 0.10868610000034096
+    },
+    "threads": 4,
+    "total": {
+      "cpu_s": 6.90625,
+      "wall_s": 2.0886470999994344
+    }
+  },
+  "sha256": "babe8dc3f16f2d2744782fe2ec36db6a03bbbb5d4490da4bf24388c7db9ef4ee",
+  "shape": [
+    24,
+    262144
+  ],
+  "started_utc": "2026-12-08T06:43:58.432309+00:00",
+  "threads": 4,
+  "weight_bytes": 542835200,
+  "write_s": 0.021910100000241073
+}
