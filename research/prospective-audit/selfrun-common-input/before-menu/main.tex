@@ -1,0 +1,59 @@
+\subsection{Pricing one shared teacher rerun before a menu arrives}\label{sec:paired-pilot}
+A publisher may buy a format before seeing the files its customers will compare.
+Suppose a group shares one teacher and panel, and a batch pays for one teacher
+rerun whenever any menu lacks a certificate. A paired pilot measures the two
+formats on the same menu. Within a group, let $(A,B,T,W)$ be the probabilities
+that only the first format certifies, only the second certifies, both certify,
+or neither certifies. Their population means are $(a,b,t,w)$. For two menus
+drawn independently conditional on their group, the first format saves
+$D=\mathbb E[(A+T)^2-(B+T)^2]$ reruns per batch relative to the second.
+A historical group must have the same sampling law as a target group for this
+population comparison to apply.
+
+\begin{thm}\label{thm:paired-pilot}
+Write $h(x,y)=xy/(x+y)$ and $h(0,0)=0$. Among all group populations producing
+the same four one-menu pilot probabilities, the sharp lower and upper limits on
+$D$ are
+\[
+\begin{aligned}
+ L&=a-b-h(a,w)-h(b,t),\\
+ U&=a-b+h(a,t)+h(b,w).
+\end{aligned}
+\]
+At rerun price $F>0$ and additional nonfallback cost $c$ per batch for the first
+format, its expected net saving lies in $[FL-c,FU-c]$.
+\end{thm}
+
+\begin{proof}
+Expanding the two squares gives
+$A-B+AT+BW-AW-BT$. For any two cell probabilities $X,Y$,
+$XY\le h(X,Y)$ and $\mathbb E h(X,Y)\le h(\mathbb E X,\mathbb E Y)$
+by Cauchy--Schwarz applied to $X^2/(X+Y)$. This gives both bounds.
+For the upper endpoint, a fraction $a+t$ of groups have only the first and
+third outcomes, in proportions $a/(a+t)$ and $t/(a+t)$.
+The remaining groups have only the second and fourth outcomes in their observed
+proportions. A group of zero weight is omitted. Interchanging the formats gives
+the lower endpoint. Mixtures attain all intermediate values.
+\end{proof}
+
+For pilot probabilities $(.10,0,.50,.40)$, the first format saves between
+$.02$ and $.1834$ reruns per two-menu batch. Its two marginal certification
+rates, $.60$ and $.50$, alone allow a loss of $.14$ reruns. The pairing
+therefore changes the purchasing decision for a sufficiently small additional
+charge. Estimated pilot frequencies also require uncertainty across groups.
+Single-system power moments and fixed-rollout extrapolation have established
+identification bounds \citep{beforeDewasurendra2026,beforeSingh2026}.
+The theorem conditions on the joint outcomes for two readers.
+
+The four archived projection panels illustrate the scale of the price.
+Give them equal weight and request $m$ distinct menus uniformly from a panel's
+84 triples. The frozen AVX2 mixed reader gains eight single-menu releases in
+one panel and loses six in another. Its expected saving in teacher reruns is
+\[
+ \frac{\binom{78}{m}-\binom{76}{m}}{4\binom{84}{m}} .
+\]
+It peaks at $0.02762$ (rounded up) for $m=11$ and equals zero for $79\le m\le84$.
+These are finite-catalogue calculations on two teachers. For sampling without
+replacement on a roster, the probability of a complete pass is
+$\binom{s}{m}/\binom{N}{m}$ when $s$ of $N$ menus certify. The independent-draw
+formula in Theorem~\ref{thm:paired-pilot} instead applies to repeated draws.
