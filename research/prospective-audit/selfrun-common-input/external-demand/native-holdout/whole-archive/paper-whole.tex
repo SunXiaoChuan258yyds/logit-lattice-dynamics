@@ -1,0 +1,20 @@
+\paragraph{Sixteen rows to a complete 35B reference.}
+We selected the smallest of the six archives by its published file size. Before accessing its remaining 25,484 positions, we projected the physical sizes and a 42.1\% saving from the sixteen previously inspected rows. The forecast overestimated the two absolute sizes by 38.2\% and 43.4\%, respectively. We subsequently retrieved all 12,664,728,820 bytes and verified the publisher's SHA-256. Table~\ref{tab:whole-native} includes every one of its 25,500 positions. All four whole-stream Zstandard frames were decoded and checked against the complete original or canonical digest. These sequential controls were added after seven chunks had been encoded.
+\begin{table}[t]
+\centering\small
+\caption{Complete 35B reference in decimal MB. Full preserves every original word; effective preserves the specified native scores. The last line charges a format byte on each side.}
+\label{tab:whole-native}
+\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+Representation & Full & Effective & Saved\\
+\midrule
+16-row forecast & 920.3 & 533.1 & 42.1\%\\
+Row-addressable archive & 665.9 & 371.9 & 44.2\%\\
+Zstd 3, original byte order & 884.7 & 494.2 & 44.1\%\\
+Zstd 3, row byte planes & 1,040.1 & 617.3 & 40.6\%\\
+Best complete scan & 665.9 & 371.9 & 44.2\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+Starting from an existing full row-addressable file, the primary four-scan forecast was $+95.3$ MB saved by a separate conversion. The measured figure was $+138.3$ MB; the first strictly profitable scan count was 4. Two public Halocline logs record three complete quality jobs against this exact reference, including a repeated Q6 job. We locked the three-run signs after processing had begun and before the full-file result. For those three scans, a separate conversion and a conversion during the first required scan would save $-155.7$ and $+216.2$ MB, respectively, starting from the full row-addressable file. When each side takes its smallest measured complete-scan format, the corresponding savings are $-155.7$ and $+216.2$ MB. Negative savings mean extra traffic. Starting instead with the literal file, the three raw scans cost 37.99 GB. Encoding during the first required scan gives 14.66 GB with the best lossless format or 13.78 GB with the best effective format. Each byte read or written costs one unit. The logs identify the real requests and literal reference; compact storage, integrated reads and their prices are counterfactual.

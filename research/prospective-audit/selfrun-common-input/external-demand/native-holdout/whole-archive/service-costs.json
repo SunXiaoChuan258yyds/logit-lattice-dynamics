@@ -1,0 +1,32 @@
+{
+  "observed_completed_sessions": 3,
+  "raw_bytes": 12664728820,
+  "cost_units": "logical bytes read plus written",
+  "physical_storage_trace": null,
+  "costs": {
+    "row_addressable": {
+      "starting_raw": {
+        "serve_raw": 37994186460,
+        "keep_full_after_first_raw_read": 14662470217,
+        "keep_effective_after_first_raw_read": 13780366543
+      },
+      "starting_precompressed": {
+        "serve_existing_full": 1997741397,
+        "convert_full_in_separate_job_then_serve": 2153430763,
+        "serve_first_full_and_convert": 1781551522
+      }
+    },
+    "best_whole_scan": {
+      "starting_raw": {
+        "serve_raw": 37994186460,
+        "keep_full_after_first_raw_read": 14662470220,
+        "keep_effective_after_first_raw_read": 13780366546
+      },
+      "starting_precompressed": {
+        "serve_existing_full": 1997741400,
+        "convert_full_in_separate_job_then_serve": 2153430768,
+        "serve_first_full_and_convert": 1781551526
+      }
+    }
+  }
+}

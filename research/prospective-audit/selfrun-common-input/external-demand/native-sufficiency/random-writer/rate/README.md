@@ -15,3 +15,5 @@ For a catalogue with at most M ≥ 2 members fixed independently of encoding coi
 Run `python -B catalogue_native.py` from this directory with the pinned native build dependencies. The code checks all sixteen row losses and all 255 nonempty subsets of the eight constructed files.
 
 For a standard-library replay, run `python -I -S -B catalogue_check.py`. It binds the two native kernel digests, reconstructs the eight scores and every subset, and checks the lower-bound inequalities on 225 parameter combinations across saturation and rounding regimes.
+
+For an arbitrarily long, possibly sharded table of known length, the same catalogue rate holds for the exact mean of the executable binary64 row scores. This version uses a whole-row sampling bound with width-dependent constant and excludes the final binary64 reduction.

@@ -1,8 +1,10 @@
 # 量化评测应该保留哪些教师输出？
 
-同一份教师输出可以用来算全词表 KL、只算活跃词元的原生 KLD，或把头部以外的词元合成一类。三种分数对缓存的要求不同。固定原生评分程序后，把不会参与评分的词码改写成零，并保留目标词及首个最大值，可以让后来发布的候选复现原来的评分。Qwen3.5-4B 的 64 个预选位置实测占 1.54 MB，同一压缩器保留每个原词码需 2.62 MB。一次正式命令行核验覆盖了完整文本段的 383 个位置，两份文件产生相同的 35 行评分。[中文报告](research/prospective-audit/中文报告.pdf) · [英文论文](paper/main.pdf) · [压缩和还原工具](research/prospective-audit/selfrun-common-input/external-demand/native-archive/README.md)
+对于以后才公布的量化候选，教师缓存至少要保留多少信息，取决于买方要重现哪个评分、允许多少决策误差，以及写入者当时能否看到候选名单。我们给出隐藏有限候选目录下的存储上下界，在两个公开评测上比较真实文件，并把预报失败、强基线追平和适用条件一并保留。[英文论文](paper/main.pdf) · [中文一页摘要](research/prospective-audit/研究摘要.md) · [中文报告](research/prospective-audit/中文报告.pdf)
 
-六份另外的公开档案在留出位置上每次读取少用 16.6% 至 53.3% 的字节。由四个短文本块预测已有完整压缩包能否在四次使用后收回转换成本，只判对三库。未来使用次数、是否共享一次读取，以及原有文件格式都会改变结论。理论方面，在与真实档案相同的词表宽度下，若要求对任意后来到达的两个数值候选控制最坏超额损失，即使每行的候选 logit 极差小于 71，确定性写入的固定存储量须超过每个词表坐标 9.39 位。在包含全部有界反例的同一类上，使用私有随机数写入时，每个坐标 2.901 位就足以让每个事前固定候选对的期望超额低于 0.0001 nat，所用评估长度是 147,838 个位置。[事前预测和实测](research/prospective-audit/selfrun-common-input/external-demand/native-holdout/RESULTS.md) · [定理及适用条件](research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/README.md)
+35B 教师的完整原生参考有 12,664,728,820 字节。相同逐行压缩方法下，保留每个原词码为 665,913,799 字节，保留指定原生评分为 371,879,241 字节。16 个先导位置预报节省 42.07%，25,500 个位置实测 44.16%；预报已有压缩输入需读 4 次才值得另行转换，整档同为 4 次。另读原生输入时，预报 35 次、实测 45 次。[完整档案与预测误差](research/prospective-audit/selfrun-common-input/external-demand/native-holdout/whole-archive/RESULTS.md) · [三个外部作业与计费口径](research/prospective-audit/selfrun-common-input/external-demand/native-holdout/halocline-runs/README.md)
+
+在 4B 模型的 383 个固定位置上，一份 917,536 字节的缓存认证了六个候选的全部 15 项分差。对后来才取得的一份同名新权重，预测先入 Git，实测原生分差为 −0.001637626 nat，原缓存点预测相差 0.000000162 nat。公开榜单也已选对赢家。对两个公开来源的 14 项比较，用计数压缩的常规抽样同样全部达到 0.0001 nat 的容差。[后到权重的预报和揭晓](research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/count-confidence/live/october/README.md) · [压缩采样对照](research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/count-confidence/CATEGORICAL.md) · [可移植归档工具](research/prospective-audit/selfrun-common-input/external-demand/native-archive/README.md)
 
 从仓库根目录复算论文核心表只需要 Python 标准库。
 

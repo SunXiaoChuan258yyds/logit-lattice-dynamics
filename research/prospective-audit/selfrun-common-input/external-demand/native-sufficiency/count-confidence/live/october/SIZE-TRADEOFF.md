@@ -1,0 +1,7 @@
+# What storage premium would change the choice?
+
+This sensitivity analysis was introduced after the native scores were revealed. It uses the same locked model pair, the same 383 positions and the two measured GGUF file lengths. No user's actual storage price was recorded. The registered winner evaluation assigns zero price to the 0.27208992 GB extra weight occupied by Bartowski. Both free baselines already chose it correctly under that metric.
+
+For a buyer minimizing native loss plus λ times the candidate's size in decimal GB, Bartowski and Unsloth tie at λ = (loss of Unsloth − loss of Bartowski) / 0.27208992. The measured crossover is **0.006018693 nat/GB**. The second, independently written message implies a 97.5% interval of **[0.005853974, 0.006181237] nat/GB**, conditional on the fixed texts and candidates. Transforming the entire score interval covers all nonnegative prices at once. Below the lower endpoint the larger file is certified better on that objective. Above the upper endpoint the smaller file is certified better. The original full-corpus public contrast, transferred directly to this text, would give 0.018232943 nat/GB. This interval quantifies the effect of changing the document target. It does not demonstrate a realized cost-sensitive purchase.
+
+From this folder run `python -I -S -B size_tradeoff.py`. [Locked predictions](predictions.json) · [Native reveal](reveal.json) · [Original experiment](PROTOCOL.md)
