@@ -1,0 +1,1187 @@
+{
+  "candidates": {
+    "ddd": {
+      "logits_sha256": "4442761af113fc84c8d3d8dec8221b7de5fac067e4fa55b2d5d1bbc52cdcfe84",
+      "model_sha256": "940aeab0de792eabaadf7c5adaa353bc34cd2a592bd848a193c14baa6c6f1790"
+    },
+    "dgu": {
+      "logits_sha256": "ea85690728184d0c2cba52b319e39ba954a53d0e0a5f746cbea3104cefec2869",
+      "model_sha256": "9aaa2021db4c58efc5c6712f346a08f4cec8344cd0cf18a5ec0db82005d21180"
+    },
+    "dug": {
+      "logits_sha256": "5a80e4032be3f22b7b519c1313165edf9b9f47dad5266ecff03e68687a1395cd",
+      "model_sha256": "734f3ff2beabac970b5b5afa20fa1e33ffb16cf30a16c1a2725026607a4ba3da"
+    },
+    "gdu": {
+      "logits_sha256": "ad6f30650f31f66dbbadcb7d1db150c59b90c2409f9e1724651eca6b55a3c886",
+      "model_sha256": "4e77b9f7c755be4649d9867d36105271933c556e3474b743993551bd8d00c446"
+    },
+    "ggg": {
+      "logits_sha256": "b36fd1aa85ac08f75c7128f8aa2769f1864a9c69e879ddbbe3416bef83f87741",
+      "model_sha256": "c3a5d4e6260571b75e545752d58fbc58dc0275c061c7de1676615712fda0aeee"
+    },
+    "gud": {
+      "logits_sha256": "6781c3cbea3254f8c2a26caf6687f4098fd05956e06333de400f361e7e9eaf76",
+      "model_sha256": "9453cf14fb7752051277dac069f0c9cdf76a04d0257fdfcc15025c8639be3715"
+    },
+    "udg": {
+      "logits_sha256": "34550625b0fa711d8fce328415f3a8ad7ab2da4f97b8417ad35235c89ec2ed9a",
+      "model_sha256": "04e59b0e038effc89e2dc9e2345a1ce43ac182ad1eefba3e3a58bb8bdb63190c"
+    },
+    "ugd": {
+      "logits_sha256": "eef9c2524a536330b7f81cef846c12026ccc89d94b73df14c08c73c274e6b302",
+      "model_sha256": "0820604ed0f31fa15d2619d487f9c85344a0199306129a46fd11b973b7123909"
+    },
+    "uuu": {
+      "logits_sha256": "24d6dbfae508b13f55601ae84a312b08d556814a80df49e0f5057a39d536ab05",
+      "model_sha256": "2b164cd88d36a8d8057704c952dd3b96cb3861b8bc1840a2f0d2bbeca7e7d53b"
+    }
+  },
+  "fit": {
+    "heads": {
+      "ddd-dug": {
+        "basis_shape": [
+          1024,
+          12
+        ],
+        "decoder_shape": [
+          12,
+          65536
+        ],
+        "frobenius": 313.16273041314844,
+        "parameters": 798720,
+        "parameters_file_sha256": "032c009c92e3047563c17f94db7fe15d237e4567ca03b38733de29edf45f1652",
+        "singular_values": [
+          184.4354050281791,
+          89.19423510627674,
+          85.943480943897,
+          82.84487448106007,
+          81.17557345827728,
+          79.2044658095819,
+          77.53571464238921,
+          74.32109556336496,
+          70.72660268240196,
+          68.63725358925052,
+          64.38335501798731,
+          59.937764716672355
+        ],
+        "spectral": 184.4354050281791,
+        "stored_parameter_bytes": 6389760
+      },
+      "ugd-udg": {
+        "basis_shape": [
+          1024,
+          12
+        ],
+        "decoder_shape": [
+          12,
+          65536
+        ],
+        "frobenius": 314.2083233216577,
+        "parameters": 798720,
+        "parameters_file_sha256": "9791eee8cb6b636c1b61263492ddd56c8cc4314f1ca8e9d2ab53ec7506e2f460",
+        "singular_values": [
+          183.93282358978118,
+          90.72431102915584,
+          86.1482042599519,
+          84.78013844706963,
+          82.29295124306938,
+          79.61627128685917,
+          76.58148512659648,
+          73.99864730144375,
+          69.89258233965043,
+          69.38298461775376,
+          64.44923215223938,
+          61.24885286046626
+        ],
+        "spectral": 183.93282358978118,
+        "stored_parameter_bytes": 6389760
+      }
+    },
+    "hidden_condition": 2.90215471735645,
+    "hidden_singular_values": [
+      177.50912558027693,
+      114.70311101285819,
+      101.6052613054105,
+      94.64425340951684,
+      92.36290659571748,
+      80.37974505051436,
+      76.28067282808014,
+      73.15355793856207,
+      70.87810873529179,
+      68.52185797598102,
+      66.87235634622655,
+      61.16459764142712
+    ]
+  },
+  "menus": [
+    "ddd/dgu/dug",
+    "ddd/dug/gdu",
+    "ddd/dug/ggg",
+    "ddd/dug/gud",
+    "ddd/dug/udg",
+    "ddd/dug/ugd",
+    "ddd/dug/uuu",
+    "gdu/udg/ugd"
+  ],
+  "native": {
+    "context": 460,
+    "embedding_api_failure": "b13032 overrode sparse output mask in embeddings mode and returned no logits for doc01 position 80 (zero-based).",
+    "head": {
+      "bytes": 134217728,
+      "dtype": "bf16_le",
+      "file": "lfm350-teacher.gguf",
+      "offset": 2385184,
+      "sha256": "2403c5425fc81050a3703663a59b8e1e32e5574a1ba3406b990d450aa6d45192",
+      "shape": [
+        65536,
+        1024
+      ],
+      "tensor": "token_embd.weight",
+      "tensor_types": {
+        "0": 55,
+        "30": 93
+      },
+      "tensors": 148,
+      "tied": true,
+      "tokenizer_sha256": "afb43464fc783107e0d954b57701a4739128439ced05e4f2a30a84c39a7fe5ca",
+      "type": "BF16"
+    },
+    "hidden_sha256": "f8609f47e2cdedad81efd196901b3c5c0f25ec884cf63449d91ad19eb6fa9648",
+    "input_sha256": "6fe081b921d90a59fb1556bab8d8e4023ebd5efe8ad68c78194749206cf5256f",
+    "new_logits_sha256": "a10ae4438a19fed34722b9a9639b8b14be8e5cf98a9243d61a9e138a0c6142ba",
+    "ordinary": {
+      "max_abs": 0.0,
+      "unequal_fp32_bits": 0
+    },
+    "ordinary_with_tensor_observer": {
+      "max_abs": 0.0,
+      "unequal_fp32_bits": 0
+    },
+    "original_model_sha256": "048aa54285a04e70338b70fbae6d5943cd3d0ffca62ca90dac2cf7f0e85cc90e",
+    "projected_states": {
+      "max_abs": 0.0,
+      "unequal_fp32_bits": 0
+    },
+    "projected_vs_observed": {
+      "max_abs": 0.0,
+      "unequal_fp32_bits": 0
+    },
+    "runtime_sha256": {
+      "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+      "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+      "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+      "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171"
+    },
+    "state_shape": [
+      24,
+      1024
+    ]
+  },
+  "results": {
+    "ddd-dug-float32": {
+      "certified_by_row_identity": false,
+      "panels": {
+        "python": {
+          "exact_files": 0,
+          "files": {
+            "doc01": {
+              "bytes": 131132,
+              "differing_bytes": 100403,
+              "k": 14337,
+              "sha256": "281558b36aa42491d5c7bb5837fb7ba2958b18ce2e9883f6828f88c92c8d5353"
+            },
+            "doc02": {
+              "bytes": 131132,
+              "differing_bytes": 100786,
+              "k": 14337,
+              "sha256": "43c596965459fa11cee3c7defd6ffac530c09f62ca605b3a072874bbdc7bad09"
+            },
+            "doc03": {
+              "bytes": 131132,
+              "differing_bytes": 100194,
+              "k": 14337,
+              "sha256": "31fb94cc0cb8e06b96ceb0993d3462a25e12427a05934a312e53480e1fd41e10"
+            },
+            "doc04": {
+              "bytes": 131132,
+              "differing_bytes": 100532,
+              "k": 14337,
+              "sha256": "68b02fdb2384cc8d4e8762de8520eeb0c5fcd143e0b91fd9610d51df2e30499c"
+            },
+            "doc05": {
+              "bytes": 131132,
+              "differing_bytes": 101776,
+              "k": 14337,
+              "sha256": "7cd96c1b31b0b3291f39dc3f59fedbd1d1977f97660bf03735438cd1c3a56507"
+            },
+            "doc06": {
+              "bytes": 131132,
+              "differing_bytes": 100193,
+              "k": 14337,
+              "sha256": "70a78c5de8a5b809d71176a3c9e4ef2f47648b2165094eae780afb089d8f07f8"
+            }
+          },
+          "kl_nats_point": {
+            "ddd": 4.408455237202179,
+            "dgu": 4.396559769101064,
+            "dug": 4.165693446488038,
+            "gdu": 4.419483901598032,
+            "ggg": 4.3714258272878705,
+            "gud": 4.456490142851488,
+            "udg": 4.285829155320493,
+            "ugd": 4.4842154629557855,
+            "uuu": 4.432605110429222
+          },
+          "max_abs_logit_change": 50.87235325574875,
+          "menu_winners": {
+            "ddd/dgu/dug": "dug",
+            "ddd/dug/gdu": "dug",
+            "ddd/dug/ggg": "dug",
+            "ddd/dug/gud": "dug",
+            "ddd/dug/udg": "dug",
+            "ddd/dug/ugd": "dug",
+            "ddd/dug/uuu": "dug",
+            "gdu/udg/ugd": "udg"
+          },
+          "original_logit_rms": 2.9189629720925785,
+          "rms_logit_change": 19.48085431906535,
+          "top1_changed": 9,
+          "tv_max": 0.9962925092382062,
+          "tv_mean": 0.7618367872890368,
+          "tv_per_row": [
+            0.9695649976042023,
+            0.9402882813982215,
+            0.880808803517269,
+            0.8917254416454593,
+            0.01716860194021919,
+            0.9394293413864445,
+            0.9962925092382062,
+            0.8611903930628556,
+            0.6353007135306826,
+            0.355450239937683,
+            0.7121102623398612,
+            0.9427118618673374
+          ]
+        },
+        "rfc": {
+          "exact_files": 0,
+          "files": {
+            "doc07": {
+              "bytes": 131132,
+              "differing_bytes": 27088,
+              "k": 14337,
+              "sha256": "b8ec70e7bd539bcb01866b6a6967e73cc39aa91454d57379d23a91426c168e6b"
+            },
+            "doc08": {
+              "bytes": 131132,
+              "differing_bytes": 28209,
+              "k": 14337,
+              "sha256": "66f4ebb9482d85225570682f371cb046185674b10e9ef144dad219402019a837"
+            },
+            "doc09": {
+              "bytes": 131132,
+              "differing_bytes": 26734,
+              "k": 14337,
+              "sha256": "34d6712f0053f046b0abd876a913ff8cb60c56a9646cfa5a3f75ff26059febeb"
+            },
+            "doc10": {
+              "bytes": 131132,
+              "differing_bytes": 26742,
+              "k": 14337,
+              "sha256": "e5f8dabb5b716a2f7426cb2710b1b7e7661f9d5c82e16da07942af91984764f5"
+            },
+            "doc11": {
+              "bytes": 131132,
+              "differing_bytes": 29658,
+              "k": 14337,
+              "sha256": "fc90173a3840c0027b345250bdf88b29a6b8f1b78be2e623e8e77eb1d299eafa"
+            },
+            "doc12": {
+              "bytes": 131132,
+              "differing_bytes": 27114,
+              "k": 14337,
+              "sha256": "c389c1ba72f4dbe34797b09376d83e1d3048f4704e8faf9352f2099d78d3f578"
+            }
+          },
+          "kl_nats_point": {
+            "ddd": 0.5139384246177289,
+            "dgu": 0.5332020633810839,
+            "dug": 0.5118619486091939,
+            "gdu": 0.6687738360080558,
+            "ggg": 0.6024884575825521,
+            "gud": 0.5729881843057709,
+            "udg": 0.6546185870143263,
+            "ugd": 0.6473669076431839,
+            "uuu": 0.6227499366332857
+          },
+          "max_abs_logit_change": 55.00799024105072,
+          "menu_winners": {
+            "ddd/dgu/dug": "dug",
+            "ddd/dug/gdu": "dug",
+            "ddd/dug/ggg": "dug",
+            "ddd/dug/gud": "dug",
+            "ddd/dug/udg": "dug",
+            "ddd/dug/ugd": "dug",
+            "ddd/dug/uuu": "dug",
+            "gdu/udg/ugd": "ugd"
+          },
+          "original_logit_rms": 3.0192180712900774,
+          "rms_logit_change": 41.68638298253807,
+          "top1_changed": 0,
+          "tv_max": 0.03245160526644787,
+          "tv_mean": 0.009542155730157428,
+          "tv_per_row": [
+            0.002763317317506479,
+            0.0015190579763268586,
+            0.03245160526644787,
+            0.006555962512419978,
+            0.01181044341757247,
+            0.002511732769842914,
+            0.011484644287399228,
+            0.01240922211275356,
+            0.0163920106845489,
+            0.004733484479239171,
+            0.006004916243242844,
+            0.005869471694588855
+          ]
+        }
+      },
+      "rfc_distinct_reversals_from_source": [
+        "ddd to dug"
+      ],
+      "rfc_sha256": "5d984c781b9c2bedba24c2f59329102c77f651fddbc157027eec045757fee65f",
+      "versus_target": {
+        "max_abs": 3.0517578125e-05,
+        "unequal_fp32_bits": 666743
+      }
+    },
+    "ddd-dug-float64": {
+      "certified_by_row_identity": true,
+      "panels": {
+        "python": {
+          "exact_files": 0,
+          "files": {
+            "doc01": {
+              "bytes": 131132,
+              "differing_bytes": 100407,
+              "k": 14337,
+              "sha256": "6834218ce0daf82e398a73be0885a8b1ac9a326ebf5954742912d8d05626197c"
+            },
+            "doc02": {
+              "bytes": 131132,
+              "differing_bytes": 100777,
+              "k": 14337,
+              "sha256": "2e3285d506c0e5e01832914b95652f8ac3f80bb560521895dca3dbceeb70ea68"
+            },
+            "doc03": {
+              "bytes": 131132,
+              "differing_bytes": 100197,
+              "k": 14337,
+              "sha256": "0aa2682852217cbbd6f4f5b7d8911c84b4c8bae3ef25ec4947019334a13c8995"
+            },
+            "doc04": {
+              "bytes": 131132,
+              "differing_bytes": 100570,
+              "k": 14337,
+              "sha256": "593f6784bb7ff06c0c9dfcf81661decb0ba7dc10e259b2002356a5141eaf3f15"
+            },
+            "doc05": {
+              "bytes": 131132,
+              "differing_bytes": 101781,
+              "k": 14337,
+              "sha256": "65f04cdeca234b617c10920db2aff485ddd29ef77700e0261c3d3205dfc2f325"
+            },
+            "doc06": {
+              "bytes": 131132,
+              "differing_bytes": 100197,
+              "k": 14337,
+              "sha256": "9f87862595c7d6197a9b053e969c91884e7a41fb86537409fafc513c06b67e5f"
+            }
+          },
+          "kl_nats_point": {
+            "ddd": 4.408454770278895,
+            "dgu": 4.396559385652368,
+            "dug": 4.165692992986079,
+            "gdu": 4.419483483836996,
+            "ggg": 4.371425385466981,
+            "gud": 4.456489664757277,
+            "udg": 4.2858286950713715,
+            "ugd": 4.484215002493438,
+            "uuu": 4.432604681346425
+          },
+          "max_abs_logit_change": 50.87234181165695,
+          "menu_winners": {
+            "ddd/dgu/dug": "dug",
+            "ddd/dug/gdu": "dug",
+            "ddd/dug/ggg": "dug",
+            "ddd/dug/gud": "dug",
+            "ddd/dug/udg": "dug",
+            "ddd/dug/ugd": "dug",
+            "ddd/dug/uuu": "dug",
+            "gdu/udg/ugd": "udg"
+          },
+          "original_logit_rms": 2.9189629720925785,
+          "rms_logit_change": 19.480853253234294,
+          "top1_changed": 9,
+          "tv_max": 0.9962925116022083,
+          "tv_mean": 0.7618367378378545,
+          "tv_per_row": [
+            0.9695649985890104,
+            0.9402882801260227,
+            0.8808088002821853,
+            0.8917254252978334,
+            0.017168566989529878,
+            0.9394293176757247,
+            0.9962925116022083,
+            0.8611903626769709,
+            0.6353007139470783,
+            0.3554502234783273,
+            0.712109864961364,
+            0.9427117884279989
+          ]
+        },
+        "rfc": {
+          "exact_files": 6,
+          "files": {
+            "doc07": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "19896785b3f3746e1a323765f5effe44d17121230d6ad88c166a7138f3d4c382"
+            },
+            "doc08": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "c649fe8c70a75ef07c8054b45454962f473871d3305c936a5b9b2d2dd83ae9e1"
+            },
+            "doc09": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "2d5564b1c4c7e228af3cab8e2e9b25bf2b09c5576a484857190b63524414c4a1"
+            },
+            "doc10": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "e89cdcf0fbb53f1e9354666b11138b995caa5199cb1296f0cb7830264b548c14"
+            },
+            "doc11": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "074a7258543d5b777103afa2ce9855806e07549b044a538e0bb808b4e021a01f"
+            },
+            "doc12": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "b9c6a6554ad71642f184b4cd6a67765ef9ec973cb139980e97cce5e012995785"
+            }
+          },
+          "kl_nats_point": {
+            "ddd": 0.5139384616370349,
+            "dgu": 0.5332021215297421,
+            "dug": 0.5118619749049832,
+            "gdu": 0.6687738327797983,
+            "ggg": 0.6024884982195821,
+            "gud": 0.5729881217026523,
+            "udg": 0.6546187401797112,
+            "ugd": 0.6473670598472384,
+            "uuu": 0.622750085260465
+          },
+          "max_abs_logit_change": 55.007994055747986,
+          "menu_winners": {
+            "ddd/dgu/dug": "dug",
+            "ddd/dug/gdu": "dug",
+            "ddd/dug/ggg": "dug",
+            "ddd/dug/gud": "dug",
+            "ddd/dug/udg": "dug",
+            "ddd/dug/ugd": "dug",
+            "ddd/dug/uuu": "dug",
+            "gdu/udg/ugd": "ugd"
+          },
+          "original_logit_rms": 3.0192180712900774,
+          "rms_logit_change": 41.68638388451315,
+          "top1_changed": 0,
+          "tv_max": 0.032451605328409024,
+          "tv_mean": 0.009542148886419898,
+          "tv_per_row": [
+            0.002763317318543512,
+            0.0015190576924193292,
+            0.032451605328409024,
+            0.006555962555937157,
+            0.011810443422177096,
+            0.0025116954669881938,
+            0.01148464426332155,
+            0.012409222122129217,
+            0.016391991064058007,
+            0.0047334609619956326,
+            0.006004914639843424,
+            0.00586947180121665
+          ]
+        }
+      },
+      "rfc_certified_kl_intervals": {
+        "ddd": [
+          0.5139384616317402,
+          0.5139384616423293
+        ],
+        "dgu": [
+          0.5332021215242659,
+          0.5332021215352184
+        ],
+        "dug": [
+          0.5118619748995292,
+          0.5118619749104374
+        ],
+        "gdu": [
+          0.6687738327740581,
+          0.6687738327855388
+        ],
+        "ggg": [
+          0.6024884982139915,
+          0.6024884982251721
+        ],
+        "gud": [
+          0.5729881216970555,
+          0.5729881217082501
+        ],
+        "udg": [
+          0.6546187401740308,
+          0.6546187401853921
+        ],
+        "ugd": [
+          0.6473670598414504,
+          0.6473670598530271
+        ],
+        "uuu": [
+          0.622750085254723,
+          0.6227500852662075
+        ]
+      },
+      "rfc_distinct_reversals_from_source": [
+        "ddd to dug"
+      ],
+      "rfc_sha256": "cddc50f9694ea224d03fdeb0b922693ec0a61f89b809c53b55381eda8ef3f014",
+      "versus_target": {
+        "max_abs": 0.0,
+        "unequal_fp32_bits": 0
+      }
+    },
+    "source-native": {
+      "certified_by_row_identity": true,
+      "panels": {
+        "python": {
+          "exact_files": 6,
+          "files": {
+            "doc01": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "0ca97d76c7386dd7201154dca17a149c770dd929a0113873cd78a19dafe43be5"
+            },
+            "doc02": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "d269f515d61492bd2ed9424f54de5d43ec555989b9cacb018a9ab776cffbcef2"
+            },
+            "doc03": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "bf3184164f26b0db961c065f788b2e1b209ac0aae43a14934f75e9380ef21f9a"
+            },
+            "doc04": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "c1f6e0fda030cbd3ffa09bccbf7802fd7d2d3d4c9c255a57e69412fb29035013"
+            },
+            "doc05": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "3745ab75f662a7b53ca2e22796c8e030de7fd0d252f9fec7af0944ffad1374e8"
+            },
+            "doc06": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "25e0a11aa07f2e89642f1781d7ddc092df3c88c4d03f0f1a54be9051c80dba9e"
+            }
+          },
+          "kl_nats_point": {
+            "ddd": 0.8580076074309391,
+            "dgu": 0.7772501440007745,
+            "dug": 0.8438515173774102,
+            "gdu": 0.6903721181999422,
+            "ggg": 1.0050183946357512,
+            "gud": 0.8708885029605952,
+            "udg": 0.9072665793665017,
+            "ugd": 0.9726471736422663,
+            "uuu": 0.7181276730420602
+          },
+          "max_abs_logit_change": 0.0,
+          "menu_winners": {
+            "ddd/dgu/dug": "dgu",
+            "ddd/dug/gdu": "gdu",
+            "ddd/dug/ggg": "dug",
+            "ddd/dug/gud": "dug",
+            "ddd/dug/udg": "dug",
+            "ddd/dug/ugd": "dug",
+            "ddd/dug/uuu": "uuu",
+            "gdu/udg/ugd": "gdu"
+          },
+          "original_logit_rms": 2.9189629720925785,
+          "rms_logit_change": 0.0,
+          "top1_changed": 0,
+          "tv_max": 0.0,
+          "tv_mean": 0.0,
+          "tv_per_row": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        },
+        "rfc": {
+          "exact_files": 6,
+          "files": {
+            "doc07": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "19896785b3f3746e1a323765f5effe44d17121230d6ad88c166a7138f3d4c382"
+            },
+            "doc08": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "c649fe8c70a75ef07c8054b45454962f473871d3305c936a5b9b2d2dd83ae9e1"
+            },
+            "doc09": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "2d5564b1c4c7e228af3cab8e2e9b25bf2b09c5576a484857190b63524414c4a1"
+            },
+            "doc10": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "e89cdcf0fbb53f1e9354666b11138b995caa5199cb1296f0cb7830264b548c14"
+            },
+            "doc11": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "074a7258543d5b777103afa2ce9855806e07549b044a538e0bb808b4e021a01f"
+            },
+            "doc12": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "b9c6a6554ad71642f184b4cd6a67765ef9ec973cb139980e97cce5e012995785"
+            }
+          },
+          "kl_nats_point": {
+            "ddd": 0.48138028669235416,
+            "dgu": 0.5055812656551267,
+            "dug": 0.4874709769463163,
+            "gdu": 0.6381808296215369,
+            "ggg": 0.5753440131917826,
+            "gud": 0.5456615862954483,
+            "udg": 0.6249457697821403,
+            "ugd": 0.6176245841764828,
+            "uuu": 0.5973295834098832
+          },
+          "max_abs_logit_change": 0.0,
+          "menu_winners": {
+            "ddd/dgu/dug": "ddd",
+            "ddd/dug/gdu": "ddd",
+            "ddd/dug/ggg": "ddd",
+            "ddd/dug/gud": "ddd",
+            "ddd/dug/udg": "ddd",
+            "ddd/dug/ugd": "ddd",
+            "ddd/dug/uuu": "ddd",
+            "gdu/udg/ugd": "ugd"
+          },
+          "original_logit_rms": 3.0192180712900774,
+          "rms_logit_change": 0.0,
+          "top1_changed": 0,
+          "tv_max": 0.0,
+          "tv_mean": 0.0,
+          "tv_per_row": [
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      },
+      "rfc_certified_kl_intervals": {
+        "ddd": [
+          0.4813802866903695,
+          0.4813802866943391
+        ],
+        "dgu": [
+          0.5055812656531284,
+          0.5055812656571252
+        ],
+        "dug": [
+          0.4874709769443155,
+          0.4874709769483175
+        ],
+        "gdu": [
+          0.6381808296194841,
+          0.63818082962359
+        ],
+        "ggg": [
+          0.5753440131897165,
+          0.5753440131938488
+        ],
+        "gud": [
+          0.5456615862934617,
+          0.5456615862974354
+        ],
+        "udg": [
+          0.6249457697801627,
+          0.624945769784118
+        ],
+        "ugd": [
+          0.6176245841745236,
+          0.6176245841784427
+        ],
+        "uuu": [
+          0.5973295834079414,
+          0.5973295834118251
+        ]
+      },
+      "rfc_distinct_reversals_from_source": [],
+      "rfc_sha256": "c8168697b9867794ea4cfaa698cd49b64be2c75c81429225581456e2a00f90cf",
+      "versus_target": {
+        "max_abs": 0.0,
+        "unequal_fp32_bits": 0
+      }
+    },
+    "ugd-udg-float32": {
+      "certified_by_row_identity": false,
+      "panels": {
+        "python": {
+          "exact_files": 0,
+          "files": {
+            "doc01": {
+              "bytes": 131132,
+              "differing_bytes": 100240,
+              "k": 14337,
+              "sha256": "bb1758031a926e060f7c4c12279e2af6087aefd6f7bf1037f207175868efd306"
+            },
+            "doc02": {
+              "bytes": 131132,
+              "differing_bytes": 100612,
+              "k": 14337,
+              "sha256": "7a77bb21aeb0d1a17dc4ae5f77323db4153c213bbbb47187efbf679990e5a759"
+            },
+            "doc03": {
+              "bytes": 131132,
+              "differing_bytes": 100032,
+              "k": 14337,
+              "sha256": "8fcaa40a80a0cf7e1ff5d8c18b22619b79e4154b7bffad7b4988e6d77f949555"
+            },
+            "doc04": {
+              "bytes": 131132,
+              "differing_bytes": 100364,
+              "k": 14337,
+              "sha256": "f98298ac7390f19314c0ac9f7797414f0db297bf4284f637a38db5dc486d8cad"
+            },
+            "doc05": {
+              "bytes": 131132,
+              "differing_bytes": 100227,
+              "k": 14337,
+              "sha256": "7a314415c72f912c139d6538af9ca29cc74dc2f72222367cc6faffb370b25f23"
+            },
+            "doc06": {
+              "bytes": 131132,
+              "differing_bytes": 100153,
+              "k": 14337,
+              "sha256": "3667e3b95db333cfe22a19fdde89ea6112656d61a01b0897eea79cab9ec12be0"
+            }
+          },
+          "kl_nats_point": {
+            "ddd": 4.732111689250632,
+            "dgu": 4.765776876484915,
+            "dug": 4.4042120957191075,
+            "gdu": 4.75140760096919,
+            "ggg": 4.626092811889082,
+            "gud": 4.6938242247522926,
+            "udg": 4.479665906595834,
+            "ugd": 4.6858793165190065,
+            "uuu": 4.633395369589618
+          },
+          "max_abs_logit_change": 50.38135176897049,
+          "menu_winners": {
+            "ddd/dgu/dug": "dug",
+            "ddd/dug/gdu": "dug",
+            "ddd/dug/ggg": "dug",
+            "ddd/dug/gud": "dug",
+            "ddd/dug/udg": "dug",
+            "ddd/dug/ugd": "dug",
+            "ddd/dug/uuu": "dug",
+            "gdu/udg/ugd": "udg"
+          },
+          "original_logit_rms": 2.9189629720925785,
+          "rms_logit_change": 19.475820019677116,
+          "top1_changed": 9,
+          "tv_max": 0.9964784854302352,
+          "tv_mean": 0.804901739889853,
+          "tv_per_row": [
+            0.9774669756038784,
+            0.9016088165391193,
+            0.8119722638278568,
+            0.732468372876284,
+            0.31635437181078974,
+            0.9019884463250403,
+            0.9964784854302352,
+            0.9365302005024365,
+            0.8904564758368428,
+            0.5266661743266543,
+            0.9042215853424056,
+            0.7626087102566929
+          ]
+        },
+        "rfc": {
+          "exact_files": 0,
+          "files": {
+            "doc07": {
+              "bytes": 131132,
+              "differing_bytes": 28388,
+              "k": 14337,
+              "sha256": "2e8e605c6d50f62d65f0fdcfd286b1957672f02a341101a9bde1a73236f0bd91"
+            },
+            "doc08": {
+              "bytes": 131132,
+              "differing_bytes": 27871,
+              "k": 14337,
+              "sha256": "259bcf84f6ddc78d815a0ca2d52614fd0473a22f6b67096a69b06f8285b2689c"
+            },
+            "doc09": {
+              "bytes": 131132,
+              "differing_bytes": 24718,
+              "k": 14337,
+              "sha256": "a248c64eb95bbdd20073424cc87227c022c5b5649cc08ba47ad88ca253856c8c"
+            },
+            "doc10": {
+              "bytes": 131132,
+              "differing_bytes": 24719,
+              "k": 14337,
+              "sha256": "71ef9527565525f269fab46facf9deecbd075d9c911db3727a2851b9eeace123"
+            },
+            "doc11": {
+              "bytes": 131132,
+              "differing_bytes": 30187,
+              "k": 14337,
+              "sha256": "149640b12724723f2faddb816e05e284c447679620d2c535a083aba727e3ea20"
+            },
+            "doc12": {
+              "bytes": 131132,
+              "differing_bytes": 26524,
+              "k": 14337,
+              "sha256": "a9b054bc0c9ade46c5b7825345fd7b0a8c4fb695e7811bdef40708cea7dd8ebe"
+            }
+          },
+          "kl_nats_point": {
+            "ddd": 0.5088316224376128,
+            "dgu": 0.5362495778174815,
+            "dug": 0.5151098404619182,
+            "gdu": 0.6641794684802751,
+            "ggg": 0.6042750073871206,
+            "gud": 0.5759429697030086,
+            "udg": 0.6490373186082999,
+            "ugd": 0.6497818048695087,
+            "uuu": 0.6262652256490429
+          },
+          "max_abs_logit_change": 55.0087616443634,
+          "menu_winners": {
+            "ddd/dgu/dug": "ddd",
+            "ddd/dug/gdu": "ddd",
+            "ddd/dug/ggg": "ddd",
+            "ddd/dug/gud": "ddd",
+            "ddd/dug/udg": "ddd",
+            "ddd/dug/ugd": "ddd",
+            "ddd/dug/uuu": "ddd",
+            "gdu/udg/ugd": "udg"
+          },
+          "original_logit_rms": 3.0192180712900774,
+          "rms_logit_change": 41.68742126469771,
+          "top1_changed": 0,
+          "tv_max": 0.033825302092657356,
+          "tv_mean": 0.009660017408233806,
+          "tv_per_row": [
+            0.002740191560327067,
+            0.001517693660141718,
+            0.033825302092657356,
+            0.006686404011382938,
+            0.011894602748482305,
+            0.0024487719591023685,
+            0.01126355499773023,
+            0.012267550215228257,
+            0.016707158545371508,
+            0.004763313790587003,
+            0.0060008006709318185,
+            0.005804864646863085
+          ]
+        }
+      },
+      "rfc_distinct_reversals_from_source": [
+        "ugd to udg"
+      ],
+      "rfc_sha256": "37f1cc6f34db215d32e79857d93ef7883a6a36fd2aadd207f1175ee73bd21ff8",
+      "versus_target": {
+        "max_abs": 3.0517578125e-05,
+        "unequal_fp32_bits": 665231
+      }
+    },
+    "ugd-udg-float64": {
+      "certified_by_row_identity": true,
+      "panels": {
+        "python": {
+          "exact_files": 0,
+          "files": {
+            "doc01": {
+              "bytes": 131132,
+              "differing_bytes": 100242,
+              "k": 14337,
+              "sha256": "b42459132f3aa8fdd81343a05a65ab95da84aa33ef3bc7e2298322d89142c1ed"
+            },
+            "doc02": {
+              "bytes": 131132,
+              "differing_bytes": 100644,
+              "k": 14337,
+              "sha256": "88b9e225c8b554546393668cf91a1f5ee44d6b23ea9ca3c46d339e9ea0bee8bb"
+            },
+            "doc03": {
+              "bytes": 131132,
+              "differing_bytes": 100050,
+              "k": 14337,
+              "sha256": "00f25be4537be443bfc19a7784bc607250abb26836ac80a26237290cbe829119"
+            },
+            "doc04": {
+              "bytes": 131132,
+              "differing_bytes": 100348,
+              "k": 14337,
+              "sha256": "88bce21779940ee232d60b13a16be3d2193cd0db4b1bcf0fff4b21f81682317a"
+            },
+            "doc05": {
+              "bytes": 131132,
+              "differing_bytes": 100223,
+              "k": 14337,
+              "sha256": "83317d1696e4c754d835306b83047caf4f9d8a737986d38ccea17212a605ad5d"
+            },
+            "doc06": {
+              "bytes": 131132,
+              "differing_bytes": 100170,
+              "k": 14337,
+              "sha256": "6c267cfaebc7c637300b5cfda055086a3e329e8dd8afa911df29f81ad4053a5b"
+            }
+          },
+          "kl_nats_point": {
+            "ddd": 4.732110896835144,
+            "dgu": 4.765776156042906,
+            "dug": 4.404211395380984,
+            "gdu": 4.751406902611889,
+            "ggg": 4.626092135012883,
+            "gud": 4.6938235096885,
+            "udg": 4.479665206889962,
+            "ugd": 4.685878579119209,
+            "uuu": 4.633394629190781
+          },
+          "max_abs_logit_change": 50.38134032487869,
+          "menu_winners": {
+            "ddd/dgu/dug": "dug",
+            "ddd/dug/gdu": "dug",
+            "ddd/dug/ggg": "dug",
+            "ddd/dug/gud": "dug",
+            "ddd/dug/udg": "dug",
+            "ddd/dug/ugd": "dug",
+            "ddd/dug/uuu": "dug",
+            "gdu/udg/ugd": "udg"
+          },
+          "original_logit_rms": 2.9189629720925785,
+          "rms_logit_change": 19.47581895500543,
+          "top1_changed": 9,
+          "tv_max": 0.9964784860924777,
+          "tv_mean": 0.8049016829726021,
+          "tv_per_row": [
+            0.9774669760140544,
+            0.9016087053164454,
+            0.8119722598669918,
+            0.7324683780906098,
+            0.31635396151595424,
+            0.9019884437716761,
+            0.9964784860924777,
+            0.9365301941032652,
+            0.890456464459458,
+            0.5266663100105194,
+            0.9042214325290435,
+            0.7626085839007306
+          ]
+        },
+        "rfc": {
+          "exact_files": 6,
+          "files": {
+            "doc07": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "19896785b3f3746e1a323765f5effe44d17121230d6ad88c166a7138f3d4c382"
+            },
+            "doc08": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "c649fe8c70a75ef07c8054b45454962f473871d3305c936a5b9b2d2dd83ae9e1"
+            },
+            "doc09": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "2d5564b1c4c7e228af3cab8e2e9b25bf2b09c5576a484857190b63524414c4a1"
+            },
+            "doc10": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "e89cdcf0fbb53f1e9354666b11138b995caa5199cb1296f0cb7830264b548c14"
+            },
+            "doc11": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "074a7258543d5b777103afa2ce9855806e07549b044a538e0bb808b4e021a01f"
+            },
+            "doc12": {
+              "bytes": 131132,
+              "differing_bytes": 0,
+              "k": 14337,
+              "sha256": "b9c6a6554ad71642f184b4cd6a67765ef9ec973cb139980e97cce5e012995785"
+            }
+          },
+          "kl_nats_point": {
+            "ddd": 0.5088320730971873,
+            "dgu": 0.5362499926293589,
+            "dug": 0.515110249379051,
+            "gdu": 0.6641801806006563,
+            "ggg": 0.6042755420799587,
+            "gud": 0.5759434967717326,
+            "udg": 0.6490380166008448,
+            "ugd": 0.6497824604226824,
+            "uuu": 0.6262658965097251
+          },
+          "max_abs_logit_change": 55.008769273757935,
+          "menu_winners": {
+            "ddd/dgu/dug": "ddd",
+            "ddd/dug/gdu": "ddd",
+            "ddd/dug/ggg": "ddd",
+            "ddd/dug/gud": "ddd",
+            "ddd/dug/udg": "ddd",
+            "ddd/dug/ugd": "ddd",
+            "ddd/dug/uuu": "ddd",
+            "gdu/udg/ugd": "udg"
+          },
+          "original_logit_rms": 3.0192180712900774,
+          "rms_logit_change": 41.68742215372473,
+          "top1_changed": 0,
+          "tv_max": 0.03382530206868607,
+          "tv_mean": 0.009660006225197667,
+          "tv_per_row": [
+            0.0027401915556707892,
+            0.0015176934191953521,
+            0.03382530206868607,
+            0.006686404071421571,
+            0.011894602753031901,
+            0.002448708340373698,
+            0.011263554996644172,
+            0.01226755021001319,
+            0.016707121192686126,
+            0.004763281395600109,
+            0.006000799989924853,
+            0.005804864709124172
+          ]
+        }
+      },
+      "rfc_certified_kl_intervals": {
+        "ddd": [
+          0.5088320730919041,
+          0.5088320731024703
+        ],
+        "dgu": [
+          0.5362499926238748,
+          0.5362499926348424
+        ],
+        "dug": [
+          0.5151102493735893,
+          0.5151102493845129
+        ],
+        "gdu": [
+          0.6641801805949251,
+          0.6641801806063871
+        ],
+        "ggg": [
+          0.6042755420743632,
+          0.6042755420855532
+        ],
+        "gud": [
+          0.5759434967661282,
+          0.5759434967773372
+        ],
+        "udg": [
+          0.6490380165951762,
+          0.6490380166065136
+        ],
+        "ugd": [
+          0.6497824604168879,
+          0.6497824604284769
+        ],
+        "uuu": [
+          0.626265896503974,
+          0.6262658965154755
+        ]
+      },
+      "rfc_distinct_reversals_from_source": [
+        "ugd to udg"
+      ],
+      "rfc_sha256": "50081e49878fface8bfddb3a3381e18aab6ee078ed4c9d9e11aa2aff6b0c196f",
+      "versus_target": {
+        "max_abs": 0.0,
+        "unequal_fp32_bits": 0
+      }
+    }
+  },
+  "torch": {
+    "binary": "a3c7f13b2ff03c049487facd12e87df2f915db09d22c935eb85a4ae3d6119bcd",
+    "capability": "AVX2",
+    "git": "2236df1770800ffea5697b11b0bb0d910b2e59e1",
+    "qeval_sha256": "00896ec22cc74f90974b049dfd50fd69ccd371ed8c0833472cfe5232b9438f01",
+    "version": "2.6.0+cpu"
+  }
+}
