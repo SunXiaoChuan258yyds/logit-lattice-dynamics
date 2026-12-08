@@ -72,6 +72,22 @@ def verify_seals(source):
 def generate():
     source,metrics=policies()
     new=verify_seals(source)
+    for r in metrics:
+        if r["source"]!="devvexus" or r["stock"]=="native":
+            continue
+        k=r["K"]
+        f_cpu=[s[2] for s in new["charged_scans"]["full"]]
+        e_cpu=[s[2] for s in new["charged_scans"]["effective"]]
+        counted=new["count_only"]["cpu_s"]
+        converted=new["conversion"]["cpu_s"]
+        if r["action"]=="convert":
+            service=converted+sum(e_cpu[:k-1])
+        elif r["action"]=="wait":
+            service=counted+(converted+sum(e_cpu[:k-2]) if r["wait_saved"]>0 else sum(f_cpu[:k-1]))
+        else:
+            service=sum(f_cpu[:k])
+        r["composed_service_and_audit_cpu_s"]=service+r["physical_pilot_cpu_s"]+r["index_construction_cpu_extra_s"]
+        r["composed_service_cpu_s"]=service
     primary=next(r for r in metrics if (r["source"],r["stock"],r["K"],r["method"])==
                  ("devvexus","indexed",14,"certificate"))
     hit=(primary["action"]=="convert" and primary["rows"]<256 and primary["net_over_wait"]>0)
@@ -126,7 +142,10 @@ def generate():
         f"complete lossless pass took {new['count_only']['cpu_s']:.2f} CPU seconds. An actual canonical write "
         f"with immediate row roundtrip checks took {new['conversion']['cpu_s']:.2f} CPU seconds. "
         "The latter includes validation work. The JSON reports actual CPU and elapsed per pilot and per reference scan. "
-        "The byte objective supplies no rate for converting CPU or latency into money. [Policy losses and all controls](policy-results.json).",""])
+        "The compressed-inventory JSON also sums the measured pilot, index work, first-pass action and needed "
+        "subsequent scans as a CPU comparison. Separate cold conditions and CPU prices were unobserved. For the raw "
+        "inventory, repeated native reads have exact logical sizes; the raw object was never retained or read fourteen "
+        "times from disk. No repeated-raw-service CPU total is inferred. [Policy losses and all controls](policy-results.json).",""])
     put(HERE/"policy-results.json",dict(primary_met=hit,cases=metrics,controls=controls,source_sizes=source,
                                       raw_to_full_zero_probe_note="First required native pass writes F, remaining K-1 read F."))
     (HERE/"RESULTS.md").write_bytes(("\n".join(lines)).encode())
