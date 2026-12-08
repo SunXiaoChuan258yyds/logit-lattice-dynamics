@@ -4,6 +4,8 @@ import json
 import os
 import struct
 import time
+from concurrent.futures import ThreadPoolExecutor
+import shutil
 
 import requests
 
@@ -172,7 +174,6 @@ def fetch():
     migrate()
     obj=info()
     assert obj["sha256"]==OID and obj["size"]==SIZE
-    route=0
     for c in range(CHUNKS):
         proof=ingress(c)
         if proof.exists() and (rawfile(c).exists() or (PARTS/f"chunk-{c:03d}.json").exists()):
@@ -180,21 +181,21 @@ def fetch():
         while len(list(RAW.glob("*.raw")))>=2:
             time.sleep(3)
         path=rawfile(c).with_suffix(".part")
-        fail=0
-        with path.open("ab",buffering=0) as f:
+        start=RAW_PREFIX+c*CHUNK
+        with path.open("ab",buffering=0) as f, ThreadPoolExecutor(max_workers=4) as pool:
             while f.tell()<CHUNK:
-                first=RAW_PREFIX+c*CHUNK+f.tell()
-                end=min(RAW_PREFIX+(c+1)*CHUNK,first+(32<<20))-1
-                try:
-                    get_range(obj,first,end,f,route)
-                    fail=0
-                    message("range",start=first,end=end,downloaded=end+1,total=SIZE,route=route%4)
-                except (OSError,requests.RequestException) as ex:
-                    fail+=1
-                    route+=1
-                    message("spool_retry",chunk=c,at=RAW_PREFIX+c*CHUNK+f.tell(),attempt=fail,
-                            error=type(ex).__name__,detail=str(ex).split("?")[0][:150])
-                    time.sleep(min(20,fail+1))
+                offsets=range(start+f.tell(),min(start+CHUNK,start+f.tell()+(64<<20)),16<<20)
+                jobs=[pool.submit(fetch_piece,obj,c,first,min(first+(16<<20),start+CHUNK)-1)
+                      for first in offsets]
+                for job in jobs:
+                    piece,first,end=job.result()
+                    assert start+f.tell()==first and piece.stat().st_size==end-first+1
+                    with piece.open("rb") as incoming:
+                        shutil.copyfileobj(incoming,f,1<<20)
+                    assert start+f.tell()==end+1
+                    os.fsync(f.fileno())
+                    piece.unlink()
+                    message("range",start=first,end=end,downloaded=end+1,total=SIZE,sockets=4)
             os.fsync(f.fileno())
         if path.stat().st_size!=CHUNK:
             raise ValueError("Bad raw chunk size")
@@ -206,6 +207,25 @@ def fetch():
     assert all(r["bytes"]==CHUNK and r["offset"]==RAW_PREFIX+r["chunk"]*CHUNK for r in records)
     commit_json(STORE/"ingress-complete.json",dict(bytes=SIZE,prefix_sha256=digest(PREFIX),chunks=records))
     message("ingress_complete",bytes=SIZE,chunks=len(records))
+
+
+def fetch_piece(obj,chunk,first,end):
+    """A piece resumes only after its exact source range and total were matched."""
+    piece=RAW/f"chunk-{chunk:03d}.range-{first}-{end}"
+    fail=0
+    with piece.open("ab",buffering=0) as f:
+        if f.tell()>end-first+1:
+            raise ValueError("Oversized local range")
+        while first+f.tell()<=end:
+            try:
+                get_range(obj,first+f.tell(),end,f,fail)
+            except (OSError,requests.RequestException) as ex:
+                fail+=1
+                message("spool_retry",chunk=chunk,at=first+f.tell(),attempt=fail,
+                        error=type(ex).__name__,detail=str(ex).split("?")[0][:150])
+                time.sleep(min(20,fail+1))
+        os.fsync(f.fileno())
+    return piece,first,end
 
 
 if __name__=="__main__":
