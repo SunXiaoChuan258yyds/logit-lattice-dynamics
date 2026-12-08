@@ -1,4 +1,4 @@
-"""Common-input tables 27–30, generated from compact checked records with the standard library."""
+"""Common-input tables 27–32, generated from compact checked records with the standard library."""
 from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR, localcontext
 from fractions import Fraction
 import csv
@@ -26,6 +26,24 @@ REQUIRED = {
     30: [f"{CROSSOVER}/{name}" for name in ("measured.json","summary.json","replay.py")]
         + ["cross-evaluator/ephemeral/measured.json","cross-evaluator/ephemeral/compare.py","cross-evaluator/benchmark.py"],
 }
+SAMPLES = "native-sufficiency/sample-workload"
+FLASH_TRANSFER = "flash-next/count-transfer"
+CONFIDENCE = "native-sufficiency/count-confidence"
+REQUIRED.update({
+    31:["buyer_tables.py"]+[f"{folder}/{name}" for folder,names in (
+        (SAMPLES,("results.json","verification.json","count-fallback.json","count-size-audit.json")),
+        (FLASH_TRANSFER,("results.json","verification.json")),(RANDOM,("results.json",)),
+        (SAMPLES+"/multinomial",("results.json","verification.json")),
+        (FLASH_TRANSFER+"/multinomial",("results.json","verification.json","control-sizes.json")))
+        for name in names],
+    32:["buyer_tables.py"]+[f"{CONFIDENCE}/{file}" for file in ("intervals.json","validation.json","categorical-intervals.json",
+                                   "categorical-validation.json","qwen.qcert","flash.qcert","live/first.qcert",
+                                   "live/buyer.json","live/write.json","live/verification.json")]
+        +[f"{CONFIDENCE}/{s}-{rate}.catcert" for s in ("qwen","flash") for rate in (310400,155200,77600)]
+        +[f"{CONFIDENCE}/flash-sample_{cap}_budget.catcert" for cap in ("count","nearest")]
+        +[RANDOM+"/results.json",FLASH_TRANSFER+"/results.json"]
+        +["cross-evaluator/scores/"+k+".json" for k in ("target","naive","target-B","bartowski","target-U","unsloth")],
+})
 
 
 def read(path):
@@ -260,6 +278,9 @@ def require_inputs(numbers):
 
 def show(table, numbers):
     methods = {27:random_accuracy,28:capacity,29:whole_archive,30:crossover}
+    if any(n>=31 for n in numbers):
+        buyer = module("public_buyer_tables","buyer_tables.py")
+        methods.update({31:buyer.hard_caps,32:buyer.reader_decisions})
     for number in numbers:
         methods[number](table)
 

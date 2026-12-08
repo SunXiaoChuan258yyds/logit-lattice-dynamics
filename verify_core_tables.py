@@ -18,6 +18,8 @@ FIRST_24 = "9ca735da49d2355fa8340b468906f3a773ea580944fad9aa661a9e8ed45402d5"
 FIRST_26 = "e0bdfbd942107ae8952f8a856710efc29856606871cc3e754c6876e25402a9d8"
 FIRST_28 = "963b4c5ffd68f2069d2947fb7b1cf56bce18d40fd69faa4568973fdb3289b61e"
 CROSSOVER_TABLE = "7e7ff72aa57847774113de77f442f6606fda463a913a8ef3870687bcb41001f6"
+HARD_CAP_TABLE = "3c929b0b3679201128a04085c1a3201cb1b2523bca0eb48bab760dca29356aa5"
+READER_TABLE = "4ec3e73c81c7cb528801834482c4263ea569c188b564f3221da5c8d605c7221c"
 FIELDS = ("kld", "kld_history", "nll", "nll_base", "p_diff", "same_top",
           "nll2", "nll_base2", "nll_nll_base", "kld2", "p_diff2", "p_diff4")
 
@@ -89,9 +91,9 @@ def check_times():
     return {"measured_cells": len(runs), "chunks": len(chunks), "repeats": 3}
 
 
-def verify(through=30):
+def verify(through=32):
     check(__debug__, "Python assertions must be enabled")
-    check(through in (26,28,30), "unsupported table version")
+    check(through in (26,28,30,32), "unsupported table version")
     models = read("environment.json")["model_order"]
     check(len(models) == len(set(models)) == 6, "candidate registration")
     requirements = {"six_candidate_scores": [f"{kind}/{n}.json" for n in models for kind in ("forwards", "scores")],
@@ -134,8 +136,9 @@ def verify(through=30):
             check(digest(b"".join(sections[:28]))==FIRST_28,"the 28-table output changed")
     details = []
     for number,block in zip(numbers,sections):
-        if number==30:
-            check(digest(block)==CROSSOVER_TABLE,"crossed timing table output changed")
+        snapshot = {30:CROSSOVER_TABLE,31:HARD_CAP_TABLE,32:READER_TABLE}.get(number)
+        if snapshot:
+            check(digest(block)==snapshot,f"registered table {number} output changed")
         title, *lines = block.decode("utf8").splitlines()
         rows = [line for line in lines if line.startswith("| ")]
         check(len(rows) >= 3 and all(line.endswith(" |") and line.count("|") == rows[0].count("|") for line in rows),
@@ -148,7 +151,7 @@ def verify(through=30):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--through", type=int, choices=(26,28,30), default=30, help="target table version (default: all 30)")
+    p.add_argument("--through", type=int, choices=(26,28,30,32), default=32, help="target table version (default: all 32)")
     p.add_argument("--available", action="store_true", help="verify ready tables and identify missing inputs by table")
     p.add_argument("--tables", action="store_true", help="print the reproduced Markdown, submission status goes to stderr")
     args = p.parse_args()
