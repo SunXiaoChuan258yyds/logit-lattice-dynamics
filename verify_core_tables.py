@@ -101,9 +101,9 @@ def check_times():
     return {"measured_cells": len(runs), "chunks": len(chunks), "repeats": 3}
 
 
-def verify(through=42):
+def verify(through=45):
     check(__debug__, "Python assertions must be enabled")
-    check(through in (26,28,30,32,34,36,40,41,42), "unsupported table version")
+    check(through in (26,28,30,32,34,36,40,41,42,43,44,45), "unsupported table version")
     models = read("environment.json")["model_order"]
     check(len(models) == len(set(models)) == 6, "candidate registration")
     requirements = {"six_candidate_scores": [f"{kind}/{n}.json" for n in models for kind in ("forwards", "scores")],
@@ -163,7 +163,7 @@ def verify(through=42):
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--through", type=int, choices=(26,28,30,32,34,36,40,41,42), default=42, help="target table version (default: all 42)")
+    p.add_argument("--through", type=int, choices=(26,28,30,32,34,36,40,41,42,43,44,45), default=45, help="target table version (default: all 45)")
     p.add_argument("--available", action="store_true", help="verify ready tables and identify missing inputs by table")
     p.add_argument("--tables", action="store_true", help="print the reproduced Markdown, submission status goes to stderr")
     args = p.parse_args()

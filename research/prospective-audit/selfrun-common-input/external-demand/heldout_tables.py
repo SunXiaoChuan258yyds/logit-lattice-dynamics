@@ -131,3 +131,70 @@ def prospective_single_file(table):
     table("Frozen deployments on an independent thirty-two-block sample",
           ["One file for every block","Mean native KLD (nat)","Regret to best fixed","Mean regret to local best",
            "Worst expected local regret"],rows)
+
+def paid_conversion(table):
+    import csv
+    import gzip
+    folder=HERE/"native-holdout/paid-pilot"
+    census=read(folder/"census.json")
+    result=read(folder/"policy-results.json")
+    raw=(folder/"row-sizes.csv.gz").read_bytes()
+    assert sha256(raw).hexdigest()==census["row_sizes_sha256"]
+    packets=list(csv.DictReader(io.StringIO(gzip.decompress(raw).decode("ascii"))))
+    assert len(packets)==census["N"]==32640 and all(int(row["row"])==i for i,row in enumerate(packets))
+    for kind,name in (("F","full"),("E","effective")):
+        assert census[kind]==262164+113+sum(int(row[name]) for row in packets)
+    assert census["full_verify"]["restored_sha256"]=="e5a83ad9a0eb98ae9d7341104faf274ff49133bfcc84b12e9c8a8d2212c66d2d"
+    assert len(census["charged_scans"]["full"])==14 and len(census["charged_scans"]["effective"])==13
+    ops=module("registered_paid_decision",folder/"decision.py")
+    trials={}
+    for name in ("raw-seal","devvexus-indexed-seal","ttindall-indexed-seal"):
+        for tr in read(folder/(name+".json"))["trials"]:
+            key=(tr["label"],tr["stock"],tr["K"],tr["method"])
+            assert key not in trials
+            trials[key]=tr
+    rows=[]
+    for v in result["cases"]:
+        args=(v["source"],v["stock"],v["K"],v["method"])
+        tr=trials.pop(args)
+        n,head=(32640,262164) if v["source"]=="devvexus" else (25500,204820)
+        replay=ops.choose(((x[2],x[1]) for x in tr["records"]),v["Q"],n,head+113,496653,
+                          v["K"],tr["setup_bytes"],v["method"])
+        assert replay==tr["decision"]
+        actual=ops.outcomes(replay,v["Q"],v["E"],v["K"])
+        assert all(v[k]==val for k,val in actual.items()) and replay["action"]==v["action"]
+        rows.append([v["source"],v["stock"],v["K"],v["method"],v["action"],v["rows"],v["pilot_bill"],
+                     v["net_over_wait"],v["oracle_regret"]])
+    assert not trials
+    table("Buying a paid probe before full reference scans, compared to observing the first required scan",
+          ["Reference","Starting inventory","Scans","Probe","Action","Paid rows","Paid bytes","Gain over wait (B)",
+           "Regret to informed oracle (B)"],rows)
+
+
+def true_model_release_gates(table):
+    folder = HERE / "joint-release/real-menus"
+    subprocess.run([sys.executable,"-I","-S","-B","-X","utf8",str(folder/"verify.py")],
+                   check=True,stdout=subprocess.DEVNULL)
+    result = read(folder / "results.json")
+    rows = []
+    for kind, study in result["cases"].items():
+        blocks = study["blocks"]
+        for label, tasks in (("383 positions, block 147", blocks["147"]["tasks"]),
+                             ("One code for all 17 passages", study["common"])):
+            rows.append([kind, label, *(tasks[t]["messages"] for t in ("kl", "top", "joint"))])
+    table("Minimum teacher messages for exact binary release gates on seven unmodified files",
+          ["Allowed reference", "Calibrated texts", "KL tolerance only", "Agreement only", "Both criteria"], rows)
+
+
+def published_error_gates(table):
+    folder = HERE / "joint-release/se-sensitivity"
+    mod = module("public_error_gates", folder / "sensitivity.py")
+    result = mod.analyze(mod.SOURCE.read_bytes())
+    assert result == read(folder / "results.json")
+    rows = []
+    for scope in ("full_table", "excluding_publisher_reported_over_ram"):
+        for rule, texts in result[scope].items():
+            cells = [" / ".join(str(texts[text][k]) for k in ("pass","fail","open")) for text in ("E","W","K")]
+            rows.append([scope, rule, *cells])
+    table("External neutral quality table under the printed marginal standard errors",
+          ["File set", "KL allowance", "Python pass / fail / open", "German Wikipedia", "German Kubernetes"], rows)
