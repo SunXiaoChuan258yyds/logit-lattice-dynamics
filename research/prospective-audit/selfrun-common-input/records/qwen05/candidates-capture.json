@@ -1,0 +1,281 @@
+{
+  "family": "qwen05",
+  "rows_sha256": "4502262f751a93d4218e11a373b1a7908b355c50ffcac42a6d5380478b69016a",
+  "array_sha256": {
+    "early": "1a1329c8c9408f743a3f77ec08cabca8e47b53c69e5c34077d736e3bf3058392",
+    "middle": "3aff0a0ece78ca36992d428e45cfeac6ad5687ae93032b89e3e2169fa25b28af",
+    "late": "d2d333d019c7df5dc838949013b5dbdb19016976776732b25c43ef2f87f14ce0"
+  },
+  "candidates": {
+    "early": {
+      "family": "qwen05",
+      "alias": "early",
+      "registration": "9c65b46781712bfe4af0b2029d38adb0aa533103",
+      "documents_sha256": "7e643203968585473028056c38d74c9f156fab4f150c008c68098f2cc403e9a7",
+      "model_sha256": "1337668afae01e70c1d4ca6574d40fb67b42cb1711af7b0558877f92c30eb62a",
+      "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "threads": 4,
+      "capture_script_sha256": "3315176cbf97b3aae1bdae47609125d50c985ce25957d06e2f759c8ae9dc524c",
+      "native_binding_sha256": "f65fac783b50485e912d299e0e69df3775e01d77b13e4aed5f59a7aab6ba45bd",
+      "backend": "llama.cpp CPU",
+      "logits": "raw",
+      "dtype": "<f4",
+      "shape": [
+        24,
+        151936
+      ],
+      "file": "early.npy",
+      "bytes": 14585984,
+      "sha256": "1a1329c8c9408f743a3f77ec08cabca8e47b53c69e5c34077d736e3bf3058392",
+      "rows_sha256": "4502262f751a93d4218e11a373b1a7908b355c50ffcac42a6d5380478b69016a",
+      "weight_bytes": 313906496,
+      "started_utc": "2026-12-08T01:30:00.330577+00:00",
+      "seconds": 9.813783299992792,
+      "documents": [
+        {
+          "id": "doc01",
+          "tokens": 49,
+          "seconds": 2.34408650000114
+        },
+        {
+          "id": "doc02",
+          "tokens": 43,
+          "seconds": 0.7047732999781147
+        },
+        {
+          "id": "doc03",
+          "tokens": 43,
+          "seconds": 0.696098200045526
+        },
+        {
+          "id": "doc04",
+          "tokens": 41,
+          "seconds": 0.45466569997370243
+        },
+        {
+          "id": "doc05",
+          "tokens": 40,
+          "seconds": 0.35224909998942167
+        },
+        {
+          "id": "doc06",
+          "tokens": 42,
+          "seconds": 0.3209328000084497
+        },
+        {
+          "id": "doc07",
+          "tokens": 44,
+          "seconds": 0.4467181999934837
+        },
+        {
+          "id": "doc08",
+          "tokens": 43,
+          "seconds": 0.3100689999992028
+        },
+        {
+          "id": "doc09",
+          "tokens": 44,
+          "seconds": 0.3143633000436239
+        },
+        {
+          "id": "doc10",
+          "tokens": 44,
+          "seconds": 0.6903546000248753
+        },
+        {
+          "id": "doc11",
+          "tokens": 43,
+          "seconds": 0.7346405999851413
+        },
+        {
+          "id": "doc12",
+          "tokens": 44,
+          "seconds": 0.4348352000233717
+        }
+      ],
+      "array_sha256": {
+        "early": "1a1329c8c9408f743a3f77ec08cabca8e47b53c69e5c34077d736e3bf3058392"
+      }
+    },
+    "middle": {
+      "family": "qwen05",
+      "alias": "middle",
+      "registration": "9c65b46781712bfe4af0b2029d38adb0aa533103",
+      "documents_sha256": "7e643203968585473028056c38d74c9f156fab4f150c008c68098f2cc403e9a7",
+      "model_sha256": "69ce693e9b91221a09dd1359dd77c325dc187296e1098b138d077398eaf323cb",
+      "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "threads": 4,
+      "capture_script_sha256": "3315176cbf97b3aae1bdae47609125d50c985ce25957d06e2f759c8ae9dc524c",
+      "native_binding_sha256": "f65fac783b50485e912d299e0e69df3775e01d77b13e4aed5f59a7aab6ba45bd",
+      "backend": "llama.cpp CPU",
+      "logits": "raw",
+      "dtype": "<f4",
+      "shape": [
+        24,
+        151936
+      ],
+      "file": "middle.npy",
+      "bytes": 14585984,
+      "sha256": "3aff0a0ece78ca36992d428e45cfeac6ad5687ae93032b89e3e2169fa25b28af",
+      "rows_sha256": "4502262f751a93d4218e11a373b1a7908b355c50ffcac42a6d5380478b69016a",
+      "weight_bytes": 313906496,
+      "started_utc": "2026-12-08T01:30:10.169689+00:00",
+      "seconds": 8.797553300042637,
+      "documents": [
+        {
+          "id": "doc01",
+          "tokens": 49,
+          "seconds": 2.6672856000368483
+        },
+        {
+          "id": "doc02",
+          "tokens": 43,
+          "seconds": 0.5979104000143707
+        },
+        {
+          "id": "doc03",
+          "tokens": 43,
+          "seconds": 0.3438200000091456
+        },
+        {
+          "id": "doc04",
+          "tokens": 41,
+          "seconds": 0.24572780000744388
+        },
+        {
+          "id": "doc05",
+          "tokens": 40,
+          "seconds": 0.24515420000534505
+        },
+        {
+          "id": "doc06",
+          "tokens": 42,
+          "seconds": 0.24143749999348074
+        },
+        {
+          "id": "doc07",
+          "tokens": 44,
+          "seconds": 0.32461519999196753
+        },
+        {
+          "id": "doc08",
+          "tokens": 43,
+          "seconds": 0.32204710005316883
+        },
+        {
+          "id": "doc09",
+          "tokens": 44,
+          "seconds": 0.27487860003020614
+        },
+        {
+          "id": "doc10",
+          "tokens": 44,
+          "seconds": 0.50582940003369
+        },
+        {
+          "id": "doc11",
+          "tokens": 43,
+          "seconds": 0.3638259000144899
+        },
+        {
+          "id": "doc12",
+          "tokens": 44,
+          "seconds": 0.6596901000011712
+        }
+      ],
+      "array_sha256": {
+        "middle": "3aff0a0ece78ca36992d428e45cfeac6ad5687ae93032b89e3e2169fa25b28af"
+      }
+    },
+    "late": {
+      "family": "qwen05",
+      "alias": "late",
+      "registration": "9c65b46781712bfe4af0b2029d38adb0aa533103",
+      "documents_sha256": "7e643203968585473028056c38d74c9f156fab4f150c008c68098f2cc403e9a7",
+      "model_sha256": "e7ab609d3b268b67e5b38e4e2022bee4ec1248266990720725dde763ace362dc",
+      "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "threads": 4,
+      "capture_script_sha256": "3315176cbf97b3aae1bdae47609125d50c985ce25957d06e2f759c8ae9dc524c",
+      "native_binding_sha256": "f65fac783b50485e912d299e0e69df3775e01d77b13e4aed5f59a7aab6ba45bd",
+      "backend": "llama.cpp CPU",
+      "logits": "raw",
+      "dtype": "<f4",
+      "shape": [
+        24,
+        151936
+      ],
+      "file": "late.npy",
+      "bytes": 14585984,
+      "sha256": "d2d333d019c7df5dc838949013b5dbdb19016976776732b25c43ef2f87f14ce0",
+      "rows_sha256": "4502262f751a93d4218e11a373b1a7908b355c50ffcac42a6d5380478b69016a",
+      "weight_bytes": 313906496,
+      "started_utc": "2026-12-08T01:30:18.986944+00:00",
+      "seconds": 5.490145099989604,
+      "documents": [
+        {
+          "id": "doc01",
+          "tokens": 49,
+          "seconds": 0.33604180003749207
+        },
+        {
+          "id": "doc02",
+          "tokens": 43,
+          "seconds": 0.2238565000006929
+        },
+        {
+          "id": "doc03",
+          "tokens": 43,
+          "seconds": 0.30279330001212656
+        },
+        {
+          "id": "doc04",
+          "tokens": 41,
+          "seconds": 0.7431036999914795
+        },
+        {
+          "id": "doc05",
+          "tokens": 40,
+          "seconds": 0.40200430003460497
+        },
+        {
+          "id": "doc06",
+          "tokens": 42,
+          "seconds": 0.30288600001949817
+        },
+        {
+          "id": "doc07",
+          "tokens": 44,
+          "seconds": 0.27084409998496994
+        },
+        {
+          "id": "doc08",
+          "tokens": 43,
+          "seconds": 0.24298690003342927
+        },
+        {
+          "id": "doc09",
+          "tokens": 44,
+          "seconds": 0.2403249000199139
+        },
+        {
+          "id": "doc10",
+          "tokens": 44,
+          "seconds": 0.2519429000094533
+        },
+        {
+          "id": "doc11",
+          "tokens": 43,
+          "seconds": 0.24264760001096874
+        },
+        {
+          "id": "doc12",
+          "tokens": 44,
+          "seconds": 0.20394129998749122
+        }
+      ],
+      "array_sha256": {
+        "late": "d2d333d019c7df5dc838949013b5dbdb19016976776732b25c43ef2f87f14ce0"
+      }
+    }
+  }
+}
