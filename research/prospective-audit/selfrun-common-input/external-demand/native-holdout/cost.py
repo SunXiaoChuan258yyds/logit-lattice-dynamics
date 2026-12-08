@@ -10,7 +10,7 @@ sys.path.insert(0,str(HERE.parent/"cross-evaluator"))
 from codec import pack, retained, unpack
 
 
-def pipeline(path, source_kind, action, dest=None):
+def pipeline(path, source_kind, action, dest=None, visit_row=None):
     raw=path.read_bytes()
     magic,version,n=struct.unpack_from("<4sII",raw)
     assert magic==b"NHP7" and version==1 and n==4
@@ -27,6 +27,8 @@ def pipeline(path, source_kind, action, dest=None):
             else:
                 sz=4+struct.unpack_from("<I",frame,pos)[0]
                 row=unpack(frame[pos:pos+sz],v);pos+=sz
+            if visit_row is not None:
+                visit_row(c,k,target,row)
             if action=="read":
                 restored.append(row)
             else:
