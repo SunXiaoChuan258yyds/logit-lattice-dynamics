@@ -1,0 +1,280 @@
+{
+  "A": 16210852884,
+  "E": 580333116,
+  "F": 1059690030,
+  "N": 32640,
+  "charged_scans": {
+    "effective": [
+      [
+        1,
+        580333116,
+        1.859375,
+        1.8828625000023749
+      ],
+      [
+        2,
+        580333116,
+        1.828125,
+        1.8520850999993854
+      ],
+      [
+        3,
+        580333116,
+        1.640625,
+        1.6749234000017168
+      ],
+      [
+        4,
+        580333116,
+        1.8125,
+        1.8760734000024968
+      ],
+      [
+        5,
+        580333116,
+        1.78125,
+        1.8569558999952278
+      ],
+      [
+        6,
+        580333116,
+        1.9375,
+        1.9722856000007596
+      ],
+      [
+        7,
+        580333116,
+        1.625,
+        1.6793160999950487
+      ],
+      [
+        8,
+        580333116,
+        1.6875,
+        1.7667053999975906
+      ],
+      [
+        9,
+        580333116,
+        1.875,
+        1.9251132999997935
+      ],
+      [
+        10,
+        580333116,
+        1.640625,
+        1.6748531000048388
+      ],
+      [
+        11,
+        580333116,
+        1.640625,
+        1.7186642000015127
+      ],
+      [
+        12,
+        580333116,
+        1.75,
+        1.8280603000021074
+      ],
+      [
+        13,
+        580333116,
+        1.65625,
+        1.7439375999965705
+      ]
+    ],
+    "full": [
+      [
+        1,
+        1059690030,
+        3.28125,
+        3.391525200000615
+      ],
+      [
+        2,
+        1059690030,
+        3.25,
+        3.3312611000001198
+      ],
+      [
+        3,
+        1059690030,
+        3.4375,
+        3.6003127000003587
+      ],
+      [
+        4,
+        1059690030,
+        3.3125,
+        3.3842957000015303
+      ],
+      [
+        5,
+        1059690030,
+        3.15625,
+        3.243084200003068
+      ],
+      [
+        6,
+        1059690030,
+        3.25,
+        3.266428499999165
+      ],
+      [
+        7,
+        1059690030,
+        3.140625,
+        3.1822270000047865
+      ],
+      [
+        8,
+        1059690030,
+        2.90625,
+        3.0769412999943597
+      ],
+      [
+        9,
+        1059690030,
+        3.015625,
+        3.053454900000361
+      ],
+      [
+        10,
+        1059690030,
+        3.140625,
+        3.2541064000033657
+      ],
+      [
+        11,
+        1059690030,
+        3.203125,
+        3.32775589999801
+      ],
+      [
+        12,
+        1059690030,
+        3.0,
+        3.1384988999998313
+      ],
+      [
+        13,
+        1059690030,
+        3.0625,
+        3.1494987000041874
+      ],
+      [
+        14,
+        1059690030,
+        3.1875,
+        3.264727000001585
+      ]
+    ]
+  },
+  "conversion": {
+    "bytes_processed": 580333116,
+    "bytes_written": 580333116,
+    "canonical_sha256": "a7f4aaecef55ae80ef39f13d60ecadcb16fe1bfa454375706377d237346d2cf3",
+    "completion_evidence": "Original row ledger was written only after independent count, matching table and both whole restores. Rechecked against both packet streams.",
+    "cpu_bounds_s": [
+      1500,
+      2500
+    ],
+    "cpu_s": null,
+    "file_sha256": "095747eedb8c7d1ca5b97bd8aa216c23371c7af9ee1023c0a521fd73a3299b47",
+    "full_sha256": "e5a83ad9a0eb98ae9d7341104faf274ff49133bfcc84b12e9c8a8d2212c66d2d",
+    "mode": "write",
+    "semantic_arithmetic": [
+      "unfused FP32",
+      "true FP32 FMA",
+      "double then FP32"
+    ],
+    "semantic_check_sha256": "2cad21d2a2de1e55c00ee5cab6a9597d5c11fe54caac357e01f3b68d90ce4ab0",
+    "source_bytes": 1059690030,
+    "sufficiency_rows": 32640,
+    "timing_evidence": "recovery-timing.json",
+    "wall_bounds_s": [
+      1500,
+      2500
+    ],
+    "wall_s": null
+  },
+  "count_only": {
+    "bytes_processed": 580333116,
+    "bytes_written": 0,
+    "canonical_sha256": "a7f4aaecef55ae80ef39f13d60ecadcb16fe1bfa454375706377d237346d2cf3",
+    "completion_evidence": "Original row ledger was written only after independent count, matching table and both whole restores. Rechecked against both packet streams.",
+    "cpu_bounds_s": [
+      1300,
+      2900
+    ],
+    "cpu_s": null,
+    "file_sha256": "095747eedb8c7d1ca5b97bd8aa216c23371c7af9ee1023c0a521fd73a3299b47",
+    "full_sha256": "e5a83ad9a0eb98ae9d7341104faf274ff49133bfcc84b12e9c8a8d2212c66d2d",
+    "mode": "count_only",
+    "source_bytes": 1059690030,
+    "timing_evidence": "recovery-timing.json",
+    "wall_bounds_s": [
+      1300,
+      2900
+    ],
+    "wall_s": null
+  },
+  "creation_cpu_s": 2794.71875,
+  "effective_verify": {
+    "archive_bytes": 580333116,
+    "archive_sha256": "095747eedb8c7d1ca5b97bd8aa216c23371c7af9ee1023c0a521fd73a3299b47",
+    "chunks": 128,
+    "context": 512,
+    "mode": "effective",
+    "native_bytes": 16210852884,
+    "native_sha256": "e5a83ad9a0eb98ae9d7341104faf274ff49133bfcc84b12e9c8a8d2212c66d2d",
+    "restore_cpu_s": 127.015625,
+    "restore_wall_s": 130.55927510000038,
+    "restored_sha256": "a7f4aaecef55ae80ef39f13d60ecadcb16fe1bfa454375706377d237346d2cf3",
+    "rows": 32640,
+    "streamed_bytes": 16210852884,
+    "vocabulary": 248320
+  },
+  "full_verify": {
+    "archive_bytes": 1059690030,
+    "archive_sha256": "81797cc8afc7d3e7603462e203ad961a5537fdc893824461c691b8f73fc9db91",
+    "chunks": 128,
+    "context": 512,
+    "mode": "lossless",
+    "native_bytes": 16210852884,
+    "native_sha256": "e5a83ad9a0eb98ae9d7341104faf274ff49133bfcc84b12e9c8a8d2212c66d2d",
+    "restore_cpu_s": 146.03125,
+    "restore_wall_s": 153.30503450000106,
+    "restored_sha256": "e5a83ad9a0eb98ae9d7341104faf274ff49133bfcc84b12e9c8a8d2212c66d2d",
+    "rows": 32640,
+    "streamed_bytes": 16210852884,
+    "vocabulary": 248320
+  },
+  "index": {
+    "bytes_read": 130589,
+    "bytes_written": 261168,
+    "cpu_s": 0.84375,
+    "seeks": 32641,
+    "sha256": "98752a5c8a9257ccd9099fd682cb79f192d880bdcf71c201735c2e310bbd5316",
+    "wall_s": 0.8300535999951535
+  },
+  "index_seal_sha256": "aa61c532c76eb362a5594b90bae13eac29ceaaecb27f7e6dcb7a1f62bf2418b0",
+  "network": {
+    "positive_body_ranges": 1411,
+    "received": {
+      "pilot": 127141888,
+      "prefix": 262164,
+      "remaining": 16083448832
+    },
+    "retries": 47,
+    "zero_overlap_complete_file": true
+  },
+  "raw_seal_sha256": "c0563361be63390390529304f35030c40b7cac6730d3c923917e0d58d80e3e91",
+  "retention": {
+    "compressed_bytes": 1640023146,
+    "pilot_duplicates_released": 127141888,
+    "source_range_rows": 32640
+  },
+  "row_sizes_sha256": "f98c46fabe1bf7a5773a91c518498abe178f78238f7c102339bb2a516aa3462f"
+}
