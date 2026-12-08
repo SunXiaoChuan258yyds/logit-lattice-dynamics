@@ -1,5 +1,7 @@
 # Controlled post-cache deployments on common inputs
 
+Print the core Markdown tables with **`python -B tables.py`** from this directory, or `python -B /path/to/selfrun-common-input/tables.py` from any directory. The standard-library command recomputes both designed-passage budgets, the four natural-text menus and the zero-, three- and six-file calibration results from the archived measurements. It writes to standard output. For fixed-choice bootstrap intervals, run `python -B recompute.py --bootstrap` here or `python -B natural/replay.py` for the natural texts (NumPy required).
+
 Twelve fixed passages provide two causal rows each for SmolLM2-135M-Instruct and Qwen2.5-0.5B-Instruct. The initial draw produced one equal-size, three-file menu per model. The census includes those two menus in its 343 Smol and 125 Qwen menus. All frequencies below describe this finite generator on these passages. The two studies contribute zero independent publisher releases. [Initial registration](PREREG.md) · [Census registration](census/PROTOCOL.md)
 
 ## Portable replay
