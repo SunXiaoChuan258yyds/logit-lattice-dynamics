@@ -1,0 +1,147 @@
+{
+  "objects": {
+    "bartowski": {
+      "filename": "Qwen_Qwen3.5-4B-Q4_K_M.gguf",
+      "repo": "bartowski/Qwen_Qwen3.5-4B-GGUF",
+      "revision": "46c186957c9958ec509a674dbb1326fff49f042b",
+      "sha256": "68c9c6bfeecee13dd3b3c1de7f73b2d86e5feadc100f0f50e5e11fd2388ca66d",
+      "size": 2871743520,
+      "url": "https://huggingface.co/bartowski/Qwen_Qwen3.5-4B-GGUF/resolve/46c186957c9958ec509a674dbb1326fff49f042b/Qwen_Qwen3.5-4B-Q4_K_M.gguf"
+    },
+    "naive": {
+      "filename": "Qwen3.5-4B-Q4_K_M-naive.gguf",
+      "repo": "eaddario/Qwen3.5-4B-GGUF",
+      "revision": "f2fa3acba8fd6dafdf49195117753b1eb789bd29",
+      "sha256": "59d41025335b75dec6207742546b02b8f6b346ee73ab8c3f90e420e089830ee3",
+      "size": 2708804640,
+      "url": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/resolve/f2fa3acba8fd6dafdf49195117753b1eb789bd29/Qwen3.5-4B-Q4_K_M-naive.gguf"
+    },
+    "native": {
+      "filename": "logits/Qwen3.5-4B.logits",
+      "repo": "eaddario/Qwen3.5-4B-GGUF",
+      "revision": "f2fa3acba8fd6dafdf49195117753b1eb789bd29",
+      "sha256": "f5b0320cdcae0093d1c4c41f25baf8a361f3bd7c05087dcece74a34b25d1511e",
+      "size": 73424632836,
+      "url": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/resolve/f2fa3acba8fd6dafdf49195117753b1eb789bd29/logits/Qwen3.5-4B.logits"
+    },
+    "target": {
+      "filename": "Qwen3.5-4B-Q4_K.gguf",
+      "repo": "eaddario/Qwen3.5-4B-GGUF",
+      "revision": "f2fa3acba8fd6dafdf49195117753b1eb789bd29",
+      "sha256": "017c00267458fc28614ec6b783e8e901f64e01b75bcb307fae658a9e1e4bd5be",
+      "size": 2708791200,
+      "url": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/resolve/f2fa3acba8fd6dafdf49195117753b1eb789bd29/Qwen3.5-4B-Q4_K.gguf"
+    },
+    "target-B": {
+      "filename": "Qwen3.5-4B-Q4_K-B.gguf",
+      "repo": "eaddario/Qwen3.5-4B-GGUF",
+      "revision": "f2fa3acba8fd6dafdf49195117753b1eb789bd29",
+      "sha256": "bc37d128a084b7a45ccb7d1184eba2881f414be89e6253b049b32d96bf6f1ea1",
+      "size": 2871719200,
+      "url": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/resolve/f2fa3acba8fd6dafdf49195117753b1eb789bd29/Qwen3.5-4B-Q4_K-B.gguf"
+    },
+    "target-U": {
+      "filename": "Qwen3.5-4B-Q4_K-U.gguf",
+      "repo": "eaddario/Qwen3.5-4B-GGUF",
+      "revision": "f2fa3acba8fd6dafdf49195117753b1eb789bd29",
+      "sha256": "7cbf259fe3ea8685721dd90f17ff57211c4f61cfbbac28a334e5ea4e5927124e",
+      "size": 2740912800,
+      "url": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/resolve/f2fa3acba8fd6dafdf49195117753b1eb789bd29/Qwen3.5-4B-Q4_K-U.gguf"
+    },
+    "unsloth": {
+      "filename": "Qwen3.5-4B-Q4_K_M.gguf",
+      "repo": "unsloth/Qwen3.5-4B-GGUF",
+      "revision": "e87f176479d0855a907a41277aca2f8ee7a09523",
+      "sha256": "00fe7986ff5f6b463e62455821146049db6f9313603938a70800d1fb69ef11a4",
+      "size": 2740937888,
+      "url": "https://huggingface.co/unsloth/Qwen3.5-4B-GGUF/resolve/e87f176479d0855a907a41277aca2f8ee7a09523/Qwen3.5-4B-Q4_K_M.gguf"
+    }
+  },
+  "pairs": [
+    [
+      "target",
+      "naive"
+    ],
+    [
+      "target-B",
+      "bartowski"
+    ],
+    [
+      "target-U",
+      "unsloth"
+    ]
+  ],
+  "records": {
+    "README.md": {
+      "bytes": 24896,
+      "sha256": "2ad36258ccbd2b05348550cdd96198c150af778523a5b6643b7cbaf66b88defe",
+      "url": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/raw/f2fa3acba8fd6dafdf49195117753b1eb789bd29/README.md"
+    },
+    "scores/Qwen3.5-4B-q4_k-b.ppx": {
+      "bytes": 1607,
+      "metrics": [
+        "print_info: file size   = 2.66 GiB (5.44 BPW)",
+        "Mean PPL(Q)                   :   9.429869 \u00b1   0.066907",
+        "Cor(ln(PPL(Q)), ln(PPL(base))):  99.74%",
+        "Mean    KLD:   0.012931 \u00b1   0.000345"
+      ],
+      "sha256": "6fbb75b1e8c1c33d3aeb5afcca71c9650aaa0354c3ef06f4eda5548f958135b6",
+      "url": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/raw/f2fa3acba8fd6dafdf49195117753b1eb789bd29/scores/Qwen3.5-4B-q4_k-b.ppx"
+    },
+    "scores/Qwen3.5-4B-q4_k-u.ppx": {
+      "bytes": 1654,
+      "metrics": [
+        "print_info: file size   = 2.54 GiB (5.19 BPW)",
+        "Mean PPL(Q)                   :   9.369096 \u00b1   0.066109",
+        "Cor(ln(PPL(Q)), ln(PPL(base))):  99.59%",
+        "Mean    KLD:   0.020518 \u00b1   0.000465"
+      ],
+      "sha256": "79449da78aca16ff4e009f49c66e241b49ffdac69bbf1e7df2cd0ef4df8ab551",
+      "url": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/raw/f2fa3acba8fd6dafdf49195117753b1eb789bd29/scores/Qwen3.5-4B-q4_k-u.ppx"
+    },
+    "scores/Qwen3.5-4B-q4_k.ppx": {
+      "bytes": 1606,
+      "metrics": [
+        "print_info: file size   = 2.51 GiB (5.13 BPW)",
+        "Mean PPL(Q)                   :   9.391956 \u00b1   0.066323",
+        "Cor(ln(PPL(Q)), ln(PPL(base))):  99.57%",
+        "Mean    KLD:   0.021645 \u00b1   0.000452"
+      ],
+      "sha256": "dc8e917aec0c24e9e3be74eedae197f85d971c1a8ec24748c98650650598bac8",
+      "url": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/raw/f2fa3acba8fd6dafdf49195117753b1eb789bd29/scores/Qwen3.5-4B-q4_k.ppx"
+    },
+    "scores/Qwen3.5-4B-q4_k_m-bartowski.ppx": {
+      "bytes": 1570,
+      "metrics": [
+        "print_info: file size   = 2.66 GiB (5.44 BPW)",
+        "Mean PPL(Q)                   :   9.420318 \u00b1   0.066467",
+        "Cor(ln(PPL(Q)), ln(PPL(base))):  99.56%",
+        "Mean    KLD:   0.022134 \u00b1   0.000400"
+      ],
+      "sha256": "4b8b67db443806ff0ab3fffedfe8c5b48d5232077f14cbfd454f0206a8cd49f7",
+      "url": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/raw/f2fa3acba8fd6dafdf49195117753b1eb789bd29/scores/Qwen3.5-4B-q4_k_m-bartowski.ppx"
+    },
+    "scores/Qwen3.5-4B-q4_k_m-unsloth.ppx": {
+      "bytes": 1614,
+      "metrics": [
+        "print_info: file size   = 2.54 GiB (5.19 BPW)",
+        "Mean PPL(Q)                   :   9.451633 \u00b1   0.066754",
+        "Cor(ln(PPL(Q)), ln(PPL(base))):  99.55%",
+        "Mean    KLD:   0.023295 \u00b1   0.000437"
+      ],
+      "sha256": "f9942b68efeb3ac9416ffe6c65fd00b1b09f1a78dd061ef278790eca5454acd2",
+      "url": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/raw/f2fa3acba8fd6dafdf49195117753b1eb789bd29/scores/Qwen3.5-4B-q4_k_m-unsloth.ppx"
+    },
+    "scores/Qwen3.5-4B-q4_k_m.ppx": {
+      "bytes": 1514,
+      "metrics": [
+        "print_info: file size   = 2.51 GiB (5.13 BPW)",
+        "Mean PPL(Q)                   :   9.496066 \u00b1   0.067237",
+        "Cor(ln(PPL(Q)), ln(PPL(base))):  99.45%",
+        "Mean    KLD:   0.027049 \u00b1   0.000459"
+      ],
+      "sha256": "cacff82e1ad3068eacc63206866a6a98ff43f7b9d54326c417a7b90ae6b68b56",
+      "url": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/raw/f2fa3acba8fd6dafdf49195117753b1eb789bd29/scores/Qwen3.5-4B-q4_k_m.ppx"
+    }
+  }
+}
