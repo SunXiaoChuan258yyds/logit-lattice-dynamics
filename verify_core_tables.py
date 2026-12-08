@@ -1,4 +1,4 @@
-"""Replay the 26 common-input tables from the repository's compact receipts."""
+"""Replay versioned common-input tables from the repository's compact receipts."""
 import argparse
 from contextlib import redirect_stdout
 import hashlib
@@ -15,6 +15,8 @@ STUDY = Path(__file__).resolve().parent / "research/prospective-audit/selfrun-co
 CROSS = STUDY / "external-demand/cross-evaluator"
 LEGACY = "fafd73c43c65d9ef77ab6202e0daed5b645ae8f8aa1d7a5bad4562a39a81f3f5"
 FIRST_24 = "9ca735da49d2355fa8340b468906f3a773ea580944fad9aa661a9e8ed45402d5"
+FIRST_26 = "e0bdfbd942107ae8952f8a856710efc29856606871cc3e754c6876e25402a9d8"
+FIRST_28 = "963b4c5ffd68f2069d2947fb7b1cf56bce18d40fd69faa4568973fdb3289b61e"
 FIELDS = ("kld", "kld_history", "nll", "nll_base", "p_diff", "same_top",
           "nll2", "nll_base2", "nll_nll_base", "kld2", "p_diff2", "p_diff4")
 
@@ -86,8 +88,9 @@ def check_times():
     return {"measured_cells": len(runs), "chunks": len(chunks), "repeats": 3}
 
 
-def verify():
+def verify(through=30):
     check(__debug__, "Python assertions must be enabled")
+    check(through in (26,28,30), "unsupported table version")
     models = read("environment.json")["model_order"]
     check(len(models) == len(set(models)) == 6, "candidate registration")
     requirements = {"six_candidate_scores": [f"{kind}/{n}.json" for n in models for kind in ("forwards", "scores")],
@@ -96,6 +99,16 @@ def verify():
                if (missing := [x for x in files if not (CROSS / x).is_file()])}
     menu = "six_candidate_scores" not in pending
     timing = "six_candidate_timings" not in pending
+    late = load("late_core_receipts","external-demand/late_tables.py") if through>26 else None
+    selected = []
+    for number in range(27,through+1):
+        missing = [f"external-demand/{path}" for path in late.REQUIRED[number] if not (late.HERE/path).is_file()]
+        if number in (27,30) and not menu:
+            missing += ["external-demand/cross-evaluator/"+path for path in pending["six_candidate_scores"]]
+        if missing:
+            pending[f"table_{number}"] = missing
+        else:
+            selected.append(number)
     auxiliary = {}
     with redirect_stdout(io.StringIO()):
         held = load("core_holdout", "external-demand/native-holdout/replay.py").run()
@@ -107,30 +120,36 @@ def verify():
         auxiliary["six_candidate_timings"] = check_times()
     output = io.StringIO()
     with redirect_stdout(output):
-        load("common_input_tables", "tables.py").main(public_menu=menu, public_timing=timing)
+        load("common_input_tables", "tables.py").main(public_menu=menu, public_timing=timing,late_numbers=selected)
     data = output.getvalue().encode("utf8")
     sections = [b"## " + x for x in re.split(rb"(?m)^## ", data)[1:]]
-    check(data == b"".join(sections) and len(sections) == 24 + menu + timing, "unexpected table count or format")
+    numbers = [*range(1,25),*([25] if menu else []),*([26] if timing else []),*selected]
+    check(data == b"".join(sections) and len(sections) == len(numbers), "unexpected table count or format")
     check(digest(b"".join(sections[:20])) == LEGACY, "first 20 tables differ from the earlier clean replay")
     check(digest(b"".join(sections[:24])) == FIRST_24, "a registered table differs in the first 24")
+    if menu and timing:
+        check(digest(b"".join(sections[:26]))==FIRST_26, "the original 26-table output changed")
+        if numbers[:28]==list(range(1,29)):
+            check(digest(b"".join(sections[:28]))==FIRST_28,"the 28-table output changed")
     details = []
-    for block in sections:
+    for number,block in zip(numbers,sections):
         title, *lines = block.decode("utf8").splitlines()
         rows = [line for line in lines if line.startswith("| ")]
         check(len(rows) >= 3 and all(line.endswith(" |") and line.count("|") == rows[0].count("|") for line in rows),
               "invalid table: " + title)
-        details.append({"title": title[3:], "data_rows": len(rows) - 2, "sha256": digest(block)})
-    return data, {"planned_tables": 26, "replayed_tables": len(details), "utf8_lf_bytes": len(data),
+        details.append({"number":number,"title": title[3:], "data_rows": len(rows) - 2, "sha256": digest(block)})
+    return data, {"planned_tables": through, "replayed_tables": len(details), "utf8_lf_bytes": len(data),
                   "utf8_lf_sha256": digest(data), "tables": details, "pending_inputs": pending,
                   "holdout_archives": len(held), "flash_positions": 40, "tail_checks": auxiliary}
 
 
 def main():
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--available", action="store_true", help="allow an incomplete six-candidate tail with explicit missing inputs")
+    p.add_argument("--through", type=int, choices=(26,28,30), default=30, help="target table version (default: all 30)")
+    p.add_argument("--available", action="store_true", help="verify ready tables and identify missing inputs by table")
     p.add_argument("--tables", action="store_true", help="print the reproduced Markdown, submission status goes to stderr")
     args = p.parse_args()
-    data, receipt = verify()
+    data, receipt = verify(args.through)
     if args.tables:
         sys.stdout.buffer.write(data)
         print(json.dumps({k: v for k, v in receipt.items() if k != "tables"}), file=sys.stderr)

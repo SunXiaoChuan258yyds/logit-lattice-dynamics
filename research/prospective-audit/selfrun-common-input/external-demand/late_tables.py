@@ -1,0 +1,220 @@
+"""Common-input tables 27–30, generated from compact checked records with the standard library."""
+from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR
+from fractions import Fraction
+import csv
+import gzip
+import hashlib
+import importlib.util
+import json
+import math
+import re
+from pathlib import Path
+
+HERE = Path(__file__).resolve().parent
+RANDOM = "native-sufficiency/random-workload"
+BOUNDS = "native-sufficiency"
+WHOLE = "native-holdout/whole-archive"
+CROSSOVER = "cross-evaluator/ephemeral/crossover"
+
+REQUIRED = {
+    27: [f"{RANDOM}/{name}" for name in ("results.json","verification.json","archives.json","stochastic.rwc","nearest.rwc")],
+    28: [f"{BOUNDS}/{name}" for name in ("bounded-machine.json","bounded-packing.json",
+                                         "random-writer/certificate.json","random-writer/random-lower/certificate.json")],
+    29: [f"{WHOLE}/{name}" for name in ("result.json","zstd.json","prediction.json","rows.csv.gz","chunks.json")],
+    30: [f"{CROSSOVER}/{name}" for name in ("measured.json","summary.json")],
+}
+
+
+def read(path):
+    return json.loads((HERE/path).read_bytes())
+
+
+def digest(path):
+    return hashlib.sha256((HERE/path).read_bytes()).hexdigest()
+
+
+def check(ok, why):
+    if not ok:
+        raise ValueError(why)
+
+
+def fraction(record):
+    return Fraction(int(record["numerator"]),int(record["denominator"]))
+
+
+def random_accuracy(table):
+    records = read(f"{RANDOM}/results.json")
+    check(records["status"]=="complete" and records["rows"]==64 and records["draws"]==128, "random replay dimensions")
+    verify = read(f"{RANDOM}/verification.json")
+    check(digest(f"{RANDOM}/results.json")==verify["result_sha256"], "random workload result fingerprint")
+    marks = {(r["archive"],tuple(r["pair"])):fraction(r) for r in verify["checked_exact_physical_contrasts"]}
+    stored = read(f"{RANDOM}/archives.json")
+    check(stored["archives"]==records["archives"] and len(marks)==6, "physical count receipts")
+    for entry in records["archives"]:
+        path = HERE/RANDOM/entry["file"]
+        check(path.stat().st_size==entry["bytes"] and digest(path)==entry["sha256"], "physical count archive identity")
+    groups = [g for g in read("cross-evaluator/encoded.json")["groups"] if g["frame"]=="sample"]
+    exact_bytes = sum(g["effective_bytes"] for g in groups)
+    check(exact_bytes==stored["effective_native_bytes"]==records["effective_bytes"], "exact packet charge")
+    frame = read("cross-evaluator/ranges.json")
+    sample = {(int(c),j) for c,jj in frame["sample"].items() for j in jj}
+    menus = read("cross-evaluator/objects.json")["pairs"]
+    check([x["pair"] for x in records["pairs"]]==menus and len(sample)==64, "registered candidate menus/sample")
+    rows = []
+    for x in records["pairs"]:
+        pair = tuple(x["pair"])
+        means = []
+        for name in pair:
+            scores = read(f"cross-evaluator/scores/{name}.json")["rows"]
+            selected = [r for r in scores if (r["chunk"],r["position"]) in sample]
+            check(len(selected)==len(sample), "sample score coverage")
+            means.append(sum(Fraction(r["kld"]) for r in selected)/len(sample))
+        truth = means[0]-means[1]
+        check(truth==fraction(x["machine"]) and fraction(x["linear_expectation"])-truth==fraction(x["machine_bias"]),
+              "mean scalar contrast or machine bias")
+        check(math.isclose(math.sqrt(fraction(x["variance"])),x["std"],rel_tol=1e-14),"conditional standard deviation")
+        draws = x["estimated_contrasts"]
+        check(len(draws)==128 and all(map(math.isfinite,draws)), "incomplete count realizations")
+        check(math.isclose(sum(abs(v-float(truth)) for v in draws)/128,x["mean_absolute_error"],rel_tol=1e-11),
+              "realized absolute contrasts")
+        stochastic,nearest = records["archives"]
+        for method,wire,key in (("stochastic",stochastic,"physical_first"),("nearest",nearest,"physical_nearest")):
+            actual = x[key]
+            approx = fraction(actual["contrast"])
+            check(approx==marks[wire["file"],pair], "independent physical reader contrast")
+            randomized = method=="stochastic"
+            metrics = (x["strict_flips"],x["ties"],x["regret_over_gamma"]) if randomized else (
+                int(actual["strict_flip"]),int(actual["tie"]),int(actual["regret_over_gamma"]))
+            rows.append([" / ".join(pair),method,wire["bytes"],f"{float(truth):+.9f}",f"{float(approx):+.9f}",
+                         f"{x['std']:.3e}" if randomized else "n/a",
+                         f"{x['mean_absolute_error']:.3e}" if randomized else f"{float(abs(approx-truth)):.3e}",
+                         128 if randomized else 1," / ".join(map(str,metrics))])
+        rows.append([" / ".join(pair),"exact native",exact_bytes,f"{float(truth):+.9f}",f"{float(truth):+.9f}",
+                     "n/a","0",1,"0 / 0 / 0"])
+    table("Count-cache accuracy on the 64 registered public positions",
+          ["Matched files (A / B)","Writer","Archive B","Native A-B (nat)","Physical A-B (nat)",
+           "Conditional SD (nat)","Mean absolute error (nat)","Realizations","Strict flips / ties / regret > 0.0001"],rows)
+
+
+def capacity(table):
+    physical = read(f"{BOUNDS}/bounded-machine.json")
+    packing = read(f"{BOUNDS}/bounded-packing.json")["deterministic"]
+    upper = read(f"{BOUNDS}/random-writer/certificate.json")["rates"]["310400"]
+    randomized = read(f"{BOUNDS}/random-writer/random-lower/certificate.json")
+    n,v = randomized["N"],randomized["V"]
+    check((n,v)==(physical["rows"],physical["vocab"])==(147838,248320), "capacity witness dimensions")
+    check(physical["archive_fixed_bits_lower"]==packing["joint_archive_bits_lower"],"deterministic capacity")
+    width = read("cross-evaluator/ranges.json")["row_bytes"]*8
+    check(width==16*(v+v%2)+64, "native word/header accounting")
+    low = randomized["rounded_average"]["smoothed_entropy"]["bits_at_least"]
+    high = upper["bits_per_row_with_mass64"]*n
+    def row(style, direction, bits, evidence):
+        side = ROUND_FLOOR if direction=="necessary" else ROUND_CEILING
+        rate = (Decimal(bits)/Decimal(n*v)).quantize(Decimal("0.00000001"),rounding=side)
+        return [style,direction,bits,rate,evidence]
+    table("Fixed archive capacity for bounded future two-file menus at 0.0001 nat expected excess",
+          ["Writer","Capacity","Bits, 147838 rows","Bits / vocabulary coordinate","Certificate"],[
+              row("deterministic","necessary",packing["joint_archive_bits_lower"],"bounded native packing"),
+              row("deterministic","sufficient",width*n,"literal rows including both FP32 header fields"),
+              row("private randomized","necessary",low,"binary signs, rounded corpus means"),
+              row("private randomized","sufficient",high,f"rounded integer weights, excess < {Decimal(upper['cantelli_expected_regret']).quantize(Decimal('0.000000001'),rounding=ROUND_CEILING)}"),
+          ])
+
+
+def whole_archive(table):
+    result = read(f"{WHOLE}/result.json")
+    pred = read(f"{WHOLE}/prediction.json")
+    zstd = read(f"{WHOLE}/zstd.json")
+    chunks = read(f"{WHOLE}/chunks.json")
+    oid = result["source_sha256"]
+    archive = result["archives"]
+    check(pred["object_sha256"]==archive["lossless"]["restored_sha256"]==oid and pred["chunks"]==len(chunks)==100,
+          "complete original object or chunk count")
+    check(pred["rows"]==sum(r["rows"] for r in chunks)==25500 and pred["tool_sha256"]==result["tool_sha256"],
+          "whole-archive row coverage and writer identity")
+    check(digest(f"{WHOLE}/rows.csv.gz")==result["row_manifest_sha256"], "complete row receipt")
+    with gzip.open(HERE/WHOLE/"rows.csv.gz","rt",encoding="ascii",newline="") as fp:
+        rows = list(csv.DictReader(fp))
+    check(len(rows)==len({(r["chunk"],r["position"]) for r in rows})==25500 and
+          all(r["lossless_ok"]==r["effective_ok_all_three_arithmetics"]=="1" for r in rows),
+          "physical score or byte restoration by row")
+    base = result["all"]
+    lossless,effective = base["full_bytes"],base["effective_bytes"]
+    native = pred["source_bytes"]
+    for key,total in (("lossless",lossless),("effective",effective)):
+        check(sum(int(r[key+"_bytes"]) for r in rows)+pred["overhead"]==total==archive[key]["archive_bytes"],
+              "whole-file sizes differ from row packets")
+        check(all(x["inverse_sha256"]==archive[key]["restored_sha256"] for x in zstd["options"][key]["outputs"].values()),
+              "Zstandard inverse did not match the corresponding complete archive")
+    check(zstd["level"]==3 and zstd["frame_count_per_file"]==1 and base["native_bytes"]==native,
+          "whole-file compression control")
+    evidence = json.loads(gzip.decompress((HERE/"native-holdout/demand-evidence.json.gz").read_bytes()))
+    runs = []
+    for entry in evidence["halocline_runs"]:
+        text = "\n".join(entry["evidence_lines"])
+        check(oid in text,"historical run identity")
+        for name in re.findall(r"^quality-(\S+): KLD mean [\d.]+.*?base PPL 7\.5257",text,re.M):
+            check("exit 0 quality "+name in text,"incomplete published evaluation")
+            runs.append((entry["url"],name))
+    check(len(runs)==len(set(runs))==3 and sorted(name for _,name in runs)==["IQ4","Q6","Q6"],
+          "historical counts of executions and candidate files")
+    sizes = {"registered NKARCH1":(lossless,effective)}
+    for mode in ("native","planes"):
+        sizes["Zstd 3, "+mode] = tuple(zstd["options"][k]["outputs"][mode]["bytes"] for k in ("lossless","effective"))
+    best = tuple(min(col)+1 for col in zip(*sizes.values()))
+    check(best==tuple(zstd["best_by_class_with_one_byte"][k] for k in ("lossless","effective")),
+          "paid compression-choice tag")
+    sizes["smallest per class + one tag B"] = best
+    rows = []
+    for label,(full,eff) in sizes.items():
+        diff = full-eff
+        first = (full+eff)//diff+1 if diff>0 else "never"
+        raw_first = (native+eff)//diff+1 if diff>0 else "never"
+        if label in ("registered NKARCH1","smallest per class + one tag B"):
+            rec = base if label=="registered NKARCH1" else zstd["best_by_class_accounting"]
+            check(first==(rec["compressed_conversion_threshold"] or "never") and
+                  raw_first==(rec["raw_conversion_threshold"] or "never"),"strict payback thresholds")
+        rows.append([label,full,eff,f"{100*diff/full:.4f}",first,raw_first,
+                     *(k*diff-full-eff for k in (1,2,len(runs))),len(runs)*diff-native-eff])
+    table("Complete ttindall archive, three documented executions of two files and conditional scan costs",
+          ["Representation","Lossless B","Effective B","Saved %","Payback scans (compressed input)",
+           "Payback scans (raw input)","Net B at 1 shared scan","Net B at 2 scans","Net B at 3 scans",
+           "Net B at 3 scans, raw input"],rows)
+
+
+def crossover(table):
+    spec = importlib.util.spec_from_file_location("registered_crossover",HERE/CROSSOVER/"replay.py")
+    replay = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(replay)
+    receipt = replay.reproduce()
+    check(receipt==read(f"{CROSSOVER}/summary.json"), "crossed timing report differs from arm-level replay")
+    def cell(x):
+        return f"{x['median_saved_s']*1000:+.3f} ({x['positive_blocks']}/{len(x['block_s'])})"
+    rows = []
+    for frame,group in receipt["primary"].items():
+        for reuse,pattern in (("shared","one_batch"),("separate","six_singletons")):
+            for impl in ("legacy","new"):
+                delta = cell(group[reuse]["new_minus_legacy"]) if impl=="new" else "n/a"
+                reference = "raw reader" if impl=="legacy" else "direct view"
+                rows.append([frame,impl+" vs "+reference,pattern,cell(group[reuse][impl]),delta,
+                             "n/a","n/a","n/a","n/a"])
+    for frame,group in receipt["secondary"].items():
+        for pattern,horizons in group.items():
+            def contrast(horizon,service):
+                return cell(horizons[horizon]["comparisons"]["direct_minus_"+service])
+            rows.append([frame,"new vs faster direct",pattern,contrast("first","purchase"),"n/a",
+                         contrast("first","transient"),contrast("returning","transient"),
+                         contrast("returning","paid"),contrast("two_batches","purchase")])
+    table("Same-session crossover and three request groupings, median saved ms (positive blocks / 16)",
+          ["Position frame","Implementation vs reference","Request grouping","First purchase","Paired new minus legacy",
+           "First transient","Returning transient","Returning prepaid","Two batches, purchase"],rows)
+
+
+def show(table, numbers):
+
+    methods = {27:random_accuracy,28:capacity,29:whole_archive,30:crossover}
+    for number in numbers:
+        if missing := [path for path in REQUIRED[number] if not (HERE/path).is_file()]:
+            raise FileNotFoundError(f"Core table {number} requires " + ", ".join(missing))
+        methods[number](table)
+
