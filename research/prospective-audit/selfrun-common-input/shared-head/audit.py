@@ -22,7 +22,7 @@ def logsoftmax(matrix):
     return a - np.log(np.exp(a).sum(axis=-1, keepdims=True))
 
 
-def run():
+def run(gated=False):
     matched = read(WITNESS / "verified.json")
     recipes = read(WITNESS / "recipes.json")
     mats, paid = corpus(recipes, WORK)
@@ -60,8 +60,9 @@ def run():
     outdir = RAW / "packets"
     outdir.mkdir(exist_ok=True)
     inputs = [("source", "native", reference)]
+    types = ("gate-zero", "gate-final") if gated else ("float64", "float32")
     inputs.extend((w, typ, np.load(RAW / (w + "-" + typ + ".npy"), allow_pickle=False))
-                  for w in targets for typ in ("float64", "float32"))
+                  for w in targets for typ in types)
     for name, typ, actual in inputs:
         world = name + "-" + typ
         panel = actual[12:]
@@ -99,15 +100,30 @@ def run():
             for n, (lo, hi) in bounds.items():
                 assert lo <= result["panels"]["rfc"]["kl_nats_point"][n] <= hi
             result["rfc_certified_kl_intervals"] = bounds
+        if gated and name in targets:
+            import importlib.util
+            spec = importlib.util.spec_from_file_location("real_menu_verifier", WITNESS / "verify.py")
+            verifier = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(verifier)
+            losses = verifier.losses
+            candidates = {n: [np.frombuffer(b, "<f4").astype(float) for b in mats[n]] for n in ids}
+            actual_bounds = losses({world: panel.astype(float)}, candidates)[world]
+            result["rfc_certified_kl_intervals"] = actual_bounds
+            for menu, winner in result["panels"]["rfc"]["menu_winners"].items():
+                sep = min(actual_bounds[n][0] - actual_bounds[winner][1] for n in menu.split("/") if n != winner)
+                assert sep > 0.0001
         result["rfc_distinct_reversals_from_source"] = sorted({matched["menus"][menu]["worlds"]["source"][0] + " to " + n
             for menu, n in result["panels"]["rfc"]["menu_winners"].items()
             if n != matched["menus"][menu]["worlds"]["source"][0]})
         report["results"][world] = result
         print(world, rows, "RFC, Python identical documents:", *[result["panels"][s]["exact_files"] for s in ("rfc","python")])
     data = (json.dumps(report, indent=2, sort_keys=True, allow_nan=False) + "\n").encode()
-    (RAW / "audit.json").write_bytes(data)
+    (RAW / ("gate-audit.json" if gated else "audit.json")).write_bytes(data)
     return data
 
 
 if __name__ == "__main__":
-    run()
+    import argparse
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--gated", action="store_true")
+    run(parser.parse_args().gated)
