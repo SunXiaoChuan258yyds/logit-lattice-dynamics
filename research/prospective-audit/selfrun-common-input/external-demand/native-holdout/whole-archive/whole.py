@@ -1,5 +1,6 @@
 """Encode all ranges once; checkpoint by chunk and restore both completed NKARCH1 files."""
 import ctypes as C
+from contextlib import contextmanager
 import hashlib
 import json
 import os
@@ -10,6 +11,7 @@ import subprocess
 import sys
 import tempfile
 import time
+from unittest.mock import patch
 import zipfile
 
 import numpy as np
@@ -189,7 +191,48 @@ def verify_restore(mode,head,table,dims,recs,expected):
     archive_path=STORE/(mode+".nka")
     restored=STORE/"verified-restore.native"
     if shutil.disk_usage(STORE).free < dims.native_size+(512<<20):
-        raise OSError("Insufficient temporary space for a full official restore")
+        # Keep the unchanged production parser, decompressor, footer and file
+        # checks; replace only the destination transport with a checking stream.
+        prefix=head+table
+        index=offset=prefix_offset=0
+        checksum=hashlib.sha256()
+        chunk_hash=hashlib.sha256()
+        cap=dims.positions*dims.row_size
+        class Sink:
+            def write(self,block):
+                nonlocal index,offset,prefix_offset,chunk_hash
+                checksum.update(block)
+                data=memoryview(block)
+                first=min(len(data),len(prefix)-prefix_offset)
+                if data[:first]!=prefix[prefix_offset:prefix_offset+first]:
+                    raise ValueError("Streaming restore header mismatch")
+                prefix_offset+=first
+                data=data[first:]
+                while data:
+                    width=min(len(data),cap-offset)
+                    chunk_hash.update(data[:width])
+                    data=data[width:]
+                    offset+=width
+                    if offset==cap:
+                        key="source_sha256" if mode=="lossless" else "canonical_sha256"
+                        if index>=len(recs) or chunk_hash.hexdigest()!=recs[index][key]:
+                            raise ValueError("Streaming restore chunk mismatch")
+                        index+=1
+                        offset=0
+                        chunk_hash=hashlib.sha256()
+                        yield_to_benchmark()
+                return len(block)
+        @contextmanager
+        def destination(*unused):
+            yield Sink()
+        with patch.object(archive,"atomic_output",destination):
+            actual=archive.restore(archive_path,restored)
+        if not (index==dims.chunks and offset==0 and prefix_offset==len(prefix)
+                and checksum.hexdigest()==expected["restored_sha256"]
+                and digest(archive_path)==actual["archive_sha256"] and actual["native_sha256"]==OID
+                and all(actual[k]==v for k,v in expected.items())):
+            raise ValueError("Streaming restore verification failed")
+        return {**actual,"restoration_output":"Full decode to an independent chunk and file SHA-256 sink"}
     result=subprocess.run([sys.executable,"-I",str(APP),"restore",str(archive_path),str(restored)],
                           stdout=subprocess.PIPE,check=True,text=True)
     actual=json.loads(result.stdout)
@@ -214,7 +257,7 @@ def verify_restore(mode,head,table,dims,recs,expected):
         raise ValueError("Independent post-restore file hash mismatch")
     # Exact named short-lived output of this verified restoration.
     restored.unlink()
-    return actual
+    return {**actual,"restoration_output":"Full native file, independently read from disk"}
 
 
 def main():

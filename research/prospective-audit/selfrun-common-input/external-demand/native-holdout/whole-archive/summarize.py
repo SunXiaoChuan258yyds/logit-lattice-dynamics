@@ -111,6 +111,7 @@ def report(recs,archives,cpu,kernel_sha):
     data=reduce_receipts(recs,archives)
     events=[json.loads(l) for l in (STORE/"progress.ndjson").read_bytes().splitlines() if l]
     data.update(archives=archives,source_sha256=OID,logical_cpu=cpu,verification_kernel_sha256=kernel_sha,
+                tool_sha256=json.loads((HERE/"prediction.json").read_bytes())["tool_sha256"],
                 timing=dict(encode_cpu_s=sum(r["encode_cpu"] for r in recs),encode_wall_s=sum(r["encode_wall"] for r in recs),
                             transfer=next(r for r in reversed(events) if r["event"]=="original_verified")))
     write_json(HERE/"result.json",data)
