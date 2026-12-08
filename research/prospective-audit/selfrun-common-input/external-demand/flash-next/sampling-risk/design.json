@@ -1,0 +1,114 @@
+{
+  "revision": "5294aa9ab94b0956742fc4c6528c21c1c3c08e42",
+  "report_sha256": {
+    "turboderp": "690a9f036f870d1ef949f7395e315ddacf0766dab4f1deaf5adff5e385ebc306",
+    "XeStrata": "c8d39298520e69ea146dfe1bc077d4284eaad8cc35baa8ef9efc1085e74b5b73"
+  },
+  "design": "independent SRSWOR within each of 10 fixed WikiText windows with a shared index for both candidates",
+  "sign": "KL(turboderp) - KL(XeStrata)",
+  "finite_population_mean": -0.0027877499336842492,
+  "candidate_means": {
+    "turboderp": 0.1558755648301498,
+    "XeStrata": 0.15866331476383405
+  },
+  "window_means": [
+    -0.022383984658173033,
+    -0.009722645158934512,
+    -0.0186002274961525,
+    0.016483572559794282,
+    0.01577347955574261,
+    -0.0019157489348344014,
+    -0.0007591672060012201,
+    -0.014300007717354369,
+    0.00023301125831922304,
+    0.007314218460751429
+  ],
+  "window_variances_ddof_1": [
+    0.036687505410040455,
+    0.029868572555101745,
+    0.025657787703347288,
+    0.008827629653253767,
+    0.006097214683963405,
+    0.005176500891157678,
+    0.003211706558171266,
+    0.015272154097624151,
+    0.0038355266124662675,
+    0.04454424193403371
+  ],
+  "rng": "PCG64",
+  "seed": 20261208,
+  "replicates": 100000,
+  "batch": 512,
+  "numpy": "2.2.6",
+  "sampling": "partial Fisher-Yates, independent replicates, nested prefixes for the four k values",
+  "designs": [
+    {
+      "per_doc": 4,
+      "total_positions": 40,
+      "variance": 0.0004470722035677277,
+      "se": 0.021144081998699486,
+      "cantelli_upper": 0.9829138036148738,
+      "reversed": 43698,
+      "ties": 0,
+      "p_reverse_mc": 0.43698,
+      "mc_se_probability": 0.0015685295011570552,
+      "mc_wilson95": [
+        0.4339082175568064,
+        0.4400566240319036
+      ],
+      "sampled_mean": -0.002897387611507721,
+      "sampled_variance": 0.0004450387367885295
+    },
+    {
+      "per_doc": 16,
+      "total_positions": 160,
+      "variance": 0.00011111187838180317,
+      "se": 0.010540961928676299,
+      "cantelli_upper": 0.9346288223798317,
+      "reversed": 38689,
+      "ties": 0,
+      "p_reverse_mc": 0.38689,
+      "mc_se_probability": 0.0015401497586273877,
+      "mc_wilson95": [
+        0.38387576170065374,
+        0.38991292811367495
+      ],
+      "sampled_mean": -0.002805906881593715,
+      "sampled_variance": 0.00011099390556789683
+    },
+    {
+      "per_doc": 64,
+      "total_positions": 640,
+      "variance": 2.7121797085322032e-05,
+      "se": 0.005207859165273388,
+      "cantelli_upper": 0.777277033865982,
+      "reversed": 29177,
+      "ties": 0,
+      "p_reverse_mc": 0.29177,
+      "mc_se_probability": 0.0014374987551298956,
+      "mc_wilson95": [
+        0.28896059573402166,
+        0.29459540179084465
+      ],
+      "sampled_mean": -0.002797563931084549,
+      "sampled_variance": 2.7041526573166012e-05
+    },
+    {
+      "per_doc": 256,
+      "total_positions": 2560,
+      "variance": 6.124276761201749e-06,
+      "se": 0.002474727613536841,
+      "cantelli_upper": 0.44072778121500095,
+      "reversed": 12986,
+      "ties": 0,
+      "p_reverse_mc": 0.12986,
+      "mc_se_probability": 0.0010629975559708499,
+      "mc_wilson95": [
+        0.1277907728042809,
+        0.1319576636547021
+      ],
+      "sampled_mean": -0.0027865838709810213,
+      "sampled_variance": 6.127647527893301e-06
+    }
+  ]
+}
