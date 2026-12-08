@@ -1,0 +1,18 @@
+\subsection{When a score tolerance guarantees top-token agreement}\label{app:release-margins}
+Fix \(N\ge1\) positions and \(V\ge2\) tokens. At each position let \(w\ge0\) be the retained teacher weights, \(W=\sum_v w_v>0\), and \(r=w/W\). Teacher and candidate both select the first maximum in the same fixed token order. A candidate may choose any strictly positive probability vector \(q\), independently at each position. Write \(s(w,q)=\sum_{w_v>0}w_v\log(w_v/q_v)\). Since \(s(w,q)=W\log W+W D_{\rm KL}(r\Vert q)\), its excess above the row infimum is \(W D_{\rm KL}(r\Vert q)\).
+
+Let \(x\) be the largest weight and \(y\) the largest weight among the other tokens, including any tie. The infimum row excess among candidates with an incorrect first maximum is
+\[
+ \kappa=x\log\frac{2x}{x+y}+y\log\frac{2y}{x+y},
+ \qquad 0\log 0=0 .
+\]
+Indeed, an incorrect output has \(q_j\ge q_t\) for some rival \(j\) of the reference \(t\). Group \(t,j\) in the KL chain rule. The binary conditional term is minimized at equal candidate shares because \(w_t\ge w_j\). The remaining divergence vanishes by retaining all other probabilities and the total \(r_t+r_j\). This gives the displayed cost with \(w_j\) in place of \(y\). Its derivative in \(w_j>0\) is \(\log(2w_j/(x+w_j))\le0\), so a runner-up minimizes it. In the closed simplex the minimizing vector pools \(r_t,r_j\) at their mean. Mixing it with a positive vector whose unique maximum is \(j\) approaches the cost with a strict error. This row calculation also appears in \href{https://proceedings.mlr.press/v151/anand-jain22a/anand-jain22a.pdf\#page=25}{Anand Jain et al., Appendix D and Lemma 4}.
+
+For a baseline \(B\) with \(m_B\) matches let \(E_B=\sum_i W_iD_{\rm KL}(r_i\Vert B_i)\). The release rule permits a drop of \(\delta\in[0,1]\) in match fraction and an increase of \(\eta\) in average score. Put \(k=N-m_B+\lfloor N\delta\rfloor+1\) and sort the row costs increasingly. The infimum \emph{average score increase over \(B\)} among top-gate violations is
+\[
+ L=\frac{\sum_{\ell=1}^{k}\kappa_{(\ell)}-E_B}{N},
+ \qquad L=+\infty\quad\text{if }k>N .
+\]
+Indeed, a violation requires at least \(k\) errors. Each costs at least its row's \(\kappa_i\). One can approach their sum by forcing errors on the \(k\) cheapest rows and approaching the unconstrained infimum with the correct first maximum elsewhere. Thus \(\eta<L\) suffices, and for \(\eta>L\) there is a top-gate violation satisfying the score allowance. At \(\eta=L<\infty\), the inclusive score allowance admits a violation exactly when this infimum is attained. Equivalently, there must be a set \(J\) of at least \(k\) rows with \(\sum_{i\in J}\kappa_i=\sum_{\ell\le k}\kappa_{(\ell)}\). Off \(J\), each \(r_i\) must be positive throughout. On \(J\), some runner-up's pooled vector must be positive throughout and its first maximum must be wrong. A strict score allowance excludes this endpoint.
+
+A tied teacher maximum gives \(\kappa=0\), and a sole positive teacher weight gives \(\kappa=W\log 2\). A row with \(W=0\) and an externally supplied reference token contributes zero cost and excess, attained with either outcome when \(V\ge2\). Without that token, agreement is undefined. For \(V=1\) every candidate agrees. At \(N=0\) the match fraction is undefined. The formula uses real arithmetic and a fixed set of positions. Its sufficient inequality also holds for any restricted candidate family evaluated by these same functions. For a native score contrast with certified absolute mean error \(e\), \(\eta+e<L\) suffices if native and exact first maxima coincide. Separate text gates require their respective allowances and margins.
