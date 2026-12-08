@@ -245,6 +245,7 @@ def main():
     heldout_layout_table()
     third_purchase()
     publisher_table()
+    load_replay("released_result_tables", "released-results.py").show(HERE, table, load_replay)
 
 
 if __name__ == "__main__":

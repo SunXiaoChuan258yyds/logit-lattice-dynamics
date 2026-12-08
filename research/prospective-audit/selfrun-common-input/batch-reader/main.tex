@@ -1,0 +1,13 @@
+\paragraph{Serving the decision on the same bytes.}
+Our historical Gemma service timed the two-field decision together with a one-field ablation. A buyer only needs one certified action. We retimed all four workloads with fresh live model forwards, using the same partitions, byte checks and real fallback policy. We compared the full pairwise solver without the ablation to a cheaper first pass. One common candidate anchors every contrast. A valid, sorting-free support bound on each candidate--anchor pair bounds the other differences by subtraction. Only unresolved menus need the full pairwise reader. The first pass uses an enlarged weight box and a checked dual residual; it can sacrifice sharpness without invalidating a release. The fallback is shared across the unresolved menus in a batch.
+
+\begin{table}[ht]\centering\small\setlength{\tabcolsep}{3.6pt}
+\caption{Decision-only Gemma service. Median end-to-end seconds over three paired repetitions on the same host. Parentheses give the new full pairwise reader without screening.}\label{tab:decision-cost}
+\begin{tabular}{@{}lrrr@{}}\toprule
+Request & Direct & Pure & Mixed\\\midrule
+Early, single &8.10&6.55 (8.86)&6.69 (11.89)\\
+Late, single &7.36&5.88 (8.04)&6.08 (9.23)\\
+Early, 35 &17.09&16.37 (35.48)&20.29 (46.18)\\
+Late, 35 &14.29&12.32 (29.40)&36.20 (46.37)\\\bottomrule
+\end{tabular}\end{table}
+On each full batch pure screened all 35 menus and made no teacher call; mixed screened 34 and 28 and also needed no new teacher. For pure the paired differences against direct ranged from a 1.45-second loss to a 0.73-second saving on the earlier batch, and from 0.60 to 1.97 seconds saved on the later batch. Mixed was slower on both full batches in every paired repeat. Native still needed a shared teacher call on each full batch. These are local request times. Precomputation, model availability and CPU contention change the net price. The full stage records include native, timings for each forward and the original ablation-inclusive services.

@@ -1,0 +1,34 @@
+\section{What does one paired pilot tell a buyer about a batch?}\label{sec:grouped-fallback}
+The cost of a failed certificate depends on the service. If a buyer asks about 35 triples of the same seven files on one text, one dense teacher rerun resolves all remaining triples. Individual certificate counts price a service that pays separately for each failure. For a shared rerun we need the probability that \emph{every} request in the batch passes.
+
+Take a finite workload of $D$ equally weighted panels with $m$ requests each. Suppose a buyer knows the complete joint table for a single uniformly drawn request, but the panel labels have been lost. Write $(a,b,t,w)$ for the integer counts certified by mixed alone, pure alone, both, or neither. This is more information than one observed pilot response. What range of shared teacher calls is consistent with that whole table? Let $\Delta_k$ be pure calls minus mixed calls for $k$ distinct requests chosen uniformly within one random panel. A positive value favors mixed.
+
+\begin{thm}\label{thm:batch-tally}
+Put $M=\min\{D,a,\lfloor(a+t)/m\rfloor\}$. For integers $0\le x\le M$, set
+\[
+ i_x=\max\{x,mx-t\},\qquad s_x=a+w-i_x .
+\]
+The sharp upper endpoint of $D\Delta_m$ is
+\[
+ U(a,b,t,w)=\max_{0\le x\le M}
+ \left\{x-\left\lceil (b-(m-1)s_x)_+/m\right\rceil\right\}.
+\]
+The sharp lower endpoint is $-U(b,a,t,w)$. Both are attained by arrangements of the recorded cells into $D$ panels. For one request $\Delta_1=(a-b)/(Dm)$.
+\end{thm}
+\begin{proof}
+A positive panel passes every mixed request and contains a mixed-only cell. If there are $x$ such panels, their $mx$ entries use at least $i_x$ mixed-only cells. The remaining panels contain at most $s_x$ entries of types mixed-only or neither. A pure-only cell must share a panel with such an entry to avoid scoring $-1$. Each such entry can protect at most $m-1$ pure-only cells. At least the stated ceiling of negative panels is unavoidable.
+
+Conversely, give $x$ panels exactly $i_x$ mixed-only cells and $mx-i_x$ both cells, with a mixed-only cell in each. Distribute the remaining mixed-only and neither cells across as many other panels as possible. Fill those panels with pure-only cells up to capacity, pack excess pure-only cells into as few unprotected panels as possible, and use both cells to fill the rest. Exactly the stated minimum number of negative panels results, with at least $x$ positive panels. Maximizing proves sharpness. Exchanging the readers gives the lower endpoint.
+\end{proof}
+
+\paragraph{A sign the marginal rates erase.}
+The earlier four projection panels each contain 84 triples. Their observed paired tally $(8,6,322,0)$ favors mixed for one request by $1/168$ of a call. For a complete panel the same tally permits \emph{either reader} to save $3/4$ of a rerun. For example, allocate one mixed-only entry to each of three panels, and put all five remaining mixed-only and all six pure-only entries in the fourth. Moving one pure-only entry to each of the first three panels instead and putting all eight mixed-only and three remaining pure-only entries in the fourth attains the opposite endpoint. All spare slots receive both cells. The actual menu-to-panel association gives zero. These alternative associations are combinatorial completions of the tally; no model realization is assumed.
+
+\begin{figure}[ht]
+\centering\includegraphics[width=.98\columnwidth]{../research/prospective-audit/selfrun-common-input/single-probe-rosters/fallback.pdf}
+\caption{Exact partial identification with the four projection panels. Borders give the smallest and largest savings compatible with the pooled four-cell table at each integer batch size. The solid interior line uses the real grouping. Nine distinct requests are enough for the sharp lower bound to become negative; the observed curve reaches its maximum at eleven. The shaded envelope is an identification region, not a sampling interval.}\label{fig:batch-savings}
+\end{figure}
+
+Sharp identification may also succeed. The protocol fixed this calculation before the new publisher decisions in Section~\ref{sec:field-forecast}. For the 12 Pythia panels of four pairs, the new counts were $(1,0,47,0)$. Every arrangement implies savings of exactly $1/48$ for one request, $1/24$ for two distinct requests, and $1/12$ for the whole batch. Smol's 48 pairs all passed both readers, so its price was zero throughout. Each value agrees with direct enumeration from the labelled outcomes. At a fixed rerun price $F$ and known extra reader cost $c$, multiply the lower and upper bounds by $F$ and subtract $c$ to test whether mixed yields positive net saving. Latency changing with the unresolved candidates requires a separate measurement.
+
+The argument belongs to the tradition of sharp Boolean-event bounds \citep{pairedHailperin1965}. The artifact gives exact witness allocations at every reported batch size and checks the closed formula against 41,539 finite tallies. Appendix~\ref{sec:paired-pilot} treats random groups and repeated draws with a sharp paired two-request bound. Bounds for extrapolating a single reader's success moments already appear in \citet{beforeDewasurendra2026,beforeSingh2026}. Pooling a convenience sample of publishers does not estimate the deployment law.

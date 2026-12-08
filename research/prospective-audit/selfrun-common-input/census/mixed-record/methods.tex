@@ -1,4 +1,4 @@
-\section{How much uncertainty can a missing tail hide?}
+\section{How much uncertainty can a missing tail hide?}\label{app:older-controlled}
 Suppose a cache gives the teacher's head probabilities exactly. On each remaining token it gives a range \([\ell_i,u_i]\), and the tail masses sum to \(M\). Let \(c_i=u_i-\ell_i\), \(A=\sum_i c_i\), and \(B=M-\sum_i\ell_i\), with \(0\le B\le A\). For a fixed candidate pair sort the tail in decreasing order of \(d_i=\log q_{b,i}-\log q_{a,i}\), breaking ties arbitrarily. Write \(a_j=\sum_{i\le j}c_i\).
 \begin{prop}\label{prop:tailwidth}
 Put \(f(s)=\min\{s,A-s,B,A-B\}\). The exact width of the possible KL difference for this pair is

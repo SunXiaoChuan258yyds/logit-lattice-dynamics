@@ -1,6 +1,6 @@
 # 量化候选公布之前，教师缓存应保存什么？
 
-当前研究比较真实词元位图、原生量化网格及双字段混合缓存。正文给出普遍信息序、八个真实菜单的同字节不可能性证明，以及事前登记的 Gemma 七文件采购与本机请求计时。在仓库根目录运行 `python -I -S -B research/prospective-audit/selfrun-common-input/tables.py` 可复算核心表。[英文论文](../../paper/main.pdf) · [中文报告](中文报告.pdf) · [数据与复算说明](selfrun-common-input/REPORT.md)
+在同一冻结 Transformer 主干上拟合的两个共享输出头，能产生相同的纯缓存文件却翻转真实量化候选的赢家。对随后登记的两套公开发布库，预测性采购认证了 96/96 项，常买纯缓存认证 95/96 项；按文档预测严格收益为 19/24，弱于常负基线 23/24。新定理给出单次配对统计对整批教师回退节约的精确约束。在旧四个面板上，单次统计允许两种相反的整批价格，实际分组打平。在仓库根目录运行 `python -I -S -B research/prospective-audit/selfrun-common-input/tables.py` 可复算核心表。[英文论文](../../paper/main.pdf) · [中文报告](中文报告.pdf) · [详细实测与复算](selfrun-common-input/REPORT.md)
 
 ## 上一份 22 页冻结稿
 

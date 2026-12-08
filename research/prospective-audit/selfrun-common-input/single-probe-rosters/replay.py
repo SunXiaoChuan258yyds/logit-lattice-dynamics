@@ -67,6 +67,7 @@ def calculate():
 
 
 def report(data):
+    print("## Sharp fallback savings at observed paired single-menu tallies\n")
     print("| Frame | D | m | One-probe tally (mixed only, pure only, both, neither) | Batch | Sharp call savings | Measured | Pooled iid |")
     print("|---|---:|---:|---|---:|---:|---:|---:|")
     for t,v in data["frames"].items():

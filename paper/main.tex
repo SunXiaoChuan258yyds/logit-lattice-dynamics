@@ -1,6 +1,6 @@
 \documentclass{article}
 \usepackage{microtype,graphicx,subcaption,booktabs}
-\usepackage{flushend}
+\usepackage{flushend,alphalph}
 \usepackage{xurl,hyperref}
 \usepackage{icml2027}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
@@ -38,10 +38,17 @@ The measurements show when a compressed teacher record can change a quantization
 \section*{AI Disclosure Statement}
 OpenAI Codex agents contributed to research ideation, mathematical derivations, literature search, experiment design, implementation, execution, numerical analysis, and manuscript drafting. Independent agent passes, deterministic calculations and held-out measurements were used to check the results. Model outputs were not used as training labels or as a scoring judge. No claim of human validation is made.
 \bibliographystyle{icml2027}
-\bibliography{../refs,../refs-conference,../refs-native,../refs-decision,../refs-strong,../refs-complexity,../refs-ranking,../refs-transfer,../refs-market,../research/verification-cost/signature/refs,../research/prospective-audit/refs}
+\bibliography{../refs,../refs-conference,../refs-native,../refs-decision,../refs-strong,../refs-complexity,../refs-ranking,../refs-transfer,../refs-market,../research/verification-cost/signature/refs,../research/prospective-audit/refs,../research/prospective-audit/selfrun-common-input/before-menu/refs}
 \flushcolsend\clearpage\raggedcolsend
 \appendix
+\renewcommand{\thesection}{\AlphAlph{\value{section}}}
 \onecolumn
+\input{../research/prospective-audit/selfrun-common-input/shared-head/appendix}
+\input{../research/prospective-audit/selfrun-common-input/before-menu/main}
+\input{../research/prospective-audit/selfrun-common-input/census/mixed-record/methods}
+\input{../research/prospective-audit/selfrun-common-input/experiment}
+\input{../research/prospective-audit/selfrun-common-input/census/results}
+\input{../research/prospective-audit/selfrun-common-input/heldout-layout/results}
 \input{../research/prospective-audit/selfrun-common-input/census/mixed-record/appendix}
 \input{../research/prospective-audit/selfrun-common-input/service-trial/appendix}
 \input{../research/prospective-audit/selfrun-common-input/main-theory}\label{app:catalogue}
