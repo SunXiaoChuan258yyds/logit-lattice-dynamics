@@ -48,7 +48,7 @@ def grab():
                           reference_metadata=docs,original_board=rows))
  web=json.loads(proxytext('results.json'));assert web['updated']=='2026-11-21' and len(web['entries'])==141
  save("november.json",web)
- js=proxytext('leaderboard.js');(HERE/'snapshot-info.json').exists()
+ js=proxytext('leaderboard.js')
  save("snapshot-info.json",dict(origin=SITE+'results.json',retrieval="public reader relay; direct host TLS negotiation failed",
                                scoring_javascript=SITE+'leaderboard.js',retrieved_js_text_sha256=dig(js.encode()),
                                hf_declared_license=files['LICENSE.md']['golden_tools_leaderboard_license'],
