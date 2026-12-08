@@ -1,0 +1,1450 @@
+{
+  "oracle": {
+    "compile_flags": [
+      "clang",
+      "-target",
+      "x86_64-pc-windows-msvc",
+      "-nostdinc",
+      "-ffreestanding",
+      "-fno-exceptions",
+      "-fno-rtti",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-O1",
+      "-c",
+      "score.cpp",
+      "-o",
+      "score.obj"
+    ],
+    "compiler_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "compiler_version": "0.13.0",
+    "dll_sha256": "49b9a940d370366d4b9614a18b2cc1843e631f0d8fb6acbcc49e49742d055e8b",
+    "link_flags": [
+      "lld-link",
+      "/dll",
+      "/noentry",
+      "/nodefaultlib",
+      "/timestamp:0",
+      "/export:reference_score",
+      "/export:sparse_score",
+      "/out:score.dll",
+      "score.obj"
+    ],
+    "scorer_source_sha256": "3d4b1172748f239f497644d45ef1e2a79029b2870830fc5915c546ce81f3d8e2",
+    "source_sha256": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+    "translation_unit_sha256": "6986497675eebfdd970dacd2d46a680bbc8756b709872a1311474f0dc29f25e0",
+    "ucrt_sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+  },
+  "panels": [
+    {
+      "directory": 76,
+      "group_range": {
+        "active_fraction": [
+          0.0010671713917525772,
+          0.052553157216494846
+        ],
+        "effective": [
+          2488,
+          70470
+        ],
+        "full": [
+          2497,
+          161927
+        ],
+        "raw": [
+          993360,
+          993360
+        ]
+      },
+      "groups": [
+        {
+          "active_fraction": 0.027899484536082476,
+          "bytes": {
+            "effective": 40534,
+            "full": 97505,
+            "raw": 993360
+          },
+          "chunk": 360,
+          "rows": [
+            {
+              "active": 10973,
+              "position": 633,
+              "score_sha256": [
+                "04ddea2b4750431ecef86bdf1d5e2fa8ab494185faabc5273f7e7286f9ea681d",
+                "02a69fdd1ae4e20fca120db2964b4ba67eb518893223a7afa86c3df930283b08"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 68602677404,
+                "last": 68603174051,
+                "sha256": "8c10c26982149e9970ede26c3ee9f302707fc7d875592ddbdd7e8b42f8fa0a24"
+              },
+              "target": 62108
+            },
+            {
+              "active": 2883,
+              "position": 742,
+              "score_sha256": [
+                "d2fd5f47771afb79595015870b40b8efebc19278acd386b0d92f19e9cab385c1",
+                "b846c04933ec083c919bbca883714ac58216c2cf919fa7e4d36daed8e48a91c2"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 68656812036,
+                "last": 68657308683,
+                "sha256": "9778d942fa05bab1ae40f925a66d458971eedcb767e051907c9b56e947d1a906"
+              },
+              "target": 847
+            }
+          ],
+          "tokens": {
+            "bytes": 3072,
+            "first": 1105940,
+            "last": 1109011,
+            "sha256": "518f66fc13f53ed30494e5211632ab0919ad8d3cbc77b52bd2d0c1aedd2e28d4"
+          }
+        },
+        {
+          "active_fraction": 0.0010671713917525772,
+          "bytes": {
+            "effective": 2488,
+            "full": 2497,
+            "raw": 993360
+          },
+          "chunk": 336,
+          "rows": [
+            {
+              "active": 437,
+              "position": 541,
+              "score_sha256": [
+                "f14fa7c5538537dc06f8924e479c63b2fc12c5c41764721e1885590b01c5ce2b",
+                "4e6e711198d5d6a0cf249f2947cf544516898880b789d7731f2295eb66b7da05"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 63991797372,
+                "last": 63992294019,
+                "sha256": "20880dce65e916e8a6b2d8ebe53bb681894b54400b05edfc03a6dc2f09ef0878"
+              },
+              "target": 24
+            },
+            {
+              "active": 93,
+              "position": 711,
+              "score_sha256": [
+                "8e745275486c3a1bed776f0cecedcb9c6e60d4cbd28558b276ad1e3d39d27d33",
+                "01d2a20b2632a0ded8d8ad70c3df1c68a5628d8fae3a7fb22d6ae8bb089201b1"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 64076227532,
+                "last": 64076724179,
+                "sha256": "a85909fd3669ffe50aa41c6ec549a5483da3a762306fbc8a52599ca387038278"
+              },
+              "target": 24
+            }
+          ],
+          "tokens": {
+            "bytes": 3072,
+            "first": 1032212,
+            "last": 1035283,
+            "sha256": "3fbf977926022cfc7d1d1429f8f4fde8a167e8ff71ba97ab81bb07488ab143fa"
+          }
+        },
+        {
+          "active_fraction": 0.015339078608247422,
+          "bytes": {
+            "effective": 22284,
+            "full": 28602,
+            "raw": 993360
+          },
+          "chunk": 306,
+          "rows": [
+            {
+              "active": 7149,
+              "position": 400,
+              "score_sha256": [
+                "da58fbdb3c0e466d07f4f7ceedd7f9246ca31a0c36f27bd9b38c3b2812876283",
+                "9fb5e9e1a31e5752cd552e7b1a8bb7e32470038db3b99125d8df3765202bdc5c"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 58215284484,
+                "last": 58215781131,
+                "sha256": "6765e02bf220e1fe94d058f83cc6b109f5282b239b2ed77a72f0e739d9a7ed11"
+              },
+              "target": 1116
+            },
+            {
+              "active": 469,
+              "position": 523,
+              "score_sha256": [
+                "c91810e42a1ef21ba15ae7fb8e7f5e9d8db3773f79a0351d7f8239069f7759eb",
+                "e4d9ed3711ffbec9261b7bb1adebab04f77dd8e51667d6328fe5ed5a80ca3d60"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 58276372188,
+                "last": 58276868835,
+                "sha256": "82c64bf56b4ab85c01261cd8701cc55aa6c13a6fcd6b509c8d9338118c23978d"
+              },
+              "target": 31
+            }
+          ],
+          "tokens": {
+            "bytes": 3072,
+            "first": 940052,
+            "last": 943123,
+            "sha256": "9c29764d947e7d865e2c6067333a8c98df1668dc076eb381f15f2f6edf2763b1"
+          }
+        },
+        {
+          "active_fraction": 0.052553157216494846,
+          "bytes": {
+            "effective": 70470,
+            "full": 161927,
+            "raw": 993360
+          },
+          "chunk": 198,
+          "rows": [
+            {
+              "active": 13251,
+              "position": 618,
+              "score_sha256": [
+                "bea5e73cbacc018f08f16b409f8bbd0bf9e7a7b741174f6679ce5e3fda6aaa62",
+                "37c2e6d13d7d86fdfa1dbdaf3197b267984b29f03e3c433075c8deaf00586b09"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 37780205876,
+                "last": 37780702523,
+                "sha256": "6cdac0060334fcc7a50077e2e88bbcfff8409122aff6ab495e7a6a4007b8344c"
+              },
+              "target": 31433
+            },
+            {
+              "active": 12849,
+              "position": 628,
+              "score_sha256": [
+                "f7079c8dfe35b6960b187a0a8b3d88d7d49d116b3ab58cc60943491b2a6ed284",
+                "92f52fa1e537c6e866c37960bfe11f219e4a5e6fdbf8bff170b87a424c1362a1"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 37785172356,
+                "last": 37785669003,
+                "sha256": "376689f593a9c39dc6f6dec2639bdde16d93c5e60e40808d88e94d0691bfc5ff"
+              },
+              "target": 23225
+            }
+          ],
+          "tokens": {
+            "bytes": 3072,
+            "first": 608276,
+            "last": 611347,
+            "sha256": "9f6beabd9b752605038a63d8ba8c5a69a698bf3d546b7c5330a059b0b8f0dac9"
+          }
+        }
+      ],
+      "object_sha": "29f0c37871fb7fba4bb284423b524f660f9893f16f208a87458a416fa5c04f7a",
+      "panel_sha256": {
+        "effective": "d4429346dbcf815d0e2fc34f7ea0b6bd0bd40f0e321dc2f1363f6e372c308ffa",
+        "full": "795ed65338a85ddde2ea2f83d67beb22e022cd592246d35519c3ff489a980e2b",
+        "raw": "f274f540843427e319ed899db8a4982d49550235a642feecd16d46aede6f0292"
+      },
+      "repo": "eaddario/Qwen3.5-9B-GGUF",
+      "stats": {
+        "active_fraction": 0.02421472293814433,
+        "effective": 135852,
+        "full": 290607,
+        "net": {
+          "1": -3954613,
+          "16": -1633288,
+          "4": -3490348
+        },
+        "positive_from": 27,
+        "raw": 3973516,
+        "symmetric_net": {
+          "1": 309510,
+          "16": 2630835,
+          "4": 773775
+        }
+      }
+    },
+    {
+      "directory": 76,
+      "group_range": {
+        "active_fraction": [
+          0.011504504145408163,
+          0.13010702327806123
+        ],
+        "effective": [
+          7298,
+          58252
+        ],
+        "full": [
+          8984,
+          89220
+        ],
+        "raw": [
+          401488,
+          401488
+        ]
+      },
+      "groups": [
+        {
+          "active_fraction": 0.011504504145408163,
+          "bytes": {
+            "effective": 7298,
+            "full": 8984,
+            "raw": 401488
+          },
+          "chunk": 302,
+          "rows": [
+            {
+              "active": 829,
+              "position": 571,
+              "score_sha256": [
+                "04f39057cfb80e4151196e30a0be7ff7b055f11f4948087f0ca1f95a1b408843",
+                "b983c938a5d5759230c603ab7e1c5079703010a402c9aaf3609a5c1246c6cd81"
+              ],
+              "source": {
+                "bytes": 200712,
+                "first": 23254242428,
+                "last": 23254443139,
+                "sha256": "773d24c8a623e30d50e754316d77a52d93e686422cda9a18dca1910db0440487"
+              },
+              "target": 422
+            },
+            {
+              "active": 1480,
+              "position": 680,
+              "score_sha256": [
+                "94aebf0ca6a90135baf2df537a38aa6c82e0628bf392eab6e2fdc65db8cd85f1",
+                "5c92c43c5843499d4a9c1cad0bc7995d4888ebb081ada7390e10dba9862c7094"
+              ],
+              "source": {
+                "bytes": 200712,
+                "first": 23276120036,
+                "last": 23276320747,
+                "sha256": "eae9fca4579abed1d604da62fdc93599dc95e219853436263b1dc38ea7b8d522"
+              },
+              "target": 520
+            }
+          ],
+          "tokens": {
+            "bytes": 3072,
+            "first": 927764,
+            "last": 930835,
+            "sha256": "4883d70ba598e15609ad9e21c434083b1cfe2002e6977445ef0ff1742a44b1d4"
+          }
+        },
+        {
+          "active_fraction": 0.11270826690051021,
+          "bytes": {
+            "effective": 52055,
+            "full": 71761,
+            "raw": 401488
+          },
+          "chunk": 317,
+          "rows": [
+            {
+              "active": 15345,
+              "position": 660,
+              "score_sha256": [
+                "6020a1a0dd5ccaaf7724a6f4b43ec2a4345ee57d98e72aa93da08fd880a6744a",
+                "2d0118c73ca6567f0862fe762ada4dbda73047ff396d6a0e165e0a0e6d6a8b0e"
+              ],
+              "source": {
+                "bytes": 200712,
+                "first": 24425196236,
+                "last": 24425396947,
+                "sha256": "9442b8f8c848801a727b15e8c83c09cd6e4f4fc2d702ff0e213684ad1375c670"
+              },
+              "target": 578
+            },
+            {
+              "active": 7276,
+              "position": 695,
+              "score_sha256": [
+                "9d2b07148fa868dcf0d0a8030c3109f75490126eb5948f78a30213d197359164",
+                "1208999190b660d280c251bf63e4d446eaa61b13e6fb2c129aae6c3042c6587d"
+              ],
+              "source": {
+                "bytes": 200712,
+                "first": 24432221156,
+                "last": 24432421867,
+                "sha256": "8028b9a5c1d152f84c8a8c2ff1ef2dd86568b74d3d6db55b75b43606bfe205bf"
+              },
+              "target": 426
+            }
+          ],
+          "tokens": {
+            "bytes": 3072,
+            "first": 973844,
+            "last": 976915,
+            "sha256": "d22b7209cc857cec48419abcf7d7bc4007887b1fe1e0101fc2c0af85d6c3e641"
+          }
+        },
+        {
+          "active_fraction": 0.023880939094387755,
+          "bytes": {
+            "effective": 13746,
+            "full": 20392,
+            "raw": 401488
+          },
+          "chunk": 230,
+          "rows": [
+            {
+              "active": 939,
+              "position": 506,
+              "score_sha256": [
+                "8abe97b2e6fead567e3328736d5fea0ab79d078d337e62789f6437708f95ab1d",
+                "32b5f144b2d4c37ee8ebd52cebc5ad319274c539d9d271cf36dd448b53e2afb7"
+              ],
+              "source": {
+                "bytes": 200712,
+                "first": 17706362036,
+                "last": 17706562747,
+                "sha256": "407f5010602d092cf09eb1c03dca5815b44fde762a8ea6c889423fdb9fd53a85"
+              },
+              "target": 42640
+            },
+            {
+              "active": 3854,
+              "position": 622,
+              "score_sha256": [
+                "ecbf5d79251fbcea7c61e9f5c94dbfbc380a6d8bf0635b4ff3b0f7c687d72a44",
+                "634efd34a1b9ce82e9fcd096feafed85964f03edb81403da88ac37eba1cf3522"
+              ],
+              "source": {
+                "bytes": 200712,
+                "first": 17729644628,
+                "last": 17729845339,
+                "sha256": "4d8cea7ef58d8885c242fe18cca317681bde5fb8cf41dc265f94b1855e408e1e"
+              },
+              "target": 662
+            }
+          ],
+          "tokens": {
+            "bytes": 3072,
+            "first": 706580,
+            "last": 709651,
+            "sha256": "d1fe8fbf4fc5785ded67d2b62e85672769541dd8d822f13164d342be30bc0257"
+          }
+        },
+        {
+          "active_fraction": 0.13010702327806123,
+          "bytes": {
+            "effective": 58252,
+            "full": 89220,
+            "raw": 401488
+          },
+          "chunk": 239,
+          "rows": [
+            {
+              "active": 18753,
+              "position": 446,
+              "score_sha256": [
+                "ec2abcf430f0ad4fbd1c500cb97f9b07d9c63ddd661ad61b088fd0f017ea10dc",
+                "cbbed9968538eb36fabd442f19ba4ad432469529e897c587144fe1655520da05"
+              ],
+              "source": {
+                "bytes": 200712,
+                "first": 18386173580,
+                "last": 18386374291,
+                "sha256": "a03f12b1a2f1d8e60f90a1f00383a2d63bc960ef827c428e100861e7b940f575"
+              },
+              "target": 2515
+            },
+            {
+              "active": 7360,
+              "position": 550,
+              "score_sha256": [
+                "3f44cfb3f401225e3a9973abb7d74fc340a1dffb63dd666d2ea251c2911cec38",
+                "c625efb1a9cecdc4bc74dc86875984c94968bf37bf2ee6534d18e9c2cbecb85c"
+              ],
+              "source": {
+                "bytes": 200712,
+                "first": 18407047628,
+                "last": 18407248339,
+                "sha256": "557b97f5418d9277c1a3b74093d66d8429e928aea77417d58c1a85f5befbc462"
+              },
+              "target": 330
+            }
+          ],
+          "tokens": {
+            "bytes": 3072,
+            "first": 734228,
+            "last": 737299,
+            "sha256": "9b349650ea87014770526039390249a01e7de4c93cbb2b21b275ce28cf9b33cb"
+          }
+        }
+      ],
+      "object_sha": "57a822d9464e7d5cf600bf914065cb083783e20355f566609d0e2e0059b13e4f",
+      "panel_sha256": {
+        "effective": "3d1c1dadbe4e1fa94cb985fa7e07d8b2a0c214166c5857f5391ddab16ecad2b6",
+        "full": "1df6e80ca2047638432ad376ecf0926166e142ef4436d9faa953234f73c8e9c3",
+        "raw": "a07bc80d946a9089bb5650249e8406c7d16b5176d745d9f58117d23575f6fd42"
+      },
+      "repo": "eaddario/granite-4.1-8b-GGUF",
+      "stats": {
+        "active_fraction": 0.06955018335459184,
+        "effective": 131427,
+        "full": 190433,
+        "net": {
+          "1": -1678449,
+          "16": -793359,
+          "4": -1501431
+        },
+        "positive_from": 30,
+        "raw": 1606028,
+        "symmetric_net": {
+          "1": 118012,
+          "16": 1003102,
+          "4": 295030
+        }
+      }
+    },
+    {
+      "directory": 76,
+      "group_range": {
+        "active_fraction": [
+          0.0032329559326171875,
+          0.022153854370117188
+        ],
+        "effective": [
+          6595,
+          33438
+        ],
+        "full": [
+          7076,
+          40964
+        ],
+        "raw": [
+          1048656,
+          1048656
+        ]
+      },
+      "groups": [
+        {
+          "active_fraction": 0.011251449584960938,
+          "bytes": {
+            "effective": 19795,
+            "full": 22350,
+            "raw": 1048656
+          },
+          "chunk": 86,
+          "rows": [
+            {
+              "active": 1828,
+              "position": 458,
+              "score_sha256": [
+                "229f37b8957f073d7b055627b6fffa3d3a799e851f2109222023143334849382",
+                "15f78613d9134235d833b4224ea6c98780711788a936188b2fab954858f0fec1"
+              ],
+              "source": {
+                "bytes": 524296,
+                "first": 17309239220,
+                "last": 17309763515,
+                "sha256": "71bf52bc327c62f03306f37a2e47c18245b4b4a959769a299b2a7a0c11a191b3"
+              },
+              "target": 2299
+            },
+            {
+              "active": 4071,
+              "position": 612,
+              "score_sha256": [
+                "4b98204b1a119dd29ddb89f65fc254b40cf5f8781c766759183dd4763930f8cb",
+                "5a26688403dce17c3a0ce454f962be97348b4a573ccb36bf279a31cf05ed1df5"
+              ],
+              "source": {
+                "bytes": 524296,
+                "first": 17389980804,
+                "last": 17390505099,
+                "sha256": "be9391855ec236ca4efadec46518ba8159e5273e96eb3aad4575733062e9d3b0"
+              },
+              "target": 1031
+            }
+          ],
+          "tokens": {
+            "bytes": 3072,
+            "first": 264212,
+            "last": 267283,
+            "sha256": "9b48c1419db9f63afa6c95af73197764e0f7d06751da4ec3cab2de2b6362b563"
+          }
+        },
+        {
+          "active_fraction": 0.022153854370117188,
+          "bytes": {
+            "effective": 33438,
+            "full": 40964,
+            "raw": 1048656
+          },
+          "chunk": 179,
+          "rows": [
+            {
+              "active": 11568,
+              "position": 405,
+              "score_sha256": [
+                "a1de1be042880854d489225b511eeb18aadbd0f14db9e460a0b0b23dfc7d5673",
+                "3019c8baa47b0c8ba6a6229849de16a6c9eee04b7ff3a5deea5a60de0e6776d7"
+              ],
+              "source": {
+                "bytes": 524296,
+                "first": 35956350756,
+                "last": 35956875051,
+                "sha256": "7fa9e44cbe8c4fb656a98c3124dba32dec99fd0f911fef9a9370fcd56ecff1e1"
+              },
+              "target": 4241
+            },
+            {
+              "active": 47,
+              "position": 676,
+              "score_sha256": [
+                "210ff438df1f00502c9a16235c8a41d0f8e73fa46672a9e29d0ab602720b87b2",
+                "5af7196a4f4765f5714f5e61cdec865dc5a431878c39decb0230aa8e9044abb8"
+              ],
+              "source": {
+                "bytes": 524296,
+                "first": 36098434972,
+                "last": 36098959267,
+                "sha256": "17a2ce27d8dc2dc44a0801748c7f47389362f888491f488fdc2676aaebe7198c"
+              },
+              "target": 783
+            }
+          ],
+          "tokens": {
+            "bytes": 3072,
+            "first": 549908,
+            "last": 552979,
+            "sha256": "555f516e17ade2ced40ca306ded4166ff16a0602fb745039c54939c52c746f2c"
+          }
+        },
+        {
+          "active_fraction": 0.0032329559326171875,
+          "bytes": {
+            "effective": 6595,
+            "full": 9484,
+            "raw": 1048656
+          },
+          "chunk": 73,
+          "rows": [
+            {
+              "active": 708,
+              "position": 659,
+              "score_sha256": [
+                "ac263472e5a30c686ba5ec6cc9c94f8438f38524dfa06fd1428c2dbcf81b2826",
+                "3462a0858294aa865304f16da2cc4a2bd259c37d55162ec58866659e1b10ed38"
+              ],
+              "source": {
+                "bytes": 524296,
+                "first": 14804152932,
+                "last": 14804677227,
+                "sha256": "e3cd72ef680766f2ab8973feb6b68e34a1045f0fc2addc1f3617997b71e9b2fe"
+              },
+              "target": 15687
+            },
+            {
+              "active": 987,
+              "position": 762,
+              "score_sha256": [
+                "196eac38fefe40362220c44ebf6c269a3f1c2d279cdcdca12745f8af59e374b8",
+                "c3baead1ee01d62f0598bc2c510e73dbc4ad3a986207a6c5fdb511f1089dea22"
+              ],
+              "source": {
+                "bytes": 524296,
+                "first": 14858155420,
+                "last": 14858679715,
+                "sha256": "f879cb2cd84fa33c35be6276010bf3c17fe43da2df202c7ed980af4b6fd7fa9e"
+              },
+              "target": 531
+            }
+          ],
+          "tokens": {
+            "bytes": 3072,
+            "first": 224276,
+            "last": 227347,
+            "sha256": "2d4330bb9053ff2867bb4298073f57ca7eeb0e3e51f5539e64b3e162a4e25da4"
+          }
+        },
+        {
+          "active_fraction": 0.00323486328125,
+          "bytes": {
+            "effective": 6808,
+            "full": 7076,
+            "raw": 1048656
+          },
+          "chunk": 146,
+          "rows": [
+            {
+              "active": 263,
+              "position": 398,
+              "score_sha256": [
+                "7b0d6d3e6e7e443073cf818a38801d3f09c02063c07be61bc6dbbb28c73e9f16",
+                "f7e433b8b3d9a752044364f1727779f089730ca04f72b5f7b29812cfaee18410"
+              ],
+              "source": {
+                "bytes": 524296,
+                "first": 29326103540,
+                "last": 29326627835,
+                "sha256": "466f825defba746c85ffdd7601893adeffdcbe44cc2d802cfba9a3c0ba4847eb"
+              },
+              "target": 496
+            },
+            {
+              "active": 1433,
+              "position": 595,
+              "score_sha256": [
+                "209317df4a8a2dae960100e042525f86ecc3e5ea3664335f6dcac1bbc8fe7a8f",
+                "2c7585e3914961e32587eddc52b2e05f7e6ed3fcb1089320ed02cdb8a82390b9"
+              ],
+              "source": {
+                "bytes": 524296,
+                "first": 29429389852,
+                "last": 29429914147,
+                "sha256": "d0651d56bc494807ace39e8878dbb5371daecb532bf7ed020dceca1f8c5258f9"
+              },
+              "target": 544
+            }
+          ],
+          "tokens": {
+            "bytes": 3072,
+            "first": 448532,
+            "last": 451603,
+            "sha256": "b65ecaae2c47805a8b778375c8f56002c616fa46685076c4de92bf7543b8adea"
+          }
+        }
+      ],
+      "object_sha": "1e8f6ec6370f9c1d89e16fdbd93cb4d23a4f9bc25a5b133559fc3972dc5712fe",
+      "panel_sha256": {
+        "effective": "dd778d20a1329084450bc60bfa9f4bf766ca752bcf349bba3ef1da88ca3be36c",
+        "full": "bb6f5fd5e2b0cf1694b6424acb370c5774b2bf99c585e8783d3189eeb33e9fce",
+        "raw": "ae95dd8ea3bc6aeb0ae38bda46a85d458c7499eb9ae81300ead9c05bf5fff967"
+      },
+      "repo": "eaddario/gemma-4-26B-A4B-it-GGUF",
+      "stats": {
+        "active_fraction": 0.009968280792236328,
+        "effective": 66712,
+        "full": 79950,
+        "net": {
+          "1": -4248174,
+          "16": -4049604,
+          "4": -4208460
+        },
+        "positive_from": 322,
+        "raw": 4194700,
+        "symmetric_net": {
+          "1": 26476,
+          "16": 225046,
+          "4": 66190
+        }
+      }
+    },
+    {
+      "directory": 76,
+      "group_range": {
+        "active_fraction": [
+          0.02696868615934627,
+          0.05376779558222676
+        ],
+        "effective": [
+          38050,
+          65433
+        ],
+        "full": [
+          70733,
+          152023
+        ],
+        "raw": [
+          1002576,
+          1002576
+        ]
+      },
+      "groups": [
+        {
+          "active_fraction": 0.04803410686925434,
+          "bytes": {
+            "effective": 54795,
+            "full": 72387,
+            "raw": 1002576
+          },
+          "chunk": 169,
+          "rows": [
+            {
+              "active": 21957,
+              "position": 680,
+              "score_sha256": [
+                "34e07ef3d99615224d02dc4066d89b568536d4fd0d6b18ccc7934ef100bd3930",
+                "24bb9dcf5f41309287c27f15fa0271992b96c0f4a741828a09264ee998b08742"
+              ],
+              "source": {
+                "bytes": 501256,
+                "first": 43373304332,
+                "last": 43373805587,
+                "sha256": "59927c8b060479bd1303b01cc77b32e49fb43c6495240d3353c0e2d157675e8c"
+              },
+              "target": 45346
+            },
+            {
+              "active": 2120,
+              "position": 845,
+              "score_sha256": [
+                "b1ab830a8312783bdaa9be8698929d16ef9111bb6065751fe60158acd024870e",
+                "3f4cc921208619cbbe8d0b79e81e55629d5dd4c27bb383eca728cd6054bb3321"
+              ],
+              "source": {
+                "bytes": 501256,
+                "first": 43456011572,
+                "last": 43456512827,
+                "sha256": "eaf1490b38aaf53682bccf1cefdf3a1a9b3bd5860e158f8f4321b9b61ffa668c"
+              },
+              "target": 2558
+            }
+          ],
+          "tokens": {
+            "bytes": 4096,
+            "first": 692244,
+            "last": 696339,
+            "sha256": "1095de99156c7f6e7f40ff3781b1661dc68d359105b4680d77f6463e3b758ffc"
+          }
+        },
+        {
+          "active_fraction": 0.05116229890194075,
+          "bytes": {
+            "effective": 65433,
+            "full": 152023,
+            "raw": 1002576
+          },
+          "chunk": 232,
+          "rows": [
+            {
+              "active": 3223,
+              "position": 649,
+              "score_sha256": [
+                "529ff44e4ac01caa8d3765c129b059376460ab01b731c8736defb907f783b00d",
+                "8993144c1fba72c8099c4d1db27fe661f99b48e36751b2f26c92395f64a9ee46"
+              ],
+              "source": {
+                "bytes": 501256,
+                "first": 59494699804,
+                "last": 59495201059,
+                "sha256": "14b57c2c9d0bb990565a3d6cf5d2781b5d5d3691659ded53bbc30ba415165b96"
+              },
+              "target": 3544
+            },
+            {
+              "active": 22422,
+              "position": 857,
+              "score_sha256": [
+                "4f48525229f258eec8426152e6c33e5e598125d458d570a8b8d53520ad742c19",
+                "661a6ce287abfee2b7a0f033b13996ee2a84fe90b85f999ce20653017517202b"
+              ],
+              "source": {
+                "bytes": 501256,
+                "first": 59598961052,
+                "last": 59599462307,
+                "sha256": "e97b3b3f3b7f00d0e80de5240a5e83b7ec51b0bfc07eed4212eac388c3cdd748"
+              },
+              "target": 50581
+            }
+          ],
+          "tokens": {
+            "bytes": 4096,
+            "first": 950292,
+            "last": 954387,
+            "sha256": "2537919a92412dbfe6bd0f549545b829bfba4abfc6f860135971546379904cbd"
+          }
+        },
+        {
+          "active_fraction": 0.05376779558222676,
+          "bytes": {
+            "effective": 62200,
+            "full": 137182,
+            "raw": 1002576
+          },
+          "chunk": 80,
+          "rows": [
+            {
+              "active": 12254,
+              "position": 777,
+              "score_sha256": [
+                "1e592718e16cbcf9035dc07ea78954638664ecdfdaadf7390107ea97967b06e9",
+                "dc4899a8711dab0102deeb9e091fccefa5a817c51dc1b9b6ba4af0d1fdc96499"
+              ],
+              "source": {
+                "bytes": 501256,
+                "first": 20625304540,
+                "last": 20625805795,
+                "sha256": "31ea965790f0e3e0f8622c9f14f17489aae107b73d75f8f909462e1e5cd5a63b"
+              },
+              "target": 4782
+            },
+            {
+              "active": 14697,
+              "position": 828,
+              "score_sha256": [
+                "0e85956d1efc78ccd1cc8170522de078d463c265e77a9a0edf43a4825f194d1f",
+                "5d849092e510ce0b65200d2b476527c786aefbe675b7ff9dfb440582018f4b3b"
+              ],
+              "source": {
+                "bytes": 501256,
+                "first": 20650868596,
+                "last": 20651369851,
+                "sha256": "a261fedc88577268de6ba5bc10807df8123124ad42e37c4d72a196f3bde8e4bb"
+              },
+              "target": 81207
+            }
+          ],
+          "tokens": {
+            "bytes": 4096,
+            "first": 327700,
+            "last": 331795,
+            "sha256": "4e0b873712d0dd163b20dd0511bdb51cf9a5a80a7519a355d439ad21ea2ca1ac"
+          }
+        },
+        {
+          "active_fraction": 0.02696868615934627,
+          "bytes": {
+            "effective": 38050,
+            "full": 70733,
+            "raw": 1002576
+          },
+          "chunk": 268,
+          "rows": [
+            {
+              "active": 5672,
+              "position": 600,
+              "score_sha256": [
+                "a07e644c5237964d5caaa059594945ab9de868912365253fa154a202a03d93e9",
+                "1bf455b851ca6d888267a2812dcf58e2d82f434f11bf8456dbc4783dd78aa260"
+              ],
+              "source": {
+                "bytes": 501256,
+                "first": 68691243636,
+                "last": 68691744891,
+                "sha256": "8e6512abbf58368bd7e7e3ae881992e984fc391f93d5bc641a5cb65640ede624"
+              },
+              "target": 17059
+            },
+            {
+              "active": 7846,
+              "position": 889,
+              "score_sha256": [
+                "85a55ff9efcff4357e1f1071b53659055c9e71c0f51d4f4899eeeb070b8d42b7",
+                "cfc0064dd15824337e7a1b1896fa8a6a768a808bead5e5e59be33c998ea3a9d5"
+              ],
+              "source": {
+                "bytes": 501256,
+                "first": 68836106620,
+                "last": 68836607875,
+                "sha256": "573663ed6ea85012d7fa988cc5469c677788b9e94cb076a966b1fff3e5b32a29"
+              },
+              "target": 11720
+            }
+          ],
+          "tokens": {
+            "bytes": 4096,
+            "first": 1097748,
+            "last": 1101843,
+            "sha256": "9c21e25666df17d78d58ce5f76f238e9298ee2a6e1c52bf2af33af2a0a3b3392"
+          }
+        }
+      ],
+      "object_sha": "7659c983961fcc16760872b8abf340b9b852c62a489624f24e08795d001e320f",
+      "panel_sha256": {
+        "effective": "c6a2ef3387c274df783f21f9205cf6b6f9d880d9ff1e76e605d746e28a85a6b8",
+        "full": "d5506f10fa29c8eb6163127d19a86b07cdf4187bf41e154c76b444d7ab84cbe8",
+        "raw": "6062b299caf139233775903c8e275ed87a96f85aa3da905053909f31779c135d"
+      },
+      "repo": "eaddario/K2-Horizon-MoVA-36B-A4B-GGUF",
+      "stats": {
+        "active_fraction": 0.04498322187819203,
+        "effective": 220554,
+        "full": 432401,
+        "net": {
+          "1": -4019087,
+          "16": -841382,
+          "4": -3383546
+        },
+        "positive_from": 20,
+        "raw": 4010380,
+        "symmetric_net": {
+          "1": 423694,
+          "16": 3601399,
+          "4": 1059235
+        }
+      }
+    },
+    {
+      "directory": 76,
+      "group_range": {
+        "active_fraction": [
+          0.009513933634020618,
+          0.054371375644329895
+        ],
+        "effective": [
+          15494,
+          69922
+        ],
+        "full": [
+          18674,
+          115887
+        ],
+        "raw": [
+          993360,
+          993360
+        ]
+      },
+      "groups": [
+        {
+          "active_fraction": 0.009513933634020618,
+          "bytes": {
+            "effective": 15494,
+            "full": 18674,
+            "raw": 993360
+          },
+          "chunk": 69,
+          "rows": [
+            {
+              "active": 4161,
+              "position": 299,
+              "score_sha256": [
+                "b87acd4cafa8147316b999728ba1f20d485d096b536837c07070edb2913b6b2b",
+                "162239af4e06e96badbba2a2ea24f20df652ca04b24867ae11161ffc0effa3a5"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 8760082244,
+                "last": 8760578891,
+                "sha256": "c12d5a4dd6847c99b7dbb810dc1eb33fd0ca6e4a7a7d043fdbefbac680228ea7"
+              },
+              "target": 4634
+            },
+            {
+              "active": 564,
+              "position": 488,
+              "score_sha256": [
+                "2e0b518f8e459a26d3c0a3852109cff7ab2cf4da2e29a047610ab4c57d0f7829",
+                "a094819c2100583c6eae3d7f96df137cbdd3e8543270e7f57f60fad8b5abab62"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 8853948716,
+                "last": 8854445363,
+                "sha256": "bf121551ea7cf33d0513d42e98c570b5e28a0afe2d5d5429282f7987e2b0b496"
+              },
+              "target": 20
+            }
+          ],
+          "tokens": {
+            "bytes": 2048,
+            "first": 141332,
+            "last": 143379,
+            "sha256": "f017cb6386e5c41b68a8d727740fa59032dc90d878bd58c43c65bf8e290377d4"
+          }
+        },
+        {
+          "active_fraction": 0.021198453608247424,
+          "bytes": {
+            "effective": 33150,
+            "full": 66177,
+            "raw": 993360
+          },
+          "chunk": 88,
+          "rows": [
+            {
+              "active": 5205,
+              "position": 267,
+              "score_sha256": [
+                "1e185d50b2cebd54305531a195a5d344ee14c56dca1e0e4e7bf853eecc30c55e",
+                "0a83b015cc34df05138fa182788836fa8ccdf8220cc7b4d5de28e530c1453f1d"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 11150449068,
+                "last": 11150945715,
+                "sha256": "205b1605052102dc6e585f5aa5634d868fb8786b2c03f53cec419d38a3a5f4c0"
+              },
+              "target": 314
+            },
+            {
+              "active": 5323,
+              "position": 330,
+              "score_sha256": [
+                "ce1852e6ff585835a2d10c19a2c29e0e310c0f125b88a9250e64096b877a7489",
+                "3ff6f9d26705d66562b20fe740bdc5065e000717548b41c687d782fe60bb6bef"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 11181737892,
+                "last": 11182234539,
+                "sha256": "e9fec73e025c4d15dcce8aaf4c926165efdc715bc8cf10f85f18004fdfd809b4"
+              },
+              "target": 7459
+            }
+          ],
+          "tokens": {
+            "bytes": 2048,
+            "first": 180244,
+            "last": 182291,
+            "sha256": "c3e4c3759e2f25c5f24aafb778ce2cae2ecec154feede79bcd630af157ec8aba"
+          }
+        },
+        {
+          "active_fraction": 0.02239247744845361,
+          "bytes": {
+            "effective": 32912,
+            "full": 50583,
+            "raw": 993360
+          },
+          "chunk": 99,
+          "rows": [
+            {
+              "active": 1001,
+              "position": 282,
+              "score_sha256": [
+                "3f5436a03e890c5d7605e0f0f91ab24293979022b8e7b20f37a35003124582cc",
+                "5f54d8f2889477d605a204aa51a6e81b369003becc4c0d835cd3fa93f9e05f6a"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 12550996428,
+                "last": 12551493075,
+                "sha256": "fab58155eaa2fa7fb4d169b21860f80dd4982c61a3f1a2c1d20c523b8c26d073"
+              },
+              "target": 998
+            },
+            {
+              "active": 10120,
+              "position": 499,
+              "score_sha256": [
+                "2c9487c97769828f501025dda803caaca28949328bf8566a003a70dfdf93d819",
+                "8e11370450fec0e8219f9c4c6c779901d10e172c31d1b757ddfe9a4f9fab73f9"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 12658769044,
+                "last": 12659265691,
+                "sha256": "ac4a6318b1752a3714818e6541051776797f31785423ba841eacf2dd02444158"
+              },
+              "target": 279
+            }
+          ],
+          "tokens": {
+            "bytes": 2048,
+            "first": 202772,
+            "last": 204819,
+            "sha256": "a45db6273d2ec456d24a90c56a7ca5c29e167529ac42bd6debd59e49db73d6b3"
+          }
+        },
+        {
+          "active_fraction": 0.054371375644329895,
+          "bytes": {
+            "effective": 69922,
+            "full": 115887,
+            "raw": 993360
+          },
+          "chunk": 83,
+          "rows": [
+            {
+              "active": 24278,
+              "position": 382,
+              "score_sha256": [
+                "d89a22e03bd850868e7f10df3e77848d2b514c07cade5a5d4f6dcee0eea920ad",
+                "0d3f41d1ca3566b23902b32e75f709c10d5774d7b9ca36da5de3ae03efd6fbbd"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 10574337388,
+                "last": 10574834035,
+                "sha256": "8e25fe0673802adf269f91077214668a751da88000e0bd7a9b0c338740aea883"
+              },
+              "target": 54463
+            },
+            {
+              "active": 2725,
+              "position": 483,
+              "score_sha256": [
+                "6ea873d60d50484fce34e82387541122ed38140c3fe7d9a814adf6cbfbae948e",
+                "6b233cacab6ad2f8bd992240bc5d75ca8b28161cd4f28382debacb2790ef83d0"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 10624498836,
+                "last": 10624995483,
+                "sha256": "8e06ed09a898524aa26fa146f08d73e1c0125b5307d90ee2c3c79a05fa3a021f"
+              },
+              "target": 321
+            }
+          ],
+          "tokens": {
+            "bytes": 2048,
+            "first": 170004,
+            "last": 172051,
+            "sha256": "c9a94e4d0d2557e3d42cac27702477b1a39fd4a0ed33501f7a2e7c831d543113"
+          }
+        }
+      ],
+      "object_sha": "ca42cdb0a114c9192e6f854279725ed74be09ea43d91fbdcf082574b2d70f641",
+      "panel_sha256": {
+        "effective": "1b0d85cdf2859961bab65dc86efaf4a717288607fb17d4ba5fd6dd3d14895a85",
+        "full": "22773c3151f18d5a43bb54a5996a10d2ababdbe979b8f43575c41e4afc1d872b",
+        "raw": "2cdc0ef1f53e580a38c18ab99bf9616bdcb5b06fa85df5788285d2eef5ec5a40"
+      },
+      "repo": "ttindall/qwen4-35b-a3b-kld-study",
+      "stats": {
+        "active_fraction": 0.026869060083762886,
+        "effective": 151554,
+        "full": 251397,
+        "net": {
+          "1": -4025227,
+          "16": -2527582,
+          "4": -3725698
+        },
+        "positive_from": 42,
+        "raw": 3973516,
+        "symmetric_net": {
+          "1": 199686,
+          "16": 1697331,
+          "4": 499215
+        }
+      }
+    },
+    {
+      "directory": 76,
+      "group_range": {
+        "active_fraction": [
+          0.0033545425257731957,
+          0.03567775451030928
+        ],
+        "effective": [
+          6776,
+          49014
+        ],
+        "full": [
+          7614,
+          84785
+        ],
+        "raw": [
+          993360,
+          993360
+        ]
+      },
+      "groups": [
+        {
+          "active_fraction": 0.02631080863402062,
+          "bytes": {
+            "effective": 38569,
+            "full": 62730,
+            "raw": 993360
+          },
+          "chunk": 15,
+          "rows": [
+            {
+              "active": 7150,
+              "position": 331,
+              "score_sha256": [
+                "06b6d8fdbea5a5255df58035c1ae10f328dc0c3c7f181e2b5614439ac6d477f9",
+                "33036a1c904d8d96a8e2fdb8630d8094d8fbbc734f3f5ad216547b3fb411dece"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 1937189364,
+                "last": 1937686011,
+                "sha256": "fa14aec75b009edc591f3f65d580f1407e25f357e8df0b63e586a21a0a832e69"
+              },
+              "target": 2923
+            },
+            {
+              "active": 5917,
+              "position": 368,
+              "score_sha256": [
+                "07ca2fea742f5702c7abb4fc1828a7e16ae88b79785266eecdf18e304e90da06",
+                "61e76179720307f402fdfedd37aacd14375ed6365784556bdf649475f95b38f9"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 1955565340,
+                "last": 1956061987,
+                "sha256": "e53ac7ad3523a430e11f989b20ba70fd1500d72f19ae1b487249ef9f580bdace"
+              },
+              "target": 6849
+            }
+          ],
+          "tokens": {
+            "bytes": 2048,
+            "first": 30740,
+            "last": 32787,
+            "sha256": "0d43f057c4eac0260f85c2ffb804f97cf64c33c97dbf30bb76bef7af4815c6b9"
+          }
+        },
+        {
+          "active_fraction": 0.022942171391752576,
+          "bytes": {
+            "effective": 31839,
+            "full": 84312,
+            "raw": 993360
+          },
+          "chunk": 0,
+          "rows": [
+            {
+              "active": 71,
+              "position": 258,
+              "score_sha256": [
+                "d0cda9ea498e0d9593d557af2820a7ca3730d7e9db5f839f228a154b977f92bd",
+                "caaa1a38bcae52380ee2f7d0ef9b8e90936d78b8234a433ab58c16b6a1bb0ee6"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 1255460,
+                "last": 1752107,
+                "sha256": "c1c1465478e09c0b2cdefcb112b636bd784b47fd608b98a4942c3f6cf7e82be9"
+              },
+              "target": 5551
+            },
+            {
+              "active": 11323,
+              "position": 327,
+              "score_sha256": [
+                "8b20d80227ecd8ecf29e2761ce0c4d2543bcd594731014054ad1297f271dfc9e",
+                "fee1d78b7bf3460241152a9357dda4b084f54c48b6cb29c876138cb0a34ca12d"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 35524172,
+                "last": 36020819,
+                "sha256": "af5c688a4a1e63d5fffa3cce5729647a26d1079f3da8cd10b303063300b1417b"
+              },
+              "target": 760
+            }
+          ],
+          "tokens": {
+            "bytes": 2048,
+            "first": 20,
+            "last": 2067,
+            "sha256": "e384ae253b10a922cda30594a38062966b21f4db0012c9dc7397b58682827dcd"
+          }
+        },
+        {
+          "active_fraction": 0.0033545425257731957,
+          "bytes": {
+            "effective": 6776,
+            "full": 7614,
+            "raw": 993360
+          },
+          "chunk": 55,
+          "rows": [
+            {
+              "active": 926,
+              "position": 345,
+              "score_sha256": [
+                "e5a9c38cb2d2011e405dfc4bd622dd6a51247b39f8d09372abdff94815891172",
+                "0dca1301673e9ccfb8b3697833ca360ac479a4685fdfe50842b7e3d197a3ba09"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 7009952036,
+                "last": 7010448683,
+                "sha256": "0a249dd59b77c462e06ab43ae22368abf0ed6579e3a19908db57c92d3daeecee"
+              },
+              "target": 23557
+            },
+            {
+              "active": 740,
+              "position": 413,
+              "score_sha256": [
+                "c659c1cd9c9a18917b62134a05aaa6edb0c40c4eb999c0af4d16250395a998d4",
+                "13a4fa8cf29efdddcafa1f6f12d3e45e89f5936df5a4ef3c728251ec44a40239"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 7043724100,
+                "last": 7044220747,
+                "sha256": "3acb0b9243acc9b1129fcb94ce3eaedac235f07d45ed3e1ef37384b9173e81ad"
+              },
+              "target": 13
+            }
+          ],
+          "tokens": {
+            "bytes": 2048,
+            "first": 112660,
+            "last": 114707,
+            "sha256": "4172ef1e094af30d24d627ac63f9325d0a4a76ebd3d39dcd0be66f3b10990dbd"
+          }
+        },
+        {
+          "active_fraction": 0.03567775451030928,
+          "bytes": {
+            "effective": 49014,
+            "full": 84785,
+            "raw": 993360
+          },
+          "chunk": 49,
+          "rows": [
+            {
+              "active": 6498,
+              "position": 390,
+              "score_sha256": [
+                "b413179bd1bb2773666b699ad85d036a3e9e328ff7c4b4b50692cedc854faffd",
+                "d10322341d88a2b185286722fdca0307f2002ec96036a84951eb2c31e0e013dc"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 6272429756,
+                "last": 6272926403,
+                "sha256": "243bb276b38885927bb47381500a8857157ddce53d58baaf831fbed492fad8b8"
+              },
+              "target": 11222
+            },
+            {
+              "active": 11221,
+              "position": 427,
+              "score_sha256": [
+                "53e510dbcec04a197eb8d42ba3acd730ae4c05ad526472fc7e3ef4471a31e1c3",
+                "bcac157cd3285419b271f5753f3b7e09d999f9ad57cc728904fd7a273c7ef0e5"
+              ],
+              "source": {
+                "bytes": 496648,
+                "first": 6290805732,
+                "last": 6291302379,
+                "sha256": "84449fc5cc90d37aa87ddcda229f05b490ad0fa367c1b2a27aee0484b787df09"
+              },
+              "target": 57295
+            }
+          ],
+          "tokens": {
+            "bytes": 2048,
+            "first": 100372,
+            "last": 102419,
+            "sha256": "8cda0446b70780962555928460e145cd43563a3841654ecdd382a2442eba2cbf"
+          }
+        }
+      ],
+      "object_sha": "e5a83ad9a0eb98ae9d7341104faf274ff49133bfcc84b12e9c8a8d2212c66d2d",
+      "panel_sha256": {
+        "effective": "e94eaf76b1152e954e185534f0977d252c90d5b083caac375dc9a8b03dfd8f69",
+        "full": "919214242ca889253a9381afb30b7da0fe4eb852308297351f2818ba1c25e976",
+        "raw": "97ba5554bb730cbfde286d49f9c3021e8d40e59b7962e5d936463dbc8b9ddaf9"
+      },
+      "repo": "devvexus/ms-kld-reference",
+      "stats": {
+        "active_fraction": 0.022071319265463917,
+        "effective": 126274,
+        "full": 239517,
+        "net": {
+          "1": -3986547,
+          "16": -2287902,
+          "4": -3646818
+        },
+        "positive_from": 37,
+        "raw": 3973516,
+        "symmetric_net": {
+          "1": 226486,
+          "16": 1925131,
+          "4": 566215
+        }
+      }
+    }
+  ]
+}
