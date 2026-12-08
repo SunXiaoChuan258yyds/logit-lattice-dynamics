@@ -47,14 +47,14 @@ def small():
     return dict(exact_products_checked=reference,true_total_ever_crossed=exact_events)
 
 
-def fixture():
+def fixture(v=8192,context=4,chunks=1000):
     import numpy as np
     from pilot_eval import archive
     sys.path.insert(0,str(HERE.parents[1]/"native-sufficiency"))
     from native_oracle import SOURCE,ZIG,subset
     sys.path.insert(0,str(ROOT/"research/prospective-audit/native/orbits"))
     from check_cpp_writer import compiled_writer
-    n,v,k=1000,8192,3
+    n,k=chunks*(context-context//2-1),3
     rng=np.random.default_rng(42870)
     words=rng.integers(1,4001,size=v)
     words[0]=0
@@ -69,9 +69,7 @@ def fixture():
     e1=len(archive.pack_row(archive.retained(a,0,v)[0]))
     e2=len(archive.pack_row(archive.retained(b,0,v)[0]))
     assert e1<e2==f
-    # With context four every chunk has one scored row and a 16-byte token table.
-    context=4
-    C=9+20+4*context*n+104
+    C=9+20+4*context*chunks+104
     q=C+n*f
     gain=lambda s:k*s*(e2-e1)-q
     s=q//(k*(e2-e1))
@@ -80,7 +78,7 @@ def fixture():
     a2,v1=-gain(s),value("convert",q,Epos,k)-value("wait",q,Epos,k)
     assert a2>0 and v1>0
     h=__import__("hashlib").sha256
-    return dict(vocabulary=v,context=context,chunks=n,N=n,K=k,full_row=f,effective_low_row=e1,
+    return dict(vocabulary=v,context=context,chunks=chunks,N=n,K=k,full_row=f,effective_low_row=e1,
                 effective_high_row=e2,boundary_count=s,Q=q,G_negative=gain(s),G_positive=gain(s+1),
                 wait_loss_positive=v1,differing_rows=1,cap=256,miss_probability=str(F(n-256,n)),
                 lower_regret_excluding_pilot=str(F(n-256,n)*F(a2*v1,a2+v1)),
@@ -95,7 +93,7 @@ if __name__=="__main__":
         raise SystemExit(0)
     from pilot_eval import bind
     bind()
-    result=dict(small=small(),native=fixture())
+    result=dict(small=small(),native=fixture(),native_at_public_dimensions=fixture(248320,512,128))
     print(json.dumps(result,indent=2))
     if "--save" in sys.argv:
         (HERE/"independent-checks.json").write_bytes((json.dumps(result,indent=2)+"\n").encode())
