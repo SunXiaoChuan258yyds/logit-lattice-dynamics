@@ -1,0 +1,2750 @@
+{
+  "categories": [
+    {
+      "id": "nano",
+      "max": 3.0,
+      "min": 0,
+      "name": "Nano"
+    },
+    {
+      "id": "tiny",
+      "max": 4.0,
+      "min": 3.0,
+      "name": "Tiny"
+    },
+    {
+      "id": "small",
+      "max": 5.5,
+      "min": 4.0,
+      "name": "Small"
+    },
+    {
+      "id": "medium",
+      "max": 7.5,
+      "min": 5.5,
+      "name": "Medium"
+    },
+    {
+      "id": "large",
+      "max": 9.5,
+      "min": 7.5,
+      "name": "Large"
+    }
+  ],
+  "entries": [
+    {
+      "author": "Qwen",
+      "bytes": 29471660596,
+      "engine": "radiance",
+      "format": ".rad (official FP8)",
+      "gemm_us": 3712.3,
+      "group": "official",
+      "name": "Qwen3.8-27B-FP8",
+      "reference": true,
+      "scores": {
+        "gemm_us": 3712.3,
+        "kld_mean": 0.00388878703819455,
+        "kld_p99": 0.03671182692050931,
+        "kld_p99_9": 0.19285172486304475,
+        "top1": 0.9776361584663391
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Qwen/Qwen3.8-27B-FP8"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 6181226496,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-IQ1_S",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.43328487680228533,
+        "kld_p99": 3.5875212287902833,
+        "kld_p99_9": 7.581667320251355,
+        "top1": 0.758330225944519
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 6718171136,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-IQ1_M",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.3021597271142324,
+        "kld_p99": 2.737792110443115,
+        "kld_p99_9": 6.326140731810991,
+        "top1": 0.7959303855895996
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 7255074816,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-IQ2_XXS",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.22445599734187346,
+        "kld_p99": 2.2139324665069573,
+        "kld_p99_9": 6.364953777313114,
+        "top1": 0.8247488737106323
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 8360974336,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-IQ2_S",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.1297557810870255,
+        "kld_p99": 1.3827625513076778,
+        "kld_p99_9": 4.6869071769711175,
+        "top1": 0.869366466999054
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 9466976256,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-Q2_K_XL",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.07919693468140397,
+        "kld_p99": 0.8639140486717216,
+        "kld_p99_9": 3.312482238769406,
+        "top1": 0.8964385986328125
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 10572855296,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-IQ3_XXS",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.05051511340121036,
+        "kld_p99": 0.5509172010421747,
+        "kld_p99_9": 2.2666752319335526,
+        "top1": 0.91617351770401
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 11678877696,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-IQ3_S",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.03473423018224822,
+        "kld_p99": 0.38862077951431273,
+        "kld_p99_9": 1.7089025173187036,
+        "top1": 0.9326939582824707
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 12784388096,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-Q3_K_XL",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.02403086448397392,
+        "kld_p99": 0.2736412918567655,
+        "kld_p99_9": 1.237025799751064,
+        "top1": 0.943504810333252
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 13890840576,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-IQ4_XS",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.014991654454635734,
+        "kld_p99": 0.16587353169918057,
+        "kld_p99_9": 0.7828308753966755,
+        "top1": 0.9547057151794434
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 14996207616,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-Q4_K_S",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.01056693181110475,
+        "kld_p99": 0.11782366812229142,
+        "kld_p99_9": 0.5557967481612959,
+        "top1": 0.9631125926971436
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 15780284416,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "legacy",
+      "name": "Q4_0",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.020681268618780328,
+        "kld_p99": 0.2116323411464689,
+        "kld_p99_9": 1.0007067470550444,
+        "top1": 0.9479843974113464
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 16102434816,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-Q4_K_M",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.008201270791086577,
+        "kld_p99": 0.09191328465938545,
+        "kld_p99_9": 0.4425953652858682,
+        "top1": 0.9673444628715515
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 17197172736,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-Q4_K_XL",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.006080744292270703,
+        "kld_p99": 0.06501062214374542,
+        "kld_p99_9": 0.3565719602107888,
+        "top1": 0.9717424511909485
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 17241245696,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "legacy",
+      "name": "Q4_1",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.01114254157887921,
+        "kld_p99": 0.1165808007121086,
+        "kld_p99_9": 0.5458334703444944,
+        "top1": 0.9603963494300842
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 18303748096,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-Q5_K_S",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.004280423196250059,
+        "kld_p99": 0.04379028469324104,
+        "kld_p99_9": 0.2168287413119713,
+        "top1": 0.9760103821754456
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 19409504256,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-Q5_K_M",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.003282995848813517,
+        "kld_p99": 0.03345546007156369,
+        "kld_p99_9": 0.1581305379867041,
+        "top1": 0.9786564111709595
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 20514932736,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-Q5_K_XL",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.002682830557839606,
+        "kld_p99": 0.02685199581086635,
+        "kld_p99_9": 0.12172600948807855,
+        "top1": 0.9817304611206055
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 21621671936,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-Q6_K",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.0019388786305176086,
+        "kld_p99": 0.01874749220907687,
+        "kld_p99_9": 0.08335294640063308,
+        "top1": 0.9845302104949951
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 22726404096,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-Q6_K_M",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.0015791639468303673,
+        "kld_p99": 0.015235337279736996,
+        "kld_p99_9": 0.0708747679591163,
+        "top1": 0.9861151576042175
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 23831914496,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-Q6_K_L",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.0012866036440148474,
+        "kld_p99": 0.012643738910555808,
+        "kld_p99_9": 0.06104551619290609,
+        "top1": 0.9873508214950562
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 24937056256,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-Q6_K_XL",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.0011373113884184714,
+        "kld_p99": 0.010813089683651925,
+        "kld_p99_9": 0.05377710035442736,
+        "top1": 0.988197386264801
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 27683690496,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-Q8_K_L",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.0008449169559928068,
+        "kld_p99": 0.007431894280016416,
+        "kld_p99_9": 0.03599338883161484,
+        "top1": 0.9896883964538574
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 28584769536,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "legacy",
+      "name": "Q8_0",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.000714919504512539,
+        "kld_p99": 0.006333915237337332,
+        "kld_p99_9": 0.02823980855941685,
+        "top1": 0.990074634552002
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "unsloth",
+      "bytes": 30877710336,
+      "engine": "llama.cpp",
+      "format": "GGUF",
+      "group": "ud",
+      "name": "UD-Q8_K_XL",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.000761067317658851,
+        "kld_p99": 0.0058322104997932875,
+        "kld_p99_9": 0.024475226908921843,
+        "top1": 0.9848291277885437
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/unsloth/Qwen3.8-27B-GGUF"
+    },
+    {
+      "author": "AMD",
+      "bytes": 16788420882,
+      "engine": "radiance",
+      "format": ".rad (Quark AWQ MXFP4)",
+      "group": "quark",
+      "name": "Quark-AWQ-MXFP4",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.038240765832636824,
+        "kld_p99": 0.3997583365440364,
+        "kld_p99_9": 1.6482704896926088,
+        "top1": 0.9274086356163025
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/StillDeadcode/qwen3.8-27b-mxfp4"
+    },
+    {
+      "author": "z-lab",
+      "bytes": 17491218418,
+      "engine": "radiance",
+      "format": ".rad (ParoQuant int4)",
+      "group": "paro",
+      "name": "PARO-int4",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.018630708214819578,
+        "kld_p99": 0.2027159190177917,
+        "kld_p99_9": 0.9571494841574278,
+        "top1": 0.9498246312141418
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/malicz/qwen3.8-27b-PARO-int4"
+    },
+    {
+      "author": "Launch80",
+      "bytes": 20531921042,
+      "engine": "radiance",
+      "format": ".rad (ParoQuant int5)",
+      "group": "paro",
+      "name": "PARO-int5",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.00597783686956699,
+        "kld_p99": 0.05990820363163948,
+        "kld_p99_9": 0.28953351616859274,
+        "top1": 0.9699003100395203
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/malicz/qwen3.8-27b-PARO-int5"
+    },
+    {
+      "author": "MisterSnrub",
+      "bytes": 17681136514,
+      "engine": "radiance",
+      "format": ".rad (ParoQuant MXFP4)",
+      "group": "paro",
+      "name": "PARO-MXFP4",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.02900767173048607,
+        "kld_p99": 0.3235437023639677,
+        "kld_p99_9": 1.4965667047500433,
+        "top1": 0.9363678097724915
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/malicz/qwen3.8-27b-PARO-mxfp4"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 28593373470,
+      "engine": "radiance",
+      "format": ".rad (int8 GPTQ, FWHT128)",
+      "gemm_us": 4419.0,
+      "group": "i8a8",
+      "name": "IQ8R",
+      "reference": false,
+      "scores": {
+        "gemm_us": 4419.0,
+        "kld_mean": 0.00046007371309752257,
+        "kld_p99": 0.00401570104062557,
+        "kld_p99_9": 0.018800861373542335,
+        "top1": 0.9918323159217834
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 23317085737,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128: int8 + u6)",
+      "gemm_us": 4516.2,
+      "group": "i8a8",
+      "name": "IQ6R-L",
+      "reference": false,
+      "scores": {
+        "gemm_us": 4516.2,
+        "kld_mean": 0.0009233611646160862,
+        "kld_p99": 0.009105053544044481,
+        "kld_p99_9": 0.04375116509198822,
+        "top1": 0.9891341328620911
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 21434220721,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128: int8 + u6 + 5-bit)",
+      "gemm_us": 4552.2,
+      "group": "i8a8",
+      "name": "IQ6R",
+      "reference": false,
+      "scores": {
+        "gemm_us": 4552.2,
+        "kld_mean": 0.0012309314324930995,
+        "kld_p99": 0.013340048901736724,
+        "kld_p99_9": 0.062319652020930226,
+        "top1": 0.9873337149620056
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 20376668905,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128: u6 + 5-bit)",
+      "gemm_us": 4571.6,
+      "group": "i8a8",
+      "name": "IQ6R-S",
+      "reference": false,
+      "scores": {
+        "gemm_us": 4571.6,
+        "kld_mean": 0.0015146779901468134,
+        "kld_p99": 0.01563402757048605,
+        "kld_p99_9": 0.07211253821849278,
+        "top1": 0.9848063588142395
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 18220733757,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128: u6 + 5-bit)",
+      "gemm_us": 4557.5,
+      "group": "i8a8",
+      "name": "IQ5R",
+      "reference": false,
+      "scores": {
+        "gemm_us": 4557.5,
+        "kld_mean": 0.0030041727850462453,
+        "kld_p99": 0.033496203869581194,
+        "kld_p99_9": 0.18264992630478927,
+        "top1": 0.9800059795379639
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 17062728373,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128: u6 + 5-bit + 4-bit)",
+      "gemm_us": 4550.7,
+      "group": "i8a8",
+      "name": "IQ5R-S",
+      "reference": false,
+      "scores": {
+        "gemm_us": 4550.7,
+        "kld_mean": 0.004262856691845344,
+        "kld_p99": 0.04567397773265835,
+        "kld_p99_9": 0.22712174916267064,
+        "top1": 0.9765504002571106
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 16071090057,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128: 5-bit + 4-bit)",
+      "gemm_us": 4543.9,
+      "group": "i8a8",
+      "name": "IQ4R-L",
+      "reference": false,
+      "scores": {
+        "gemm_us": 4543.9,
+        "kld_mean": 0.00608641423284318,
+        "kld_p99": 0.06674017578363413,
+        "kld_p99_9": 0.33374177789687026,
+        "top1": 0.9719256162643433
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 14985709042,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128: 5-bit + 4-bit)",
+      "gemm_us": 4539.9,
+      "group": "i8a8",
+      "name": "IQ4R",
+      "reference": false,
+      "scores": {
+        "gemm_us": 4539.9,
+        "kld_mean": 0.009043073080580433,
+        "kld_p99": 0.10204020559787742,
+        "kld_p99_9": 0.5062252912520918,
+        "top1": 0.9656370878219604
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 13908213304,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128: 5-bit + 4-bit + 3-bit VQ)",
+      "gemm_us": 4537.9,
+      "group": "i8a8",
+      "name": "IQ4R-S",
+      "reference": false,
+      "scores": {
+        "gemm_us": 4537.9,
+        "kld_mean": 0.013268829782733107,
+        "kld_p99": 0.13909892141818947,
+        "kld_p99_9": 0.6673376555442438,
+        "top1": 0.954994261264801
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 12768956424,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128: 4-bit + 3-bit VQ)",
+      "gemm_us": 4535.9,
+      "group": "i8a8",
+      "name": "IQ3R-L",
+      "reference": false,
+      "scores": {
+        "gemm_us": 4535.9,
+        "kld_mean": 0.01887228949133626,
+        "kld_p99": 0.20964458405971512,
+        "kld_p99_9": 0.9827082219123822,
+        "top1": 0.9477879405021667
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 11630139930,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128: 4-bit + 3-bit VQ)",
+      "gemm_us": 4535.9,
+      "group": "i8a8",
+      "name": "IQ3R",
+      "reference": false,
+      "scores": {
+        "gemm_us": 4535.9,
+        "kld_mean": 0.030431721231234162,
+        "kld_p99": 0.3548200333118421,
+        "kld_p99_9": 1.5772855415343314,
+        "top1": 0.9358581900596619
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 10583975672,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128: 4-bit + 3-bit VQ + 2.5-bit VQ + 2.25-bit VQ)",
+      "gemm_us": 4527.6,
+      "group": "i8a8",
+      "name": "IQ3R-S",
+      "reference": false,
+      "scores": {
+        "gemm_us": 4527.6,
+        "kld_mean": 0.04468502178195866,
+        "kld_p99": 0.5150693869590752,
+        "kld_p99_9": 2.233976980209285,
+        "top1": 0.9228834509849548
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 9378878749,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128: 3-bit VQ + 2.5-bit VQ + 2.25-bit VQ)",
+      "gemm_us": 4519.3,
+      "group": "i8a8",
+      "name": "IQ2R-L",
+      "reference": false,
+      "scores": {
+        "gemm_us": 4519.3,
+        "kld_mean": 0.06937076017742715,
+        "kld_p99": 0.8085985803604113,
+        "kld_p99_9": 3.1096975936887303,
+        "top1": 0.9031674861907959
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 8300219128,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128: 3-bit VQ + 2.5-bit VQ + 2.25-bit VQ + 2-bit VQ)",
+      "gemm_us": 4498.9,
+      "group": "i8a8",
+      "name": "IQ2R",
+      "reference": false,
+      "scores": {
+        "gemm_us": 4498.9,
+        "kld_mean": 0.12234244092692784,
+        "kld_p99": 1.3519204473495476,
+        "kld_p99_9": 4.49858734512327,
+        "top1": 0.8702016472816467
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 14983947396,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: 4-bit + 5-bit)",
+      "gemm_us": 5863.1,
+      "group": "iqr2",
+      "name": "IQ4R-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5863.1,
+        "kld_mean": 0.00562050673675567,
+        "kld_p99": 0.06375657916069015,
+        "kld_p99_9": 0.3182292511463073,
+        "top1": 0.9729439616203308
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 11625316510,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: 3-bit + 4-bit)",
+      "gemm_us": 5849.5,
+      "group": "iqr2",
+      "name": "IQ3R-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5849.5,
+        "kld_mean": 0.01880357564624826,
+        "kld_p99": 0.21794126391410826,
+        "kld_p99_9": 1.0360055551528276,
+        "top1": 0.9505658745765686
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 8294493868,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: 2-bit + 3-bit)",
+      "gemm_us": 5855.6,
+      "group": "iqr2",
+      "name": "IQ2R-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5855.6,
+        "kld_mean": 0.07302841127437361,
+        "kld_p99": 0.8515798068046566,
+        "kld_p99_9": 3.2318286190029033,
+        "top1": 0.9014905095100403
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 13886633569,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: 4-bit + 5-bit + 3-bit)",
+      "gemm_us": 5859.8,
+      "group": "iqr2",
+      "name": "IQ4R-S-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5859.8,
+        "kld_mean": 0.008319328975995185,
+        "kld_p99": 0.09161346703767759,
+        "kld_p99_9": 0.4588604691028535,
+        "top1": 0.9666516184806824
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 10575020860,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: 3-bit + 4-bit + 2-bit)",
+      "gemm_us": 5849.5,
+      "group": "iqr2",
+      "name": "IQ3R-S-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5849.5,
+        "kld_mean": 0.02798308878468327,
+        "kld_p99": 0.3171752679347991,
+        "kld_p99_9": 1.415481044769259,
+        "top1": 0.937498152256012
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 12769900129,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: 4-bit + 3-bit)",
+      "gemm_us": 5856.0,
+      "group": "iqr2",
+      "name": "IQ3R-L-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5856.0,
+        "kld_mean": 0.011982968236973288,
+        "kld_p99": 0.13338566601276391,
+        "kld_p99_9": 0.6638201575279042,
+        "top1": 0.9603944420814514
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 16082309788,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: 5-bit + 4-bit + 6-bit)",
+      "gemm_us": 5868.1,
+      "group": "iqr2",
+      "name": "IQ4R-L-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5868.1,
+        "kld_mean": 0.003766478851469798,
+        "kld_p99": 0.04050623893737788,
+        "kld_p99_9": 0.20843384003637627,
+        "top1": 0.9777851700782776
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 9387529508,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: 3-bit + 2-bit)",
+      "gemm_us": 5849.5,
+      "group": "iqr2",
+      "name": "IQ2R-L-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5849.5,
+        "kld_mean": 0.04698490502478783,
+        "kld_p99": 0.5403503823280317,
+        "kld_p99_9": 2.3707348136900954,
+        "top1": 0.9202763438224792
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 17067017020,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: 5-bit + 4-bit + 6-bit)",
+      "gemm_us": 5875.3,
+      "group": "iqr2",
+      "name": "IQ5R-S-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5875.3,
+        "kld_mean": 0.0027305237312665273,
+        "kld_p99": 0.028107411339879027,
+        "kld_p99_9": 0.13820539605615795,
+        "top1": 0.9807339310646057
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 18230894444,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: 5-bit + 6-bit)",
+      "gemm_us": 5886.4,
+      "group": "iqr2",
+      "name": "IQ5R-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5886.4,
+        "kld_mean": 0.0020391959981651457,
+        "kld_p99": 0.020224509909749028,
+        "kld_p99_9": 0.10329829972981276,
+        "top1": 0.9834064841270447
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 20380097739,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: 6-bit + 5-bit + 7-bit)",
+      "gemm_us": 5908.0,
+      "group": "iqr2",
+      "name": "IQ6R-S-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5908.0,
+        "kld_mean": 0.001150773936448404,
+        "kld_p99": 0.011672377958893776,
+        "kld_p99_9": 0.0563307485282407,
+        "top1": 0.9878158569335938
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 21431274211,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: 6-bit + 7-bit)",
+      "gemm_us": 5921.4,
+      "group": "iqr2",
+      "name": "IQ6R-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5921.4,
+        "kld_mean": 0.000935788875215283,
+        "kld_p99": 0.009102256931364506,
+        "kld_p99_9": 0.044227759450671075,
+        "top1": 0.9891625642776489
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 23322957749,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: 7-bit + 6-bit + int8)",
+      "gemm_us": 5915.4,
+      "group": "iqr2",
+      "name": "IQ6R-L-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5915.4,
+        "kld_mean": 0.0007290825145378515,
+        "kld_p99": 0.006552668809890747,
+        "kld_p99_9": 0.03310090130567434,
+        "top1": 0.9904846549034119
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 24939442533,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: int8 + 7-bit + 6-bit)",
+      "gemm_us": 5823.2,
+      "group": "iqr2",
+      "name": "IQ7R-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5823.2,
+        "kld_mean": 0.0006079138024850018,
+        "kld_p99": 0.005254066940397018,
+        "kld_p99_9": 0.026052202180025994,
+        "top1": 0.9911290407180786
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 27029464237,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, trellis: int8)",
+      "gemm_us": 5699.3,
+      "group": "iqr2",
+      "name": "IQ8R-V2",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 5699.3,
+        "kld_mean": 0.0004712148514508416,
+        "kld_p99": 0.004320019856095313,
+        "kld_p99_9": 0.020796159788965443,
+        "top1": 0.9917773008346558
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 11629091386,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 3-bit + 4-bit)",
+      "gemm_us": 3884.9,
+      "group": "iqr3",
+      "name": "IQ3R-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3884.9,
+        "kld_mean": 0.01698049193569937,
+        "kld_p99": 0.1999500149488448,
+        "kld_p99_9": 0.9752422680854667,
+        "top1": 0.9535051584243774
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 8286461760,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 2-bit + 3-bit)",
+      "gemm_us": 3829.1,
+      "group": "iqr3",
+      "name": "IQ2R-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3829.1,
+        "kld_mean": 0.06806891957505753,
+        "kld_p99": 0.7981811976432788,
+        "kld_p99_9": 3.098815250396698,
+        "top1": 0.905437707901001
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 10573594776,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 3-bit + 4-bit)",
+      "gemm_us": 3878.9,
+      "group": "iqr3",
+      "name": "IQ3R-S-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3878.9,
+        "kld_mean": 0.025840925678618853,
+        "kld_p99": 0.2867275977134702,
+        "kld_p99_9": 1.4252269725798246,
+        "top1": 0.9401536583900452
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 14987596456,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 4-bit + 5-bit)",
+      "gemm_us": 3913.9,
+      "group": "iqr3",
+      "name": "IQ4R-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3913.9,
+        "kld_mean": 0.005115288706204022,
+        "kld_p99": 0.05713694468140598,
+        "kld_p99_9": 0.2862330439090311,
+        "top1": 0.9745460152626038
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 13889276012,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 4-bit + 5-bit + 3-bit)",
+      "gemm_us": 3899.5,
+      "group": "iqr3",
+      "name": "IQ4R-S-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3899.5,
+        "kld_mean": 0.007618348777261376,
+        "kld_p99": 0.08899249583482739,
+        "kld_p99_9": 0.4318089630602546,
+        "top1": 0.9690119624137878
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 16080925644,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 5-bit + 4-bit)",
+      "gemm_us": 3924.6,
+      "group": "iqr3",
+      "name": "IQ4R-L-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3924.6,
+        "kld_mean": 0.0034177086704422818,
+        "kld_p99": 0.03678018897771827,
+        "kld_p99_9": 0.18642654085157598,
+        "top1": 0.9785738587379456
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 17023605960,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 5-bit + 6-bit + 4-bit)",
+      "gemm_us": 3929.6,
+      "group": "iqr3",
+      "name": "IQ5R-S-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3929.6,
+        "kld_mean": 0.002493224781408502,
+        "kld_p99": 0.026134270057082156,
+        "kld_p99_9": 0.12588292884826302,
+        "top1": 0.9814798831939697
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 18229468368,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 5-bit + 6-bit)",
+      "gemm_us": 3930.3,
+      "group": "iqr3",
+      "name": "IQ5R-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3930.3,
+        "kld_mean": 0.0018206123414700268,
+        "kld_p99": 0.0186218029260635,
+        "kld_p99_9": 0.09016613072156317,
+        "top1": 0.9837585687637329
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 20336602827,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 6-bit + 5-bit + 7-bit)",
+      "gemm_us": 3930.7,
+      "group": "iqr3",
+      "name": "IQ6R-S-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3930.7,
+        "kld_mean": 0.0010639598119672983,
+        "kld_p99": 0.01041287634521721,
+        "kld_p99_9": 0.0526795931458452,
+        "top1": 0.9883406758308411
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 21423451859,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 6-bit + 7-bit + int8)",
+      "gemm_us": 3952.0,
+      "group": "iqr3",
+      "name": "IQ6R-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3952.0,
+        "kld_mean": 0.0008780749031268832,
+        "kld_p99": 0.008729869201779362,
+        "kld_p99_9": 0.04338505268096873,
+        "top1": 0.9892717599868774
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 24945692025,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: int8 + 7-bit + 6-bit)",
+      "gemm_us": 4170.9,
+      "group": "iqr3",
+      "name": "IQ7R-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 4170.9,
+        "kld_mean": 0.0005957379934136924,
+        "kld_p99": 0.0054635638371109945,
+        "kld_p99_9": 0.026859288424249013,
+        "top1": 0.9912126064300537
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 9365488416,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 3-bit + 2-bit)",
+      "gemm_us": 3856.6,
+      "group": "iqr3",
+      "name": "IQ2R-L-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3856.6,
+        "kld_mean": 0.04240943656594447,
+        "kld_p99": 0.4838769555091856,
+        "kld_p99_9": 2.4761453285209285,
+        "top1": 0.9261729121208191
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 12768306317,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 4-bit + 3-bit + 5-bit)",
+      "gemm_us": 3892.3,
+      "group": "iqr3",
+      "name": "IQ3R-L-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3892.3,
+        "kld_mean": 0.011293664348779556,
+        "kld_p99": 0.126260396838188,
+        "kld_p99_9": 0.6394811577796647,
+        "top1": 0.9615845680236816
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 23329563781,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 7-bit + 6-bit + int8)",
+      "gemm_us": 4006.4,
+      "group": "iqr3",
+      "name": "IQ6R-L-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 4006.4,
+        "kld_mean": 0.0007150727528407469,
+        "kld_p99": 0.006405829712748519,
+        "kld_p99_9": 0.03467028456925515,
+        "top1": 0.9903755187988281
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 27029464237,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: int8)",
+      "gemm_us": 4419.0,
+      "group": "iqr3",
+      "name": "IQ8R-V3",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 4419.0,
+        "kld_mean": 0.0004712148514508416,
+        "kld_p99": 0.004320019856095313,
+        "kld_p99_9": 0.020796159788965443,
+        "top1": 0.9917773008346558
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 8305802269,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 2-bit + 3-bit)",
+      "gemm_us": 3828.7,
+      "group": "iqr4",
+      "name": "IQ2R-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3828.7,
+        "kld_mean": 0.061131761479913276,
+        "kld_p99": 0.7394509816169728,
+        "kld_p99_9": 3.021984121322552,
+        "top1": 0.9122861623764038
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 9402843449,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 3-bit + 2-bit)",
+      "gemm_us": 3857.2,
+      "group": "iqr4",
+      "name": "IQ2R-L-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3857.2,
+        "kld_mean": 0.03601855744211082,
+        "kld_p99": 0.4326218891143798,
+        "kld_p99_9": 1.9557082920072981,
+        "top1": 0.9328705072402954
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 10615563545,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 3-bit + 4-bit + 2-bit)",
+      "gemm_us": 3878.8,
+      "group": "iqr4",
+      "name": "IQ3R-S-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3878.8,
+        "kld_mean": 0.022411095748475506,
+        "kld_p99": 0.26349307537078853,
+        "kld_p99_9": 1.2762971515654908,
+        "top1": 0.9474871158599854
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 11673912296,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 3-bit + 4-bit)",
+      "gemm_us": 3886.6,
+      "group": "iqr4",
+      "name": "IQ3R-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3886.6,
+        "kld_mean": 0.014954885725039195,
+        "kld_p99": 0.17260928869247422,
+        "kld_p99_9": 0.8680533571242479,
+        "top1": 0.9573887586593628
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 12790603808,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 4-bit + 3-bit + 5-bit)",
+      "gemm_us": 3893.5,
+      "group": "iqr4",
+      "name": "IQ3R-L-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3893.5,
+        "kld_mean": 0.009173100917175207,
+        "kld_p99": 0.1057853707671165,
+        "kld_p99_9": 0.5143323760032321,
+        "top1": 0.966095507144928
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 13925121080,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 4-bit + 5-bit + 3-bit)",
+      "gemm_us": 3941.0,
+      "group": "iqr4",
+      "name": "IQ4R-S-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3941.0,
+        "kld_mean": 0.006434401615657442,
+        "kld_p99": 0.07173761814832676,
+        "kld_p99_9": 0.34920344400403447,
+        "top1": 0.9711939096450806
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 15039495200,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 4-bit + 5-bit + 6-bit)",
+      "gemm_us": 3963.1,
+      "group": "iqr4",
+      "name": "IQ4R-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3963.1,
+        "kld_mean": 0.004442596154527692,
+        "kld_p99": 0.05167740300297728,
+        "kld_p99_9": 0.2557482569217336,
+        "top1": 0.9768863916397095
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 16113331388,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 5-bit + 4-bit + 6-bit)",
+      "gemm_us": 3971.6,
+      "group": "iqr4",
+      "name": "IQ4R-L-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3971.6,
+        "kld_mean": 0.00296935639898599,
+        "kld_p99": 0.032071326971054075,
+        "kld_p99_9": 0.15714601075649207,
+        "top1": 0.9806608557701111
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 17050296958,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 5-bit + 6-bit + 4-bit)",
+      "gemm_us": 3985.0,
+      "group": "iqr4",
+      "name": "IQ5R-S-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3985.0,
+        "kld_mean": 0.0022334753184596093,
+        "kld_p99": 0.02315415002405642,
+        "kld_p99_9": 0.11066466194390098,
+        "top1": 0.9832574725151062
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 18267567879,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 5-bit + 6-bit)",
+      "gemm_us": 3991.0,
+      "group": "iqr4",
+      "name": "IQ5R-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3991.0,
+        "kld_mean": 0.0015440158342391133,
+        "kld_p99": 0.015987379774451256,
+        "kld_p99_9": 0.07986006397008658,
+        "top1": 0.9860344529151917
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 20384789650,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 6-bit + 5-bit + int8)",
+      "gemm_us": 4043.4,
+      "group": "iqr4",
+      "name": "IQ6R-S-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 4043.4,
+        "kld_mean": 0.0009990707781059036,
+        "kld_p99": 0.009723535105586049,
+        "kld_p99_9": 0.04614334625005581,
+        "top1": 0.9886367917060852
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 21646929104,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 6-bit + 7-bit)",
+      "gemm_us": 3971.9,
+      "group": "iqr4",
+      "name": "IQ6R-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 3971.9,
+        "kld_mean": 0.0008118457846054483,
+        "kld_p99": 0.007893898598849765,
+        "kld_p99_9": 0.03746713864802645,
+        "top1": 0.989608645439148
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 23329563781,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: 7-bit + 6-bit + int8)",
+      "gemm_us": 4006.4,
+      "group": "iqr4",
+      "name": "IQ6R-L-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 4006.4,
+        "kld_mean": 0.0006767387003846056,
+        "kld_p99": 0.0065302295051515025,
+        "kld_p99_9": 0.034791216939684635,
+        "top1": 0.9908310770988464
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 24945692025,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: int8 + 7-bit + 6-bit)",
+      "gemm_us": 4170.9,
+      "group": "iqr4",
+      "name": "IQ7R-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 4170.9,
+        "kld_mean": 0.0005909198846782107,
+        "kld_p99": 0.00541382709518075,
+        "kld_p99_9": 0.027908448234200054,
+        "top1": 0.991531491279602
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "Deadcode",
+      "bytes": 27029464237,
+      "engine": "radiance",
+      "format": ".rad (GPTQ, FWHT128, computed trellis: int8)",
+      "gemm_us": 4419.0,
+      "group": "iqr4",
+      "name": "IQ8R-V4",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 4419.0,
+        "kld_mean": 0.00045531292507542,
+        "kld_p99": 0.004265684261918053,
+        "kld_p99_9": 0.02055530646443344,
+        "top1": 0.9922223687171936
+      },
+      "tier": "T2"
+    },
+    {
+      "author": "hugypufy",
+      "bytes": 17549252530,
+      "engine": "radiance",
+      "format": ".rad (M2XFP4, MTP head)",
+      "group": "m2x",
+      "name": "M2XFP4",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.02213098468955143,
+        "kld_p99": 0.2263676273822783,
+        "kld_p99_9": 1.019316900253282,
+        "top1": 0.9444785714149475
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/hugypufy/Qwen3.8-27B-M2XFP4"
+    },
+    {
+      "author": "hugypufy",
+      "bytes": 18442974754,
+      "engine": "radiance",
+      "format": ".rad (ParoQuant M2XFP4, MTP head)",
+      "group": "m2x",
+      "name": "PARO-M2XFP4",
+      "reference": true,
+      "scores": {
+        "kld_mean": 0.014480950850960905,
+        "kld_p99": 0.15441482484340657,
+        "kld_p99_9": 0.7050790605544632,
+        "top1": 0.954946756362915
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/hugypufy/Qwen3.8-27B-PARO-M2XFP4"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 5296688435,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's self-calibrated (SC) branch; 3-bit Lloyd embedding)",
+      "gemm_us": 8052.0,
+      "group": "exl3",
+      "name": "EXL3-SC-1.40bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8052.0,
+        "kld_mean": 0.5833180473715008,
+        "kld_p99": 4.423377990722655,
+        "kld_p99_9": 8.582561607360772,
+        "top1": 0.7197895050048828
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 5904873005,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's self-calibrated (SC) branch; 3-bit Lloyd embedding)",
+      "gemm_us": 8039.2,
+      "group": "exl3",
+      "name": "EXL3-SC-1.60bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8039.2,
+        "kld_mean": 0.3905435257706868,
+        "kld_p99": 3.244341421127319,
+        "kld_p99_9": 7.684549350738019,
+        "top1": 0.7682052850723267
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 6512984177,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's self-calibrated (SC) branch; 3-bit Lloyd embedding)",
+      "gemm_us": 8023.5,
+      "group": "exl3",
+      "name": "EXL3-SC-1.80bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8023.5,
+        "kld_mean": 0.2584368225883997,
+        "kld_p99": 2.361549730300903,
+        "kld_p99_9": 6.135762653350034,
+        "top1": 0.8098930716514587
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 7121672073,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's self-calibrated (SC) branch; 3-bit Lloyd embedding)",
+      "gemm_us": 7996.2,
+      "group": "exl3",
+      "name": "EXL3-SC-2.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 7996.2,
+        "kld_mean": 0.15402236309140782,
+        "kld_p99": 1.758941750526428,
+        "kld_p99_9": 5.312268787384019,
+        "top1": 0.857776403427124
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 7598333753,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's plain branch; 3-bit Lloyd embedding)",
+      "gemm_us": 7987.7,
+      "group": "exl3",
+      "name": "EXL3-2.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 7987.7,
+        "kld_mean": 0.14763343268307233,
+        "kld_p99": 1.5764757204055773,
+        "kld_p99_9": 5.1182551078796275,
+        "top1": 0.8595255613327026
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 7729909057,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's self-calibrated (SC) branch; 3-bit Lloyd embedding)",
+      "gemm_us": 8000.8,
+      "group": "exl3",
+      "name": "EXL3-SC-2.20bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8000.8,
+        "kld_mean": 0.10247221795009212,
+        "kld_p99": 1.088599543571469,
+        "kld_p99_9": 3.901300773620111,
+        "top1": 0.880528450012207
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 9117070247,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's plain branch; 3-bit Lloyd embedding)",
+      "gemm_us": 8011.4,
+      "group": "exl3",
+      "name": "EXL3-2.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8011.4,
+        "kld_mean": 0.07784097770024262,
+        "kld_p99": 0.8500994849205012,
+        "kld_p99_9": 3.356953460693217,
+        "top1": 0.8995800614356995
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 10479925413,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's self-calibrated (SC) branch; 4-bit Lloyd embedding)",
+      "gemm_us": 8038.4,
+      "group": "exl3",
+      "name": "EXL3-SC-3.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8038.4,
+        "kld_mean": 0.03487773283241052,
+        "kld_p99": 0.38398836851119966,
+        "kld_p99_9": 1.6397071151732738,
+        "top1": 0.9305528998374939
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 10798640082,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's plain branch; 4-bit Lloyd embedding)",
+      "gemm_us": 8048.5,
+      "group": "exl3",
+      "name": "EXL3-3.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8048.5,
+        "kld_mean": 0.034813286680135454,
+        "kld_p99": 0.3995005416870107,
+        "kld_p99_9": 1.913554712295521,
+        "top1": 0.9337369799613953
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 12316841828,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's plain branch; 4-bit Lloyd embedding)",
+      "gemm_us": 8037.7,
+      "group": "exl3",
+      "name": "EXL3-3.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8037.7,
+        "kld_mean": 0.020052477307713677,
+        "kld_p99": 0.22194735407829244,
+        "kld_p99_9": 1.0900737104414926,
+        "top1": 0.9504206776618958
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 13679634145,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's self-calibrated (SC) branch; 4-bit Lloyd embedding)",
+      "gemm_us": 8035.4,
+      "group": "exl3",
+      "name": "EXL3-SC-4.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8035.4,
+        "kld_mean": 0.009522082131760706,
+        "kld_p99": 0.10264789670705794,
+        "kld_p99_9": 0.5105682969093206,
+        "top1": 0.9635652899742126
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 13839007218,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's plain branch; 4-bit Lloyd embedding)",
+      "gemm_us": 8027.6,
+      "group": "exl3",
+      "name": "EXL3-4.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8027.6,
+        "kld_mean": 0.009009747995875278,
+        "kld_p99": 0.10040323704481094,
+        "kld_p99_9": 0.4935825600623245,
+        "top1": 0.9655260443687439
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 17038485188,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's self-calibrated (SC) branch; 5-bit Lloyd embedding)",
+      "gemm_us": 8075.6,
+      "group": "exl3",
+      "name": "EXL3-SC-5.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8075.6,
+        "kld_mean": 0.0025983040723199786,
+        "kld_p99": 0.027731402516365043,
+        "kld_p99_9": 0.133469245672217,
+        "top1": 0.981581449508667
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 17039303060,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's plain branch; 5-bit Lloyd embedding)",
+      "gemm_us": 8087.7,
+      "group": "exl3",
+      "name": "EXL3-5.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8087.7,
+        "kld_mean": 0.002808595686111112,
+        "kld_p99": 0.029525156840681997,
+        "kld_p99_9": 0.14236324739455258,
+        "top1": 0.9803200960159302
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 20238099527,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's self-calibrated (SC) branch; 6-bit Lloyd embedding)",
+      "gemm_us": 8087.2,
+      "group": "exl3",
+      "name": "EXL3-SC-6.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8087.2,
+        "kld_mean": 0.0010646411661334575,
+        "kld_p99": 0.010111288540065285,
+        "kld_p99_9": 0.05205636346340056,
+        "top1": 0.9874533414840698
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 20238592375,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, turboderp's plain branch; 6-bit Lloyd embedding)",
+      "gemm_us": 8090.8,
+      "group": "exl3",
+      "name": "EXL3-6.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8090.8,
+        "kld_mean": 0.0010351382323622231,
+        "kld_p99": 0.00968646440654993,
+        "kld_p99_9": 0.04599129858612932,
+        "top1": 0.9877674579620361
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-turboderp-ladder"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 5008560714,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; 3-bit Lloyd embedding, 2-bit head)",
+      "gemm_us": 8049.1,
+      "group": "exl3v2",
+      "name": "EXL3-V2-1.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8049.1,
+        "kld_mean": 0.5123298922133492,
+        "kld_p99": 3.9636929130554157,
+        "kld_p99_9": 8.810280456542957,
+        "top1": 0.733962893486023
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 5829627196,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; 3-bit Lloyd embedding, 2-bit head)",
+      "gemm_us": 8026.9,
+      "group": "exl3v2",
+      "name": "EXL3-V2-1.75bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8026.9,
+        "kld_mean": 0.2968767505718696,
+        "kld_p99": 2.612798929214476,
+        "kld_p99_9": 6.405799324035597,
+        "top1": 0.7936374545097351
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 6668729183,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; 3-bit Lloyd embedding, 3-bit head)",
+      "gemm_us": 8010.7,
+      "group": "exl3v2",
+      "name": "EXL3-V2-2.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8010.7,
+        "kld_mean": 0.16439255403958924,
+        "kld_p99": 1.6973201322555538,
+        "kld_p99_9": 4.961903816223129,
+        "top1": 0.8491180539131165
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 8372182820,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; 3-bit Lloyd embedding, 3-bit head)",
+      "gemm_us": 8010.2,
+      "group": "exl3v2",
+      "name": "EXL3-V2-2.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8010.2,
+        "kld_mean": 0.06659805127055328,
+        "kld_p99": 0.7091481137275675,
+        "kld_p99_9": 2.7453278064724076,
+        "top1": 0.9024443030357361
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 10069376461,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; 3-bit Lloyd embedding, 4-bit head)",
+      "gemm_us": 8033.7,
+      "group": "exl3v2",
+      "name": "EXL3-V2-3.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8033.7,
+        "kld_mean": 0.0306255684461217,
+        "kld_p99": 0.34748208642005896,
+        "kld_p99_9": 1.5355114707945252,
+        "top1": 0.9357651472091675
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 11747454578,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; 3-bit Lloyd embedding, 5-bit head)",
+      "gemm_us": 8037.1,
+      "group": "exl3v2",
+      "name": "EXL3-V2-3.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8037.1,
+        "kld_mean": 0.01711950051577205,
+        "kld_p99": 0.19899551987647973,
+        "kld_p99_9": 0.9691909952163625,
+        "top1": 0.9535478353500366
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 13426077973,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; 4-bit Lloyd embedding, 5-bit head)",
+      "gemm_us": 8038.7,
+      "group": "exl3v2",
+      "name": "EXL3-V2-4.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8038.7,
+        "kld_mean": 0.008281364352035412,
+        "kld_p99": 0.0898047283291815,
+        "kld_p99_9": 0.46987313008306075,
+        "top1": 0.9673112630844116
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 15115344384,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; 4-bit Lloyd embedding, 6-bit head)",
+      "gemm_us": 8063.1,
+      "group": "exl3v2",
+      "name": "EXL3-V2-4.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8063.1,
+        "kld_mean": 0.004799027256805904,
+        "kld_p99": 0.04987611427903171,
+        "kld_p99_9": 0.26784406471242894,
+        "top1": 0.9762904047966003
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 16795058273,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; 4-bit Lloyd embedding, 6-bit head)",
+      "gemm_us": 8077.2,
+      "group": "exl3v2",
+      "name": "EXL3-V2-5.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8077.2,
+        "kld_mean": 0.0025642703779221007,
+        "kld_p99": 0.02754325933754444,
+        "kld_p99_9": 0.14098002982139154,
+        "top1": 0.9823141098022461
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 18455488859,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; 5-bit Lloyd embedding, 7-bit head)",
+      "gemm_us": 8079.3,
+      "group": "exl3v2",
+      "name": "EXL3-V2-5.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8079.3,
+        "kld_mean": 0.0015349627507373616,
+        "kld_p99": 0.01614939279854295,
+        "kld_p99_9": 0.0797253693342121,
+        "top1": 0.9864805340766907
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 20088803281,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; 5-bit Lloyd embedding, 8-bit head)",
+      "gemm_us": 8089.5,
+      "group": "exl3v2",
+      "name": "EXL3-V2-6.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8089.5,
+        "kld_mean": 0.0009137933403470196,
+        "kld_p99": 0.009474132545292372,
+        "kld_p99_9": 0.04692957818507925,
+        "top1": 0.9895526766777039
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 21817349354,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; 6-bit Lloyd embedding, 8-bit head)",
+      "gemm_us": 8097.7,
+      "group": "exl3v2",
+      "name": "EXL3-V2-6.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8097.7,
+        "kld_mean": 0.0006023967442961755,
+        "kld_p99": 0.005857129357755184,
+        "kld_p99_9": 0.028950986653564634,
+        "top1": 0.9915447235107422
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 23517541905,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; 6-bit Lloyd embedding, 8-bit head)",
+      "gemm_us": 8104.9,
+      "group": "exl3v2",
+      "name": "EXL3-V2-7.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8104.9,
+        "kld_mean": 0.0004504393544257143,
+        "kld_p99": 0.004241796340793371,
+        "kld_p99_9": 0.023816630795595067,
+        "top1": 0.992552638053894
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 24576456880,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; 6-bit Lloyd embedding, 8-bit head)",
+      "gemm_us": 8116.5,
+      "group": "exl3v2",
+      "name": "EXL3-V2-7.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8116.5,
+        "kld_mean": 0.0003931928809182409,
+        "kld_p99": 0.0036608657054603097,
+        "kld_p99_9": 0.019717495426535503,
+        "top1": 0.9929702281951904
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 26883009521,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; bf16 embedding, 8-bit head)",
+      "gemm_us": 8124.2,
+      "group": "exl3v2",
+      "name": "EXL3-V2-8.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 8124.2,
+        "kld_mean": 0.00034087272785842597,
+        "kld_p99": 0.0029803405888378584,
+        "kld_p99_9": 0.01387977862358084,
+        "top1": 0.993527352809906
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 30242961637,
+      "engine": "radiance",
+      "format": ".rad (EXL3 trellis, per-tensor widths from measured KL; bf16 embedding, 8-bit head)",
+      "gemm_us": 7331.0,
+      "group": "exl3v2",
+      "name": "EXL3-V2-9.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "gemm_us": 7331.0,
+        "kld_mean": 0.0002829484245555772,
+        "kld_p99": 0.0024142796173691745,
+        "kld_p99_9": 0.012197534732520426,
+        "top1": 0.9940094947814941
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v2-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 5028916081,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-1.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.2338269860236049,
+        "kld_p99": 2.361340227127074,
+        "kld_p99_9": 6.967096660613418,
+        "top1": 0.8250051140785217
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 5869300298,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-1.75bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.1389965691321718,
+        "kld_p99": 1.5268870973587014,
+        "kld_p99_9": 4.607208530425888,
+        "top1": 0.8643468022346497
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 6709888697,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-2.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.09342546372157016,
+        "kld_p99": 1.0907915496826173,
+        "kld_p99_9": 3.9343377056118185,
+        "top1": 0.890518307685852
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 8390891731,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-2.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.044798203369360856,
+        "kld_p99": 0.528140625953674,
+        "kld_p99_9": 2.4054315261839863,
+        "top1": 0.9254763126373291
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Perire",
+      "bytes": 10079364604,
+      "engine": "radiance",
+      "format": ".rad (KL-guided IQR: computed trellis, widths by predicted KL, 2^20-state beam)",
+      "gemm_us": null,
+      "group": "kliqr",
+      "name": "KL-IQR-V1-3.00",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.023540562960670842,
+        "kld_p99": 0.28345064163207984,
+        "kld_p99_9": 1.2826042852401516,
+        "top1": 0.9459847211837769
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Ashlyn4202025/qwen3.8-27b-kl-iqr-nano"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 9213195514,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-2.75bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.031982215864088046,
+        "kld_p99": 0.3753036224842065,
+        "kld_p99_9": 1.740464899063102,
+        "top1": 0.9369031190872192
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 10071748564,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-3.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.022260559577379057,
+        "kld_p99": 0.2650499594211578,
+        "kld_p99_9": 1.2144229345320787,
+        "top1": 0.946888267993927
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 10912465362,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-3.25bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.01616647960705705,
+        "kld_p99": 0.18822605669498388,
+        "kld_p99_9": 0.9227562212942786,
+        "top1": 0.9549325704574585
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 11752857074,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-3.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.011726905291530134,
+        "kld_p99": 0.13592202723026253,
+        "kld_p99_9": 0.6621958160398819,
+        "top1": 0.9616794586181641
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Perire",
+      "bytes": 13442080969,
+      "engine": "radiance",
+      "format": ".rad (KL-guided IQR: computed trellis, widths by predicted KL, 2^20-state beam)",
+      "gemm_us": null,
+      "group": "kliqr",
+      "name": "KL-IQR-V1-4.00",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.006110758318534993,
+        "kld_p99": 0.06919916749000543,
+        "kld_p99_9": 0.3442663135528209,
+        "top1": 0.9723802208900452
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Ashlyn4202025/qwen3.8-27b-kl-iqr-tiny"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 12593353641,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-3.75bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.008658288872480768,
+        "kld_p99": 0.10063680857419958,
+        "kld_p99_9": 0.5133008661270051,
+        "top1": 0.9671840667724609
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 13433871188,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-4.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.006289493531668121,
+        "kld_p99": 0.07099788129329679,
+        "kld_p99_9": 0.3469152207374464,
+        "top1": 0.9719047546386719
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 15114801443,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-4.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.0035159389787086195,
+        "kld_p99": 0.039474709928035694,
+        "kld_p99_9": 0.193184101462351,
+        "top1": 0.9789752960205078
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 16795668764,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-5.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.00204196499825218,
+        "kld_p99": 0.02272416330873966,
+        "kld_p99_9": 0.10637259596586184,
+        "top1": 0.9837946891784668
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Perire",
+      "bytes": 18487244445,
+      "engine": "radiance",
+      "format": ".rad (KL-guided IQR: computed trellis, widths by predicted KL, 2^20-state beam)",
+      "gemm_us": null,
+      "group": "kliqr",
+      "name": "KL-IQR-V1-5.50",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.0011649722129779458,
+        "kld_p99": 0.011979194842278955,
+        "kld_p99_9": 0.05816801524162129,
+        "top1": 0.9877057671546936
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Ashlyn4202025/qwen3.8-27b-kl-iqr-small"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 18476682901,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-5.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.0012692815354814445,
+        "kld_p99": 0.013553850352764123,
+        "kld_p99_9": 0.06423457074164687,
+        "top1": 0.9875472784042358
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 20157686542,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-6.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.0008268349552052985,
+        "kld_p99": 0.008756573162972906,
+        "kld_p99_9": 0.04301259583234202,
+        "top1": 0.989781379699707
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 21838627245,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-6.50bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.0006407268153747132,
+        "kld_p99": 0.006285370886325832,
+        "kld_p99_9": 0.029960320144887753,
+        "top1": 0.9912514686584473
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    },
+    {
+      "author": "Hero422",
+      "bytes": 23520878742,
+      "engine": "radiance",
+      "format": ".rad (EXL3-V3: mad trellis codes on int8 grids, per-tensor widths)",
+      "gemm_us": null,
+      "group": "exl3v3",
+      "name": "EXL3-V3-7.00bpw",
+      "published": true,
+      "reference": false,
+      "scores": {
+        "kld_mean": 0.0005668082072206932,
+        "kld_p99": 0.005443714074790472,
+        "kld_p99_9": 0.02657951669394673,
+        "top1": 0.9915419220924377
+      },
+      "tier": "T2",
+      "url": "https://huggingface.co/Hero422/qwen3.8-27b-exl3-v3-rad"
+    }
+  ],
+  "groups": [
+    {
+      "id": "official",
+      "name": "Qwen official"
+    },
+    {
+      "id": "ud",
+      "name": "unsloth UD"
+    },
+    {
+      "id": "legacy",
+      "name": "Legacy quants"
+    },
+    {
+      "id": "quark",
+      "name": "AMD Quark"
+    },
+    {
+      "id": "paro",
+      "name": "ParoQuant"
+    },
+    {
+      "id": "i8a8",
+      "name": "IQR-V1",
+      "series": "iqr",
+      "version": 1
+    },
+    {
+      "id": "iqr2",
+      "name": "IQR-V2",
+      "series": "iqr",
+      "version": 2
+    },
+    {
+      "id": "iqr3",
+      "name": "IQR-V3",
+      "series": "iqr",
+      "version": 3
+    },
+    {
+      "id": "iqr4",
+      "name": "IQR-V4",
+      "series": "iqr",
+      "version": 4
+    },
+    {
+      "id": "m2x",
+      "name": "M2XFP4"
+    },
+    {
+      "id": "exl3",
+      "name": "EXL3",
+      "series": "exl3",
+      "version": 1
+    },
+    {
+      "id": "exl3v2",
+      "name": "EXL3-V2",
+      "series": "exl3",
+      "version": 2
+    },
+    {
+      "id": "exl3v3",
+      "name": "EXL3-V3",
+      "series": "exl3",
+      "version": 3
+    },
+    {
+      "id": "kliqr",
+      "name": "KL-IQR"
+    }
+  ],
+  "model": "Qwen/Qwen3.8-27B",
+  "of_positions": 7938504,
+  "params": 26895998464,
+  "positions": 1053665,
+  "updated": "2026-11-21"
+}
