@@ -24,8 +24,6 @@ MODELS=("lossless","effective")
 FORECAST=json.loads((HERE/"prediction.json").read_bytes())
 OLD={(r["chunk"],r["position"]):r for r in FORECAST["row_predictions"]}
 ZIG=Path(tempfile.gettempdir())/"codex-selfrun-zig-013/ziglang/zig.exe"
-ROW_FIELDS=["position","target","lossless_bytes","effective_bytes","unfused_active","fma_active",
-            "surrogate_active","unfused_top","fma_top","surrogate_top"]
 BENCHMARK=ROOT.parent/"public-bpw-replay/benchmark-active.flag"
 
 
@@ -227,10 +225,13 @@ def main():
     previous=HERE/"result.json"
     if previous.exists():
         result=json.loads(previous.read_bytes())
-        if "cleanup" in result and all(digest(STORE/(m+".nka"))==result["archives"][m]["archive_sha256"]
-                                       for m in MODELS):
-            message("complete_archives_rechecked")
-            return
+        if not all(digest(STORE/(m+".nka"))==result["archives"][m]["archive_sha256"] for m in MODELS):
+            raise ValueError("Completed archive verification failed on resume")
+        if "cleanup" not in result:
+            from summarize import finish_cleanup
+            finish_cleanup(json.loads((HERE/"chunks.json").read_bytes()),result)
+        message("complete_archives_rechecked")
+        return
     dll=check_build()
     head=byte_range(0,archive.NATIVE.size)
     dims=archive.layout(head)

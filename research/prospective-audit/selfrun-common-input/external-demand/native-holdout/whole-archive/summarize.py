@@ -1,11 +1,8 @@
 """Reduce the 100 verified chunk receipts, retain individual row checks, release duplicates."""
 import csv
-from datetime import datetime
 import gzip
-import hashlib
 import io
 import json
-from pathlib import Path
 
 from acquire_whole import SOURCE, STORE, digest, message
 from predict import HERE, OID
@@ -118,22 +115,36 @@ def report(recs,archives,cpu,kernel_sha):
                             transfer=next(r for r in reversed(events) if r["event"]=="original_verified")))
     write_json(HERE/"result.json",data)
     render(data)
+    finish_cleanup(recs,data)
+
+
+def finish_cleanup(recs,data):
     # Only these exact reproducible copies are released, after official restore
     # and independent disk hashes. The two complete verified archives remain.
     copied=0
-    before=SOURCE.stat().st_size
-    if archives["lossless"]["restored_sha256"]!=OID or SOURCE.parent.resolve()!=STORE.resolve():
+    before=0
+    if data["archives"]["lossless"]["restored_sha256"]!=OID or SOURCE.parent.resolve()!=STORE.resolve():
         raise ValueError("Original duplicate cannot be released")
-    SOURCE.unlink()
+    if SOURCE.exists():
+        if digest(SOURCE)!=OID:
+            raise ValueError("Current source differs from the verified duplicate")
+        before=SOURCE.stat().st_size
+        SOURCE.unlink()
+    missing=0
     for r in recs:
         for mode in ("lossless","effective"):
             path=STORE/"parts"/(f"chunk-{r['chunk']:03d}."+mode)
+            if not path.exists():
+                missing+=r[mode+"_bytes"]
+                continue
             if path.parent.resolve()!=(STORE/"parts").resolve() or digest(path)!=r[mode+"_packet_sha256"]:
                 raise ValueError("Fragment deletion identity mismatch")
             size=path.stat().st_size
             path.unlink()
             copied+=size
-    data["cleanup"]={"reconstructible_source_bytes_released":before,"assembled_packet_fragment_bytes_released":copied,
+    data["cleanup"]={"reconstructible_source_bytes_released_this_pass":before,
+                     "assembled_packet_fragment_bytes_released_this_pass":copied,
+                     "already_absent_fragment_bytes":missing,
                      "retained_files":["lossless.nka","effective.nka"]}
     write_json(HERE/"result.json",data)
     message("complete",saving=data["all"]["saved_fraction"],source_bytes_released=before,fragments_released=copied)
