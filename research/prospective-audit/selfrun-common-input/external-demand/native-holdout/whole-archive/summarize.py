@@ -25,7 +25,7 @@ def metrics(f,e,a):
     return dict(full_bytes=f,effective_bytes=e,native_bytes=a,delta=delta,saved_fraction=delta/f,
                 compressed_conversion_threshold=threshold(f+e),raw_conversion_threshold=threshold(a+e),
                 at_K={str(k):dict(compressed_conversion=k*delta-f-e,
-                                  raw_conversion=k*delta-a-e,both_fresh=(k+1)*delta) for k in (1,2,4)})
+                                  raw_conversion=k*delta-a-e,both_fresh=(k+1)*delta) for k in (1,2,3,4)})
 
 
 def reduce_receipts(recs,archives):
@@ -94,7 +94,7 @@ The 12,664,728,820-byte ttindall reference produced a {a['full_bytes']:,}-byte l
 |---|---:|---:|---:|
 {chr(10).join(rows)}
 
-The observed strict payback thresholds are **{a['compressed_conversion_threshold']}** scans from an existing complete compressed file and **{a['raw_conversion_threshold']}** with a separate raw-input read. Two distinct public candidate results motivate the two-scan scenario. If both evaluations share a single cold read the one-scan line applies. The source does not report realized disk traffic or spending.
+The observed strict payback thresholds are **{a['compressed_conversion_threshold']}** scans from an existing complete compressed file and **{a['raw_conversion_threshold']}** with a separate raw-input read. Two distinct public candidate results motivate the two-scan scenario. If both evaluations share a single cold read the one-scan line applies. The three-scan line is an additional retrospective sensitivity for the three published executions, including the repeated Q6 run. The source does not report realized disk traffic or spending. [Evaluation records and run counts](../DEMAND.md).
 
 | Charged candidate scans | Convert existing lossless file | Charge separate raw-input conversion | Both written once from a common input |
 |---:|---:|---:|---:|
