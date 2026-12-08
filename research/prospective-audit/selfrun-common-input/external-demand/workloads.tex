@@ -1,22 +1,4 @@
 \section{What public evaluators compare}\label{sec:external-workload}
 A quantizer developer can publish identical nominal bit widths while changing the precision assigned to individual tensors. The evaluator on the \href{https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/blob/f2fa3acba8fd6dafdf49195117753b1eb789bd29/README.md}{Qwen3.5-4B model card} compares three such pairs. Each matches its reference to four decimal places in bits per weight. Two controls come from Bartowski and Unsloth. The third is a conventional quantization from the same developer. The evaluator saves the F16 model's native output once, then compares each candidate's mean KLD and correlation with the teacher's next-token loss. The released binary reference occupies 73,424,632,836 bytes. Together with the published weights and original token stream, it lets us replay an externally specified comparison.
 
-We reconstructed all 36 model cards in this evaluator's public index. Sixteen cards report 29 named recipe--control comparisons. Six explicitly match the bit widths. The other 23 match nominal formats. Fifteen cards supply only one quality ladder, and five report separate quantizer ablations. Forty-nine native logs recover every displayed mean KLD, mean PPL and loss correlation on the 29 comparisons. These are correlated measurements from one evaluator. A second source, \href{https://quantdiff.com/data/export/quantdiff-full.json}{QuantDiff}, has 94 GGUF runs, of which 63 report KLD. They yield the same five cross-publisher menus as the operator's comparison page. We inspected their 13 original logs and candidate object hashes.
-\begin{table}[t]
-\centering\small
-\caption{Historical selections from two public evaluators. Counts are correct lower-mean-KLD choices. File size excludes one byte tie and one missing size. The Qwen cards denote explicitly matched bit widths.}
-\label{tab:public-selection}
-\setlength{\tabcolsep}{3pt}\begin{tabular}{@{}lrr@{}}
-\toprule
-Comparison & Larger file & Own recipe\\
-\midrule
-QuantDiff maker menus & 5/5 & ---\\
-Qwen matched bit widths & 1/5 & 6/6\\
-Later, nominal format & 2/11 & 11/11\\
-Earlier, nominal format & 10/11 & 1/12\\
-\bottomrule
-\end{tabular}
-\end{table}
-Across the 29 pairs, lower mean KLD and higher correlation agree in all 29, while lower candidate perplexity disagrees in six. Metadata alone recovers QuantDiff's five point winners. Its largest file recovers four of five choices if the buyer prefers a smaller file whose reported interval overlaps the winner's. These baselines are free. Once a score is public, the released table itself answers the original full-corpus query. The value of a reusable reference concerns future files, changed subsets and exact verification.
-
-Holding the publisher name fixed does not necessarily hold the candidate fixed. The Unsloth object at the time of the April Qwen3.5-4B study matches the October QuantDiff hash. Bartowski's most recent object before April's score commit had 2,871,743,520 bytes, compared with 3,013,027,808 in October. April's logs give tensor counts and a filename, without a full candidate digest. The two like-named comparisons also use different reference/corpus pairs. We report each at its own revision.
+Across 29 recipe--control pairs from this evaluator, lower mean KLD and higher loss correlation selected the same file in all 29. Lower candidate perplexity gave a different answer in six. On five cross-publisher menus from a second evaluator, \href{https://quantdiff.com/data/export/quantdiff-full.json}{QuantDiff}, the larger file always had the lower reported KLD. In these historical decisions, a published score table answers the original question at zero inference cost. The unresolved questions concern later files, changed document subsets and exact reproduction of the score. Appendix~\ref{app:public-reconstruction} records both surveys and the file revisions, including a like-named candidate that changed between April and October.

@@ -1,0 +1,43 @@
+\subsection{Choosing a comparison after reading the file}\label{app:catalogue}
+
+Suppose an evaluator may inspect the stored file and then decide which submissions to compare. Fix a catalogue \(\mathcal A\) of at most \(M\) candidate tables. Its membership may depend on the teacher, but the writer has no access to the catalogue and, conditional on the teacher, the catalogue is independent of the encoding coins. The reader can see the catalogue, the message and the public coins before requesting any nonempty subset \(D\subseteq\mathcal A\). It must return a member of \(D\). The excess is its executed mean native KLD minus the lowest such score in \(D\). Write \(C_{\rm cat}(N,\gamma,M)\) for the least fixed public-coin message width guaranteeing expected excess at most \(\gamma\) for every teacher, catalogue and subset-selection rule, under the same bounded native inputs and final reduction as Theorem~\ref{thm:native-rate}. The randomness is that of the protocol. No distribution on model files or requests is assumed.
+
+\begin{thm}\label{thm:native-catalogue}
+For \(1\le N\le 300\,000\,000\), \(0<\gamma\le1\), \(V=248320\), and integral \(M\ge2\),
+\[
+ C_{\rm cat}(N,\gamma,M)
+ =\Theta\!\left(\min\{NV,\gamma^{-2}\log_2 M\}\right)
+\]
+with absolute comparison constants on this range. In particular, with \(H=V/2,\ \lambda=60.625\), put
+\[
+ k=\min\{\lfloor\log_2 M\rfloor,NH\},\qquad
+ d=\min\{\lfloor NH/k\rfloor,\lfloor\lambda^2/(768\gamma^2)\rfloor\}.
+\]
+The message requires at least \(kd/(24\ln2)\) bits, even for the single request \(D=\mathcal A\). A sufficient message when \(\delta_N\le\gamma/2\) is the cheaper of the full original and \(50\lceil 8(85)^2\ln(M(M-1))/\gamma^2\rceil\) bits. If \(M=1\), zero bits suffice.
+\end{thm}
+
+\begin{proof}
+Use the public row and teacher-token draws in Theorem~\ref{thm:native-rate}. Form one estimate per file by averaging the importance-weighted native product on these same draws. For every ordered pair, a single contrast draw belongs to \([-85,85]\) and the bias relative to the final native contrast is at most \(\delta_N\). Let the reader minimize the estimated score in its requested subset. Its excess is bounded pointwise by the maximum one-sided estimation error over all ordered pairs, or zero for a singleton. Both orientations occur, so this maximum is nonnegative. For \(s\) independent draws the centered errors each have moment-generating function bounded by \(\exp(85^2 u^2/(2s))\) at argument \(u\), by Hoeffding's lemma. Taking a log-sum-exp bound over \(M(M-1)\) possibilities and minimizing over \(u>0\) bounds the expected excess by
+\[
+ \delta_N+85\sqrt{2\ln(M(M-1))/s}.
+\]
+The pairs need not be independent. This single maximum applies even when the subset depends on the entire realized file. A catalogue with a single distinct score requires no comparison. If \(\gamma<2\delta_N\), retain the original row words. The bound \(N(16V+64)(4\delta_N)^2<620000\) already established in Theorem~\ref{thm:native-rate} proves the asserted order on this part of the domain too.
+
+For the converse distribute \(kd\) independent fair teacher signs \(X_{gi}\), \(1\le g\le k,\ 1\le i\le d\), across the \(NH\) two-token slots of the dyadic construction. Each sign uses \(r=\lfloor NH/(kd)\rfloor\) slots. The occupied fraction \(\kappa=rkd/(NH)\) is at least one half. Give the reader independent fair query signs \(Y_{gi}\). Its catalogue consists of the \(2^k\) files indexed by \(J\in\{-1,1\}^k\). The file puts complementary candidate logits in the slot for \(g,i\), in the orientation specified by \(J_gY_{gi}\). Use the neutral slots from Theorem~\ref{thm:native-rate} for any remainder. Every row in every file has the same number of zeros and the same native normalizer. Conditional on \(X,Y\), with \(S_g=\sum_i X_{gi}Y_{gi}\), choose the sign convention so that the exact contribution to the mean is a constant minus
+\[
+                 \frac{\kappa\lambda}{2kd}\sum_g J_g S_g .
+\]
+In particular the best member chooses the signs of all \(S_g\) independently. The uniform error in any difference introduced by the final binary64 reduction is at most \(\eta=4\lambda2^{-53}\). Thus a protocol meeting the request for the full catalogue must satisfy
+\[
+ \mathbb E\sum_g J_g S_g
+ \ \ge\ k\sqrt{d/3}-\frac{2kd(\gamma+\eta)}{\kappa\lambda}
+ \ \ge\ \frac{k\sqrt d}{2\sqrt3}.
+\]
+Here \(\mathbb E|S_g|\ge\sqrt{d/3}\), and the two bounds on \(\sqrt d\,\gamma\) and \(\sqrt d\,\eta\) in the pair proof still hold.
+
+Let \(\mu_{gi}\) be the conditional mean of \(X_{gi}\) given the message and public coins. Giving the reader every \(Y_{gi}\) for free can only help. They are independent of the teacher and the encoding. Even if \(J_g\) uses the whole catalogue and every query sign, its expected correlation with its block is at most \((\mathbb E\sum_i\mu_{gi}^2)^{1/2}\), by conditioning and Cauchy--Schwarz over the query signs. Summing over \(g\) and applying Cauchy--Schwarz once more gives an upper bound of \((k\,\mathbb E\sum_{g,i}\mu_{gi}^2)^{1/2}\). The binary-entropy inequality from Theorem~\ref{thm:native-rate} now requires \(kd/(24\ln2)\) bits. Finally \(\lfloor x\rfloor\ge x/2\) for \(x\ge1\), and \(\lambda^2/768>1\), so \(kd\) is bounded below by a constant times \(\min\{NH,\gamma^{-2}\log_2 M\}\), also when \(k=NH\).
+\end{proof}
+
+The information available to the writer is essential. For example, if it receives both files in a two-member catalogue before encoding, it can store the better file in one bit and answer every later subset. If new members can instead be picked after inspecting the random message, the maximum over a fixed catalogue in the proof no longer covers them. The logarithmic factor quantifies the price of choosing later among a fixed collection of eligible files. It does not count the number of subsets as independent requests.
+
+The logarithmic dependence on the number of comparisons is classical in finite-class concentration. For geometric sketches, \citet[Theorems 1.1 and 2.2]{alon2017compression} encode a known set of unit-ball vectors to reconstruct their pairwise inner products. \citet[Theorems 1.1--1.2]{indyk2018ann} preprocess a database for out-of-sample Euclidean nearest-neighbor or distance queries. Here the writer sees the teacher alone and the reader owns the candidate files. The block construction gives a lower bound for any binary message in the weaker task of choosing one member under additive executed-score regret. For a numerical check, eight constructed files on two full-width rows realize three independent block signs, including ten neutral slots. All sixteen native row scores and the optimal actions in all 255 nonempty subsets agree with the formula.

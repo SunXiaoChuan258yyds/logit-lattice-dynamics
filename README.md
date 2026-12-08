@@ -7,7 +7,7 @@
 从仓库根目录复算论文核心表只需要 Python 标准库。
 
 ```powershell
-python -I -S -B research/prospective-audit/selfrun-common-input/tables.py
+python -I -S -B -X utf8 verify_core_tables.py --tables
 ```
 
 [完整中文结果](research/prospective-audit/selfrun-common-input/REPORT.md) · [公开数据来源与逐项实验](research/prospective-audit/selfrun-common-input/external-demand/README.md) · [各版评审及修订](research/prospective-audit/版本复盘.md)

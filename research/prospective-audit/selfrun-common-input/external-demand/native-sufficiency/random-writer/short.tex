@@ -8,3 +8,11 @@ For the randomized lower bound, put one high teacher logit in every adjacent pai
 
 \paragraph{Changing the archive length.}
 At the same vocabulary width, how does the worst-case storage change with the number of positions \(N\) and the tolerated excess \(\gamma\)? Theorem~\ref{thm:native-rate} gives upper and lower bounds proportional to \(\min\{NV,\gamma^{-2}\}\) for public randomness, for up to 300 million positions and \(0<\gamma\le1\). At short lengths, the number of independently variable coordinates controls the cost. For long enough archives a fixed sample budget suffices. A 50-bit sample records a vocabulary index and its native decoded log value. Weighting its actual scored product by the inverse sampling probability removes bias from the binary32 arithmetic. The matching lower bound repeats independent signs across adjacent token pairs while preserving the native normalizers and exact dyadic row sums. The constants in this rate theorem are less sharp than the bounds above at the observed archive size. The inverse-square dependence is familiar from mean estimation and Gap-Hamming; the executable reduction specifies when it applies to this loss.
+
+What if an evaluator chooses the comparison after reading the cache? If all eligible files belong to a fixed catalogue of at most \(M\ge2\) members, hidden from the writer and independent of its realized coins, the buyer may inspect the file and choose \emph{any} subset. The sharp storage order for expected excess in that subset is
+\[
+       \Theta\!\bigl(\min\{NV,\gamma^{-2}\log_2 M\}\bigr).
+\]
+One sample estimates every candidate on common draws. The converse encodes independent sign decisions in a single menu; each choice of their signs defines one file. Even choosing the best of the full catalogue requires the logarithmic factor in the nonsaturated regime (Theorem~\ref{thm:native-catalogue}). If two candidates are disclosed to the writer, a one-bit winner again suffices.
+
+On a real catalogue fixed before writing, one 917,536-byte record simultaneously separated all fifteen pairs among six 4B files over 383 positions. The smallest certified margin was $9.30\times10^{-5}$ nat. The certificates select the strict native winner in each of the 57 submenus containing at least two files. These are all subsets of the same catalogue, evaluated on the same stored draw.

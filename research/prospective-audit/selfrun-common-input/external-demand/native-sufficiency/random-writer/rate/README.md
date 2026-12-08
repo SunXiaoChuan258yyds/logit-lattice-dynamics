@@ -7,3 +7,9 @@ The upper bound samples public row indices. From each row the writer draws one t
 For arbitrary lengths the matching order holds at fixed width if the target is the exact average of the native row scores. The executable version separately accounts for binary64 aggregation. The theorem concerns worst-case expected excess for each fixed future pair. The numeric constants give no estimate of a real operator's disk bill. [Statement and proof](proof.tex) · [Arithmetic certificate](certificate.json) · [Physical native witness](dyadic)
 
 Run `python -I -S -B check.py` in this directory for exhaustive small constructions, dyadic cost inequalities, the private row schedule and seven finite parameter examples. The inverse-square law has classical precedents for mean estimation and Gap-Hamming. [Jayram, Kumar and Sivakumar, Theorem 1](https://theoryofcomputing.org/articles/v004a006/)
+
+## Comparisons chosen after reading the record
+
+For a catalogue with at most M ≥ 2 members fixed independently of encoding coins conditional on the teacher and hidden from the writer, the minimax public-coin bit cost for every later subset is of order min{NV, γ⁻² log₂ M} on the same finite native domain. The subset may depend on the entire stored file. The lower bound already uses only the full-catalogue request. If the writer knows both files, one bit suffices for all subsets of that pair. The executable example has three independent groups, eight candidate files, two real-width rows and ten unused two-token slots. [Full proof](catalogue.tex) · [Physical receipt](catalogue-native.json) · [Geometric sketch precedents](../../../prior-art/STORAGE-COMPARISON.md)
+
+Run `python -B catalogue_native.py` from this directory with the pinned native build dependencies. The code checks all sixteen row losses and all 255 nonempty subsets of the eight constructed files.
