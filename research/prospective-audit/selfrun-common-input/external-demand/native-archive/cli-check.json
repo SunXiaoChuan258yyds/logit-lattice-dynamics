@@ -1,0 +1,493 @@
+{
+  "chunk_zero_based": 147,
+  "positions": [
+    384,
+    766
+  ],
+  "model": {
+    "filename": "Qwen3.5-4B-Q4_K.gguf",
+    "repo": "eaddario/Qwen3.5-4B-GGUF",
+    "revision": "f2fa3acba8fd6dafdf49195117753b1eb789bd29",
+    "sha256": "017c00267458fc28614ec6b783e8e901f64e01b75bcb307fae658a9e1e4bd5be",
+    "size": 2708791200,
+    "url": "https://huggingface.co/eaddario/Qwen3.5-4B-GGUF/resolve/f2fa3acba8fd6dafdf49195117753b1eb789bd29/Qwen3.5-4B-Q4_K.gguf"
+  },
+  "native_archive_source_sha256": "f5b0320cdcae0093d1c4c41f25baf8a361f3bd7c05087dcece74a34b25d1511e",
+  "scorer_source_sha256": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+  "library": {
+    "release": "https://github.com/ggml-org/llama.cpp/releases/tag/b13032",
+    "asset": "https://github.com/ggml-org/llama.cpp/releases/download/b13032/llama-b13032-bin-win-cpu-x64.zip",
+    "asset_digest": "sha256:04c1a3b5716e9b84843325049d6acca03e5a5ade3a8d2345f6e1546f155c1d68",
+    "installed_files_match_release_zip": true,
+    "local_binary_sha256": {
+      "llama-perplexity.exe": "b3dc45770dca7d0dbfe8439531cd0e753cca7df9f40b7dc9f75a70deb6d2f079",
+      "llama-perplexity-impl.dll": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+      "llama.dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "llama-common.dll": "e469d462676121dac556f6bf4815e9f0a559ca4065d247e370f2ac349059bcf9",
+      "ggml.dll": "11e9c25dbb84b9630c3741956d23ebe25c9dbaf2d4d77bdc3bd247750283c644",
+      "ggml-base.dll": "4bcf3a1870432aba5b2f40c9f159b038eb605eefd7aede48e3a37dfe0a88f595",
+      "ggml-cpu-alderlake.dll": "2e8d2dbf220439079e52703a8588afdcc6da1d04a321d87624e106c700f30670",
+      "libomp.dll": "1e4222f195d84e7355109d778e751dfe3c085e42c947f7fe3d7853181329dd40"
+    }
+  },
+  "commands": {
+    "chunk147": {
+      "args": [
+        "..\\native-cache\\bin\\llama-perplexity.exe",
+        "-m",
+        "..\\public-bpw-replay\\weights\\017c00267458fc28614ec6b783e8e901f64e01b75bcb307fae658a9e1e4bd5be.gguf",
+        "-c",
+        "768",
+        "-b",
+        "768",
+        "-ub",
+        "64",
+        "-np",
+        "1",
+        "-t",
+        "2",
+        "-tb",
+        "2",
+        "-ngl",
+        "0",
+        "--no-warmup",
+        "--log-colors",
+        "off",
+        "--kl-divergence",
+        "--kl-divergence-base",
+        "chunk147.native"
+      ],
+      "returncode": 0,
+      "wall_s": 368.619961299999,
+      "process_affinity": [
+        20,
+        21
+      ],
+      "log": "chunk147.cli.log"
+    },
+    "restored": {
+      "args": [
+        "..\\native-cache\\bin\\llama-perplexity.exe",
+        "-m",
+        "..\\public-bpw-replay\\weights\\017c00267458fc28614ec6b783e8e901f64e01b75bcb307fae658a9e1e4bd5be.gguf",
+        "-c",
+        "768",
+        "-b",
+        "768",
+        "-ub",
+        "64",
+        "-np",
+        "1",
+        "-t",
+        "2",
+        "-tb",
+        "2",
+        "-ngl",
+        "0",
+        "--no-warmup",
+        "--log-colors",
+        "off",
+        "--kl-divergence",
+        "--kl-divergence-base",
+        "restored.native"
+      ],
+      "returncode": 0,
+      "wall_s": 289.8155630000001,
+      "process_affinity": [
+        20,
+        21
+      ],
+      "log": "restored.cli.log"
+    }
+  },
+  "logs": {
+    "chunk147": {
+      "bytes": 1882,
+      "sha256": "9b111c52ea9d72d3daff56e454f0b6ae6bdaa9b49f6b45425df7e3000e368611"
+    },
+    "restored": {
+      "bytes": 1882,
+      "sha256": "72cbc6156de2ad19250809aa998f459b17734f88092e430019786135f9e5185c"
+    }
+  },
+  "framing": {
+    "lossless": {
+      "mode": "lossless",
+      "context": 768,
+      "vocabulary": 248320,
+      "chunks": 1,
+      "rows": 383,
+      "native_bytes": 190219276,
+      "archive_bytes": 10820003,
+      "native_sha256": "f5fc68364d0cdbb5b3f039c0392216d367a47203c7145199f5d48dfda92a618e",
+      "restored_sha256": "f5fc68364d0cdbb5b3f039c0392216d367a47203c7145199f5d48dfda92a618e",
+      "archive_sha256": "77e322ddefc25399beadeb7181059aedc6f33b02c3312472109017cf659edbcb",
+      "encode_wall_s": 115.18671900000118,
+      "restore_wall_s": 8.843322900000203
+    },
+    "effective": {
+      "mode": "effective",
+      "context": 768,
+      "vocabulary": 248320,
+      "chunks": 1,
+      "rows": 383,
+      "native_bytes": 190219276,
+      "archive_bytes": 5999815,
+      "native_sha256": "f5fc68364d0cdbb5b3f039c0392216d367a47203c7145199f5d48dfda92a618e",
+      "restored_sha256": "7d3a98119bb479d8ff4e973d2f96b73b184978cd0953db3181cf8e0a4a0cdbae",
+      "archive_sha256": "79ff2c8b2d460a00856c3ce0ae5369396ecd5d73f33f2a97210305391148b87a",
+      "encode_wall_s": 102.33230360000016,
+      "restore_wall_s": 2.3227627999986
+    }
+  },
+  "metrics": [
+    {
+      "metric": "Chunk 1",
+      "original": "   1       6.4621 ±    0.7446       0.01592 ±    0.01054       0.02122 ±    0.00270     4.455 ±  0.738 %    91.384 ±  1.436 %",
+      "restored": "   1       6.4621 ±    0.7446       0.01592 ±    0.01054       0.02122 ±    0.00270     4.455 ±  0.738 %    91.384 ±  1.436 %",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ]
+    },
+    {
+      "metric": "Mean PPL(Q)",
+      "original": "   6.462114 ±   0.744589",
+      "restored": "   6.462114 ±   0.744589",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "metric": "Mean PPL(base)",
+      "original": "   6.360049 ±   0.734133",
+      "restored": "   6.360049 ±   0.734133",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "metric": "Cor(ln(PPL(Q)), ln(PPL(base)))",
+      "original": "  99.58%",
+      "restored": "  99.58%",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "Mean ln(PPL(Q)/PPL(base))",
+      "original": "   0.015920 ±   0.010537",
+      "restored": "   0.015920 ±   0.010537",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "metric": "Mean PPL(Q)/PPL(base)",
+      "original": "   1.016048 ±   0.010706",
+      "restored": "   1.016048 ±   0.010706",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "metric": "Mean PPL(Q)-PPL(base)",
+      "original": "   0.102065 ±   0.068346",
+      "restored": "   0.102065 ±   0.068346",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "metric": "Mean KLD",
+      "original": "   0.021221 ±   0.002695",
+      "restored": "   0.021221 ±   0.002695",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "metric": "Maximum KLD",
+      "original": "   0.662375",
+      "restored": "   0.662375",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "99.9% KLD",
+      "original": "   0.571379",
+      "restored": "   0.571379",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "99.0% KLD",
+      "original": "   0.240254",
+      "restored": "   0.240254",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "95.0% KLD",
+      "original": "   0.065236",
+      "restored": "   0.065236",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "90.0% KLD",
+      "original": "   0.038768",
+      "restored": "   0.038768",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "Median KLD",
+      "original": "   0.009850",
+      "restored": "   0.009850",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "10.0% KLD",
+      "original": "   0.000300",
+      "restored": "   0.000300",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "5.0% KLD",
+      "original": "   0.000085",
+      "restored": "   0.000085",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "1.0% KLD",
+      "original": "   0.000023",
+      "restored": "   0.000023",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "0.1% KLD",
+      "original": "   0.000008",
+      "restored": "   0.000008",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "Minimum KLD",
+      "original": "   0.000007",
+      "restored": "   0.000007",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "Mean Δp",
+      "original": " -0.494 ± 0.227 %",
+      "restored": " -0.494 ± 0.227 %",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "metric": "Maximum Δp",
+      "original": " 34.975%",
+      "restored": " 34.975%",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "99.9% Δp",
+      "original": " 30.146%",
+      "restored": " 30.146%",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "99.0% Δp",
+      "original": "  9.760%",
+      "restored": "  9.760%",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "95.0% Δp",
+      "original": "  3.820%",
+      "restored": "  3.820%",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "90.0% Δp",
+      "original": "  1.861%",
+      "restored": "  1.861%",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "75.0% Δp",
+      "original": "  0.226%",
+      "restored": "  0.226%",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "Median Δp",
+      "original": " -0.039%",
+      "restored": " -0.039%",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "25.0% Δp",
+      "original": " -0.910%",
+      "restored": " -0.910%",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "10.0% Δp",
+      "original": " -3.390%",
+      "restored": " -3.390%",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "5.0% Δp",
+      "original": " -5.588%",
+      "restored": " -5.588%",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "1.0% Δp",
+      "original": " -11.211%",
+      "restored": " -11.211%",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "0.1% Δp",
+      "original": " -37.624%",
+      "restored": " -37.624%",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "Minimum Δp",
+      "original": " -44.707%",
+      "restored": " -44.707%",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0"
+      ]
+    },
+    {
+      "metric": "RMS Δp",
+      "original": "  4.455 ± 0.738 %",
+      "restored": "  4.455 ± 0.738 %",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0",
+        "0"
+      ]
+    },
+    {
+      "metric": "Same top p",
+      "original": " 91.384 ± 1.436 %",
+      "restored": " 91.384 ± 1.436 %",
+      "values_identical": true,
+      "printed_last_place_delta": [
+        "0",
+        "0"
+      ]
+    }
+  ],
+  "source_model_sha256_checked": true,
+  "independently_preexisting_row_packet_hashes_checked_per_mode": 383,
+  "printed_rows": 35,
+  "printed_numeric_fields": 54,
+  "identical_numeric_rows": 35,
+  "max_printed_last_place_delta": "0",
+  "source_chunk": {
+    "parent_header_sha256": "5d6a0449bd32167bcb3201b9e3a2fac7c48f9470e21ec52451934b6b5536a9ce",
+    "native_header_and_table_bytes": 3092,
+    "token_ids": 768,
+    "token_table_sha256": "1d5e9d036da79305e60794fbb748c4f310122d5b36b7ddde7448a3a9cfff381c",
+    "verified_ranges": 32
+  },
+  "score_lines_identical_after_log_metadata": true
+}

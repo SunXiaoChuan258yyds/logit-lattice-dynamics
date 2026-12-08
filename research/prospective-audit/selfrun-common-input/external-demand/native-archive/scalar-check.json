@@ -1,0 +1,52 @@
+{
+  "aggregate": {
+    "correlation_percent": 99.5827321796924,
+    "mean_kld": 0.02122140502787522,
+    "mean_ppl_base": 6.3600491364010345,
+    "mean_ppl_q": 6.462113931144,
+    "same_top_percent": 91.38381201044386
+  },
+  "all_per_token_bits_identical": true,
+  "common_result_sha256": "1de2cfe3c1fbd0fed8ce638ce6c71250f804b9518e3a69b218cbf92a8a3f34b2",
+  "fields_per_row": 12,
+  "forward_runtime_threads": 4,
+  "forward_script": "../cross-evaluator/forward.py",
+  "physical_forward_array_sha256": "14751da394eafe062aae3444c82ab0adbde52dd7e87bb0a9dd2aa3741dffc2f7",
+  "rows": 383,
+  "scalar_metadata": {
+    "compile_flags": [
+      "clang",
+      "-target",
+      "x86_64-pc-windows-msvc",
+      "-nostdinc",
+      "-ffreestanding",
+      "-fno-exceptions",
+      "-fno-rtti",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-O1",
+      "-c",
+      "score.cpp",
+      "-o",
+      "score.obj"
+    ],
+    "compiler_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "compiler_version": "0.13.0",
+    "dll_sha256": "49b9a940d370366d4b9614a18b2cc1843e631f0d8fb6acbcc49e49742d055e8b",
+    "link_flags": [
+      "lld-link",
+      "/dll",
+      "/noentry",
+      "/nodefaultlib",
+      "/timestamp:0",
+      "/export:reference_score",
+      "/export:sparse_score",
+      "/out:score.dll",
+      "score.obj"
+    ],
+    "scorer_source_sha256": "3d4b1172748f239f497644d45ef1e2a79029b2870830fc5915c546ce81f3d8e2",
+    "source_sha256": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+    "translation_unit_sha256": "6986497675eebfdd970dacd2d46a680bbc8756b709872a1311474f0dc29f25e0",
+    "ucrt_sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+  }
+}
