@@ -1,0 +1,15 @@
+# Shared scoring with one native reference
+
+For one batch of six candidates, converting four native positions to the registered service wire and keeping it in RAM beat direct scoring in all 16 tested blocks. The median paired saving was 8.405 ms. The prediction that direct scoring would be faster failed. The same RAM route beat buying and rereading a service file in 16/16 first shared batches, by 2.645 ms at the median. At six independent request boundaries the transient route repeated its conversion six times and beat direct scoring in only 1/16 first batches. These blocks all belong to the same Qwen chunk. [Registration](PROTOCOL.md) · [Individual timings and score digests](measured.json) · [Block differences](summary.json)
+
+| First complete batch | Faster direct, ms | Convert to RAM, ms | Buy and read, ms | Previously paid, ms | Positive direct-minus-RAM blocks | Median paired direct-minus-RAM, ms |
+|---|---:|---:|---:|---:|---:|---:|
+| One request for six files | 36.500 | 28.281 | 30.946 | 25.143 | 16/16 | +8.405 |
+| Three requests with two files each | 40.481 | 35.751 | 32.472 | 27.643 | 15/16 | +4.381 |
+| Six separate requests | 44.215 | 49.039 | 37.204 | 30.235 | 1/16 | −5.766 |
+
+Each column takes the median of the sixteen three-repeat block medians. For each block the direct comparator is the faster median of coalesced native views and native copies. The final column takes paired differences within blocks before the median. After two complete shared batches, direct, transient, newly purchased and previously paid median totals were 73.577, 56.456, 56.013 and 50.557 ms. Purchasing beat the transient route in 13/16 two-batch blocks, with a median paired advantage of 0.790 ms. [Full first, returning and combined contrasts](summary.json)
+
+The earlier 16-chunk experiment counted zero positive first purchases under both original reader-sharing modes. The within-chunk follow-up records 15/16 positive purchases under all three access patterns. The datasets, file layout, direct native interface and scoring overhead differ. These two observations alone cannot identify which difference explains the reversal. All 64 positions in the follow-up had been scored previously and were outside the earlier timing panels. Requests here are benchmark access patterns. [Earlier complete timings](../timing/actual-menu.json)
+
+Run `python -I -S -B replay.py` to validate the schedule, logical I/O, counts and cost summaries. A full run of `python -B compare.py` needs all six local candidate arrays, the public native ranges, registered packets and the pinned Windows C++ oracle. It reserves one CPU and the common benchmark flag. Candidate paging occurs before each measured block. The 720 randomized treatments measured 1,440 batches and checked all 12 native binary64 fields for 34,560 candidate rows. The 64 reference service rows and their sixteen length directories occupy 2,293,476 bytes. The observed aggregate host CPU utilization was 30.6%. [Measurement code](compare.py) · [Arithmetic replay](replay.py)
