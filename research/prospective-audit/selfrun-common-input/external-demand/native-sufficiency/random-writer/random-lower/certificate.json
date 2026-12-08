@@ -1,0 +1,112 @@
+{
+  "N": 147838,
+  "V": 248320,
+  "sign_coordinates": 18355566080,
+  "lambda_exact": "587202595/8388608",
+  "gamma": "1/10000",
+  "exact_average": {
+    "delta": 0.0,
+    "eabs_lower": 108099.56659899742,
+    "required_correlation_lower": 55655.09521064579,
+    "pinsker": {
+      "bits_at_least": 2234366460,
+      "bytes_at_least": 279295808,
+      "bits_per_coordinate_lower": 0.060863458237
+    },
+    "binary_entropy": {
+      "bits_at_least": 2301878550,
+      "bytes_at_least": 287734819,
+      "bits_per_coordinate_lower": 0.062702466918
+    },
+    "smoothed_entropy": {
+      "bits_at_least": 3682623225,
+      "bytes_at_least": 460327904,
+      "bits_per_coordinate_lower": 0.100313529119
+    },
+    "smoothing_sd": 768,
+    "entropy_positive_terms": 16
+  },
+  "rounded_average": {
+    "delta": 2.297895344451108e-09,
+    "eabs_lower": 108099.56659899742,
+    "required_correlation_lower": 55653.890091579335,
+    "pinsker": {
+      "bits_at_least": 2234269698,
+      "bytes_at_least": 279283713,
+      "bits_per_coordinate_lower": 0.060860822471
+    },
+    "binary_entropy": {
+      "bits_at_least": 2301775718,
+      "bytes_at_least": 287721965,
+      "bits_per_coordinate_lower": 0.062699665798
+    },
+    "smoothed_entropy": {
+      "bits_at_least": 3682455183,
+      "bytes_at_least": 460306898,
+      "bits_per_coordinate_lower": 0.100308951701
+    },
+    "smoothing_sd": 768,
+    "entropy_positive_terms": 16
+  },
+  "small": {
+    "exhaustive_dimensions": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "private_one_bit_dimension": 2,
+    "expected_reward": "1/2",
+    "expected_excess_unscaled": "1/4"
+  },
+  "native": {
+    "upstream_sha256": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+    "writer_dll_sha256": "c98a335ab34b589bcfe23b4f3fc69e8d53bbf97f2ce6846577a6128057d792b1",
+    "scorer_dll_sha256": "49b9a940d370366d4b9614a18b2cc1843e631f0d8fb6acbcc49e49742d055e8b",
+    "ucrt_sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca",
+    "compile_options": [
+      "clang",
+      "-target",
+      "x86_64-pc-windows-msvc",
+      "-nostdinc",
+      "-ffreestanding",
+      "-fno-exceptions",
+      "-fno-rtti",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-O1",
+      "-c",
+      "score.cpp",
+      "-o",
+      "score.obj"
+    ],
+    "source_header_bytes": "80008039a9d5ddc1",
+    "exp_low_teacher": 0.0,
+    "exp_low_candidate_hex": "0x1.02057e0000000p-101",
+    "C_hex": "0x1.7756a40000000p+3",
+    "lp_low_hex": "-0x1.bbab520000000p+4",
+    "lp_high_hex": "-0x1.7756a40000000p+3",
+    "p_hex": "0x1.0e40660000000p-17",
+    "mass": "4294967455/4294967296",
+    "good_term": "0",
+    "bad_term": "1210727/2147483648",
+    "row_numerator_bits": 38,
+    "fixtures": [
+      {
+        "matches": 124160,
+        "native_A": "587202595/8388608",
+        "native_B": "0"
+      },
+      {
+        "matches": 0,
+        "native_A": "0",
+        "native_B": "587202595/8388608"
+      },
+      {
+        "matches": 62386,
+        "native_A": "37766207311/1073741824",
+        "native_B": "37395724849/1073741824"
+      }
+    ]
+  }
+}

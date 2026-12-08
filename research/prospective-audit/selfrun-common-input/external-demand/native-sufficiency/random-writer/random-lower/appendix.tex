@@ -1,0 +1,93 @@
+% Standalone appendix input. Requires amsmath, amssymb, amsthm, hyperref and thm.
+\subsection{A finite lower bound for randomized writers}
+\label{app:native-random-lower}
+
+Put \(N=147838\), \(V=248320\), \(H=V/2\), \(d=NH\), and \(\gamma=10^{-4}\).
+A candidate menu consists of two fixed tables on the same labeled positions.
+The writer sees the teacher. The reader receives its message and the menu and must choose one file.
+The risk is the supremum, over fixed teachers and menus, of expected excess mean native KLD.
+Private randomness is allowed at either end, and both ends may use common randomness independent of the inputs.
+
+\begin{thm}
+For the bounded scalar-native class of the randomized upper bound, a writer with at most \(2^b\) messages and risk at most \(\gamma\) needs
+\(b\ge 3\,682\,455\,183\) bits, or \(0.10030895\) bits per vocabulary coordinate over the archive.
+The result includes rounded binary64 aggregation as specified below.
+\end{thm}
+\begin{proof}
+Group the vocabulary of each row into \(H\) labeled pairs. At each of the \(d\) pairs an independent uniform sign \(X_j\) chooses which slot has teacher logit zero. Give the other slot logit \(-128\).
+Independently, signs \(Y_j\) choose which slot has logit \(-70\) for file \(A\) and zero for file \(B\). The other slot has the opposite assignment.
+A matching sign puts the active teacher slot at \(-70\) in \(A\).
+
+The pinned native writer gives upper and lower words \(65535\) and zero.
+The UCRT exponentials at \(0,-128\) are \(1,0\). For candidate rows \(H\operatorname{expf}(-70)<2^{-53}\).
+Consequently the binary64 sum of candidate exponentials is exactly \(H\) in every allowed order. At most one suppressed term precedes the first unit term because each pair has a unit. It rounds away on adding the unit. Each subsequent suppressed term rounds away separately.
+The executed normalizer is \(C=11.7293262481689453125\). The upper word decodes to \(-C\), the lower to \(-16-C\).
+Only the upper word contributes. Its row mass summed over the \(H\) pairs is \(4294967455/4294967296<1.01\).
+The two executed binary32 products at an active word are zero and
+\(\tau=1210727/2^{31}\). Thus all inputs satisfy the upper-bound class, including its active weight, logit range and normalizer restrictions.
+All \(k\tau\), \(0\le k\le H\), have at most 38 numerator bits over the common denominator. Each native row sum is exact.
+Setting \(\lambda=H\tau=587202595/8388608\) and \(S=\langle X,Y\rangle\), the difference of the exact means of the native row values is
+\[
+             D_0=\frac{\lambda}{d}S .
+\]
+If each panel mean uses a binary64 reduction and division, let \(g_k=k/(2^{53}-k)\).
+Every reduction path has at most \(N-1\) nontrivial additions. Each positive exact mean is at most \(\lambda\).
+The executed contrast \(D\) satisfies \(|D-D_0|\le\delta=2\lambda g_{N+2}<2.30\cdot10^{-9}\), including a final rounded difference if used.
+For exact means take \(\delta=0\).
+The program verifies the scalar values by two source-extracted native routines, including a mixed row and the opposite extreme assignments.
+The accompanying arithmetic certificate pins the source, DLLs and UCRT.
+
+Let \(J=1\) denote choosing \(B\) and \(J=-1\) choosing \(A\).
+Its excess at a contrast \(v\) is \((|v|-Jv)/2\), a \(1\)-Lipschitz function of \(v\).
+Averaging the risk bound over the independent signs gives
+\[
+ \mathbb E[JS]\ \ge\ T
+  =\left[\mathbb E|S|-2d(\gamma+\delta)/\lambda\right]_+
+\]
+when the bracket before truncation is positive. A nonpositive bracket gives only the trivial capacity bound.
+Write \(M\) for the message, \(R\) for the common coins and \(\mu_j=\mathbb E[X_j\mid M,R]\).
+The menu is independent of \((X,M,R)\) and the reader sees \(X\) only through \((M,R)\).
+Even an optimal randomized decision therefore has
+\[
+ \mathbb E[JS]\le
+ G:=\mathbb E\left|\sum_j\mu_jY_j\right|\le\sqrt{v},
+ \qquad v:=\mathbb E\sum_j\mu_j^2.
+\]
+Independence of the input signs and subadditivity of conditional entropy give
+\[
+ b\ln 2\ \ge\ I(X;M\mid R)\ \ge\
+ \sum_j\mathbb E\left[
+ \frac{1+\mu_j}{2}\ln(1+\mu_j)+\frac{1-\mu_j}{2}\ln(1-\mu_j)\right]
+ \ \ge\ d\sum_{k=1}^{K}\frac{(v/d)^k}{2k(2k-1)}
+\]
+for any positive integer \(K\). Here information is in nats.
+The last step expands the binary divergence into a nonnegative even-power series and applies Jensen's inequality over coordinates and messages.
+In particular \(b\ge T^2/(2\ln2)\).
+
+For the stated constant, smooth the absolute value with \(f_s(t)=\mathbb E|t+sZ|\), where \(Z\) is standard normal.
+Then \(f_s(t)\ge|t|\) and \(\|f_s^{(4)}\|_\infty\le1/s^3\). Indeed, \(f_s''\) is twice the density of \(sZ\) and \(\sup_x|(x^2-1)e^{-x^2/2}|=1\).
+Condition on a message and its common coins. Replacing the \(Y_j\) by independent standard normals, one at a time, preserves the first three moments.
+The fourth-order Taylor remainders change \(\mathbb E f_s\) by at most
+\(\sum_j(1+3)\mu_j^4/(24s^3)\le d/(6s^3)\).
+The resulting Gaussian sum, including the smoothing noise, has variance \(s^2+\sum_j\mu_j^2\).
+Jensen's inequality now yields
+\[
+ T\le G\le\sqrt{\frac2\pi}\sqrt{v+s^2}+\frac{d}{6s^3},\qquad
+ v\ge \left[\frac{\pi}{2}\left(T-\frac{d}{6s^3}\right)_+^2-s^2\right]_+ .
+\]
+For even \(d=2n\), summing the binomial probabilities gives
+\(\mathbb E|S|=d\binom{2n}{n}4^{-n}\).
+With \(a=\binom{2n}{n}4^{-n}\), the Wallis integrals give
+\((\pi/2)a=\int_0^{\pi/2}\sin^{2n}t\,dt>\int_0^{\pi/2}\sin^{2n+1}t\,dt=1/((2n+1)a)\).
+Thus \(\mathbb E|S|>d\sqrt{2/(\pi(d+1))}\).
+At \(d=18\,355\,566\,080\) the latter exceeds \(108099.56659\) and \(T>55653.89008\).
+The unsmoothed \(K=1\) bound requires \(2\,234\,269\,698\) bits.
+Substituting the smoothed lower bound for \(v\), \(s=768\) and \(K=16\) into the entropy bound gives the theorem by rational interval arithmetic.
+\end{proof}
+
+The input law is a proof device. A guarantee on each fixed teacher and each fixed menu must also hold on average for this law. The reader may see the complete future menu, and one random message may be reused. Free teacher retrieval, extra teacher-dependent identifiers or a menu known to the writer change the problem. The dimensions and tolerance enter \(T\) jointly. At fixed \(\gamma\) the displayed lower bound can become zero as \(d\) grows.
+The sign inner product is \(d-2\,\mathrm{Hamming}(X,Y)\).
+Randomized one-way communication lower bounds for promised Gap Hamming distance predate this argument.
+The native construction and the amount charged here concern expected excess, which weights each error by its realized score gap.
+See \href{https://theoryofcomputing.org/articles/v004a006/v004a006.pdf}{Jayram, Kumar and Sivakumar (2008), Theorem~1 (Woodruff)}.
+
