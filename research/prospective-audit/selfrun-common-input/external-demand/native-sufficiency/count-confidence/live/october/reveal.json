@@ -1,0 +1,172 @@
+{
+  "predictions_commit": "bd063547a777386982ee1c54ef4c46eabeab860f",
+  "predictions_sha256": "85ea3e7edeb81c71fc4a19dcbc67ab8f07c4b508457caaa4fd0f21bedf57867e",
+  "row_count": 383,
+  "native_source": {
+    "mode": "lossless",
+    "context": 768,
+    "vocabulary": 248320,
+    "chunks": 1,
+    "rows": 383,
+    "native_bytes": 190219276,
+    "archive_bytes": 10820003,
+    "native_sha256": "f5fc68364d0cdbb5b3f039c0392216d367a47203c7145199f5d48dfda92a618e",
+    "restored_sha256": "f5fc68364d0cdbb5b3f039c0392216d367a47203c7145199f5d48dfda92a618e",
+    "archive_sha256": "77e322ddefc25399beadeb7181059aedc6f33b02c3312472109017cf659edbcb"
+  },
+  "native_mean": {
+    "A": {
+      "value": 0.0171053330002718,
+      "numerator": "15106367394757479781",
+      "denominator": "883137872528844783616"
+    },
+    "B": {
+      "value": 0.01874295875005485,
+      "numerator": "4138154178854833481",
+      "denominator": "220784468132211195904"
+    }
+  },
+  "native_difference": {
+    "value": -0.0016376257497830466,
+    "numerator": "-1446249320661854143",
+    "denominator": "883137872528844783616"
+  },
+  "strict_winner": "A",
+  "outcomes": {
+    "primary": {
+      "point_error": {
+        "value": -1.6245446172301008e-07,
+        "numerator": "-742118832040134019362770763552909",
+        "denominator": "4568165282560658198015390015943606272000"
+      },
+      "point_excess": {
+        "value": 0.0,
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "intervals": {
+        "nominal95": {
+          "covers": true,
+          "strict": "A",
+          "released": "A",
+          "actual_excess": {
+            "value": 0.0,
+            "numerator": "0",
+            "denominator": "1"
+          },
+          "below_threshold": true
+        },
+        "bonferroni975": {
+          "covers": true,
+          "strict": "A",
+          "released": "A",
+          "actual_excess": {
+            "value": 0.0,
+            "numerator": "0",
+            "denominator": "1"
+          },
+          "below_threshold": true
+        }
+      }
+    },
+    "secondary": {
+      "point_error": {
+        "value": 2.960355727451003e-07,
+        "numerator": "1352339425817127401452021220206451",
+        "denominator": "4568165282560658198015390015943606272000"
+      },
+      "point_excess": {
+        "value": 0.0,
+        "numerator": "0",
+        "denominator": "1"
+      },
+      "intervals": {
+        "nominal95": {
+          "covers": true,
+          "strict": "A",
+          "released": "A",
+          "actual_excess": {
+            "value": 0.0,
+            "numerator": "0",
+            "denominator": "1"
+          },
+          "below_threshold": true
+        },
+        "bonferroni975": {
+          "covers": true,
+          "strict": "A",
+          "released": "A",
+          "actual_excess": {
+            "value": 0.0,
+            "numerator": "0",
+            "denominator": "1"
+          },
+          "below_threshold": true
+        }
+      }
+    }
+  },
+  "baselines": {
+    "public_full_corpus": {
+      "point_error": {
+        "value": -0.0033233742502169535,
+        "numerator": "-45859338514902262945609",
+        "denominator": "13799029258263199744000000"
+      },
+      "choice": "A",
+      "excess": {
+        "value": 0.0,
+        "numerator": "0",
+        "denominator": "1"
+      }
+    },
+    "larger_weight": {
+      "choice": "A",
+      "excess": {
+        "value": 0.0,
+        "numerator": "0",
+        "denominator": "1"
+      }
+    }
+  },
+  "row_stream_sha256": {
+    "A": "25ba3e0a21251b33d64e2d96a196f1b27f8dc227f4d60941d7f781e9574d2cd4",
+    "B": "aa5c6d52da0fc457b55d5bd91ccd6e5fd0c705dd2cccbebb463945555859c380"
+  },
+  "scorer": {
+    "source_sha256": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+    "scorer_source_sha256": "3d4b1172748f239f497644d45ef1e2a79029b2870830fc5915c546ce81f3d8e2",
+    "translation_unit_sha256": "6986497675eebfdd970dacd2d46a680bbc8756b709872a1311474f0dc29f25e0",
+    "dll_sha256": "49b9a940d370366d4b9614a18b2cc1843e631f0d8fb6acbcc49e49742d055e8b",
+    "ucrt_sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca",
+    "compiler_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "compiler_version": "0.13.0",
+    "compile_flags": [
+      "clang",
+      "-target",
+      "x86_64-pc-windows-msvc",
+      "-nostdinc",
+      "-ffreestanding",
+      "-fno-exceptions",
+      "-fno-rtti",
+      "-fno-fast-math",
+      "-ffp-contract=off",
+      "-O1",
+      "-c",
+      "score.cpp",
+      "-o",
+      "score.obj"
+    ],
+    "link_flags": [
+      "lld-link",
+      "/dll",
+      "/noentry",
+      "/nodefaultlib",
+      "/timestamp:0",
+      "/export:reference_score",
+      "/export:sparse_score",
+      "/out:score.dll",
+      "score.obj"
+    ]
+  }
+}

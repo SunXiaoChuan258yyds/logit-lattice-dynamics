@@ -21,6 +21,7 @@ CROSSOVER_TABLE = "7e7ff72aa57847774113de77f442f6606fda463a913a8ef3870687bcb4100
 HARD_CAP_TABLE = "3c929b0b3679201128a04085c1a3201cb1b2523bca0eb48bab760dca29356aa5"
 READER_TABLE = "4ec3e73c81c7cb528801834482c4263ea569c188b564f3221da5c8d605c7221c"
 CATALOGUE_TABLE = "b3845a047f951a78c30533084cfa51abb0873de9675eec5df632f2df6765637c"
+OCTOBER_TABLE = "f03a1f926aeee28e49b09902c4167d046db85bc5f6c9a3209731460103047f59"
 FIELDS = ("kld", "kld_history", "nll", "nll_base", "p_diff", "same_top",
           "nll2", "nll_base2", "nll_nll_base", "kld2", "p_diff2", "p_diff4")
 
@@ -137,7 +138,7 @@ def verify(through=34):
             check(digest(b"".join(sections[:28]))==FIRST_28,"the 28-table output changed")
     details = []
     for number,block in zip(numbers,sections):
-        snapshot = {30:CROSSOVER_TABLE,31:HARD_CAP_TABLE,32:READER_TABLE,33:CATALOGUE_TABLE}.get(number)
+        snapshot = {30:CROSSOVER_TABLE,31:HARD_CAP_TABLE,32:READER_TABLE,33:CATALOGUE_TABLE,34:OCTOBER_TABLE}.get(number)
         if snapshot:
             check(digest(block)==snapshot,f"registered table {number} output changed")
         title, *lines = block.decode("utf8").splitlines()

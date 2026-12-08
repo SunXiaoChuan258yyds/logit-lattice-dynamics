@@ -334,6 +334,9 @@ def october_transfer(table):
     truth=read(OCTOBER+"/reveal.json")
     weight=read(OCTOBER+"/weight.json")
     capture=read(OCTOBER+"/forward.json")
+    check(truth["predictions_commit"]=="bd063547a777386982ee1c54ef4c46eabeab860f" and
+          truth["predictions_sha256"]=="85ea3e7edeb81c71fc4a19dcbc67ab8f07c4b508457caaa4fd0f21bedf57867e",
+          "candidate-only October predictions must match the pre-reveal Git record")
     check(capture["decode_calls"]==1 and capture["weight_sha256"]==weight["sha256"]==pred["candidate_bindings"]["A"]["weight_sha256"]
           and capture["arrays"][0]["sha256"]==pred["candidate_bindings"]["A"]["array_sha256"],"new GGUF forward binding")
     def endpoint(record,side):
@@ -346,8 +349,8 @@ def october_transfer(table):
         outcome=truth["outcomes"][role]
         b=r["bonferroni975"]
         v=outcome["intervals"]["bonferroni975"]
-        condition=("Menu independence from the old coins is an assumption after earlier answers were available"
-                   if role=="primary" else "Fixed menu before independent new coins, conditional on prior history")
+        condition=("Joint 95% requires menu independence from old coins after earlier answers were seen"
+                   if role=="primary" else "97.5% conditional on pre-draw history under independent new coins")
         rows.append([role+" count message",r["bytes"],r["sha256"][:12],truth["predictions_commit"][:12],
                      f"{r['point']['value']:+.12f}",g,endpoint(b["lower"],ROUND_FLOOR),endpoint(b["upper"],ROUND_CEILING),
                      str(v["covers"]),v["strict"] or "abstain",v["released"] or "abstain",
