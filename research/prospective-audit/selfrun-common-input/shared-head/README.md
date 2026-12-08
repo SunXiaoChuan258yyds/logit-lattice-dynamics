@@ -27,7 +27,9 @@ For the two specific target panels, twelve is also the smallest possible rank of
 
 ## Replay
 
-The original forward-study layout provides pinned b13032 CPU binaries, the BF16 teacher GGUF, the acquired candidate arrays, original documents and pure files. Run the following from the repository root in that layout. The saved factors are self-contained for inference on the specified trunk. The private raw run directory `../shared-head-raw` retains them, fresh logits and full emitted files. The public-size receipts bind these artifacts and the reconstruction scripts regenerate them.
+For the compact receipt check run `python -I -B research/prospective-audit/selfrun-common-input/shared-head/check_receipts.py` from the repository root. It uses the standard library.
+
+The original forward-study layout provides pinned b13032 CPU binaries, the BF16 teacher GGUF, the acquired candidate arrays, original documents and pure files. Run the following from the repository root in that layout. The saved factors are self-contained for inference on the specified trunk. The private raw run directory `../shared-head-raw` retains them, fresh logits and full emitted files. The compact receipts bind these artifacts and the reconstruction scripts regenerate them.
 
 ```powershell
 $p = "research/prospective-audit/selfrun-common-input/shared-head"

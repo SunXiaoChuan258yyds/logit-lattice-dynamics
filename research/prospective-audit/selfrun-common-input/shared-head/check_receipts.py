@@ -1,6 +1,5 @@
 """Offline consistency check of all compact receipts; the native replay is separate."""
 from fractions import Fraction
-import hashlib
 import json
 from pathlib import Path
 
