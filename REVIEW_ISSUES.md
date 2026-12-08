@@ -1,5 +1,15 @@
 # 本轮缓存论文的审阅记录
 
+## 公开量化评测中的三个复核问题
+
+| 具体疑点 | 复核结果和证据 |
+|---|---|
+| 六个候选能否在第一批收回缓存写入时间？ | 在最初登记的实现上，16 个文本块全部失败。另一次同场随机交错测量同时变更实现和位置，位置固定时，六个候选一次共读的回本数由两组的 0/16、0/16 变成 16/16、16/16。一次共读也可以只转换到内存。文件布局、调用封装各自贡献多少仍未分离。[原始失败](research/prospective-audit/selfrun-common-input/external-demand/cross-evaluator/timing/actual-menu.json) · [四格交叉及完整计时](research/prospective-audit/selfrun-common-input/external-demand/cross-evaluator/ephemeral/crossover/README.md) |
+| 一个确定性写入器的最坏情形能否说明私有随机写入也需要同样多的位？ | 对同一有界输入类和每个事先固定的二选一菜单，确定性写入须多于每坐标 9.3916 位。私有随机写入的上界是 2.90094 位，允许共享随机性的下界是 0.10030 位。随评估长度改变，固定词表下还可证明同阶上下界。充分性针对平均选择损失，原生全部诊断另行复原。[证明、原生程序见证和计算器](research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/random-writer/rate/README.md) |
+| 较小的近似缓存是否只是在比较一种浪费字节的采样布局？ | 逐次核查 128 份随机计数文件后，只有 26 份落在首个实物的 243,836 字节以内。固定超限回退后再计费和比较选择。独立 Flash-Next 候选上，按文档评估可发现整体平均没有反映的翻转。[计费与回退](research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/sample-workload/README.md) · [另一公开来源](research/prospective-audit/selfrun-common-input/external-demand/flash-next/count-transfer/README.md) |
+
+目前能用公开材料回答的是指定程序、文本、候选或重复计费情景的问题。日志可以确认三次完整评分，未公开运营者真实支付账单。若将论文用于一次具体采购，唯一须由使用方补充的条件是那次决定按什么计价、允许哪些请求共享一次实际读取。公开数据研究可以独立继续。[真实调用的时间记录](research/prospective-audit/selfrun-common-input/external-demand/native-holdout/halocline-runs/README.md)
+
 ## 本轮两位原审要求核实的决策条件
 
 | 质疑 | 可复算的处理与结论 |

@@ -1,0 +1,40 @@
+{
+  "message_sha256": "82c41b300b200cf2547acd58eb7080133899c0c26f5723998c5452c5041165e5",
+  "buyer_sha256": "0f79a4342fd89a0726c606ab1f9195ad97fe07776a07d127659c3ee14c59db93",
+  "statement": "Three fixed requests, conservative 14-way 95 percent writer-coin guarantee.",
+  "checks": {
+    "target/naive": {
+      "rows": 383,
+      "native_contrast": 0.0007907038513418452,
+      "estimate": 0.0007936266007497818,
+      "lower": 0.000730035724425153,
+      "upper": 0.0008572174770744105,
+      "covers": true,
+      "strict_reader": "B",
+      "actual_winner": "B",
+      "regret_below_tolerance": true
+    },
+    "target-B/bartowski": {
+      "rows": 383,
+      "native_contrast": -0.00631188202803268,
+      "estimate": -0.006309251081885788,
+      "lower": -0.006366958631716433,
+      "upper": -0.006251543532055143,
+      "covers": true,
+      "strict_reader": "A",
+      "actual_winner": "A",
+      "regret_below_tolerance": true
+    },
+    "target-U/unsloth": {
+      "rows": 383,
+      "native_contrast": 0.0026059735045719807,
+      "estimate": 0.0026086709916892173,
+      "lower": 0.0025436196257923615,
+      "upper": 0.0026737223575860735,
+      "covers": true,
+      "strict_reader": "B",
+      "actual_winner": "B",
+      "regret_below_tolerance": true
+    }
+  }
+}

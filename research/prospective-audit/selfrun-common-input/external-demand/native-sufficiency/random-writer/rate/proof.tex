@@ -1,6 +1,6 @@
 \subsection{How cost changes with evaluation length}\label{app:native-rate}
 
-Fix the scorer's vocabulary width \(V=248320\), put \(H=V/2\), and keep the bounded native inputs in Proposition~\ref{prop:private-writer}. Allow the number \(N\) of labeled positions to vary. Let \(C_{\rm pub}(N,\gamma)\) be the least worst-case message length in bits of a public-coin writer guaranteeing expected excess at most \(\gamma\) for every fixed panel and subsequent pair. The reader receives the candidates but has no further teacher access. Put \(g_k=k/(2^{53}-k)\), \(\lambda=60.625\), and
+Fix the scorer's vocabulary width \(V=248320\), put \(H=V/2\), and keep the bounded native inputs in Proposition~\ref{prop:private-writer}. Allow the number \(N\) of labeled positions to vary. Let \(C_{\rm pub}(N,\gamma)\) be the least fixed message width in bits (at most \(2^b\) possible messages at width \(b\) for each public coin sequence) of a public-coin writer guaranteeing expected excess at most \(\gamma\) for every fixed panel and subsequent pair. The pair may depend on the teacher. Conditional on the teacher it is independent of the realized public and private coins. The reader receives the candidates and has no further teacher access. Put \(g_k=k/(2^{53}-k)\), \(\lambda=60.625\), and
 \[
  \delta_N=170\{g_V+(1+g_V)g_{N+2}\},\qquad
  d=\min\{NH,\lfloor\lambda^2/(768\gamma^2)\rfloor\}.

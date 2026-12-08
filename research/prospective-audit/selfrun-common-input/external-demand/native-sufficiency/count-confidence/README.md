@@ -50,3 +50,5 @@ python -B reader.py --native-pair qwen.qcert A-forward.json A-array-folder B-for
 ~~~
 
 The separately registered categorical interval study also certified all 14 choices at the 0.0001-nat tolerance using each source's larger histogram. It certified 13 strict winners. [Categorical protocol](CATEGORICAL-PROTOCOL.md) · [Full eight-file comparison and single-file reader](CATEGORICAL.md).
+
+An independent fresh operating-system write exercised the general encoder on all 383 positions of one genuine 4B chunk. The full first buyer file and its hash were committed before any of the three candidate comparisons. The buyer certified all three strict choices. [Source, generic CLI and first-message replay](live/README.md).
