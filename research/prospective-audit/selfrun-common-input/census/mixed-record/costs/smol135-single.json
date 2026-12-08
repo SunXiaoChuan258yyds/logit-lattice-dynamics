@@ -1,0 +1,248 @@
+{
+  "family": "smol135",
+  "request": "single",
+  "menus": 1,
+  "single_key": "block-04/block-13/block-24",
+  "candidates": 3,
+  "pairs": 3,
+  "positions": 24,
+  "started": "2026-12-08T05:12:46.933443+00:00",
+  "setup": {
+    "load_llama_library": {
+      "wall": 0.1268948,
+      "user": 0.015625,
+      "system": 0.0625
+    },
+    "load_pinned_qeval": {
+      "wall": 3.0760252,
+      "user": 1.65625,
+      "system": 1.328125
+    }
+  },
+  "logical_bytes": {
+    "model": 270885952,
+    "candidate_files": 14156160,
+    "pure": 1180272,
+    "mixed": 1180368
+  },
+  "inputs": {
+    "rows": "3b72681091a59d5de09d0e9946ad8c9f24993394feb6ce56fd641daa040522f6",
+    "model": "f535f83ec568d040f88ddc04a199fa6da90923bbb41d4dcaed02caa924d6ef57",
+    "teacher_npy": "9b2ec4859d453697564ffee930627510955888744ff82241f5cc5dbbafc7b265",
+    "llama_dll": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+    "candidate_sha256": {
+      "block-04": "a9daf08c3becd0f2a548728e9c6b58da1b31aabbf0ec072244ced626552b4178",
+      "block-13": "7aad8ff3cfe3aa0d7b796382083aed844ecc2bd84ae2a4fd4633d1cadaae275c",
+      "block-24": "ad0c0f097e958a16b7e699c664e65942e6777f31a1db0f95f080ff1e26cfffd6"
+    }
+  },
+  "versions": {
+    "python": "3.10.10",
+    "numpy": "2.2.6",
+    "torch": "2.6.0+cpu",
+    "platform": "Windows-10-10.0.26300-SP0",
+    "torch_threads": 1,
+    "llama_threads": 4
+  },
+  "trials": [
+    {
+      "pass": 1,
+      "stages": {
+        "candidate_read": {
+          "wall": 0.0114418,
+          "user": 0.0,
+          "system": 0.015625
+        },
+        "model_open": {
+          "wall": 0.1258162,
+          "user": 0.125,
+          "system": 0.0
+        },
+        "teacher_forward": {
+          "wall": 1.0125833,
+          "user": 3.484375,
+          "system": 0.4375
+        },
+        "model_close": {
+          "wall": 0.074875,
+          "user": 0.25,
+          "system": 0.0625
+        },
+        "dense_point": {
+          "wall": 0.1300225,
+          "user": 0.078125,
+          "system": 0.046875
+        },
+        "candidate_cert_partitions": {
+          "wall": 0.1688979,
+          "user": 0.140625,
+          "system": 0.015625
+        },
+        "dense_certificate": {
+          "wall": 0.0843826,
+          "user": 0.078125,
+          "system": 0.015625
+        },
+        "pure_read": {
+          "wall": 0.0222811,
+          "user": 0.015625,
+          "system": 0.0
+        },
+        "pure_point": {
+          "wall": 0.11651,
+          "user": 0.046875,
+          "system": 0.015625
+        },
+        "pure_certificate": {
+          "wall": 0.6248267,
+          "user": 0.578125,
+          "system": 0.03125
+        },
+        "pure_dense_fallback": {
+          "wall": 0.0742042,
+          "user": 0.078125,
+          "system": 0.0
+        },
+        "mixed_read": {
+          "wall": 0.0231531,
+          "user": 0.015625,
+          "system": 0.0
+        },
+        "mixed_point": {
+          "wall": 0.1024889,
+          "user": 0.09375,
+          "system": 0.0
+        },
+        "mixed_certificate": {
+          "wall": 0.6167126,
+          "user": 0.625,
+          "system": 0.0
+        },
+        "mixed_dense_fallback": {
+          "wall": 0.0754288,
+          "user": 0.0625,
+          "system": 0.0
+        }
+      },
+      "packets": {
+        "pure": {
+          "point_matches": 1,
+          "bounds_exact": 3,
+          "eligible_matches": 1,
+          "abstentions": 1,
+          "fallback_candidates": 3,
+          "teacher_calls": 1
+        },
+        "mixed": {
+          "point_matches": 1,
+          "bounds_exact": 3,
+          "eligible_matches": 1,
+          "abstentions": 1,
+          "fallback_candidates": 3,
+          "teacher_calls": 1
+        }
+      },
+      "teacher_bitwise_equal": true
+    },
+    {
+      "pass": 2,
+      "stages": {
+        "candidate_read": {
+          "wall": 0.0125623,
+          "user": 0.0,
+          "system": 0.0
+        },
+        "model_open": {
+          "wall": 0.1325153,
+          "user": 0.09375,
+          "system": 0.03125
+        },
+        "teacher_forward": {
+          "wall": 1.0464218,
+          "user": 3.671875,
+          "system": 0.296875
+        },
+        "model_close": {
+          "wall": 0.0840006,
+          "user": 0.234375,
+          "system": 0.078125
+        },
+        "dense_point": {
+          "wall": 0.1410041,
+          "user": 0.0625,
+          "system": 0.078125
+        },
+        "candidate_cert_partitions": {
+          "wall": 0.1935614,
+          "user": 0.1875,
+          "system": 0.0
+        },
+        "dense_certificate": {
+          "wall": 0.0919694,
+          "user": 0.09375,
+          "system": 0.0
+        },
+        "pure_read": {
+          "wall": 0.0122373,
+          "user": 0.015625,
+          "system": 0.0
+        },
+        "pure_point": {
+          "wall": 0.0297118,
+          "user": 0.03125,
+          "system": 0.0
+        },
+        "pure_certificate": {
+          "wall": 0.7610472,
+          "user": 0.71875,
+          "system": 0.0
+        },
+        "pure_dense_fallback": {
+          "wall": 0.1003518,
+          "user": 0.09375,
+          "system": 0.0
+        },
+        "mixed_read": {
+          "wall": 0.0159673,
+          "user": 0.015625,
+          "system": 0.0
+        },
+        "mixed_point": {
+          "wall": 0.1201311,
+          "user": 0.109375,
+          "system": 0.0
+        },
+        "mixed_certificate": {
+          "wall": 0.819811,
+          "user": 0.78125,
+          "system": 0.0
+        },
+        "mixed_dense_fallback": {
+          "wall": 0.0845851,
+          "user": 0.078125,
+          "system": 0.0
+        }
+      },
+      "packets": {
+        "pure": {
+          "point_matches": 1,
+          "bounds_exact": 3,
+          "eligible_matches": 1,
+          "abstentions": 1,
+          "fallback_candidates": 3,
+          "teacher_calls": 1
+        },
+        "mixed": {
+          "point_matches": 1,
+          "bounds_exact": 3,
+          "eligible_matches": 1,
+          "abstentions": 1,
+          "fallback_candidates": 3,
+          "teacher_calls": 1
+        }
+      },
+      "teacher_bitwise_equal": true
+    }
+  ],
+  "complete": true
+}

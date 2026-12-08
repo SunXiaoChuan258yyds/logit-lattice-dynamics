@@ -1,5 +1,6 @@
 \documentclass{article}
 \usepackage{microtype,graphicx,subcaption,booktabs}
+\usepackage{flushend}
 \usepackage{xurl,hyperref}
 \usepackage{icml2027}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
@@ -29,17 +30,21 @@
 \expandafter\gdef\csname @affilname1\endcsname{Affiliation withheld for review}
 \gdef\icmlcorrespondingauthor@text{the authors (details withheld for review)}
 \makeatother
-\printAffiliationsAndNotice{}
+\begin{NoHyper}\printAffiliationsAndNotice{}\end{NoHyper}
+\raggedbottom
 \input{../research/prospective-audit/manuscript}
 \section*{Impact Statement}
-Output precision can materially alter a reported language-model evaluation. The released measurements and checks can help an evaluator identify a change of quantization ranking caused by its scoring convention, inference backend or choice of positions. The text corpora contain historical and online language; the project releases numerical evidence and retrieval instructions. The experiments do not assess social performance, factual accuracy or individual users.
+The measurements show when a compressed teacher record can change a quantization ranking. The guarantees apply to teacher imitation at specified text positions. On the question-answering panel the recorded F1 and exact-match scores separately measure agreement with annotated answers. The corpora include historical and online language; the artifact provides numerical evidence and retrieval instructions.
 \section*{AI Disclosure Statement}
 OpenAI Codex agents contributed to research ideation, mathematical derivations, literature search, experiment design, implementation, execution, numerical analysis, and manuscript drafting. Independent agent passes, deterministic calculations and held-out measurements were used to check the results. Model outputs were not used as training labels or as a scoring judge. No claim of human validation is made.
 \bibliographystyle{icml2027}
 \bibliography{../refs,../refs-conference,../refs-native,../refs-decision,../refs-strong,../refs-complexity,../refs-ranking,../refs-transfer,../refs-market,../research/verification-cost/signature/refs,../research/prospective-audit/refs}
-\clearpage
+\flushcolsend\clearpage\raggedcolsend
 \appendix
 \onecolumn
+\input{../research/prospective-audit/selfrun-common-input/census/mixed-record/appendix}
+\input{../research/prospective-audit/selfrun-common-input/main-theory}\label{app:catalogue}
+\input{../research/prospective-audit/selfrun-common-input/census/calibration/results}
 \section{The pre-menu query model}\label{app:prequery}
 \input{../research/prospective-audit/selfrun-common-input/census/query-advice}
 
@@ -54,12 +59,14 @@ OpenAI Codex agents contributed to research ideation, mathematical derivations, 
 \input{../research/prospective-audit/directory-feedback/appendix}
 \input{../research/prospective-audit/head-conditioned/appendix}
 \input{../research/prospective-audit/reachability-followup/appendix}
+\input{../research/prospective-audit/selfrun-common-input/heldout-states-table}
 \input{../research/prospective-audit/receipts}
 \section{Native-cache calculations and earlier registered comparisons}
 \input{../research/prospective-audit/native/fullword/decision}
 \input{../research/prospective-audit/fixed-budget}
 \paragraph{Other event rates and failures.}
 At a fixed 512 MiB download budget on TinyLlama the initial six-file deployment comparison failed its tokenizer check. A pre-inference amendment kept five aligned files and all 96 articles. Across eight disjoint batches, the cheap action always met tolerance; all eight were certified, once at six, five times at eight and twice at twelve bits. The archived Danube and OLMo panels contain four primary decisions and one correction among 32 secondary windows. A separate prior LFM2 forecast that no more than 24 article reads would suffice failed. The artifact retains the original registrations, individual rows, outcomes and failed predictions in their initial form.
+\input{../research/prospective-audit/chronological-release/main}\label{app:chronological}
 \clearpage
 \twocolumn
 \section{Earlier numerical-interface experiments}
@@ -70,7 +77,6 @@ The following studies compare numerical precision, future menu size and restrict
 \input{../research/prospective-audit/query-menus/main}
 \input{../research/prospective-audit/public-head/main}
 \input{../research/prospective-audit/head-conditioned/main}
-\input{../research/prospective-audit/reachability-followup/main}
 \input{../research/prospective-audit/publisher-transfer/outcomes}
 \input{../research/prospective-audit/sparse-identification/outcomes}
 \input{../research/prospective-audit/transport-trial/outcomes}

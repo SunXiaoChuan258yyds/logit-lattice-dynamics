@@ -1,0 +1,83 @@
+{
+  "family": "qwen05",
+  "request": "single",
+  "reference_sha256": "c3037b45d33ab756bf3e971e70615632800fc0da862d6c94d3e10986d551b0c8",
+  "menus": 1,
+  "started": "2026-12-08T05:22:54.931269+00:00",
+  "native_bytes": 3647184,
+  "trials": [
+    {
+      "pass": 1,
+      "stages": {
+        "candidate_read": {
+          "wall": 0.019661,
+          "user": 0.015625,
+          "system": 0.0
+        },
+        "native_read": {
+          "wall": 0.0294561,
+          "user": 0.03125,
+          "system": 0.0
+        },
+        "native_point": {
+          "wall": 0.1962776,
+          "user": 0.09375,
+          "system": 0.09375
+        },
+        "candidate_cert_partitions": {
+          "wall": 1.3826442,
+          "user": 0.828125,
+          "system": 0.5625
+        },
+        "native_certificate": {
+          "wall": 1.3571919,
+          "user": 0.921875,
+          "system": 0.4375
+        }
+      },
+      "eligible_matches": 1,
+      "bounds_exact": 3,
+      "point_matches": 1,
+      "abstentions": 0,
+      "fallback_candidates": 0,
+      "teacher_calls": 0
+    },
+    {
+      "pass": 2,
+      "stages": {
+        "candidate_read": {
+          "wall": 0.0235308,
+          "user": 0.0,
+          "system": 0.03125
+        },
+        "native_read": {
+          "wall": 0.0350378,
+          "user": 0.0,
+          "system": 0.03125
+        },
+        "native_point": {
+          "wall": 0.290931,
+          "user": 0.28125,
+          "system": 0.015625
+        },
+        "candidate_cert_partitions": {
+          "wall": 2.0781943,
+          "user": 1.1875,
+          "system": 0.859375
+        },
+        "native_certificate": {
+          "wall": 2.5730181,
+          "user": 1.734375,
+          "system": 0.8125
+        }
+      },
+      "eligible_matches": 1,
+      "bounds_exact": 3,
+      "point_matches": 1,
+      "abstentions": 0,
+      "fallback_candidates": 0,
+      "teacher_calls": 0
+    }
+  ],
+  "complete": true
+}

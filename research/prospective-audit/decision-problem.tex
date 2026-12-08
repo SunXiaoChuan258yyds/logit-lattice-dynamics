@@ -1,46 +1,16 @@
-\section{What the evaluator needs to decide}
-A lab has finished evaluating a reference language model. Months later a buyer must choose between equal-size quantizations of that model. The lab can archive numerical predictions for future files, or spend candidate inference in advance to record which files win. The two policies charge different parties at different times. We ask how many pre-menu bits and candidate evaluations suffice, and measure what the resulting guarantees buy when a strong point estimator is already available.
+\section{Choosing a file from an archived teacher}\label{sec:decision}
+A lab can save one reference model's predictions before the quantized files that a buyer will compare are available. One storage choice saves the most likely tokens and their probabilities. Another saves a few bits for every token. The buyer can run all the candidate files on the same inputs but has only the saved record of the teacher. We ask which file it can select and when it can guarantee that selection on the measured text.
 
-At a fixed context, let \(p=\mathrm{softmax}(z)\) be the teacher distribution
-and let \(q_a=\mathrm{softmax}(v_a)\) denote a deployed quantization.
-The evaluator has all candidate logits and a compressed teacher record.
-For a fixed panel of \(N\) contexts, each with \(J\) measured positions,
-write \(L_a=(NJ)^{-1}\sum_{i,t}D(p_{it}\Vert q_{a,it})\).
-The interface supplies these numerical bytes, public candidate rows and shared input identities. Authentication receipts identify purchased records; a hash of the hidden full teacher or an oracle that reruns it would change the observation. A file is adequate at tolerance \(\gamma\) when its excess
-\(L_a-\min_b L_b\) is at most \(\gamma\).
-A point reader fills in missing probabilities and ranks the resulting scores.
-A certificate answers a different operational question. If a second evaluator
-obtained the original teacher rows, could it demonstrate that the chosen file
-missed the tolerance? Here the tolerance is \(10^{-4}\) nat per predicted token.
-The primary experiments give teacher and candidates identical discrete inputs. Appendix~\ref{app:soft} separately varies one continuous teacher input while fixing the observed candidate rows.
+In one controlled comparison a 30-layer SmolLM2 teacher, run twice with the same weights and prefix on a specified binary64 implementation, produced two identical 1,540-byte top-128 records. Only the last continuous input embedding differed. Against two fixed candidate output rows the signed KL difference changed from \(+0.00042474\) to \(-0.00040387\) nat, reversing the preferred file. In the shared-input experiment, where each candidate also processed the altered embedding, both signs were positive. The distinction between observing a fixed candidate evaluation and rerunning all models matters whenever one interprets a packet collision. Section~\ref{sec:physical-ambiguity} gives the controls.
 
-The difference of two forward divergences has no teacher entropy term:
+Let \(p=\mathrm{softmax}(z)\) and \(q_a=\mathrm{softmax}(v_a)\) denote the teacher and candidate distributions. On a panel of \(n\) measured positions, let \(L_a=n^{-1}\sum_iD(p_i\Vert q_{a,i})\). At tolerance \(\gamma=10^{-4}\) nat per predicted token, a file is adequate if \(L_a-\min_bL_b\le\gamma\). A point estimate fills in the missing teacher information and chooses a file. A guarantee must hold for every teacher compatible with the numerical record, given the public candidate rows and input identities. A digest of a hidden dense teacher or free access to its forward pass would change the available information.
+
+For a pair of files the entropy of the teacher cancels:
 \begin{equation}
- L_a-L_b=\frac{1}{NJ}\sum_{i,t}
- \langle p_{it},\log q_{b,it}-\log q_{a,it}\rangle .
+ L_a-L_b=\frac{1}{n}\sum_i
+ \langle p_i,\log q_{b,i}-\log q_{a,i}\rangle .
  \label{eq:pros-gap}
 \end{equation}
-Even when two cached scores have large common errors, their order depends
-only on the projections in \eqref{eq:pros-gap}. Conversely, a small average
-reconstruction error says little about a pair whose margin is nearly zero.
-Let \(U_{ab}\) upper-bound \eqref{eq:pros-gap} over the teachers compatible
-with the disclosed records. The evaluator can stop with \(a\) as soon as
-\(\max_b U_{ab}\le\gamma\). The maximizing completion may differ by rival.
-When the calculation enlarges the feasible set, a failed test leaves a
-decision open. A reversal requires either an actual score or a compatible
-teacher exhibiting it.
+If \(U_{ab}\) bounds this difference from above for all compatible teachers, the buyer can choose \(a\) when \(\max_b U_{ab}\le\gamma\), with \(U_{aa}=0\). Each rival can attain its worst case at a different teacher. An interval that crosses the decision threshold can arise from a loose bound; a physical impossibility requires teachers producing the same observed bytes.
 
-\paragraph{Two ways to spend bytes.}
-A top-\(K\) cache preserves selected token identities and probabilities.
-Reading one complete article can then remove uncertainty about its tail.
-The public \texttt{llama.cpp} KLD writer instead emits one 16-bit code per
-token and two floating-point fields per row. Keeping the most significant
-bits of every code covers every position at lower precision. Alternatively,
-the evaluator can spend the same bytes on fewer full-precision code rows.
-These purchases can lead to identical point choices and different guarantees.
-We measure each purchase on disk. Candidate inference and the one-time teacher
-pass precede these measurements. A 50\% reduction in teacher bytes read does
-not imply a 50\% reduction in total runtime.
-
-
-The timing of the question matters even with a trusted writer. If all candidate files are known in advance, the writer can score the dense teacher once and transmit the choice. A reusable cache instead records the teacher before a particular file or menu is known. We compare the two access patterns, then ask which decisions really can change among teachers producing the very same bytes. The results concern certifiable imitation of a teacher on a specified panel.
+We compare two pure records and a mixed record under the same on-disk ceiling. The candidate-independent writer runs the teacher once. A writer that knows an entire candidate catalogue in advance may instead evaluate all its files and save their winners in a few bytes; Appendix~\ref{app:catalogue} prices the additional computation. All reported accuracy and coverage counts have a specified set of files, text positions, and scoring rule.

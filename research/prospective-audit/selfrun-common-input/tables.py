@@ -2,6 +2,8 @@
 from collections import Counter
 from importlib.util import module_from_spec, spec_from_file_location
 from pathlib import Path
+from statistics import fmean
+import json
 import sys
 
 HERE = Path(__file__).resolve().parent
@@ -107,6 +109,24 @@ def mixed_table_row(scope, counts):
 
 
 
+def publisher_table():
+    records = json.loads((HERE / "publisher-qa/rows-results.json").read_bytes())
+    results = json.loads((HERE / "publisher-qa/results.json").read_bytes())
+    controlled.require(controlled.digest(HERE / "publisher-qa/rows-results.json") == results["rows_results_sha256"],
+                       "Publisher QA row digest differs")
+    rows = []
+    for family in ("smol360", "lfm350"):
+        for publisher in ("bartowski", "mradermacher", "quantfactory"):
+            selected = [r for r in records if r["family"] == family and r["model"] == publisher]
+            controlled.require(len(selected) == len({r["id"] for r in selected}) == 48,
+                               "Publisher QA title coverage differs")
+            rows.append([family, publisher, *(f"{fmean(r[key] for r in selected):.6f}"
+                         for key in ("kl", "first_nll", "sequence_nll")),
+                         *(f"{100*fmean(r[key] for r in selected):.3f}" for key in ("em", "f1"))])
+    table("SQuAD, one question per title", ["Family", "Publisher", "KL", "First-token NLL",
+          "Full-answer NLL", "EM (%)", "F1 (%)"], rows)
+
+
 def main():
     rows, contrasts = controlled.read_stats(controlled.STATS)
     controlled.require(controlled.digest(calibration.HERE / "PROTOCOL.md") == calibration.PROTOCOL,
@@ -148,6 +168,7 @@ def main():
           ["Family", "Bits", "Menus", "Packet + 0 files", "Packet + 3 files", "Packet + 6 files",
            "Only measured, 0 / 3 / 6 files"], calibrated)
     packet_tables()
+    publisher_table()
 
 
 if __name__ == "__main__":

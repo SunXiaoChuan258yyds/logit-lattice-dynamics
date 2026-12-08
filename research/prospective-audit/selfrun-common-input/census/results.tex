@@ -1,32 +1,47 @@
-\paragraph{Every legal menu.}
-There are seven legal starting layers per third on Smol and five on Qwen. We enumerated all 21 and 15 files. The frame and thresholds were recorded after the first seed and both initial forecast files existed but before examining their rankings or dense outcomes. The two initially drawn menus are included once each. We froze all 468 whole-panel packet decisions before opening the remaining dense rows. All legal starts were executed. The census reader exactly recovered the initial forecasts, including interval endpoints.
+\paragraph{All legal layer choices.}
+There are seven possible starting layers per third on Smol and five on Qwen. We ran all 21 and 15 files, and considered every early--middle--late combination on the same twelve passages. The two initial random draws appear once each in the resulting \(7^3+5^3=468\) menus. The original census forecasts preceded the dense outcomes. The new sparse guarantees reuse those known outcomes for evaluation. The mixed split and its three coverage and accuracy predictions were recorded before computing the mixed outputs.
 
-\begin{table}[t]
-\centering\small
-\caption{Adequate choices among all three-file menus on the same 12 passages. Each qeval reader spends at most the bytes of the native tier on its row. The last three rows count certified choices at 8 bits.}\label{tab:post-census}
-\begin{tabular}{lrr}\toprule
-Policy & Smol (343) & Qwen (125)\\\midrule
-Always preserve early layers &102&115\\
-Always preserve middle layers&46&10\\
-Always preserve late layers&195&0\\
-4-bit native midpoint&300&108\\
-4-bit budget, qeval&341&125\\
-8-bit budget, qeval&341&125\\
-8-bit native midpoint&343&125\\\midrule
-Separate loss intervals&0&0\\
-Direct pairwise certificate&277&96\\
-Certify midpoint proposal&277&96\\\bottomrule
+\begin{table}[htbp]
+\centering\small\setlength{\tabcolsep}{3.1pt}
+\caption{Designed menus on 12 shared passages. The two budget columns for each family are the original four- and eight-bit native ceilings. Point rows count files within tolerance; certificate rows count menus with an eligible file. AVX2 assumes the numerical contract in Appendix~\ref{app:physical-mixed}.}
+\label{tab:post-census}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+&\multicolumn{2}{c}{Smol (343)}&\multicolumn{2}{c}{Qwen (125)}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Reader & 4 & 8 & 4 & 8\\\midrule
+Native midpoint, point &300&343&108&125\\
+Sparse qeval, point &341&341&125&125\\
+Mixed, point &--&343&--&125\\\midrule
+Native, paired &0&277&0&96\\
+Sparse, offset &52&209&109&121\\
+Sparse, AVX2 &232&306&117&125\\
+Mixed, offset &--&328&--&109\\
+Mixed, AVX2 &--&330&--&121\\\bottomrule
 \end{tabular}
 \end{table}
 
-The zero-byte prediction held on Qwen: always choosing early was adequate on \(115/125=92\%\) of its menus. The best fixed Smol policy, choosing late, was adequate on \(195/343=56.9\%\). At the 4-bit ceiling, qeval met tolerance on 466 of 468 menus and the native midpoint did so on 408. With eight bits the native midpoint selected the exact dense winner in all 468. The additional bits repaired 60 material choices, which involve 18 distinct mistaken winner--rival pairs. Only 15 of the 60 improvements were certified. At the lower ceiling qeval already agreed with the true winner on 58 of these 60 menus. All 95 menus left uncertified also had a correct midpoint answer. The two qeval mistakes involved the same middle--late pair and different early candidates. The excess was \(0.000105642\) nat/position in each menu, and both remained uncertified. Resampling the twelve passages gave the fixed pair a percentile interval of \([-0.0150,0.0172]\); the dense numerical enclosure on the fixed panel had a half-width below \(2\cdot10^{-12}\) nat. Variation across passages dominates numerical uncertainty in this case.
+At eight bits the native midpoint selected all 468 dense winners. Its paired guarantee certified 373; separate candidate-loss intervals certified none. The sparse record at the same ceiling certified 431 with the AVX2 contract and 330 with the common-offset reader alone. The mixed record certified 451 and 437, respectively (Table~\ref{tab:post-census}). Under the AVX2 contract, 427 menus were certified by both sparse and mixed records, 24 by mixed alone, four by sparse alone, and 13 by neither. All 24 gains occurred on Smol. Each of the four Qwen losses included the same early and late blocks and a different middle block. The predicted gain of at least five menus held. The prediction of retaining all 125 Qwen releases failed.
 
-A post-reveal decomposition localizes the errors on the Smol late--middle pair. Its true signed difference is \(-0.000106\) nat/position. At four bits the native midpoint's error was \(+0.007041\), with \(+0.007501\) contributed by the ten most probable teacher tokens and the remainder offsetting part of that error. At the same budget qeval's error was \(+0.000378\), almost entirely from ranks beyond 100, including its aggregated tail. At eight bits the native error fell to \(-0.000081\) and qeval's remained \(+0.000173\). Thus on the same files and tokens, loss of resolution in high-probability entries and aggregation in the tail can each reverse the decision. Quantities here are additive errors in the signed loss difference, not fractions of vocabulary mass.
+The mixed point reader selected all 468 dense winners, meeting the third prediction. The two sparse point mistakes shared the same Smol middle--late pair and differed only in the early file. Each incurred \(0.000105642\) excess nat per position. The mixed and native point readers corrected both choices; the mixed guarantees abstained on both. On the four-bit native midpoint the ten largest teacher probabilities contributed \(+0.007501\) nat to the signed error on this pair. The four-bit sparse point error was \(+0.000378\), almost entirely from ranks beyond 100. Resampling the twelve passages gave a 95\% percentile interval of \([-0.0150,0.0172]\) for the fixed pair's difference; on the observed panel the dense numerical half-width was below \(2\cdot10^{-12}\) nat.
 
-Every full menu either first certified at eight bits or remained open. Pairing therefore gained coverage and saved no teacher bytes relative to the separate reader run to the same cap. The native files used 1,180,368 bytes on Smol and 3,647,184 bytes on Qwen, including framing for 12 documents. The matched qeval files used 1,180,272 and 3,646,992 bytes. Scoring every candidate, encoding its rank in the product-family code and decoding from the actual eight- and five-byte files recovered 343 and 125 strict winners. The informed writer used 252 and 180 candidate--document forwards (11,025 and 7,800 input tokens). In the census replay, each candidate--document output was computed once and reused across menus. An isolated packet-only query needs outputs for just its three files. Generation, candidate inference and teacher evaluation have separate costs.
+For each 24-position panel, mixed used 1,180,368 bytes on Smol and 3,646,992 on Qwen, including all twelve document headers. These equal the native eight-bit ceiling on Smol and fall 192 bytes below it on Qwen. Its heads contain 2,048 and 6,330 entries, respectively. At zero teacher bytes, always choosing early already succeeded on 115/125 Qwen menus; the best constant class on Smol, late, succeeded on 195/343.
 
-The number of purchases determines how much of the informed writer's upfront computation a buyer would eventually repeat. Suppose each of \(K\) purchases independently draws a uniform menu, and the buyer retains a candidate's output after its first use. In class \(g\), the chance of ever using each file is \(1-(1-1/n_g)^K\). The expected number of distinct candidate-panel evaluations is therefore
-\[
- \sum_g n_g \big[1-(1-1/n_g)^K\big].
-\]
-At five purchases it is 11.28 of 21 on Smol and 10.08 of 15 on Qwen. A buyer answering one query needs three. The calculation assumes uniform demand. The observed experiment covered the full census.
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=.91\textwidth]{../research/prospective-audit/selfrun-common-input/census/mixed-record/tolerance.pdf}
+\caption{Coverage over every tolerance at the eight-bit ceiling. Each step counts complete menus on the same twelve passages. The vertical line marks the registered \(10^{-4}\) nat. The axis is linear from zero to this line, then logarithmic. Curves are exact counts for the two finite generators.}
+\label{fig:tolerance}
+\end{figure*}
+
+\paragraph{Does changing the tolerance change the purchase?}
+For menu \(m\) define \(r_m=\min_{a\in m}\max_{b\in m}U_{ab}\), with \(U_{aa}=0\). A record passes at tolerance \(\gamma\) exactly when \(r_m\le\gamma\). One record therefore covers at least as much demand as another at every tolerance and for every distribution over a finite catalogue if and only if its \(r_m\) is no larger on every menu. Necessity follows by putting all demand on a menu where the inequality fails and choosing a threshold between the two values.
+
+A post-reveal comparison of all 468 thresholds found opposite, menu-by-menu orderings in the two families (Figure~\ref{fig:tolerance}). On Smol the mixed AVX2 bound strictly improved 41 of 343 thresholds and tied the others. On Qwen the sparse AVX2 bound improved four of 125 and tied the others. The same directions held without the kernel accuracy assumption, with 140 strict improvements on Smol and 16 on Qwen. In both contracts the preferred format for each family also weakly improved on native on every individual menu. Thus, for these files and texts, writing mixed on Smol and sparse on Qwen covers 455 of 468 menus at the registered tolerance under AVX2, or 449 using offset bounds. This choice of format by family was derived from the full census. Changing the text, model or producer calls for a new comparison.
+
+\subsection{What identical bytes rule out}\label{sec:physical-ambiguity}
+At the lower price the conditional sparse reader certified 349/468 menus. For each of its 119 abstentions we searched for alternative teachers by permuting omitted logits and passed every proposed row through the pinned qeval writer. Four menus admitted compatible teachers for which every deterministic choice and every lottery had worst-case regret above tolerance. The eight supporting worlds reproduced all twelve complete sparse files byte for byte. They give randomized lower bounds of at least \(0.00047735\) or \(0.00051431\) nat across the four menus. On the other 115 abstentions the search left at least one action unexcluded. At the eight-bit ceiling it produced no matching impossibility witness for the 37 sparse AVX2 abstentions. These alternatives are finite binary32 teacher arrays; the reconstruction uses no assumption that a fixed network can generate every permutation.
+
+The fixed-weight Transformer example in Section~\ref{sec:decision} addresses that additional restriction on one retrospective context. The first 66 tokens stayed fixed. Each of the two final embeddings had the original word as its nearest vocabulary embedding and lay about one unit from that word. The common top-128 packet was fixed at a soft input on the decision boundary. Both replacements reproduced it on the binary64 decoder and gave opposite preferences for the fixed candidate rows. Two separate single-position inputs also reproduced the original archived packet, although their embedding norms exceeded 5,271; the largest vocabulary embedding norm was below 7.495. The near-word pair implies a worst expected regret of at least \(0.0002070194\) nat for any randomized selection. The two candidate-model reruns on the changed inputs instead gave \(+0.003166\) and \(+0.011774\) nat. The stock Hugging Face binary32 backend reproduced the fixed-row sign reversal but emitted different records. On 96 tested discrete prefixes the top token IDs already distinguished all pairs.
+
+A separate registered search used the released output head on four previously unused contexts (Table~\ref{tab:heldouthead}). It found terminal operands of both material signs with the same complete packet on two contexts. On one other context the retained probabilities excluded a negative sign, and the fourth remained open. These are tests of the terminal head. Appendix~\ref{app:soft} distinguishes those tests, complete-network soft-input forwards, and the input and backend controls.

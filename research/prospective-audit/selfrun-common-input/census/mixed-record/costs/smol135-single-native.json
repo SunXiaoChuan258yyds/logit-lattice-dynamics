@@ -1,0 +1,93 @@
+{
+  "family": "smol135",
+  "request": "single",
+  "reference_sha256": "36f02532955baeb3f8a6d0f8ee803b67200f960677cb1778139df60132635dfc",
+  "menus": 1,
+  "started": "2026-12-08T05:22:53.387427+00:00",
+  "native_bytes": 1180368,
+  "trials": [
+    {
+      "pass": 1,
+      "stages": {
+        "candidate_read": {
+          "wall": 0.0058601,
+          "user": 0.0,
+          "system": 0.015625
+        },
+        "native_read": {
+          "wall": 0.0167457,
+          "user": 0.015625,
+          "system": 0.0
+        },
+        "native_point": {
+          "wall": 0.0560911,
+          "user": 0.015625,
+          "system": 0.03125
+        },
+        "candidate_cert_partitions": {
+          "wall": 0.1825275,
+          "user": 0.140625,
+          "system": 0.046875
+        },
+        "native_certificate": {
+          "wall": 0.1718773,
+          "user": 0.09375,
+          "system": 0.078125
+        },
+        "native_dense_fallback": {
+          "wall": 0.0804819,
+          "user": 0.046875,
+          "system": 0.03125
+        }
+      },
+      "eligible_matches": 1,
+      "bounds_exact": 3,
+      "point_matches": 1,
+      "abstentions": 1,
+      "fallback_candidates": 3,
+      "teacher_calls": 1
+    },
+    {
+      "pass": 2,
+      "stages": {
+        "candidate_read": {
+          "wall": 0.006361,
+          "user": 0.0,
+          "system": 0.015625
+        },
+        "native_read": {
+          "wall": 0.0105481,
+          "user": 0.0,
+          "system": 0.0
+        },
+        "native_point": {
+          "wall": 0.027077,
+          "user": 0.0,
+          "system": 0.03125
+        },
+        "candidate_cert_partitions": {
+          "wall": 0.1485533,
+          "user": 0.125,
+          "system": 0.03125
+        },
+        "native_certificate": {
+          "wall": 0.1346664,
+          "user": 0.109375,
+          "system": 0.015625
+        },
+        "native_dense_fallback": {
+          "wall": 0.065589,
+          "user": 0.046875,
+          "system": 0.03125
+        }
+      },
+      "eligible_matches": 1,
+      "bounds_exact": 3,
+      "point_matches": 1,
+      "abstentions": 1,
+      "fallback_candidates": 3,
+      "teacher_calls": 1
+    }
+  ],
+  "complete": true
+}
