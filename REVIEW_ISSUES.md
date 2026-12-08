@@ -1,5 +1,14 @@
 # 本轮缓存论文的审阅记录
 
+## 25 页稿的两个实质问题
+
+两位回访评审均给 5/6，置信度 4/5，对应同一冻结提交 `b660d5744ae3f52b58c50b50f7b4be6311b9632a`。两份原评分别给出本地独立重算、未检查的实验及评分依据。[第一份原评](research/prospective-audit/reviews/2021585-returning-decision.md) · [第二份原评](research/prospective-audit/reviews/2021585-returning-menu.md)
+
+1. 十月两个缓存的绝对误差分别为约 0.162 和 0.296 微 nat。第二次随机写入是在确定菜单后独立抽取；第一次写入已有历史用途。二者都选对，而免费公开总分也选对。下一轮检验的主要结果是按区块配对的真实行动损失差。公开名单、免费规则、区间、失败判据和 16 块等概率抽样均先于新输出封存。[留出协议及基线](research/prospective-audit/selfrun-common-input/external-demand/block-holdout/PROTOCOL.md)
+2. 目录定理的最终浮点归约只覆盖指定词表、公开随机性、最多三亿位置、期望超额损失容差在零与一之间且含右端点。下界构造允许逐行变动。独立复核认可该数值接口上的结论；要外推到真实发布的网络，还需核对共享输出头和原生算术约束。当前摘要已列出参数范围及两份缓存误差。[目录定理](research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/random-writer/rate/catalogue.tex)
+
+给部署者的单一待核问题是，其同一教师的比较请求通常可以合并到几次完整读取。当前用户指定继续使用公开评测记录；每条日志只确证其中记载的任务、候选和输入。区块试验与本机计时都可以据现有授权独立完成。选过的区块可能共享一本书或同一篇文章，这里只按登记的文本块总体解释抽样区间。
+
 ## 公开量化评测的复核问题
 
 | 具体疑点 | 复核结果和证据 |
