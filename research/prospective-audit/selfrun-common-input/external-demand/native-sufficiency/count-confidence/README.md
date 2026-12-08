@@ -49,4 +49,4 @@ The candidate-only reader can also evaluate one future pair from manifest-bound 
 python -B reader.py --native-pair qwen.qcert A-forward.json A-array-folder B-forward.json B-array-folder
 ~~~
 
-The separately registered categorical interval study uses stratified Hoeffding and a sample-variance bound with all physical rates charged. [Categorical protocol](CATEGORICAL-PROTOCOL.md).
+The separately registered categorical interval study also certified all 14 choices at the 0.0001-nat tolerance using each source's larger histogram. It certified 13 strict winners. [Categorical protocol](CATEGORICAL-PROTOCOL.md) · [Full eight-file comparison and single-file reader](CATEGORICAL.md).

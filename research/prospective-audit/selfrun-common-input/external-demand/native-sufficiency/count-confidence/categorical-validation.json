@@ -1,0 +1,576 @@
+{
+  "intervals_sha256": "e9a1ddf5f055518fbfe8c69eb62efd0200a3f835e32ba66b5cfafd5459913408",
+  "physical_points_exactly_recovered": 64,
+  "identical_machine_guards": 64,
+  "size_comparisons": {
+    "qwen": {
+      "original_caps": [
+        243836,
+        194194
+      ],
+      "arms": {
+        "310400": {
+          "charged": 223056,
+          "unspent_at_each_original_cap": [
+            20780,
+            -28862
+          ]
+        },
+        "155200": {
+          "charged": 162241,
+          "unspent_at_each_original_cap": [
+            81595,
+            31953
+          ]
+        },
+        "77600": {
+          "charged": 117089,
+          "unspent_at_each_original_cap": [
+            126747,
+            77105
+          ]
+        }
+      }
+    },
+    "flash": {
+      "original_caps": [
+        62336,
+        44601
+      ],
+      "arms": {
+        "310400": {
+          "charged": 57388,
+          "unspent_at_each_original_cap": [
+            4948,
+            -12787
+          ]
+        },
+        "155200": {
+          "charged": 40434,
+          "unspent_at_each_original_cap": [
+            21902,
+            4167
+          ]
+        },
+        "77600": {
+          "charged": 28241,
+          "unspent_at_each_original_cap": [
+            34095,
+            16360
+          ]
+        },
+        "sample_count_budget": {
+          "charged": 62252,
+          "unspent_at_each_original_cap": [
+            84,
+            -17651
+          ]
+        },
+        "sample_nearest_budget": {
+          "charged": 44532,
+          "unspent_at_each_original_cap": [
+            17804,
+            69
+          ]
+        }
+      }
+    }
+  },
+  "combined": {
+    "1/hoeffding": {
+      "total": 64,
+      "covered": 64,
+      "strict": 39,
+      "strict_errors": 0,
+      "released": 39,
+      "abstained": 25,
+      "gamma_violations": 0
+    },
+    "1/empirical_bernstein": {
+      "total": 64,
+      "covered": 64,
+      "strict": 45,
+      "strict_errors": 0,
+      "released": 47,
+      "abstained": 17,
+      "gamma_violations": 0
+    },
+    "64/hoeffding": {
+      "total": 64,
+      "covered": 64,
+      "strict": 34,
+      "strict_errors": 0,
+      "released": 34,
+      "abstained": 30,
+      "gamma_violations": 0
+    },
+    "64/empirical_bernstein": {
+      "total": 64,
+      "covered": 64,
+      "strict": 43,
+      "strict_errors": 0,
+      "released": 44,
+      "abstained": 20,
+      "gamma_violations": 0
+    },
+    "128/hoeffding": {
+      "total": 64,
+      "covered": 64,
+      "strict": 34,
+      "strict_errors": 0,
+      "released": 34,
+      "abstained": 30,
+      "gamma_violations": 0
+    },
+    "128/empirical_bernstein": {
+      "total": 64,
+      "covered": 64,
+      "strict": 42,
+      "strict_errors": 0,
+      "released": 44,
+      "abstained": 20,
+      "gamma_violations": 0
+    }
+  },
+  "by_rate": {
+    "qwen/310400/1/hoeffding": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "qwen/310400/1/empirical_bernstein": {
+      "total": 3,
+      "covered": 3,
+      "strict": 3,
+      "strict_errors": 0,
+      "released": 3,
+      "abstained": 0,
+      "gamma_violations": 0
+    },
+    "qwen/310400/64/hoeffding": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "qwen/310400/64/empirical_bernstein": {
+      "total": 3,
+      "covered": 3,
+      "strict": 3,
+      "strict_errors": 0,
+      "released": 3,
+      "abstained": 0,
+      "gamma_violations": 0
+    },
+    "qwen/310400/128/hoeffding": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "qwen/310400/128/empirical_bernstein": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 3,
+      "abstained": 0,
+      "gamma_violations": 0
+    },
+    "qwen/155200/1/hoeffding": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "qwen/155200/1/empirical_bernstein": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 3,
+      "abstained": 0,
+      "gamma_violations": 0
+    },
+    "qwen/155200/64/hoeffding": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "qwen/155200/64/empirical_bernstein": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "qwen/155200/128/hoeffding": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "qwen/155200/128/empirical_bernstein": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "qwen/77600/1/hoeffding": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "qwen/77600/1/empirical_bernstein": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "qwen/77600/64/hoeffding": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "qwen/77600/64/empirical_bernstein": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "qwen/77600/128/hoeffding": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "qwen/77600/128/empirical_bernstein": {
+      "total": 3,
+      "covered": 3,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "flash/310400/1/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 10,
+      "strict_errors": 0,
+      "released": 10,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "flash/310400/1/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 11,
+      "strict_errors": 0,
+      "released": 11,
+      "abstained": 0,
+      "gamma_violations": 0
+    },
+    "flash/310400/64/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 10,
+      "strict_errors": 0,
+      "released": 10,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "flash/310400/64/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 11,
+      "strict_errors": 0,
+      "released": 11,
+      "abstained": 0,
+      "gamma_violations": 0
+    },
+    "flash/310400/128/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 10,
+      "strict_errors": 0,
+      "released": 10,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "flash/310400/128/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 11,
+      "strict_errors": 0,
+      "released": 11,
+      "abstained": 0,
+      "gamma_violations": 0
+    },
+    "flash/155200/1/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 10,
+      "strict_errors": 0,
+      "released": 10,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "flash/155200/1/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 11,
+      "strict_errors": 0,
+      "released": 11,
+      "abstained": 0,
+      "gamma_violations": 0
+    },
+    "flash/155200/64/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 9,
+      "strict_errors": 0,
+      "released": 9,
+      "abstained": 2,
+      "gamma_violations": 0
+    },
+    "flash/155200/64/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 10,
+      "strict_errors": 0,
+      "released": 11,
+      "abstained": 0,
+      "gamma_violations": 0
+    },
+    "flash/155200/128/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 9,
+      "strict_errors": 0,
+      "released": 9,
+      "abstained": 2,
+      "gamma_violations": 0
+    },
+    "flash/155200/128/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 10,
+      "strict_errors": 0,
+      "released": 11,
+      "abstained": 0,
+      "gamma_violations": 0
+    },
+    "flash/77600/1/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 9,
+      "strict_errors": 0,
+      "released": 9,
+      "abstained": 2,
+      "gamma_violations": 0
+    },
+    "flash/77600/1/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 10,
+      "strict_errors": 0,
+      "released": 11,
+      "abstained": 0,
+      "gamma_violations": 0
+    },
+    "flash/77600/64/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 9,
+      "strict_errors": 0,
+      "released": 9,
+      "abstained": 2,
+      "gamma_violations": 0
+    },
+    "flash/77600/64/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 10,
+      "strict_errors": 0,
+      "released": 10,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "flash/77600/128/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 9,
+      "strict_errors": 0,
+      "released": 9,
+      "abstained": 2,
+      "gamma_violations": 0
+    },
+    "flash/77600/128/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 10,
+      "strict_errors": 0,
+      "released": 10,
+      "abstained": 1,
+      "gamma_violations": 0
+    },
+    "flash/sample_count_budget/1/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 9,
+      "gamma_violations": 0
+    },
+    "flash/sample_count_budget/1/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 3,
+      "strict_errors": 0,
+      "released": 3,
+      "abstained": 8,
+      "gamma_violations": 0
+    },
+    "flash/sample_count_budget/64/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 0,
+      "strict_errors": 0,
+      "released": 0,
+      "abstained": 11,
+      "gamma_violations": 0
+    },
+    "flash/sample_count_budget/64/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 3,
+      "strict_errors": 0,
+      "released": 3,
+      "abstained": 8,
+      "gamma_violations": 0
+    },
+    "flash/sample_count_budget/128/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 0,
+      "strict_errors": 0,
+      "released": 0,
+      "abstained": 11,
+      "gamma_violations": 0
+    },
+    "flash/sample_count_budget/128/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 3,
+      "strict_errors": 0,
+      "released": 3,
+      "abstained": 8,
+      "gamma_violations": 0
+    },
+    "flash/sample_nearest_budget/1/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 9,
+      "gamma_violations": 0
+    },
+    "flash/sample_nearest_budget/1/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 3,
+      "strict_errors": 0,
+      "released": 3,
+      "abstained": 8,
+      "gamma_violations": 0
+    },
+    "flash/sample_nearest_budget/64/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 0,
+      "strict_errors": 0,
+      "released": 0,
+      "abstained": 11,
+      "gamma_violations": 0
+    },
+    "flash/sample_nearest_budget/64/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 9,
+      "gamma_violations": 0
+    },
+    "flash/sample_nearest_budget/128/hoeffding": {
+      "total": 11,
+      "covered": 11,
+      "strict": 0,
+      "strict_errors": 0,
+      "released": 0,
+      "abstained": 11,
+      "gamma_violations": 0
+    },
+    "flash/sample_nearest_budget/128/empirical_bernstein": {
+      "total": 11,
+      "covered": 11,
+      "strict": 2,
+      "strict_errors": 0,
+      "released": 2,
+      "abstained": 9,
+      "gamma_violations": 0
+    }
+  },
+  "observed_coverage_or_correctness_failures": {},
+  "independent_point_receipts": {
+    "native-sufficiency\\sample-workload\\multinomial\\verification.json": "711c3f68680a73731a58ab712f5afdb60f05b598d759d10c647b3bf56d3d86a7",
+    "flash-next\\count-transfer\\multinomial\\verification.json": "3a136d623c53129a414e6716155a7d8f54e92718a1e03af2a9507bfbab6cfcbd",
+    "flash-next\\count-transfer\\verification.json": "770821531fc0b2791464ee687b645c1f9705eb270ec30bac59e4218e46b87044",
+    "flash-next\\count-transfer\\results.json": "afbc3b0a993570a3c6332ebcae10a60fd61921ce06dff395b0fb0a859c95dabd"
+  }
+}
