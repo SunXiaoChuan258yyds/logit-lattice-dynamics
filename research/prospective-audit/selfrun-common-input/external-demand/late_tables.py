@@ -215,11 +215,14 @@ def whole_archive(table):
             rec = base if label=="registered NKARCH1" else zstd["best_by_class_accounting"]
             check(first==(rec["compressed_conversion_threshold"] or "never") and
                   raw_first==(rec["raw_conversion_threshold"] or "never"),"strict payback thresholds")
+        k = len(runs)
+        keep, convert, raw_convert = k*full, full+(k+1)*eff, native+(k+1)*eff
         rows.append([label,full,eff,f"{100*diff/full:.4f}",first,raw_first,
-                     *(k*diff-full-eff for k in (1,2,len(runs))),len(runs)*diff-native-eff])
+                     diff-full-eff,2*diff-full-eff,keep,convert,keep-convert,raw_convert,keep-raw_convert])
     table("Complete ttindall archive, three documented executions of two files and conditional scan costs",
           ["Representation","Lossless B","Effective B","Saved %","Payback scans (compressed input)",
-           "Payback scans (raw input)","Net B at 1 shared scan","Net B at 2 scans","Net B at 3 scans",
+           "Payback scans (raw input)","Net B at 1 shared scan","Net B at 2 scans","Keep and scan 3 times B",
+           "Convert compressed, scan 3 times B","Net B at 3 scans","Convert raw, scan 3 times B",
            "Net B at 3 scans, raw input"],rows)
 
 
@@ -249,11 +252,14 @@ def crossover(table):
            "First transient","Returning transient","Returning prepaid","Two batches, purchase"],rows)
 
 
-def show(table, numbers):
-
-    methods = {27:random_accuracy,28:capacity,29:whole_archive,30:crossover}
+def require_inputs(numbers):
     for number in numbers:
         if missing := [path for path in REQUIRED[number] if not (HERE/path).is_file()]:
             raise FileNotFoundError(f"Core table {number} requires " + ", ".join(missing))
+
+
+def show(table, numbers):
+    methods = {27:random_accuracy,28:capacity,29:whole_archive,30:crossover}
+    for number in numbers:
         methods[number](table)
 

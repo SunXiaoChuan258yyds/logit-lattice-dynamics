@@ -201,6 +201,10 @@ def third_purchase():
 
 
 def main(*, public_menu=True, public_timing=True, late_numbers=(27,28,29,30)):
+    late = None
+    if late_numbers:
+        late = load_replay("late_core_tables","external-demand/late_tables.py")
+        late.require_inputs(late_numbers)
     rows, contrasts = controlled.read_stats(controlled.STATS)
     controlled.require(controlled.digest(calibration.HERE / "PROTOCOL.md") == calibration.PROTOCOL,
                        "Calibration protocol differs")
@@ -247,8 +251,8 @@ def main(*, public_menu=True, public_timing=True, late_numbers=(27,28,29,30)):
     publisher_table()
     load_replay("released_result_tables", "released-results.py").show(HERE, table, load_replay)
     load_replay("public_workload_tables", "external-demand/paper_tables.py").show(HERE, table, load_replay, menu=public_menu, timing=public_timing)
-    if late_numbers:
-        load_replay("late_core_tables","external-demand/late_tables.py").show(table,late_numbers)
+    if late is not None:
+        late.show(table,late_numbers)
 
 
 if __name__ == "__main__":

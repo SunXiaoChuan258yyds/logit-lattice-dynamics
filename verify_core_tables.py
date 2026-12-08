@@ -154,7 +154,8 @@ def main():
     args = p.parse_args()
     data, receipt = verify(args.through)
     if args.tables:
-        sys.stdout.buffer.write(data)
+        if args.available or not receipt["pending_inputs"]:
+            sys.stdout.buffer.write(data)
         print(json.dumps({k: v for k, v in receipt.items() if k != "tables"}), file=sys.stderr)
     else:
         print(json.dumps(receipt, indent=2, ensure_ascii=False))
