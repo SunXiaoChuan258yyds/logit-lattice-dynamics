@@ -1,0 +1,2784 @@
+{
+  "dataset_revision": "5294aa9ab94b0956742fc4c6528c21c1c3c08e42",
+  "signed_gap": "turboderp minus XeStrata",
+  "panels": {
+    "old_full": {
+      "n": 20480,
+      "dense_mean_turboderp_minus_xestrata": -0.0027877499336842492
+    },
+    "old_640": {
+      "n": 640,
+      "dense_mean_turboderp_minus_xestrata": -0.003242418293574509
+    },
+    "old_160": {
+      "n": 160,
+      "dense_mean_turboderp_minus_xestrata": 0.00423612799997104
+    },
+    "current_40": {
+      "n": 40,
+      "dense_mean_turboderp_minus_xestrata": 0.009211079324989397
+    },
+    "current_after_removing_640_and_160": {
+      "n": 40,
+      "dense_mean_turboderp_minus_xestrata": 0.009211079324989397
+    },
+    "current_after_removing_previously_scored_positions": {
+      "n": 0,
+      "dense_mean_turboderp_minus_xestrata": null
+    }
+  },
+  "cases": {
+    "wiki2_r0": {
+      "positions": [
+        243,
+        888,
+        925,
+        1026
+      ],
+      "overlap_full": 4,
+      "overlap_640": [],
+      "overlap_160": []
+    },
+    "wiki2_r1": {
+      "positions": [
+        244,
+        392,
+        1208,
+        1485
+      ],
+      "overlap_full": 4,
+      "overlap_640": [],
+      "overlap_160": []
+    },
+    "wiki2_r2": {
+      "positions": [
+        324,
+        359,
+        391,
+        883
+      ],
+      "overlap_full": 4,
+      "overlap_640": [],
+      "overlap_160": []
+    },
+    "wiki2_r3": {
+      "positions": [
+        660,
+        777,
+        1612,
+        2030
+      ],
+      "overlap_full": 4,
+      "overlap_640": [],
+      "overlap_160": []
+    },
+    "wiki2_r4": {
+      "positions": [
+        305,
+        478,
+        624,
+        1185
+      ],
+      "overlap_full": 4,
+      "overlap_640": [],
+      "overlap_160": []
+    },
+    "wiki2_r5": {
+      "positions": [
+        240,
+        299,
+        1058,
+        1705
+      ],
+      "overlap_full": 4,
+      "overlap_640": [],
+      "overlap_160": []
+    },
+    "wiki2_r6": {
+      "positions": [
+        383,
+        672,
+        1073,
+        1780
+      ],
+      "overlap_full": 4,
+      "overlap_640": [],
+      "overlap_160": []
+    },
+    "wiki2_r7": {
+      "positions": [
+        674,
+        721,
+        813,
+        1020
+      ],
+      "overlap_full": 4,
+      "overlap_640": [],
+      "overlap_160": []
+    },
+    "wiki2_r8": {
+      "positions": [
+        252,
+        852,
+        1225,
+        1295
+      ],
+      "overlap_full": 4,
+      "overlap_640": [],
+      "overlap_160": []
+    },
+    "wiki2_r9": {
+      "positions": [
+        484,
+        699,
+        731,
+        1828
+      ],
+      "overlap_full": 4,
+      "overlap_640": [],
+      "overlap_160": []
+    }
+  },
+  "different_checkpoint_prior_qwen_same_input_physical_index_overlap": [],
+  "scores": {
+    "dense": {
+      "checked": 80,
+      "binary64_equal": 80,
+      "max_abs_difference": 0.0
+    },
+    "official_dense": {
+      "checked": 80,
+      "binary64_equal": 73,
+      "max_abs_difference": 1.97758476261356e-16
+    },
+    "native_vs_old_portable": {
+      "checked": 80,
+      "binary64_equal": 0,
+      "max_abs_difference": 5.529935337422742e-08
+    },
+    "grouped512_vs_old_uniform512": {
+      "checked": 80,
+      "binary64_equal": 0,
+      "max_abs_difference": 0.16455036790116295
+    }
+  },
+  "different_row_winners": {
+    "native_vs_old_portable": 0,
+    "grouped512_vs_old_uniform512": 0
+  },
+  "past_full_publisher_max_error": {
+    "A": 1.1102230246251565e-15,
+    "B": 1.7763568394002505e-15
+  },
+  "objects": [
+    {
+      "doc": "wiki2_r0",
+      "role": "A",
+      "old_role": "B",
+      "bytes": 2034237440,
+      "input_sha256": "sha256:c23c5c5d6520c874445bb37ce80972d92f7d56bb01aa455b65efcb8440ca3af3",
+      "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r0.f32",
+      "row_offset": 0,
+      "sha256": "96b3e6e59dba1ffe73fd672c697a1451a9b541078a22d2dcff5acdcf0fc1ba49"
+    },
+    {
+      "doc": "wiki2_r0",
+      "role": "B",
+      "old_role": "A",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:15bca735aa67472dff785da3c2505c6d33e739958f70b3ac37bfee5baf0bfb81",
+      "path": "candidate-xestrata/wiki2_r0.f32",
+      "row_offset": 55,
+      "sha256": "3d3dbea3f8a71903d09bbd5386c86d80d69e0188ddd151980976615234b64195"
+    },
+    {
+      "doc": "wiki2_r0",
+      "role": "teacher",
+      "old_role": "teacher",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:15bca735aa67472dff785da3c2505c6d33e739958f70b3ac37bfee5baf0bfb81",
+      "path": "reference/wiki2_r0.f32",
+      "row_offset": 55,
+      "sha256": "e6bd534fa98229347bcf3af5ecba80cdb8633ed2d787374d14aed0bae476226e"
+    },
+    {
+      "doc": "wiki2_r1",
+      "role": "A",
+      "old_role": "B",
+      "bytes": 2034237440,
+      "input_sha256": "sha256:f0bd35bc74e49078f2de94f138087098415e24c0f8c45dcdccae064141ff4bb4",
+      "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r1.f32",
+      "row_offset": 0,
+      "sha256": "81b98f23c022b2744960164f8da7b752e276af6a1c47ad56941f8cb4453baa38"
+    },
+    {
+      "doc": "wiki2_r1",
+      "role": "B",
+      "old_role": "A",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:711f904b2f1d0e871d18089ea0e9f7b5fdb57d7425e76acb9fecd07003bdbdb5",
+      "path": "candidate-xestrata/wiki2_r1.f32",
+      "row_offset": 55,
+      "sha256": "6b6a85451a507eb3ae23e480e8972c874836f2523b0b7e44824646bf442c1e6c"
+    },
+    {
+      "doc": "wiki2_r1",
+      "role": "teacher",
+      "old_role": "teacher",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:711f904b2f1d0e871d18089ea0e9f7b5fdb57d7425e76acb9fecd07003bdbdb5",
+      "path": "reference/wiki2_r1.f32",
+      "row_offset": 55,
+      "sha256": "ba1732c8888732066106e0e74b304ce42a14dd449d3018583b1e1120af5f2758"
+    },
+    {
+      "doc": "wiki2_r2",
+      "role": "A",
+      "old_role": "B",
+      "bytes": 2034237440,
+      "input_sha256": "sha256:d44f9499c667f43d1ec1fe2c2c576e28e5861c5d41abda167edf2c539eb472b0",
+      "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r2.f32",
+      "row_offset": 0,
+      "sha256": "b39329613317c2b08adb302f26a14ae74ca472d0189f49a798db05698e841851"
+    },
+    {
+      "doc": "wiki2_r2",
+      "role": "B",
+      "old_role": "A",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:18c6d74f9ddfbb950b029ef4d4ea37570591cbe6d6e5b1c23fc2f2a53636b99e",
+      "path": "candidate-xestrata/wiki2_r2.f32",
+      "row_offset": 55,
+      "sha256": "bdc46a56391e5c458f1d0f1b789e57c2408bd325821913b5638b8624deba583a"
+    },
+    {
+      "doc": "wiki2_r2",
+      "role": "teacher",
+      "old_role": "teacher",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:18c6d74f9ddfbb950b029ef4d4ea37570591cbe6d6e5b1c23fc2f2a53636b99e",
+      "path": "reference/wiki2_r2.f32",
+      "row_offset": 55,
+      "sha256": "59b81ada8c545c69561e552d56f2fbc319d5752ce465b785b1e69c77717d1c39"
+    },
+    {
+      "doc": "wiki2_r3",
+      "role": "A",
+      "old_role": "B",
+      "bytes": 2034237440,
+      "input_sha256": "sha256:1899229bab67da7c8c23084b98cd9973f696e5f5797109156828a8b8a9afc0a8",
+      "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r3.f32",
+      "row_offset": 0,
+      "sha256": "a227b504385fef5f9768321fdea11501a2f66caddd9b07742ec00f69c27df1a1"
+    },
+    {
+      "doc": "wiki2_r3",
+      "role": "B",
+      "old_role": "A",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:160870d596b13ba83910a21c76505c57a0d0689196ed863c19e762a2296db620",
+      "path": "candidate-xestrata/wiki2_r3.f32",
+      "row_offset": 55,
+      "sha256": "1307024d5a2c3e35fab6d55dadfc9083db03f48265d6258228fc941c11900c03"
+    },
+    {
+      "doc": "wiki2_r3",
+      "role": "teacher",
+      "old_role": "teacher",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:160870d596b13ba83910a21c76505c57a0d0689196ed863c19e762a2296db620",
+      "path": "reference/wiki2_r3.f32",
+      "row_offset": 55,
+      "sha256": "7a8f1806c8c04ae0721c2a21d1123b82cddff842809b62498b62e588eb0c5595"
+    },
+    {
+      "doc": "wiki2_r4",
+      "role": "A",
+      "old_role": "B",
+      "bytes": 2034237440,
+      "input_sha256": "sha256:01f07022c041e3361adb2da0cd9ee9a2c106fac14196ae6f33bcdff7ad4b2972",
+      "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r4.f32",
+      "row_offset": 0,
+      "sha256": "4f448422c6c40ff904007488c1b79fb12efecccfeab4b8c59b0acbc43e1439a7"
+    },
+    {
+      "doc": "wiki2_r4",
+      "role": "B",
+      "old_role": "A",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:49405b2e80fbf984e05946eb7a52ccd5bb7254b722f7a5b84b960b45e1f302f0",
+      "path": "candidate-xestrata/wiki2_r4.f32",
+      "row_offset": 55,
+      "sha256": "1ed4a8268cae966699ebfc7318d7b5a2485ba659c9c0408a2da6ca1f4daf71f7"
+    },
+    {
+      "doc": "wiki2_r4",
+      "role": "teacher",
+      "old_role": "teacher",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:49405b2e80fbf984e05946eb7a52ccd5bb7254b722f7a5b84b960b45e1f302f0",
+      "path": "reference/wiki2_r4.f32",
+      "row_offset": 55,
+      "sha256": "62e12426eafecbf6b6973762fb7da9e4c8070ffeeffba3896fbf86dc07f8c365"
+    },
+    {
+      "doc": "wiki2_r5",
+      "role": "A",
+      "old_role": "B",
+      "bytes": 2034237440,
+      "input_sha256": "sha256:459f09550f14b8e2b39be68f2d11842340c3c6a970675e2324e91c6d8ea39a71",
+      "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r5.f32",
+      "row_offset": 0,
+      "sha256": "4ff4f3f326e62fb9526c2180dc98109f55750c89179ea21207ec69d04da5dbd6"
+    },
+    {
+      "doc": "wiki2_r5",
+      "role": "B",
+      "old_role": "A",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:3ff9e9391377992aa9f5324639b2de42ba80a548fbaa4fa8ef336afb92dbf7ee",
+      "path": "candidate-xestrata/wiki2_r5.f32",
+      "row_offset": 55,
+      "sha256": "55d26ac06142afb3585d39623076b457464fc3891125b9912fdc5f48d50bb041"
+    },
+    {
+      "doc": "wiki2_r5",
+      "role": "teacher",
+      "old_role": "teacher",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:3ff9e9391377992aa9f5324639b2de42ba80a548fbaa4fa8ef336afb92dbf7ee",
+      "path": "reference/wiki2_r5.f32",
+      "row_offset": 55,
+      "sha256": "f2f38c6e21e6d3307547bc25b588cce3e91592d2ba93dd5b2fee1c2c9ec5ea04"
+    },
+    {
+      "doc": "wiki2_r6",
+      "role": "A",
+      "old_role": "B",
+      "bytes": 2034237440,
+      "input_sha256": "sha256:deab0d116b0321fbd8e012c0ffcbcc7f286de32feea66f236f41f5fe5d2258c9",
+      "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r6.f32",
+      "row_offset": 0,
+      "sha256": "f26337fc4710919ce842275718c8b0bedcac4520b73a83c01da9c5d6ea7ae25d"
+    },
+    {
+      "doc": "wiki2_r6",
+      "role": "B",
+      "old_role": "A",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:2d56334f64566ebb2fcc6026472bde449ab4f9e102402e8188c067916efe1dd7",
+      "path": "candidate-xestrata/wiki2_r6.f32",
+      "row_offset": 55,
+      "sha256": "78bf1e65b240ee996b9998d447f9d5b29c499ff157e9b18b3807d1e9f182ea24"
+    },
+    {
+      "doc": "wiki2_r6",
+      "role": "teacher",
+      "old_role": "teacher",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:2d56334f64566ebb2fcc6026472bde449ab4f9e102402e8188c067916efe1dd7",
+      "path": "reference/wiki2_r6.f32",
+      "row_offset": 55,
+      "sha256": "f6a09068739e4da01be4b9080d37c193363366799401f3140f817f60ed41172d"
+    },
+    {
+      "doc": "wiki2_r7",
+      "role": "A",
+      "old_role": "B",
+      "bytes": 2034237440,
+      "input_sha256": "sha256:2b848cc2fd4a5ab98e52a3d1a2bf68cd72f71534ff5b89e9075bda12519fbd73",
+      "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r7.f32",
+      "row_offset": 0,
+      "sha256": "c5166206f7e6e58b547a7f3d772d8e78ff15591dbbffa4e4b9061ee0121a9b45"
+    },
+    {
+      "doc": "wiki2_r7",
+      "role": "B",
+      "old_role": "A",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:b18717225d17eecdad19d35a55ec06b04632e63d5545c4e382ce943408e9e5c6",
+      "path": "candidate-xestrata/wiki2_r7.f32",
+      "row_offset": 55,
+      "sha256": "dac3e5b7ad3481012ae7bac80aaef66a749ab3d99f63f7de1fda5c3cf5a2db2d"
+    },
+    {
+      "doc": "wiki2_r7",
+      "role": "teacher",
+      "old_role": "teacher",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:b18717225d17eecdad19d35a55ec06b04632e63d5545c4e382ce943408e9e5c6",
+      "path": "reference/wiki2_r7.f32",
+      "row_offset": 55,
+      "sha256": "8ce583cc9ce56d6a87b459db6b89cfda4150a765b40273bc6493afee294fbc24"
+    },
+    {
+      "doc": "wiki2_r8",
+      "role": "A",
+      "old_role": "B",
+      "bytes": 2034237440,
+      "input_sha256": "sha256:ed34d438060e58d0af3178ae09b92b25a80ac85f7ade441ae1215ccf65ae5bb4",
+      "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r8.f32",
+      "row_offset": 0,
+      "sha256": "1cab8e1fda27d49347f370b5391d80049012446f86b235a5d89851e462fcd2ae"
+    },
+    {
+      "doc": "wiki2_r8",
+      "role": "B",
+      "old_role": "A",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:1e56c6ebd13a62c92011cbc46c7e6d9c44be7d1c740500a731a19874544b9510",
+      "path": "candidate-xestrata/wiki2_r8.f32",
+      "row_offset": 55,
+      "sha256": "947447c2a7730faf0ec6924ee53b21270f311612ed8424aded05128a1af3cf58"
+    },
+    {
+      "doc": "wiki2_r8",
+      "role": "teacher",
+      "old_role": "teacher",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:1e56c6ebd13a62c92011cbc46c7e6d9c44be7d1c740500a731a19874544b9510",
+      "path": "reference/wiki2_r8.f32",
+      "row_offset": 55,
+      "sha256": "c894fc66494786bee3de0382d2ac207aae66c91f59f0cc0311ff6e45575b665a"
+    },
+    {
+      "doc": "wiki2_r9",
+      "role": "A",
+      "old_role": "B",
+      "bytes": 2034237440,
+      "input_sha256": "sha256:967b04aa4d8f18d7d2648f0ab2f755f1aa6f39572dca82b9a4d64f84b9b00e14",
+      "path": "candidate-turboderp-exl3-3.05bpw/wiki2_r9.f32",
+      "row_offset": 0,
+      "sha256": "7ad9626b7ffeb150491b438d35d5974b3a6684c8921d689627b9fe5b22a311c2"
+    },
+    {
+      "doc": "wiki2_r9",
+      "role": "B",
+      "old_role": "A",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:6df97bf11a93d5cc6e08289799a74a1722c0e3da79db4238b9d9e87845525b58",
+      "path": "candidate-xestrata/wiki2_r9.f32",
+      "row_offset": 55,
+      "sha256": "5857761f2762788680ea4c81384d70f47683aa8973459cfddea0c56c9e3c474d"
+    },
+    {
+      "doc": "wiki2_r9",
+      "role": "teacher",
+      "old_role": "teacher",
+      "bytes": 2088867840,
+      "input_sha256": "sha256:6df97bf11a93d5cc6e08289799a74a1722c0e3da79db4238b9d9e87845525b58",
+      "path": "reference/wiki2_r9.f32",
+      "row_offset": 55,
+      "sha256": "3a8dd3936524bd612fa5a426aaf1dbfca072cabefcb1d3d1116924c4eb66a4ca"
+    }
+  ],
+  "coordinates": [
+    {
+      "doc": "wiki2_r0",
+      "scored_index": 243,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.038075901577272975,
+      "old_xestrata": 0.05316865112699467,
+      "new_dense": {
+        "A": 0.038075901577272975,
+        "B": 0.05316865112699467
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 243,
+          "new_inclusive_range": [
+            241367040,
+            242360319
+          ],
+          "payload_sha256": "3fc18ad818cbb373c3891149620e18719de2736b64f1448bc9bd72f65869ca50",
+          "old_32_row_range": [
+            222494720,
+            254279679
+          ],
+          "old_range_sha256": "2679058e85f5125c341c6c927cd332f6886267a3f34fc371c377eb4449eda702"
+        },
+        "B": {
+          "physical_index": 298,
+          "new_inclusive_range": [
+            295997440,
+            296990719
+          ],
+          "payload_sha256": "b7f6e95106a1c0a981519d2d6fe4b7b9944c67c322075992e33c006fea596be5",
+          "old_32_row_range": [
+            277125120,
+            308910079
+          ],
+          "old_range_sha256": "61c208b3efd2e5fe339089a41f8bc3269f40be6f3aa7ee2a8a205834494de1aa"
+        },
+        "teacher": {
+          "physical_index": 298,
+          "new_inclusive_range": [
+            295997440,
+            296990719
+          ],
+          "payload_sha256": "7e0bd4fa1ac2d600d1a548776e14e9e9369cf6f96610fd4b23205e6df08d9d3a",
+          "old_32_row_range": [
+            277125120,
+            308910079
+          ],
+          "old_range_sha256": "7fd7aa8ea97248d60ffc5142b6d874ad731b0bee2abd93b1852720f8d754f50b"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r0",
+      "scored_index": 888,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.005421570525579248,
+      "old_xestrata": 0.006399519937195031,
+      "new_dense": {
+        "A": 0.005421570525579248,
+        "B": 0.006399519937195031
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 888,
+          "new_inclusive_range": [
+            882032640,
+            883025919
+          ],
+          "payload_sha256": "fd976d3e717c28d2a79d26cd1d07f9cd55bff883be71f55fa745dbec6cc271e8",
+          "old_32_row_range": [
+            858193920,
+            889978879
+          ],
+          "old_range_sha256": "5958738e560614c8769e39fbb9ac985c74f2a4c682ef3ca7e2e3bce3522287ee"
+        },
+        "B": {
+          "physical_index": 943,
+          "new_inclusive_range": [
+            936663040,
+            937656319
+          ],
+          "payload_sha256": "12f598bf787186226ca47565078df32f033a88ca3a5e9a54a3f84b6b0e743c7e",
+          "old_32_row_range": [
+            912824320,
+            944609279
+          ],
+          "old_range_sha256": "d0fceed90aaaaa1ba8d17da04e5dc33d12228cd4bf5e661511dbfefeae649919"
+        },
+        "teacher": {
+          "physical_index": 943,
+          "new_inclusive_range": [
+            936663040,
+            937656319
+          ],
+          "payload_sha256": "1d05a9e96cee60e7fbe0c4bad305c28ad368a6ea608531f6a8386b7029f01187",
+          "old_32_row_range": [
+            912824320,
+            944609279
+          ],
+          "old_range_sha256": "c2a09022c5daf3f5e9a15010ffcda7132241607312435563fce563436af27820"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r0",
+      "scored_index": 925,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.8348540713003658,
+      "old_xestrata": 0.7184404008958271,
+      "new_dense": {
+        "A": 0.8348540713003658,
+        "B": 0.7184404008958271
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 925,
+          "new_inclusive_range": [
+            918784000,
+            919777279
+          ],
+          "payload_sha256": "b7505d0b67f3b0ddf625bc2b5975ed5056deea47298d05c01a70c046de0faef2",
+          "old_32_row_range": [
+            889978880,
+            921763839
+          ],
+          "old_range_sha256": "59abe59981c656c8a9f232d3cbf35373208746b9a3d926c946cb66e91cb70e6b"
+        },
+        "B": {
+          "physical_index": 980,
+          "new_inclusive_range": [
+            973414400,
+            974407679
+          ],
+          "payload_sha256": "8fad86ff9043134c85cab926abfd65f8237448855481c3be0f4300fb9e8ee4ea",
+          "old_32_row_range": [
+            944609280,
+            976394239
+          ],
+          "old_range_sha256": "9b71eda4a39eefb8ff4e020ddae94c4274161f92eeed88795d6160f5454e8e8a"
+        },
+        "teacher": {
+          "physical_index": 980,
+          "new_inclusive_range": [
+            973414400,
+            974407679
+          ],
+          "payload_sha256": "3b79a0b05619d6f65b04008edef187ee1b876bbc3f6515eea399aa6a0611a900",
+          "old_32_row_range": [
+            944609280,
+            976394239
+          ],
+          "old_range_sha256": "a29e9eab5d76f027161b41cfd819505e828f75e0b58f6f76916c10889afc2c1e"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r0",
+      "scored_index": 1026,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.25486481401623007,
+      "old_xestrata": 0.25197810533742293,
+      "new_dense": {
+        "A": 0.25486481401623007,
+        "B": 0.25197810533742293
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 1026,
+          "new_inclusive_range": [
+            1019105280,
+            1020098559
+          ],
+          "payload_sha256": "a25bb3078cde12d5b2ea8fe32c39fb5a008d6badc6b2978e59eae7be16aed499",
+          "old_32_row_range": [
+            1017118720,
+            1048903679
+          ],
+          "old_range_sha256": "786f2ddfa9e57fb5ab934cbf0a53a3c7e685204247f18ec126aa9cce2427e929"
+        },
+        "B": {
+          "physical_index": 1081,
+          "new_inclusive_range": [
+            1073735680,
+            1074728959
+          ],
+          "payload_sha256": "d68848030bb47a8b7f316ed67c2545d1d0ddbcac47a825d1dcf9f8aef0396c32",
+          "old_32_row_range": [
+            1071749120,
+            1103534079
+          ],
+          "old_range_sha256": "8136aa643d564d82eb6f02c2b8ae1fda22ffb2c9890232eff12014f8d161a52b"
+        },
+        "teacher": {
+          "physical_index": 1081,
+          "new_inclusive_range": [
+            1073735680,
+            1074728959
+          ],
+          "payload_sha256": "86e0a3e90d9a19963f896f0f7253096bda7a9fe68655db3eb63fec6ef089c016",
+          "old_32_row_range": [
+            1071749120,
+            1103534079
+          ],
+          "old_range_sha256": "e7d6fa75b9a07b2062c77b67541ec730d2b78d162d7928f0f2d93d4c11e0c055"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r1",
+      "scored_index": 244,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.016543771068570676,
+      "old_xestrata": 0.05522398898084407,
+      "new_dense": {
+        "A": 0.016543771068570676,
+        "B": 0.05522398898084407
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 244,
+          "new_inclusive_range": [
+            242360320,
+            243353599
+          ],
+          "payload_sha256": "1bed14ef177558793690586c206bd04e1dd75ebebda93d78579237316c185e31",
+          "old_32_row_range": [
+            222494720,
+            254279679
+          ],
+          "old_range_sha256": "f597d0f5c052f854f26873fbebbbe1d53701930ec6f9618e284207e6dfd04a4e"
+        },
+        "B": {
+          "physical_index": 299,
+          "new_inclusive_range": [
+            296990720,
+            297983999
+          ],
+          "payload_sha256": "61fea824e531189d967d1130b7398ccb8598f10b43eef31836aa43f34b7af37f",
+          "old_32_row_range": [
+            277125120,
+            308910079
+          ],
+          "old_range_sha256": "c641dd7c3f927a2a5dc5b76e7453ec9c217d8dea1a3ccc3034c6c7d6a007bfc0"
+        },
+        "teacher": {
+          "physical_index": 299,
+          "new_inclusive_range": [
+            296990720,
+            297983999
+          ],
+          "payload_sha256": "df36af3e3dcc7e170975cfae55ae63b24482cbde5364d5a789aebe37bbb9dfca",
+          "old_32_row_range": [
+            277125120,
+            308910079
+          ],
+          "old_range_sha256": "887aee4ec9d88b1a3847eb05e4b5a4e55d40743072f0f3d6f8536c79d1b28a49"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r1",
+      "scored_index": 392,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.01409012030014983,
+      "old_xestrata": 0.021047222992418145,
+      "new_dense": {
+        "A": 0.01409012030014983,
+        "B": 0.021047222992418145
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 392,
+          "new_inclusive_range": [
+            389365760,
+            390359039
+          ],
+          "payload_sha256": "28b581f8357cf87a5a7126f0050b7791aca846b22116c16e5cc4a33fb483095c",
+          "old_32_row_range": [
+            381419520,
+            413204479
+          ],
+          "old_range_sha256": "d53433ac9c837cd3e21d5cb762c0059c27f68d05fa1fbf82e975ac6708cef89d"
+        },
+        "B": {
+          "physical_index": 447,
+          "new_inclusive_range": [
+            443996160,
+            444989439
+          ],
+          "payload_sha256": "d76570687b5863d479febf682fd664ac5520608d4967867335b621b27092e7d5",
+          "old_32_row_range": [
+            436049920,
+            467834879
+          ],
+          "old_range_sha256": "ceb5df430c3627d915d3e8662b702553c583856fb9450db2ed4037a06d0553f2"
+        },
+        "teacher": {
+          "physical_index": 447,
+          "new_inclusive_range": [
+            443996160,
+            444989439
+          ],
+          "payload_sha256": "249a09f904edd1ee8a3a86f6f7c5dc543fe1369ae6c6403b9ed9c0d4c87a21cd",
+          "old_32_row_range": [
+            436049920,
+            467834879
+          ],
+          "old_range_sha256": "abd3a8e34cd2ae4b5be8b5401b73cf9e77d20e34666140d5e14e4ded09399a53"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r1",
+      "scored_index": 1208,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.0006686421035951942,
+      "old_xestrata": 0.0011122090485876095,
+      "new_dense": {
+        "A": 0.0006686421035951942,
+        "B": 0.0011122090485876095
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 1208,
+          "new_inclusive_range": [
+            1199882240,
+            1200875519
+          ],
+          "payload_sha256": "3c73b1540460a800dd917ab383f9122251dbf16e86005492d3bf50222491e2ff",
+          "old_32_row_range": [
+            1176043520,
+            1207828479
+          ],
+          "old_range_sha256": "6c643ca97f02bdf689a3993d5c47122491daa1d16af365b9c493244eb4fda33d"
+        },
+        "B": {
+          "physical_index": 1263,
+          "new_inclusive_range": [
+            1254512640,
+            1255505919
+          ],
+          "payload_sha256": "ae8848bc97f0888a70cf0c6bb011f3b7e38b5e500c93b07b4a85eff01f25e092",
+          "old_32_row_range": [
+            1230673920,
+            1262458879
+          ],
+          "old_range_sha256": "b922f16c805beb6a0b704b9e06f41ba82bf43c5c81d76c0272d29810bd3d27b1"
+        },
+        "teacher": {
+          "physical_index": 1263,
+          "new_inclusive_range": [
+            1254512640,
+            1255505919
+          ],
+          "payload_sha256": "d44ceb0588b370a4f097f101f29c774420c5ad90e9ab5a4ff9bf96f9b37baa7b",
+          "old_32_row_range": [
+            1230673920,
+            1262458879
+          ],
+          "old_range_sha256": "7802c9e8f8ef80c46548a6c323c6882dc738fe3c8d6f46393c7ffdeaac66cc3a"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r1",
+      "scored_index": 1485,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.0046981391940021456,
+      "old_xestrata": 0.0032813577511973347,
+      "new_dense": {
+        "A": 0.0046981391940021456,
+        "B": 0.0032813577511973347
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 1485,
+          "new_inclusive_range": [
+            1475020800,
+            1476014079
+          ],
+          "payload_sha256": "22e650aee701810179f0a1588fbe0ead67b033c445f482e3731e8fed42d379ca",
+          "old_32_row_range": [
+            1462108160,
+            1493893119
+          ],
+          "old_range_sha256": "c1ef1549c3a801c2762f458e3eecec6b36e99d2570675671e4c442701321d17e"
+        },
+        "B": {
+          "physical_index": 1540,
+          "new_inclusive_range": [
+            1529651200,
+            1530644479
+          ],
+          "payload_sha256": "17735db125376f26b89dfbbd25701327391e08def8a874ad488879d12b608c18",
+          "old_32_row_range": [
+            1516738560,
+            1548523519
+          ],
+          "old_range_sha256": "f637fd8cb39079a1da8fe24d7390e648291aa6734431c112e2df49fd53091b9a"
+        },
+        "teacher": {
+          "physical_index": 1540,
+          "new_inclusive_range": [
+            1529651200,
+            1530644479
+          ],
+          "payload_sha256": "e13efa7ae74cd47e962f63105caf567d280836791b9cef9e74a10f00a9f2be7c",
+          "old_32_row_range": [
+            1516738560,
+            1548523519
+          ],
+          "old_range_sha256": "ddbb4fc3a377db9cf512737a4f4908a46ff6970d97b2630c57634c018707f54d"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r2",
+      "scored_index": 324,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.04687987740112413,
+      "old_xestrata": 0.04445578674079271,
+      "new_dense": {
+        "A": 0.04687987740112413,
+        "B": 0.04445578674079271
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 324,
+          "new_inclusive_range": [
+            321822720,
+            322815999
+          ],
+          "payload_sha256": "3ad43e5a315f1438f639532491e1ba69cfd31f21fd8aa77b2cee2956068564f6",
+          "old_32_row_range": [
+            317849600,
+            349634559
+          ],
+          "old_range_sha256": "669e00099178999d7b1c09b8d2a3454c13f2f0015497048f2a24e6a3b2b34d34"
+        },
+        "B": {
+          "physical_index": 379,
+          "new_inclusive_range": [
+            376453120,
+            377446399
+          ],
+          "payload_sha256": "e25ca202c8f6a09bcf7328a08a8308bd292fb17716d26577df3bad9f63d0b81e",
+          "old_32_row_range": [
+            372480000,
+            404264959
+          ],
+          "old_range_sha256": "6d960d5832187d64b2214bb14cbeaf2b06e1cc8e9b08800b8e52d148725bd81e"
+        },
+        "teacher": {
+          "physical_index": 379,
+          "new_inclusive_range": [
+            376453120,
+            377446399
+          ],
+          "payload_sha256": "938938f34779140ef033c35b913a076e15d0ce3b2f32b27224b79a45198e1bef",
+          "old_32_row_range": [
+            372480000,
+            404264959
+          ],
+          "old_range_sha256": "005f1405a900e61c8e0f502ccc6039cf05da59467fe2c1c3771bfe2679c0e1d3"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r2",
+      "scored_index": 359,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.10448350131634866,
+      "old_xestrata": 0.11538233507335394,
+      "new_dense": {
+        "A": 0.10448350131634866,
+        "B": 0.11538233507335394
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 359,
+          "new_inclusive_range": [
+            356587520,
+            357580799
+          ],
+          "payload_sha256": "f18d9f5719f0a5a65c5a2a4d6e2d5691700c80c8667c69fc9808de31cb2897ed",
+          "old_32_row_range": [
+            349634560,
+            381419519
+          ],
+          "old_range_sha256": "8257cfe15fa47d2df314437d414483dea0030feb30eebc20a2400f8a4b5195cd"
+        },
+        "B": {
+          "physical_index": 414,
+          "new_inclusive_range": [
+            411217920,
+            412211199
+          ],
+          "payload_sha256": "720ec200c9d604ea768b2297fa727a99ccc7b70fbd172007345e45f848b91436",
+          "old_32_row_range": [
+            404264960,
+            436049919
+          ],
+          "old_range_sha256": "581120193c9754881b385db51d5f4675684b66efe3cc8ae61140a146663db92c"
+        },
+        "teacher": {
+          "physical_index": 414,
+          "new_inclusive_range": [
+            411217920,
+            412211199
+          ],
+          "payload_sha256": "c19f505697a711d5d3c23febbc279c1ad3821ffad0cff2ffaa7ca3b6ab0b3276",
+          "old_32_row_range": [
+            404264960,
+            436049919
+          ],
+          "old_range_sha256": "37875fcf874bc2324583aebae0eb8eacab2608e2cd0c17e75a750ae81f0e1657"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r2",
+      "scored_index": 391,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.12795985454164652,
+      "old_xestrata": 0.07947586852089505,
+      "new_dense": {
+        "A": 0.12795985454164652,
+        "B": 0.07947586852089505
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 391,
+          "new_inclusive_range": [
+            388372480,
+            389365759
+          ],
+          "payload_sha256": "947c0e69abb5ba8f1da1c39aa0272426aab6e0a76ac62ddd742d241995751fcf",
+          "old_32_row_range": [
+            381419520,
+            413204479
+          ],
+          "old_range_sha256": "f92520e31ea0d4a036aac4923ed5b55a28d9e27874154466093e4e77e84c4f84"
+        },
+        "B": {
+          "physical_index": 446,
+          "new_inclusive_range": [
+            443002880,
+            443996159
+          ],
+          "payload_sha256": "cb103de59789fc201ae0e6109377800c90a16f1f2f538172f80e229914665832",
+          "old_32_row_range": [
+            436049920,
+            467834879
+          ],
+          "old_range_sha256": "4418c9bdd6b9ac94f15006c4333fa32839a3ed048c310a2f299fc63ba33a354e"
+        },
+        "teacher": {
+          "physical_index": 446,
+          "new_inclusive_range": [
+            443002880,
+            443996159
+          ],
+          "payload_sha256": "977e175754e702073d349ed91730549741c79c7b1d12209b5f4e4935b469e2d1",
+          "old_32_row_range": [
+            436049920,
+            467834879
+          ],
+          "old_range_sha256": "4cc995e3fab8815b4f9fec3c55c043fe1d666c48c25fd264059b263b8428b02f"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r2",
+      "scored_index": 883,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.010424463861038298,
+      "old_xestrata": 0.010262601547750905,
+      "new_dense": {
+        "A": 0.010424463861038298,
+        "B": 0.010262601547750905
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 883,
+          "new_inclusive_range": [
+            877066240,
+            878059519
+          ],
+          "payload_sha256": "e77fa59b728c939a4af43c64dd3230d2275e32c456c1097c48306c680ed320f5",
+          "old_32_row_range": [
+            858193920,
+            889978879
+          ],
+          "old_range_sha256": "9cdcfa8d603b708c8c6cca5b02bbcde4c154d715ac461cf5dc6b511dc928a25f"
+        },
+        "B": {
+          "physical_index": 938,
+          "new_inclusive_range": [
+            931696640,
+            932689919
+          ],
+          "payload_sha256": "9d93d459e3f185cb3d1563b5e044a36c43f22719a424dea29562c50a0813a740",
+          "old_32_row_range": [
+            912824320,
+            944609279
+          ],
+          "old_range_sha256": "4e81640616af6315b4f161d9f3342edf84db43857f9d24bf875ccd2817584fc1"
+        },
+        "teacher": {
+          "physical_index": 938,
+          "new_inclusive_range": [
+            931696640,
+            932689919
+          ],
+          "payload_sha256": "aeee9b9831150838e6a16215002c93efc018c6a0d17a8e25838ab10237d6d0fa",
+          "old_32_row_range": [
+            912824320,
+            944609279
+          ],
+          "old_range_sha256": "177b50556c53b2aee58b09b8f1fa6ed9410ccd86346554152ef076352d75631b"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r3",
+      "scored_index": 660,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.4005069911050706,
+      "old_xestrata": 0.357349670252993,
+      "new_dense": {
+        "A": 0.4005069911050706,
+        "B": 0.357349670252993
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 660,
+          "new_inclusive_range": [
+            655564800,
+            656558079
+          ],
+          "payload_sha256": "a48ec98b1155e2a8e0d53a51f4a0052f37a2f569b011f1c631636dbfad90274d",
+          "old_32_row_range": [
+            635699200,
+            667484159
+          ],
+          "old_range_sha256": "4f3a189e5eff00b4104f1c3e9b4d81853b4cb1450053bbad6c468fafccfb419b"
+        },
+        "B": {
+          "physical_index": 715,
+          "new_inclusive_range": [
+            710195200,
+            711188479
+          ],
+          "payload_sha256": "7d7a5a6b8fe645b8a7178ec212eb724c94f0490dfb8a44db9e6aa773b90fde7d",
+          "old_32_row_range": [
+            690329600,
+            722114559
+          ],
+          "old_range_sha256": "71bef748c0c48afbbe4f40b19c1bb1d41e1ef3b91aaa906d5a4630680cdd703e"
+        },
+        "teacher": {
+          "physical_index": 715,
+          "new_inclusive_range": [
+            710195200,
+            711188479
+          ],
+          "payload_sha256": "31c4ef34eb1b5fbdbddf4ad190a4d00e04c18080d462c6d39e0366962b4a10a4",
+          "old_32_row_range": [
+            690329600,
+            722114559
+          ],
+          "old_range_sha256": "a1132d93dd9090bcbf0034486c945b2a34ad402dbf961309ce17e851737dccb2"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r3",
+      "scored_index": 777,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.46484363840105103,
+      "old_xestrata": 0.4166222253367313,
+      "new_dense": {
+        "A": 0.46484363840105103,
+        "B": 0.4166222253367313
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 777,
+          "new_inclusive_range": [
+            771778560,
+            772771839
+          ],
+          "payload_sha256": "86b5e76ae8ce4a1b099059a5df35d6e8bc9082342e919181b59b5b6b6c902070",
+          "old_32_row_range": [
+            762839040,
+            794623999
+          ],
+          "old_range_sha256": "8824273be700af2d84e519cf35f831c3fe9bb586d8cd3a8ee7535522554a3fd6"
+        },
+        "B": {
+          "physical_index": 832,
+          "new_inclusive_range": [
+            826408960,
+            827402239
+          ],
+          "payload_sha256": "1aa33ff2d588a67009835e5d33a2094f5e4bf7801a929920ed0810ad10e44427",
+          "old_32_row_range": [
+            817469440,
+            849254399
+          ],
+          "old_range_sha256": "e606042412989df8a00958d71197b304212df11af26b8d2837b9bfd071a85841"
+        },
+        "teacher": {
+          "physical_index": 832,
+          "new_inclusive_range": [
+            826408960,
+            827402239
+          ],
+          "payload_sha256": "b342f1e4b9b88139ab90da93367b2d5551bb0812b166c8dacfa52ed90ba40499",
+          "old_32_row_range": [
+            817469440,
+            849254399
+          ],
+          "old_range_sha256": "ff1006bfb92cd4433505d21d10a6ee34012a4e32eea9dcc3c7b04dc046f4a9f5"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r3",
+      "scored_index": 1612,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.6327248143717525,
+      "old_xestrata": 0.5254144607976197,
+      "new_dense": {
+        "A": 0.6327248143717525,
+        "B": 0.5254144607976197
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 1612,
+          "new_inclusive_range": [
+            1601167360,
+            1602160639
+          ],
+          "payload_sha256": "f32cb674244f96151ddf3e6f61c6fe035d8e8bd4037ab025a33d930655b33420",
+          "old_32_row_range": [
+            1589248000,
+            1621032959
+          ],
+          "old_range_sha256": "8e7d00e14cdfd4242b492646c40fb6991930ad0a7d2615562f187b61219bf052"
+        },
+        "B": {
+          "physical_index": 1667,
+          "new_inclusive_range": [
+            1655797760,
+            1656791039
+          ],
+          "payload_sha256": "2370f3d8deae4d317d6a8f4683f63f2e0286ce826a8f888a5a10722bfc9cc5a9",
+          "old_32_row_range": [
+            1643878400,
+            1675663359
+          ],
+          "old_range_sha256": "8674953f5452842d4f6a64fed5ff855373bcd054a356626c41ef952b5dcea377"
+        },
+        "teacher": {
+          "physical_index": 1667,
+          "new_inclusive_range": [
+            1655797760,
+            1656791039
+          ],
+          "payload_sha256": "cfb93141f7f568c0a8a12ade120be6a1c8f0bcd0852ab89cdaa7e67cd4c8c4b1",
+          "old_32_row_range": [
+            1643878400,
+            1675663359
+          ],
+          "old_range_sha256": "fb02cede1be445434046106f8cb48b7904a07d71bf87c170c7f451f858d22092"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r3",
+      "scored_index": 2030,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.06226141197794874,
+      "old_xestrata": 0.048663990652428234,
+      "new_dense": {
+        "A": 0.06226141197794874,
+        "B": 0.048663990652428234
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 2030,
+          "new_inclusive_range": [
+            2016358400,
+            2017351679
+          ],
+          "payload_sha256": "f53b8f90d18f455df1e28f07da18474b36dfff9acfee125f60de964417b97486",
+          "old_32_row_range": [
+            2002452480,
+            2034237439
+          ],
+          "old_range_sha256": "344759d31119879aaa08d35b341cd0c170f658a17c6ccf9634783d9cdf0efa29"
+        },
+        "B": {
+          "physical_index": 2085,
+          "new_inclusive_range": [
+            2070988800,
+            2071982079
+          ],
+          "payload_sha256": "fabb79a78ee2a5da356d7f92353e19ccbf64e0d17e5f06573855f412279d932d",
+          "old_32_row_range": [
+            2057082880,
+            2088867839
+          ],
+          "old_range_sha256": "1008e361de58fe8fb59a235f0717d64158e9af95db08c93dcc4bdb261c79788d"
+        },
+        "teacher": {
+          "physical_index": 2085,
+          "new_inclusive_range": [
+            2070988800,
+            2071982079
+          ],
+          "payload_sha256": "6fff687e974fb3913a95e74039792a8db06820032562cd50730c719f6b25888a",
+          "old_32_row_range": [
+            2057082880,
+            2088867839
+          ],
+          "old_range_sha256": "1b3e4ace3b25b86aa13707744493f4c64975562a1b5f539d420907aab7248eab"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r4",
+      "scored_index": 305,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.05722479815751577,
+      "old_xestrata": 0.05115831643352405,
+      "new_dense": {
+        "A": 0.05722479815751577,
+        "B": 0.05115831643352405
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 305,
+          "new_inclusive_range": [
+            302950400,
+            303943679
+          ],
+          "payload_sha256": "e85146e228b986cdc45478698a8da82eff4ea7979e20046677cc2b987036e6a2",
+          "old_32_row_range": [
+            286064640,
+            317849599
+          ],
+          "old_range_sha256": "1d6edd5f78325409909c1ab5e7e0dcf31fbe8f3da99c94c20d5b3263df4dcc40"
+        },
+        "B": {
+          "physical_index": 360,
+          "new_inclusive_range": [
+            357580800,
+            358574079
+          ],
+          "payload_sha256": "9ee43549d4de89cfff1b235fb743bccbfc3a1cd55bf9f1dbaddd345735d2ca99",
+          "old_32_row_range": [
+            340695040,
+            372479999
+          ],
+          "old_range_sha256": "f679e73b1c41d4fc419ad1237247baf72026bccf6fe31b2820738952b4c67fc3"
+        },
+        "teacher": {
+          "physical_index": 360,
+          "new_inclusive_range": [
+            357580800,
+            358574079
+          ],
+          "payload_sha256": "f83075e8f36ce8e47d3cb97d96a94bef4dd91a87c8f6f2d35be15d8478fbd5df",
+          "old_32_row_range": [
+            340695040,
+            372479999
+          ],
+          "old_range_sha256": "41e89e89eb6bb9e81e7ccd87933c8aa2ed9573acac2313e33b28fb6221f9b5b5"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r4",
+      "scored_index": 478,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.4547855369843422,
+      "old_xestrata": 0.47557238409495245,
+      "new_dense": {
+        "A": 0.4547855369843422,
+        "B": 0.47557238409495245
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 478,
+          "new_inclusive_range": [
+            474787840,
+            475781119
+          ],
+          "payload_sha256": "7b4044c90a9378971630cc3c0d0138a000d1ce0e9e13f9b05709291d058b953d",
+          "old_32_row_range": [
+            444989440,
+            476774399
+          ],
+          "old_range_sha256": "646520a8ec302118aeab37ba676ee3f24339588f8bd0cc51d10dcae74577b369"
+        },
+        "B": {
+          "physical_index": 533,
+          "new_inclusive_range": [
+            529418240,
+            530411519
+          ],
+          "payload_sha256": "fe9cb0a3409517c37c101e2caf2485b9de78e2ab1d754e01b9e90f5cd9ae334c",
+          "old_32_row_range": [
+            499619840,
+            531404799
+          ],
+          "old_range_sha256": "960dcedf72f751c7b87735ef4b3289aecace21d421e91272991f422dad46cce2"
+        },
+        "teacher": {
+          "physical_index": 533,
+          "new_inclusive_range": [
+            529418240,
+            530411519
+          ],
+          "payload_sha256": "7ba43cbe1a9640939619103051ac3cbeb06593ca05b4acd59ca714b3083ce29a",
+          "old_32_row_range": [
+            499619840,
+            531404799
+          ],
+          "old_range_sha256": "16fbba980737db7c3c20518b75fa40311bc7db705c6b4fe8c5d1b15ee27e8f07"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r4",
+      "scored_index": 624,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.01927376968326556,
+      "old_xestrata": 0.0204175948828662,
+      "new_dense": {
+        "A": 0.01927376968326556,
+        "B": 0.0204175948828662
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 624,
+          "new_inclusive_range": [
+            619806720,
+            620799999
+          ],
+          "payload_sha256": "c88159eb738212733503a260a9a47e61d67680a3e17dc93e67f990b7c758ee1c",
+          "old_32_row_range": [
+            603914240,
+            635699199
+          ],
+          "old_range_sha256": "1e8cb065d4882c36cff07c37dcfb35ff061cc97bc4d4e0a5d0298f55bc606d9f"
+        },
+        "B": {
+          "physical_index": 679,
+          "new_inclusive_range": [
+            674437120,
+            675430399
+          ],
+          "payload_sha256": "d1f28521cb41a5f0b805eb8f5791c892681c51335c8cf3755bd4328ac4dc413e",
+          "old_32_row_range": [
+            658544640,
+            690329599
+          ],
+          "old_range_sha256": "625dcc262e56d28fbeb55b00f255991bcff02123cfb1f08e294c8d059ac5b813"
+        },
+        "teacher": {
+          "physical_index": 679,
+          "new_inclusive_range": [
+            674437120,
+            675430399
+          ],
+          "payload_sha256": "33d5acce3c636aceb63863d8d86de3ffc8b5be53a75d6832185259d033d41983",
+          "old_32_row_range": [
+            658544640,
+            690329599
+          ],
+          "old_range_sha256": "e7f7a3ade0c699f3666c2344bbdedb1a34d0662fc8f234eabd52e12f83c9ddd7"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r4",
+      "scored_index": 1185,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.02750924613132234,
+      "old_xestrata": 0.024839074410221235,
+      "new_dense": {
+        "A": 0.02750924613132234,
+        "B": 0.024839074410221235
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 1185,
+          "new_inclusive_range": [
+            1177036800,
+            1178030079
+          ],
+          "payload_sha256": "94f78d40ea3c86910a63db0e654093b3fb6ee7d70c4e89b2ef73bfca8db3c87c",
+          "old_32_row_range": [
+            1176043520,
+            1207828479
+          ],
+          "old_range_sha256": "45862cc7ed37cb8a4ac2711b86d87e2371662e95e5909dde3971b0bd193082b8"
+        },
+        "B": {
+          "physical_index": 1240,
+          "new_inclusive_range": [
+            1231667200,
+            1232660479
+          ],
+          "payload_sha256": "9292c23c451e0fd310c657c573e07f63c60bb0941a1b5a0f223d14fc1499a2d2",
+          "old_32_row_range": [
+            1230673920,
+            1262458879
+          ],
+          "old_range_sha256": "f26484077c221ea889fcbfba09747c8cfef58fcf7dbe77bbcb9f3aa90a05bbec"
+        },
+        "teacher": {
+          "physical_index": 1240,
+          "new_inclusive_range": [
+            1231667200,
+            1232660479
+          ],
+          "payload_sha256": "e6ac25d62f85b5d015be70cf632ab5a8152ca61a92551a86965de78d2489765f",
+          "old_32_row_range": [
+            1230673920,
+            1262458879
+          ],
+          "old_range_sha256": "059badf3e5846ccd34769686788a3cb3b7171de172007d818efb54341ea7ad0f"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r5",
+      "scored_index": 240,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.0009273513519197688,
+      "old_xestrata": 0.0027584768835753793,
+      "new_dense": {
+        "A": 0.0009273513519197688,
+        "B": 0.0027584768835753793
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 240,
+          "new_inclusive_range": [
+            238387200,
+            239380479
+          ],
+          "payload_sha256": "f1d13e203feb4e889c00f3d8b4b00a6738457095c1493e25e80370c872fb7b2e",
+          "old_32_row_range": [
+            222494720,
+            254279679
+          ],
+          "old_range_sha256": "b037fc2fb05a025e4332ca520d7a3079751cefdac7e31544be187d9fd3f34baa"
+        },
+        "B": {
+          "physical_index": 295,
+          "new_inclusive_range": [
+            293017600,
+            294010879
+          ],
+          "payload_sha256": "46fc5d49eaea6e7b6db39291296775ff388e23a26afd0effda80240b80c728ce",
+          "old_32_row_range": [
+            277125120,
+            308910079
+          ],
+          "old_range_sha256": "c3e67207f5a7cea7b6fe08ee1ae7c012803ba289cd87ed0b8815f5728ba8e16f"
+        },
+        "teacher": {
+          "physical_index": 295,
+          "new_inclusive_range": [
+            293017600,
+            294010879
+          ],
+          "payload_sha256": "1628292d875c02f145663d40289a9c569c178019bae6898a79d898adc2729d3f",
+          "old_32_row_range": [
+            277125120,
+            308910079
+          ],
+          "old_range_sha256": "9bc6d9ef64e69d46f52000778e908c31e98b83c5e4f684e2c23fb569182bebca"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r5",
+      "scored_index": 299,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.0016218715289797452,
+      "old_xestrata": 0.001785491853427154,
+      "new_dense": {
+        "A": 0.0016218715289797452,
+        "B": 0.001785491853427154
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 299,
+          "new_inclusive_range": [
+            296990720,
+            297983999
+          ],
+          "payload_sha256": "aad1e13ed3ee40cd16030b58a5fa62ebc2cf9b9778ecd75a1075f03d1e726050",
+          "old_32_row_range": [
+            286064640,
+            317849599
+          ],
+          "old_range_sha256": "d31c40f78462dcf353a16eca348b2556fc32f1987cce052152cd45af8ee3bbd0"
+        },
+        "B": {
+          "physical_index": 354,
+          "new_inclusive_range": [
+            351621120,
+            352614399
+          ],
+          "payload_sha256": "30e10352f849235c5534a7fcb0eeda913989029e91a755e9231a313ecded5084",
+          "old_32_row_range": [
+            340695040,
+            372479999
+          ],
+          "old_range_sha256": "f94f54e0e1e2efbdf6c12a232694606d0f738c18ec320002b77e2730e8cdd38a"
+        },
+        "teacher": {
+          "physical_index": 354,
+          "new_inclusive_range": [
+            351621120,
+            352614399
+          ],
+          "payload_sha256": "ef34fe6affb296d79ab578f12142ac6e437b471ca6a03ddd7caa4a8a1ad02b2a",
+          "old_32_row_range": [
+            340695040,
+            372479999
+          ],
+          "old_range_sha256": "744f765861fe0f29af62ebea829239a24417b2e30f848d76d3fd3380c39d3d09"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r5",
+      "scored_index": 1058,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 3.348808385510917,
+      "old_xestrata": 2.9962582264098665,
+      "new_dense": {
+        "A": 3.348808385510917,
+        "B": 2.9962582264098665
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 1058,
+          "new_inclusive_range": [
+            1050890240,
+            1051883519
+          ],
+          "payload_sha256": "28f85a9ef1d5847d854909068f184bcf09929f4ae95a758f069466481ebaedc3",
+          "old_32_row_range": [
+            1048903680,
+            1080688639
+          ],
+          "old_range_sha256": "3a90c7b0570b1de61a55742439f3febaee1a8029af576dda491b5d3db59d1e30"
+        },
+        "B": {
+          "physical_index": 1113,
+          "new_inclusive_range": [
+            1105520640,
+            1106513919
+          ],
+          "payload_sha256": "b6cd5be22af3544b668f9d0f4e1feacdb56a9c95b0b630ad01889a8e8d5418c5",
+          "old_32_row_range": [
+            1103534080,
+            1135319039
+          ],
+          "old_range_sha256": "ba4b9a976a09deb0765ca9acd142a08357861c38ab395d09b68ce2cf492da305"
+        },
+        "teacher": {
+          "physical_index": 1113,
+          "new_inclusive_range": [
+            1105520640,
+            1106513919
+          ],
+          "payload_sha256": "df2dcf42c165ad506a50d06ac7a972f6faef0aff633d9dd6ef95cd185846fd41",
+          "old_32_row_range": [
+            1103534080,
+            1135319039
+          ],
+          "old_range_sha256": "8701b78ad62fa6f787184505702dcdf5903f7870b0ece5f95f303dbdc0f86ca0"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r5",
+      "scored_index": 1705,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.02479189790037352,
+      "old_xestrata": 0.023780234500328915,
+      "new_dense": {
+        "A": 0.02479189790037352,
+        "B": 0.023780234500328915
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 1705,
+          "new_inclusive_range": [
+            1693542400,
+            1694535679
+          ],
+          "payload_sha256": "082e442f5d56a1fd08339fc934654997551c902e445a2c5b927cd265570624a0",
+          "old_32_row_range": [
+            1684602880,
+            1716387839
+          ],
+          "old_range_sha256": "67db17821e5ea998dacf80d768ebdb155d207c824e2e3b8aaefea321c941e124"
+        },
+        "B": {
+          "physical_index": 1760,
+          "new_inclusive_range": [
+            1748172800,
+            1749166079
+          ],
+          "payload_sha256": "b6cc96977f5a77173943e8ad8de384c5e9d3d8e3da605b0cf7a6fe9b847c59c4",
+          "old_32_row_range": [
+            1739233280,
+            1771018239
+          ],
+          "old_range_sha256": "58bc722e8850ab26860d5440ed103bb86a47574daf6fed43f94cf45b3d64d011"
+        },
+        "teacher": {
+          "physical_index": 1760,
+          "new_inclusive_range": [
+            1748172800,
+            1749166079
+          ],
+          "payload_sha256": "bedee325f13238267c3ed9767b939a77636c9249e3930ecb61f56d384cc8cc90",
+          "old_32_row_range": [
+            1739233280,
+            1771018239
+          ],
+          "old_range_sha256": "7082328a3a9430c287c74771f85c0ea72f904b801d3d11e1a8ed2138ac439389"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r6",
+      "scored_index": 383,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.0014869122216898498,
+      "old_xestrata": 0.00171099064194839,
+      "new_dense": {
+        "A": 0.0014869122216898498,
+        "B": 0.00171099064194839
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 383,
+          "new_inclusive_range": [
+            380426240,
+            381419519
+          ],
+          "payload_sha256": "2ca0155aee4b7f31968026f86ca0e1cc1973442a6060914fa3366c43fad93146",
+          "old_32_row_range": [
+            349634560,
+            381419519
+          ],
+          "old_range_sha256": "1d685ec0488756405aacb842eea6267d760ed986eedb7a62a2f1922cec900b97"
+        },
+        "B": {
+          "physical_index": 438,
+          "new_inclusive_range": [
+            435056640,
+            436049919
+          ],
+          "payload_sha256": "befd67fb731e3b356f1076b37eff09b1f439ea06a93cc0728accd07e2fc1dea8",
+          "old_32_row_range": [
+            404264960,
+            436049919
+          ],
+          "old_range_sha256": "aa122874b15bdb88016b2dccc63cb4a7dd1a290b5eb23ddd20a8c21a78105cb3"
+        },
+        "teacher": {
+          "physical_index": 438,
+          "new_inclusive_range": [
+            435056640,
+            436049919
+          ],
+          "payload_sha256": "c2179ae4dc45f24cd1f5a6cadf73bd4510b71051cccddddf288eeadc609c6f27",
+          "old_32_row_range": [
+            404264960,
+            436049919
+          ],
+          "old_range_sha256": "3f52e7074e112c3db0695c07130c84c46adff6cd905049c3e6e565fa59af83fd"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r6",
+      "scored_index": 672,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.2141523847797973,
+      "old_xestrata": 0.08822458554151144,
+      "new_dense": {
+        "A": 0.2141523847797973,
+        "B": 0.08822458554151144
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 672,
+          "new_inclusive_range": [
+            667484160,
+            668477439
+          ],
+          "payload_sha256": "4a1f44caf03265c424440f3dcc8f65c17751c206adde3bf5e603fc587ff5c686",
+          "old_32_row_range": [
+            667484160,
+            699269119
+          ],
+          "old_range_sha256": "96bcecab014b29ca97d817803cf7f810c5b7c6e0fba237de2f20307628cd0ebe"
+        },
+        "B": {
+          "physical_index": 727,
+          "new_inclusive_range": [
+            722114560,
+            723107839
+          ],
+          "payload_sha256": "b91eccba77ddd633ffe8c4097df8e7fd98272868134745e8d96bd19def9eaed4",
+          "old_32_row_range": [
+            722114560,
+            753899519
+          ],
+          "old_range_sha256": "a02702bbe27d3356201b81ab52adbd02feee080ac7af234e315f7a5fd8bb34e3"
+        },
+        "teacher": {
+          "physical_index": 727,
+          "new_inclusive_range": [
+            722114560,
+            723107839
+          ],
+          "payload_sha256": "969dee7d495bd145b471bfe876cf96453daee680220f88d6addfce51a5bc0def",
+          "old_32_row_range": [
+            722114560,
+            753899519
+          ],
+          "old_range_sha256": "99a75b19dc5777b56e109911aa13fa448f726476dc6f93bf5c76f65509b16a0b"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r6",
+      "scored_index": 1073,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.006598904121272083,
+      "old_xestrata": 0.0024364832114423486,
+      "new_dense": {
+        "A": 0.006598904121272083,
+        "B": 0.0024364832114423486
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 1073,
+          "new_inclusive_range": [
+            1065789440,
+            1066782719
+          ],
+          "payload_sha256": "f4d9398a498c228adb5255ce2fc03f5d8a1a9d321a0d4fb851da8e25c31654de",
+          "old_32_row_range": [
+            1048903680,
+            1080688639
+          ],
+          "old_range_sha256": "3a3dac158e69d89d4f5e30f526c4c8f1b0e087d23a78e3bc9956dd5e95f7ba39"
+        },
+        "B": {
+          "physical_index": 1128,
+          "new_inclusive_range": [
+            1120419840,
+            1121413119
+          ],
+          "payload_sha256": "037f30fc542af6717a13b1523b0011f37fa1e5aede89c122de2837c70e983416",
+          "old_32_row_range": [
+            1103534080,
+            1135319039
+          ],
+          "old_range_sha256": "a6357f87d20e0a215bc1f2d7f5245c44b131f14f388de86357e115acb27de08a"
+        },
+        "teacher": {
+          "physical_index": 1128,
+          "new_inclusive_range": [
+            1120419840,
+            1121413119
+          ],
+          "payload_sha256": "bf4d47ea43376e46c83aa9f5894846ff766e0b13b2e44a3a9b774555095d369c",
+          "old_32_row_range": [
+            1103534080,
+            1135319039
+          ],
+          "old_range_sha256": "55d7b01f8b5cdc581c8e48513f75bbef0bd9485fced74e326bd3f4c94dd69100"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r6",
+      "scored_index": 1780,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.0007598007904740036,
+      "old_xestrata": 0.0022060842558497135,
+      "new_dense": {
+        "A": 0.0007598007904740036,
+        "B": 0.0022060842558497135
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 1780,
+          "new_inclusive_range": [
+            1768038400,
+            1769031679
+          ],
+          "payload_sha256": "b9b963e5aad84caebc189c470d56a0954ba318c1f6645b6b699b969b97edb7b4",
+          "old_32_row_range": [
+            1748172800,
+            1779957759
+          ],
+          "old_range_sha256": "951691cc9619a24ad99809b5a1e7bfd2b8dd305a0dbcc1d15b0f689c8114712b"
+        },
+        "B": {
+          "physical_index": 1835,
+          "new_inclusive_range": [
+            1822668800,
+            1823662079
+          ],
+          "payload_sha256": "3193d1bac58ebdb38843fde96f2f5b837489cd574fdf8a15a25696679c782a27",
+          "old_32_row_range": [
+            1802803200,
+            1834588159
+          ],
+          "old_range_sha256": "fffb1066a97803ee242d42a007e2d35ded72d5cb28b548db9980c3e5c919b5c0"
+        },
+        "teacher": {
+          "physical_index": 1835,
+          "new_inclusive_range": [
+            1822668800,
+            1823662079
+          ],
+          "payload_sha256": "81a7517259e7eac85d0b63dc86f41a6ecc9e7c33137bcfd4ed4d503df4bafc2b",
+          "old_32_row_range": [
+            1802803200,
+            1834588159
+          ],
+          "old_range_sha256": "8cbf7e9ad03057795bfcd286d7a6928f1fc74ed2855f019fa4a8ba68e72ae7a1"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r7",
+      "scored_index": 674,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.07676754516029059,
+      "old_xestrata": 0.07225153929786883,
+      "new_dense": {
+        "A": 0.07676754516029059,
+        "B": 0.07225153929786883
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 674,
+          "new_inclusive_range": [
+            669470720,
+            670463999
+          ],
+          "payload_sha256": "f5e55fd474be0f9fea5fcf04f92deebe847d611c0c265af120e726a478affb22",
+          "old_32_row_range": [
+            667484160,
+            699269119
+          ],
+          "old_range_sha256": "74ae60dd73f025070ad41c8c5a21d26f60cc2cb744380029cc20046cce1607a9"
+        },
+        "B": {
+          "physical_index": 729,
+          "new_inclusive_range": [
+            724101120,
+            725094399
+          ],
+          "payload_sha256": "fbcc6394b27ea9c56e45b30d8c4ae51f38283e0d8c13cd9de7cc84676d6843fe",
+          "old_32_row_range": [
+            722114560,
+            753899519
+          ],
+          "old_range_sha256": "980ef53f3b1e5970228afa414686e8819c8bdf40363d1cf89a4a940f3c1fcb20"
+        },
+        "teacher": {
+          "physical_index": 729,
+          "new_inclusive_range": [
+            724101120,
+            725094399
+          ],
+          "payload_sha256": "a2826bf5bfa3bd8c018c961de6d4a7a2032091d094bb2de2b6b2e2877abe3fdb",
+          "old_32_row_range": [
+            722114560,
+            753899519
+          ],
+          "old_range_sha256": "375c7c35bd5097a170ddcf10b42c3125cc750785de9140c738b30c86ea34f5af"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r7",
+      "scored_index": 721,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.4724886028610287,
+      "old_xestrata": 0.8022291584229613,
+      "new_dense": {
+        "A": 0.4724886028610287,
+        "B": 0.8022291584229613
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 721,
+          "new_inclusive_range": [
+            716154880,
+            717148159
+          ],
+          "payload_sha256": "c808c018999fccc1ba146cb47bd195c5ef451496a916240a223fb6306a5945d1",
+          "old_32_row_range": [
+            699269120,
+            731054079
+          ],
+          "old_range_sha256": "796579268e9d8cfcbf89c389b6b374f3b038255c6b5ca268d16680839e35bd39"
+        },
+        "B": {
+          "physical_index": 776,
+          "new_inclusive_range": [
+            770785280,
+            771778559
+          ],
+          "payload_sha256": "01e5e6a41cec3701f5ef7c214c6f430bd6f3df10cf5e2484c63aeee759e4207c",
+          "old_32_row_range": [
+            753899520,
+            785684479
+          ],
+          "old_range_sha256": "1efe26868ac8ca4292260c354141b8c7c3b48ddfdf1234afd14f970057276554"
+        },
+        "teacher": {
+          "physical_index": 776,
+          "new_inclusive_range": [
+            770785280,
+            771778559
+          ],
+          "payload_sha256": "a73cb262a5ee00fc821d67b90a94f48c31cfc6750e9a626950d55e1a0ce4c6dd",
+          "old_32_row_range": [
+            753899520,
+            785684479
+          ],
+          "old_range_sha256": "57260d7f0da5bad2827d4da9322920ef3dadf20e86050bcb3f6e53bc84ed6ba0"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r7",
+      "scored_index": 813,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.008365635944373952,
+      "old_xestrata": 0.013392862116040818,
+      "new_dense": {
+        "A": 0.008365635944373952,
+        "B": 0.013392862116040818
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 813,
+          "new_inclusive_range": [
+            807536640,
+            808529919
+          ],
+          "payload_sha256": "bb3660031eb57f9ae6b2be0d73e26f752faafaad1d78221ba32129192c57b2d6",
+          "old_32_row_range": [
+            794624000,
+            826408959
+          ],
+          "old_range_sha256": "aa904b5253e7cb0a5551d2c9fcca0b2a143b6455fa9c8501b010a7efdfc28012"
+        },
+        "B": {
+          "physical_index": 868,
+          "new_inclusive_range": [
+            862167040,
+            863160319
+          ],
+          "payload_sha256": "94499546d8ed5021b2d4c6008143de4111a7bfbe89ec5377b734ffe894a1378d",
+          "old_32_row_range": [
+            849254400,
+            881039359
+          ],
+          "old_range_sha256": "46b79dd5829775756bd8668756e3540501dbe5fbcd39dfd1b65d12e62cb38ffe"
+        },
+        "teacher": {
+          "physical_index": 868,
+          "new_inclusive_range": [
+            862167040,
+            863160319
+          ],
+          "payload_sha256": "643d665d2b74f8339b84cc1a012114a5eb68891380452628d490cf6797770978",
+          "old_32_row_range": [
+            849254400,
+            881039359
+          ],
+          "old_range_sha256": "62220c823bc422f4be9551b5709177464f23d9e94fd12596629ef76cc6aa9fee"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r7",
+      "scored_index": 1020,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.05777716876146846,
+      "old_xestrata": 0.043596400850353684,
+      "new_dense": {
+        "A": 0.05777716876146846,
+        "B": 0.043596400850353684
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 1020,
+          "new_inclusive_range": [
+            1013145600,
+            1014138879
+          ],
+          "payload_sha256": "eb96bb6dc59120c8dce14243f098c2308c6ec21f73abf7c44ef9c2a923126f72",
+          "old_32_row_range": [
+            985333760,
+            1017118719
+          ],
+          "old_range_sha256": "875a32a6493cce6f9eb9f5d107942b6bc6ae91525cbc9d50dc587eb9ce013865"
+        },
+        "B": {
+          "physical_index": 1075,
+          "new_inclusive_range": [
+            1067776000,
+            1068769279
+          ],
+          "payload_sha256": "73d680abdf93e1303d997ed2af215465b080446d9f214dddf9509ade5b0cba51",
+          "old_32_row_range": [
+            1039964160,
+            1071749119
+          ],
+          "old_range_sha256": "fdda348487c6b720679c96c01789cf0b695bfcb6886fa962b9feb9b45024c428"
+        },
+        "teacher": {
+          "physical_index": 1075,
+          "new_inclusive_range": [
+            1067776000,
+            1068769279
+          ],
+          "payload_sha256": "8aae3fab56c2bf713e7ca370ba59b8091364ac60bcad13f356067b3beb80b1c4",
+          "old_32_row_range": [
+            1039964160,
+            1071749119
+          ],
+          "old_range_sha256": "3d0a9e3cea7a6d5912f003915761ff6972f9237857832f05f0c55304ccc1df29"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r8",
+      "scored_index": 252,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.0006555115363873964,
+      "old_xestrata": 0.001344001473188359,
+      "new_dense": {
+        "A": 0.0006555115363873964,
+        "B": 0.001344001473188359
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 252,
+          "new_inclusive_range": [
+            250306560,
+            251299839
+          ],
+          "payload_sha256": "40e3a3ad7fa325a866d058400349373d709d5cf20f26377ff28463401ea8c69a",
+          "old_32_row_range": [
+            222494720,
+            254279679
+          ],
+          "old_range_sha256": "451003def6d7b427fbfb545c851dd7150f1696f7dc534c1c901f8ca82ec95969"
+        },
+        "B": {
+          "physical_index": 307,
+          "new_inclusive_range": [
+            304936960,
+            305930239
+          ],
+          "payload_sha256": "973e110cc75869de2b4cce871499e6e1f6500f11be84446f2d449f0e6e397aed",
+          "old_32_row_range": [
+            277125120,
+            308910079
+          ],
+          "old_range_sha256": "48a2c9ee0f1bddba1998e1e46312e620b73174813775e1a5d8b030e5421ac6ef"
+        },
+        "teacher": {
+          "physical_index": 307,
+          "new_inclusive_range": [
+            304936960,
+            305930239
+          ],
+          "payload_sha256": "f91a49d1a94449f0397c387a12da27b0e121c3227a562a8d87ffc632e903a26a",
+          "old_32_row_range": [
+            277125120,
+            308910079
+          ],
+          "old_range_sha256": "62ec0688330a036f4263e99d061fa1f4cfea8b718123536aa1c64557518a47a4"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r8",
+      "scored_index": 852,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.17366351396295157,
+      "old_xestrata": 0.27131949988129656,
+      "new_dense": {
+        "A": 0.17366351396295157,
+        "B": 0.27131949988129656
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 852,
+          "new_inclusive_range": [
+            846274560,
+            847267839
+          ],
+          "payload_sha256": "20c3a5d5582cfd7fc6c3173f33e36c58a2cf52b56732c009e11b37f8f376f8da",
+          "old_32_row_range": [
+            826408960,
+            858193919
+          ],
+          "old_range_sha256": "a0a23adbb6d88b01526947af0cce4cee55a56b9a524e21e977308f132671536d"
+        },
+        "B": {
+          "physical_index": 907,
+          "new_inclusive_range": [
+            900904960,
+            901898239
+          ],
+          "payload_sha256": "dbb7e8cc768d1dc42acc327d1ae34f166d0c55eacc3cacd491c6cb1b890e73f1",
+          "old_32_row_range": [
+            881039360,
+            912824319
+          ],
+          "old_range_sha256": "826e31d1233750321db556d4cbe17d7ae50982314984d2187a29389edadf4f56"
+        },
+        "teacher": {
+          "physical_index": 907,
+          "new_inclusive_range": [
+            900904960,
+            901898239
+          ],
+          "payload_sha256": "d119ca0b90594e4a1029dac53a849fed4840b9b4a60dc3ea9bc3379a6e187a04",
+          "old_32_row_range": [
+            881039360,
+            912824319
+          ],
+          "old_range_sha256": "6fd1540ffd2744c0484f2bde22fb4f556cb0d5d688073b3fc342da71212f331a"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r8",
+      "scored_index": 1225,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 8.252242561938755e-05,
+      "old_xestrata": 9.290437108508279e-05,
+      "new_dense": {
+        "A": 8.252242561938755e-05,
+        "B": 9.290437108508279e-05
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 1225,
+          "new_inclusive_range": [
+            1216768000,
+            1217761279
+          ],
+          "payload_sha256": "9de4fdaf5f2e2bb6f5b266432aa9900a568fc74753dfe445804b34372d285344",
+          "old_32_row_range": [
+            1207828480,
+            1239613439
+          ],
+          "old_range_sha256": "5b1a6ebe6b3f471afb6c8c2eee08fa8cb1f43397c430dc117359390abb5fda26"
+        },
+        "B": {
+          "physical_index": 1280,
+          "new_inclusive_range": [
+            1271398400,
+            1272391679
+          ],
+          "payload_sha256": "212d1360601441aa67dfa4d5a33b5c857e358f11abdf53191097f5a4a15fddec",
+          "old_32_row_range": [
+            1262458880,
+            1294243839
+          ],
+          "old_range_sha256": "042050c4ba9dd9d5a334ce4d3772387b43c54e88c4a31a09bcfc8ad3c3414ed0"
+        },
+        "teacher": {
+          "physical_index": 1280,
+          "new_inclusive_range": [
+            1271398400,
+            1272391679
+          ],
+          "payload_sha256": "9899ed3ef00be192b1ca562ea37d5631fd03868012f175c292cbbed3bd5c297f",
+          "old_32_row_range": [
+            1262458880,
+            1294243839
+          ],
+          "old_range_sha256": "35ff9a0587c4376823847bd1959eeeb9e34555399205254c4f77a4c64bd6cd59"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r8",
+      "scored_index": 1295,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.02367970183992034,
+      "old_xestrata": 0.023623893404765405,
+      "new_dense": {
+        "A": 0.02367970183992034,
+        "B": 0.023623893404765405
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 1295,
+          "new_inclusive_range": [
+            1286297600,
+            1287290879
+          ],
+          "payload_sha256": "d5a32f22fbc3120f0c58a6d84f7459d8151287ffba718596e5e944896d5c9e65",
+          "old_32_row_range": [
+            1271398400,
+            1303183359
+          ],
+          "old_range_sha256": "fc387f8d5ffa64a4c3274dc9ec21cc66f8a58da1211e038fca62ee9d1786bb26"
+        },
+        "B": {
+          "physical_index": 1350,
+          "new_inclusive_range": [
+            1340928000,
+            1341921279
+          ],
+          "payload_sha256": "1a3af335a18b98f9452094c6772f34901a00e5c7ec6e980db24a6b4413351627",
+          "old_32_row_range": [
+            1326028800,
+            1357813759
+          ],
+          "old_range_sha256": "23f85d5dbb204e1a9ec423fa08674a4fe9c0a10416fe09b5782c63e7e3863b32"
+        },
+        "teacher": {
+          "physical_index": 1350,
+          "new_inclusive_range": [
+            1340928000,
+            1341921279
+          ],
+          "payload_sha256": "c6e0e744ce308725d1cdd632a8a57f5c15e82e7fedd998fc61fccc94bf82fc7a",
+          "old_32_row_range": [
+            1326028800,
+            1357813759
+          ],
+          "old_range_sha256": "313cf4e47fe3241f0994334ed0c2fdb35ab084db31806dbe2256f7ab5fac6f9d"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r9",
+      "scored_index": 484,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.07884762214308703,
+      "old_xestrata": 0.07154354722970103,
+      "new_dense": {
+        "A": 0.07884762214308703,
+        "B": 0.07154354722970103
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 484,
+          "new_inclusive_range": [
+            480747520,
+            481740799
+          ],
+          "payload_sha256": "8c7f2ce26258e6b6c76065763d05bb7b2f7f54d63bddadb6f12674e2dd65d7d0",
+          "old_32_row_range": [
+            476774400,
+            508559359
+          ],
+          "old_range_sha256": "842ff2f5a19a85ac14fb922b66a8cbacd2fd34cdfc7d8b759b92da1b87d41c85"
+        },
+        "B": {
+          "physical_index": 539,
+          "new_inclusive_range": [
+            535377920,
+            536371199
+          ],
+          "payload_sha256": "b57a5a33357663f5c69cba12e4e667eb714759668a84d5d70080a3d80171d7ba",
+          "old_32_row_range": [
+            531404800,
+            563189759
+          ],
+          "old_range_sha256": "0cd802057666046c7e88a84d1e94db93d4ed2b955d5a1631d44fc9da2449e375"
+        },
+        "teacher": {
+          "physical_index": 539,
+          "new_inclusive_range": [
+            535377920,
+            536371199
+          ],
+          "payload_sha256": "f8b751fdfa4f60b1d6c3485669d116a687bde7eddfe8a0423f12c57544720094",
+          "old_32_row_range": [
+            531404800,
+            563189759
+          ],
+          "old_range_sha256": "02e1105898d39b47a76a6aae13e939c7bf0592ccda3fcb426beed14c71a90ec0"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r9",
+      "scored_index": 699,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.03608565958051135,
+      "old_xestrata": 0.036843945001125915,
+      "new_dense": {
+        "A": 0.03608565958051135,
+        "B": 0.036843945001125915
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 699,
+          "new_inclusive_range": [
+            694302720,
+            695295999
+          ],
+          "payload_sha256": "4e145c76abe28c5c881267e81516befda0b819d8ea3de2f0644b68e4fb884701",
+          "old_32_row_range": [
+            667484160,
+            699269119
+          ],
+          "old_range_sha256": "5950c3ad60021ee083a348c6c214e7dee243a1daa11fa732523f98b67c9d4964"
+        },
+        "B": {
+          "physical_index": 754,
+          "new_inclusive_range": [
+            748933120,
+            749926399
+          ],
+          "payload_sha256": "d5990e4b1c2daee177c7c504d03ae5e16eb517c928d859bb6ad3f1c0e5b07e6f",
+          "old_32_row_range": [
+            722114560,
+            753899519
+          ],
+          "old_range_sha256": "59a1c0c7fa9c8d0d58a38d0b757bf943662effe4c20c1e31f0336420277bd547"
+        },
+        "teacher": {
+          "physical_index": 754,
+          "new_inclusive_range": [
+            748933120,
+            749926399
+          ],
+          "payload_sha256": "8c5d6c3104f1f41065015264d9c0f6e330dc71056d7c9398a38c3bd7b8c632dc",
+          "old_32_row_range": [
+            722114560,
+            753899519
+          ],
+          "old_range_sha256": "b1f57a1e9cb5ca5033e4badf53ae560c6b1e7d4d7445a193bd39453c707c0f65"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r9",
+      "scored_index": 731,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.013370202359853988,
+      "old_xestrata": 0.014415223934214735,
+      "new_dense": {
+        "A": 0.013370202359853988,
+        "B": 0.014415223934214735
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 731,
+          "new_inclusive_range": [
+            726087680,
+            727080959
+          ],
+          "payload_sha256": "bfd33c9c8bf04c10f9b42d23e8fedeeb12ef97d36db989f496116072ceba513a",
+          "old_32_row_range": [
+            699269120,
+            731054079
+          ],
+          "old_range_sha256": "c8faaed7b33f2f19626fd5ace6208e14f8fd115a5b7e43bfe8a2ede108383611"
+        },
+        "B": {
+          "physical_index": 786,
+          "new_inclusive_range": [
+            780718080,
+            781711359
+          ],
+          "payload_sha256": "b748e6d0583a3b985cd7fdc8ab3c40a4b17b0d5c1416cc0df956043e2fdbc855",
+          "old_32_row_range": [
+            753899520,
+            785684479
+          ],
+          "old_range_sha256": "979f596b2afa7ca1fc94eb082db120470c0b13069f7bd2278f0c120c04d14024"
+        },
+        "teacher": {
+          "physical_index": 786,
+          "new_inclusive_range": [
+            780718080,
+            781711359
+          ],
+          "payload_sha256": "e49b171f2c3148f5d07e96f840c2b36e0343237e0ac646124402eed28fc13ef8",
+          "old_32_row_range": [
+            753899520,
+            785684479
+          ],
+          "old_range_sha256": "ff7e7869dab30ac183e5e01bb8418a8a01e4ce71bfc7603c1ddff15c5b21417b"
+        }
+      }
+    },
+    {
+      "doc": "wiki2_r9",
+      "scored_index": 1828,
+      "in_full_dense": true,
+      "in_640": false,
+      "in_160": false,
+      "in_public_reports_both": true,
+      "old_turboderp": 0.01459941233021532,
+      "old_xestrata": 0.015103054034580647,
+      "new_dense": {
+        "A": 0.01459941233021532,
+        "B": 0.015103054034580647
+      },
+      "position_evidence": {
+        "A": {
+          "physical_index": 1828,
+          "new_inclusive_range": [
+            1815715840,
+            1816709119
+          ],
+          "payload_sha256": "5ee5b9c2b62ee8869c7f548b5e26ef439e4c84fb312d19b7a54ac26888c09f60",
+          "old_32_row_range": [
+            1811742720,
+            1843527679
+          ],
+          "old_range_sha256": "6bab9954d8c8bf4863073aaac366fd33883b11cb30c31085485383d5a7f7e3d9"
+        },
+        "B": {
+          "physical_index": 1883,
+          "new_inclusive_range": [
+            1870346240,
+            1871339519
+          ],
+          "payload_sha256": "2c6d6fbd39baaf0002ce60aff0160f2b316940a6c794551d391057ae4869b05f",
+          "old_32_row_range": [
+            1866373120,
+            1898158079
+          ],
+          "old_range_sha256": "50cd5ba8ba2d69dbe7db2184645b5ed444bc55a255aa1230f91cb514f5a3695b"
+        },
+        "teacher": {
+          "physical_index": 1883,
+          "new_inclusive_range": [
+            1870346240,
+            1871339519
+          ],
+          "payload_sha256": "9905483da9099b0c0dc16dc5b2c9ecea82b4dfc00dda81072fed3b7710b04d1c",
+          "old_32_row_range": [
+            1866373120,
+            1898158079
+          ],
+          "old_range_sha256": "5bccbd8e6dab6ebfce5f37cb8ea6077610f35611e0b61d88fcb9c6776fec4d54"
+        }
+      }
+    }
+  ],
+  "git_artifacts": [
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:results/reference-storage/source-verification.json",
+      "blob": "0c871a06f78eab54bc7545aef3271b4875336194",
+      "sha256": "bfa6158942f569d3195ea30e4dbd284d295c93a8963c7473e49265b06b9fd2c8"
+    },
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:results/reference-storage/rows.csv",
+      "blob": "19ef9a42874f5d3173187614ebbbc9d2d5393322",
+      "sha256": "725cb24ee4ef7ebec63a74f3ae36486f95f5c875fededa86fab454ef8bcbf28b"
+    },
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:results/reference-storage/ranges.csv",
+      "blob": "eefcd78d7ceb275e0b1672df08985c2283dd8d43",
+      "sha256": "f5c24d93f099a0c7a190b93f6966830ba328bd6ad8110efda43087ac3383c96b"
+    },
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:results/rank-public-transfer/rows.csv",
+      "blob": "3192d4465a4580963537481c525fcab7645f6639",
+      "sha256": "a6775e6f82721414612d20ed75da6a543b5214a7f2edcfc95a2320c3d8787c91"
+    },
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:results/rank-public-transfer/publisher-check.json",
+      "blob": "faffc7a0824cede0c84b3f07c19805a63778ddc7",
+      "sha256": "8d5e37b6ac721c87139f89d07dd3dc2cfd4edf6f0107470168cedd98d89d6393"
+    },
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:results/variable-rate-holdout-source/ranges.csv",
+      "blob": "e8a31049722cda356d04fcd68bdbf25e6bf4088c",
+      "sha256": "7c2468344a4ca26e2dc53e583e8f3612601eee5c96fe20ac51eb73f082ab667d"
+    },
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:results/variable-rate-holdout-source/source-verification.json",
+      "blob": "a71d4d3efd891a425d0b024f9cc7bc6266c70fe9",
+      "sha256": "25fdb83b33997dec9674f09d9a68ba6e75c6c552f8c98ab3312e9d0531200315"
+    },
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:results/grouped-tail-holdout/rows.csv",
+      "blob": "da44497ab1b9a55fa528d8bbd82c61051a5e1d8a",
+      "sha256": "44fddeb45dd8cfc316a3c17793179173ae71e8300ceb485faca130670d7678e5"
+    },
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:research/prospective-audit/chronological-release/rows.json",
+      "blob": "370946c78ce684958ddec686e8c43169026560df",
+      "sha256": "b8ce8d4ada6b70d637ad0db93625e7e5861783be74566bc8fedf37ad8b45e53d"
+    },
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:results/transfer-packets-qwen/positions.json",
+      "blob": "95b4ad7f3ff1ca508ea22394fa388716584a7cd7",
+      "sha256": "80daeee4cf6e628b56fe98a3266947d259f886c2241edf4ad950a36ca3a85c44"
+    },
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:paper/decision-zh.tex",
+      "blob": "228a8513dca486a7e9dfc0f35b7a7bb874042276",
+      "sha256": "5ad34021b2c0ef034ccca3edc4f7722816e98a4bbdb6d31760028032495b715a"
+    },
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:paper/transfer-results.tex",
+      "blob": "465c71c9d8f08ec4676d63d2275ea2360db15a69",
+      "sha256": "8b0693c0abf464cb30cde9d20202ed24c25af6fdfe3bed79f067602d0c626618"
+    },
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:docs/REFERENCE_STORAGE_REPLAY.md",
+      "blob": "22656fda868d0ee2c7797153ff732e0d2e21832d",
+      "sha256": "110d68c17fba99d04c20bdf7bcf5c5759f3e13f7779e7fb132ed7f23c94bfd8d"
+    },
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:docs/GROUPED_TAIL_HOLDOUT.md",
+      "blob": "e7deb6b2748d2de89ebdf571bbd34ae7bdb921d9",
+      "sha256": "3d4c340c254e9aa976d15435ca70da8f48a51133e4d8e09312a9f24743a32af8"
+    },
+    {
+      "git_spec": "5b2893e01fe4a8d208edf887890996450df58930:experiments/reference_stream.py",
+      "blob": "ed78af943df660c6dc5ffab6f6e96fb747b5bdb2",
+      "sha256": "af1d33b8591677d42dd6f8ca213f993c108d623e050b4b5b626e94e2d1c192d5"
+    },
+    {
+      "git_spec": "5656800a5c92a2ceb8b4fdf454242c68ec76a5eb:research/prospective-audit/selfrun-common-input/external-demand/flash-next/frame.json",
+      "blob": "c91d7e66c6530650b93142f26ad0883fd6f28bab",
+      "sha256": "36532554c5731caa216d79ad8d1caaf023c413e96cd3f19afc85d266cf0d6d53"
+    },
+    {
+      "git_spec": "5656800a5c92a2ceb8b4fdf454242c68ec76a5eb:research/prospective-audit/selfrun-common-input/external-demand/flash-next/teacher-rows.json",
+      "blob": "6baaf77f5d22990fc4ae41a1a5e85a8b0f331f67",
+      "sha256": "9b8679c3d66ceb1cecabaf7f541a20a56acc88988c87f6e67c722d0f9a42bf25"
+    },
+    {
+      "git_spec": "5656800a5c92a2ceb8b4fdf454242c68ec76a5eb:research/prospective-audit/selfrun-common-input/external-demand/flash-next/A-rows.json",
+      "blob": "207b8510ecd37145bdb4ad5d1c0b297d74397ceb",
+      "sha256": "bf75e91502e5e18152b303153226bef4f9b3c598c50dc4b653c4f7bce1870212"
+    },
+    {
+      "git_spec": "5656800a5c92a2ceb8b4fdf454242c68ec76a5eb:research/prospective-audit/selfrun-common-input/external-demand/flash-next/B-rows.json",
+      "blob": "a92a1ecb4775492e299a74cd020193a6f48a6f54",
+      "sha256": "aa4efbf413ff80b1a4de7f2f99508da124d8de3fd658fbe058a63e4f5537b086"
+    },
+    {
+      "git_spec": "5656800a5c92a2ceb8b4fdf454242c68ec76a5eb:research/prospective-audit/selfrun-common-input/external-demand/flash-next/reveal.json",
+      "blob": "1392430bc30d0691aff7c46e2857ea918cc7de19",
+      "sha256": "de6dbb63dc50ad71d319a5307c6739defed3153acc72ebb5eda8a1d8dc0f0d2b"
+    },
+    {
+      "git_spec": "5656800a5c92a2ceb8b4fdf454242c68ec76a5eb:research/prospective-audit/selfrun-common-input/external-demand/flash-next/scorer-transfer/scores.json",
+      "blob": "6b38a69a60a9f5b9bf12bab94fae554006f9774c",
+      "sha256": "c1c8a7cf862816ae82db3148a26869acfa76479ea4264c518cc54351d572b1c7"
+    }
+  ]
+}
