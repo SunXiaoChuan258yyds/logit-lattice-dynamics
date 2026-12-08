@@ -1,0 +1,31 @@
+{
+  "new_model_calls": 0,
+  "new_paid_service_calls": 0,
+  "published_mean_kl_cells_checked": 48,
+  "python": "3.10.10",
+  "runs": [
+    {
+      "elapsed_seconds": 61.517711199994665,
+      "process_cpu_seconds": 48.375,
+      "program": "verify.py",
+      "script_sha256": "06dd091d8dfd92eb954805207a92d4c66d7879f0ce1c7c6db61e8401e9a42f9b",
+      "stdout": [
+        "all 65535 {'menus': 65535, 'printed_witness': 0, 'printed_pairwise_pass': 30719, 'printed_menu_pass': 64463, 'printed_pairwise_and_menu_fail': 1072, 'excluded': 65535} {'printed': {'menu_count': 0, 'union': []}, 'rounding_inner': {'menu_count': 0, 'union': []}, 'rounding_outer': {'menu_count': 779, 'union': [[0, 300], [400, 700], [1400, 1600], [1800, 2200]]}} {'open_10': (36896, 3, 12, 100, 0, 200, 100, 0, 200, 0)}",
+        "120GB 32767 {'menus': 32767, 'printed_witness': 0, 'printed_pairwise_pass': 15359, 'printed_menu_pass': 31695, 'printed_pairwise_and_menu_fail': 1072, 'excluded': 32767} {'printed': {'menu_count': 0, 'union': []}, 'rounding_inner': {'menu_count': 0, 'union': []}, 'rounding_outer': {'menu_count': 779, 'union': [[0, 300], [400, 700], [1400, 1600], [1800, 2200]]}} {'open_10': (36896, 3, 12, 100, 0, 200, 100, 0, 200, 0)}"
+      ]
+    },
+    {
+      "elapsed_seconds": 38.39466079999693,
+      "process_cpu_seconds": 25.84375,
+      "program": "independent.py",
+      "script_sha256": "f8066cf26f631899cf29f2213972a2e5c6f7f7bdbcfd8c92b1dac11661d46417",
+      "stdout": [
+        "120GB menus 32767 triangles 455 orientation/row assignments with strict orders 0 feasible with common gamma 0 largest printed G-P 0",
+        "all menus 65535 triangles 560 orientation/row assignments with strict orders 0 feasible with common gamma 0 largest printed G-P 0"
+      ]
+    }
+  ],
+  "source_fields_checked": 96,
+  "source_html_sha256": "60385c16003be2dd555ad19a81bda7e472e329fd9f5e03f582f9e1173dd16aad",
+  "summary_sha256": "b1c8179b984d9eb1d546805285e9267445c5af118520574816674121ad02670c"
+}

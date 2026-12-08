@@ -1,0 +1,37 @@
+# One known BF16 teacher on three public corpora
+
+Across all 65,535 nonempty submenus of the operator's 16-file comparison, every submenu whose pairs each admit a common near-best file also admits one file for the whole submenu. This holds for **every tolerance** `γ ≥ 0` and **every set of unrounded means** consistent with the reported last digits. The same conclusion holds for all 32,767 submenus of the 15 files at or below 120 decimal GB. These are overlapping mathematical subsets of one measurement table. [Frozen operator report, §7](https://github.com/sirfyyn/FastLocalExperts/blob/25782689f4a5d274ba244280e2075e584c8585b3/index.html#s7) · [48 mean KLs, standard errors, file sizes and speed records](../../sources/grouped-decisions/fle-measurements.json)
+
+| Catalogue | Tolerance (nat) | All pairs pass at printed means | A single file passes at printed means | Pairwise pass with whole-menu failure under any allowed rounding |
+|---|---:|---:|---:|---:|
+| 16 files | 0.0078 | 30,719 / 65,535 | 64,463 / 65,535 | 0 |
+| At most 120 GB | 0.0078 | 15,359 / 32,767 | 31,695 / 32,767 | 0 |
+| 16 files | 0.0001 | 10,079 / 65,535 | 64,127 / 65,535 | 0 |
+| At most 120 GB | 0.0001 | 5,039 / 32,767 | 31,359 / 32,767 | 0 |
+
+The full catalogue contains 16 singletons, 120 pairs and 65,399 larger menus. The screened catalogue contains 15 singletons, 105 pairs and 32,647 larger menus. Both full menus have zero regret even after rounding. Unsloth UD-Q6_K_XL (169.2 GB) has the lowest KL on E, W and K in the full catalogue. After its exclusion, Unsloth UD-IQ4_XS (93.7 GB) has the lowest KL on all three. In each full catalogue the largest pair threshold is 0.021 nat at printed values, bounded by [0.020, 0.022] nat after rounding. Some pairs therefore fail even though a third file can satisfy the whole menu. File size alone does not establish runnable capacity. The operator identifies the 169 GB file as an off-machine quality ceiling. [Operator report, hardware and §7](https://github.com/sirfyyn/FastLocalExperts/blob/25782689f4a5d274ba244280e2075e584c8585b3/index.html#s7)
+
+## What the operator decided
+
+Max Bitzer selected FLE-IQ3_M (88.87 GB in the original size comparison) for his production server. He compared it with UD-IQ4_XS on F and E with a KL allowance of two combined standard errors (approximately 0.0078 nat) and a 0.5 percentage-point top-1 allowance, then checked V. On the same 17,035 MiB cache budget the comparison measured UD-IQ4_XS decoding 34.74% slower than FLE-IQ3_M (paired 95% interval −35.42% to −34.04%, 24 prompts). The two arms started with different cache profiles. The separate §7 comparison supplies the neutral BF16-to-file KL means on E (Python reference), W (German Wikipedia) and K (German Kubernetes documentation). Here 0.0078 is a counterfactual KL-only tolerance relative to each submenu's best on each corpus. Only the original F/E/V comparison and deployment document an operator decision. [Original decision, §§2.3, 3 and 5.4](https://github.com/sirfyyn/FastLocalExperts/blob/25782689f4a5d274ba244280e2075e584c8585b3/index.html#s2-3) · [Prior source audit](../../sources/grouped-decisions/SOURCE-NOTE.md)
+
+## Certificate across all tolerances
+
+For corpus losses $x_{di}$ and menu $S$, let $G(S)=\min_{i\in S}\max_d(x_{di}-\min_{j\in S}x_{dj})$. Let $P(S)$ be the largest $G$ among its pairs, with $P=0$ for a singleton. A counterexample requires $P(S)\leq\gamma<G(S)$. We retain the point interval and separate bounds for $G$ and $P$ in every submenu. Each published decimal defines a closed cell extending half a unit in either direction at its printed precision. Candidate self-differences are zero. The largest printed $G-P$ among menus of size at least three is zero in both catalogues.
+
+Draw $a\to b$ if $a$'s KL exceeds $b$'s by more than $\gamma$ on some corpus. All pairs pass if and only if there is no two-cycle. The whole menu fails if and only if every vertex has an outgoing edge. Following edges then gives a directed cycle. On a shortest cycle, a corpus cannot label two adjacent edges, since their sum gives a shortcut. For two disjoint edges $a\to b,c\to d$ on the same corpus, adding their strict inequalities gives $x_a-x_d>\gamma$ or $x_c-x_b>\gamma$. Either edge shortens that cycle. The three corpora thus force a three-cycle, with distinct labels on its three edges.
+
+For a cycle $a\to b\to c\to a$, consider a corpus witnessing $a\to b$. Pair admissibility imposes $x_a-x_c\leq\gamma$ and $x_c-x_b\leq\gamma$. Hence $x_a>x_c>x_b$. Such an order is attainable in closed rounding cells $[L_i,U_i]$ exactly when $L_b<U_a$, $L_b<U_c$ and $L_c<U_a$. The other two corpora must allow the cyclically permuted strict orders. Of the 560 triples, **zero of 6,720 assignments** of cycle orientation and corpus labels permit these three orders. The 120 GB screen gives zero of 5,460 assignments on 455 triples. A second calculation intersects exact rational difference constraints with a common $\gamma$ and also finds no feasible triple. For an arithmetic control, three cyclic permutations of losses 2, 1, 0 do give a witness for $1\leq\gamma<2$. [Exact interval calculation](triangles.py) · [Independent replay](independent.py)
+
+Separate endpoint bounds on $P$ and $G$ leave 779 menus per catalogue potentially ambiguous somewhere on the continuous axis. They enclose possible windows in [0, .003), [.004, .007), [.014, .016) and [.018, .022) nat. The joint check excludes all of them. At .0001 the only preliminary ambiguity in either catalogue is AtomicChat AD 3.84 bpw, Unsloth UD-IQ1_M and ISTA GSQ-RCO Q2_0. The first two files have printed pair threshold .001 nat, within [0, .002] after rounding. Both dominate Q2_0 on all three corpora throughout their cells. Consequently $G=P$ for this triple at every allowed rounding. Its two pairs containing Q2_0 each have zero threshold. At .0078 even the separate bounds exclude every submenu.
+
+## Reproduction and cost
+
+From this directory, run the following commands with stock Python. The first command checks the frozen summary and the digests for every enumerated subset. The second uses per-corpus minima for every printed decision and a separate solver for weak and strict difference constraints. Append `--ledger-dir PATH` to the first command to save both complete gzip CSVs, including all negative cases. Each row uses the zero-based original file mask and the column order in the summary.
+
+~~~text
+python -I -S -B verify.py
+python -I -S -B independent.py
+~~~
+
+The retrospective protocol was fixed before these calculations, after the published table, named-comparator decision and some rank reversals were known. One final local replay used 48.375 CPU seconds for the enumeration and 25.844 CPU seconds for the independent check. Development and earlier test executions were outside this timing. The audit used zero model runs or paid service calls. The operator reported 95 seconds per 2,048-token BF16 reference pass on a 354 GB teacher. Raw per-position measurements and the private F/V texts were unavailable. These certificates concern the reported corpus means and their rounding cells. The table's standard errors describe sampling uncertainty, which these certificates do not bound. [Protocol](PROTOCOL.md) · [Frozen census](summary.json) · [Local replay costs and source readback](replay-receipt.json) · [Operator's limitations, §9](https://github.com/sirfyyn/FastLocalExperts/blob/25782689f4a5d274ba244280e2075e584c8585b3/index.html#s9)
