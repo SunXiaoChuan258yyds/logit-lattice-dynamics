@@ -1,0 +1,18 @@
+# How many models must a curator compare at once?
+
+A publisher holds a calibrated family of possible teachers. The reader knows which candidates are available but may not know which teacher was used. For a deterministic all-menus guarantee, a counterexample consists of a cycle of candidate choices, with a different compatible teacher on each edge. On one position with a shared one-dimensional softmax output, two-file tests suffice. With a common two-dimensional output, every proper subset of an arbitrarily large odd catalogue can pass while the complete catalogue fails. The proof specifies the actual teacher and candidate distributions. [Proof](cycles.tex)
+
+The real seven-file calibration game uses 383 positions of one WikiText block and excludes the current teacher from each query. Among 399 possible teacher/menu inputs, the minimax expected excess with a public coin and a fixed input before the coin draw is bracketed as follows. Numbers are nats per evaluated position, outward-rounded here. Four messages suffice for exactly zero loss on this block. Current public model cards can name the teacher directly, which supplies a side channel that makes the identity message free on an already calibrated table.
+
+| Number of messages | Rigorous lower bound | Rigorous upper bound |
+|---:|---:|---:|
+| 1 | 0.01419588698256 | 0.01419588698259 |
+| 2 | 0.00056555729577 | 0.00056555729579 |
+| 3 | 0.00015887739458 | 0.00015887739460 |
+| 4 | 0 | 0 |
+
+For each feasible protocol, its public coins induce a distribution over partitions of the seven teachers. Conditional on a partition, the sender transmits the cell and the decoder chooses a distribution over actions for each (cell,menu). The mixing probabilities of identical cells can be pooled across partitions. Conversely any such cell-conditional protocol is executable. Refining a partition and preserving the decoder cannot increase loss, so partitions with exactly the stated number of cells suffice.
+
+The upper certificate rounds both the partition probabilities and the conditional decoding probabilities to integer weights summing to a trillion. The verifier evaluates its expected loss on every possible fixed input, using exact rational arithmetic. For a lower certificate, fix the input probabilities. With all coins fixed, each code cell and menu chooses one action for all compatible teachers, so independently minimizing their total weighted regret and enumerating the partitions gives the exact Bayes minimum under that prior. At least one input costs at least this much in expectation under any public-coin protocol. This is the standard distributional minimax method. The two rational bounds are verified independently of linear-programming solver tolerances. [Finite inputs and deterministic optimum](../reachable-heads-dec/README.md) · [Finite-game minimax precedent, Lemma 2.3](https://reu.dimacs.rutgers.edu/~ac1606/communication%20complexity.pdf) · [Functional source coding with side information and maximal distortion](https://arxiv.org/abs/2204.02586)
+
+Run `python -I -S -B game.py` from this directory. The verifier uses only the Python standard library and the adjacent finite-game record. To refit, use `python -B fit.py --output fitted.json` with NumPy and SciPy; the saved fit used NumPy 2.2.6 and SciPy 1.15.3. The fixed input may depend on the teacher. A menu chosen using the realized coin or actual message defines a different randomized game. The deterministic pass/fail theorem permits such a menu. Deploying a fitted finite code on unseen text is a separate question. [Prospective transfer test](HOLDOUT.md)

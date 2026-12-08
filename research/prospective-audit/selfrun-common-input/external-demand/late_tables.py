@@ -1,4 +1,4 @@
-"""Common-input tables 27–34, generated from compact checked records with the standard library."""
+"""Common-input tables from 27 onward, generated from compact checked records with the standard library."""
 from contextlib import redirect_stdout
 from decimal import Decimal, ROUND_CEILING, ROUND_FLOOR, localcontext
 from fractions import Fraction
@@ -58,6 +58,15 @@ REQUIRED.update({
         +[CONFIDENCE+"/live/first.qcert","sources/maker-menus.json","sources/native-log-check.json"]
         +[f"sources/public/{run}_qwen3.5-4b--{name}--q4_k_m.kld.log.gz"
           for run,name in (("20261021T081756","bartowski"),("20261021T081235","unsloth"))],
+})
+
+
+GAME="finite-menu-game"
+REACH="reachable-heads-dec"
+REQUIRED.update({
+    35:[GAME+"/game.py",GAME+"/certificate.json",REACH+"/finite.json",REACH+"/code.json",
+        GAME+"/independent-audit/checked.json"],
+    36:[GAME+"/native-cycles.json"],
 })
 
 
@@ -367,8 +376,49 @@ def october_transfer(table):
            "Realized excess, nat","Probability scope or baseline"],rows)
 
 
+
+def calibrated_native_game(table):
+    game=module("fixed_menu_rational_certificate",GAME+"/game.py")
+    g,unit=game.read_game()
+    record=read(GAME+"/certificate.json")
+    exact=read(REACH+"/finite.json")["all_nonself"]["by_messages"]
+    second=read(GAME+"/independent-audit/checked.json")["check"]
+    check(len(g.inputs)==second["pairs"]==399,"native non-self inputs")
+    check(record["input_sha256"]==digest(REACH+"/finite.json"),"exact calibrated inputs")
+    rows=[]
+    for code,other in zip(record["bounds"],second["randomized"]):
+        low,high=game.bounds(g,unit,code)
+        k=code["messages"]
+        check(Fraction(other["lower"])==low and Fraction(other["upper"])==high,"independent exact bounds")
+        pure=Fraction(exact[str(k)]["deterministic"]["exact"])
+        rows.append([k,f"{float(pure):.12g}",f"{float((low+high)/2):.12g}",f"{float(high-low):.3g}"])
+    check(exact["4"]["deterministic"]["exact"]=="0","four messages recover exact winner")
+    rows.append([4,"0","0","0"])
+    table("Expected and deterministic regret on seven actual quantizations, fixed block 147",
+          ["Possible messages","Deterministic minimax excess (nat)","Public-coin minimax interval midpoint (nat)","Interval width (nat)"],rows)
+
+
+def native_menu_geometry(table):
+    study=read(GAME+"/native-cycles.json")
+    rows=[]
+    tol=Fraction(1,10000)
+    for case in study["cases"]:
+        scores=[[Fraction(float.fromhex(x)) for x in v] for v in case["KLD_binary64_hex"]]
+        h=len(scores)
+        excess=[]
+        for mask in range(1,1<<h):
+            actions=[i for i in range(h) if mask>>i&1]
+            minima=[min(v[i] for i in actions) for v in scores]
+            excess.append(min(max(v[i]-m for v,m in zip(scores,minima)) for i in actions))
+        check([i+1 for i,r in enumerate(excess) if r>tol]==case["failed_masks"]==[(1<<h)-1],
+              "strictly above-tolerance only on full native menu")
+        rows.append([h,case["vocabulary"],len(excess)-1,f"{float(max(excess[:-1])):.10f}",f"{float(excess[-1]):.10f}"])
+    table("Proper menus pass and the complete menu fails on a shared two-dimensional output",
+          ["Candidates","Native vocabulary","Passing proper nonempty menus","Worst proper-menu excess (nat)","Full-menu excess (nat)"],rows)
+
 def show(table, numbers):
-    methods = {27:random_accuracy,28:capacity,29:whole_archive,30:crossover,33:public_catalogue,34:october_transfer}
+    methods = {27:random_accuracy,28:capacity,29:whole_archive,30:crossover,33:public_catalogue,34:october_transfer,
+               35:calibrated_native_game,36:native_menu_geometry}
     if any(n in (31,32) for n in numbers):
         buyer = module("public_buyer_tables","buyer_tables.py")
         methods.update({31:buyer.hard_caps,32:buyer.reader_decisions})
