@@ -1,0 +1,453 @@
+{
+  "source_card": "https://huggingface.co/sirfyyn/Qwen3.8-Flash-Next-FLE-GGUF/blob/92a2cb674dbe1a3a411cd1e1a5d5a7ed4ac6ddad/README.md",
+  "source_report": "https://github.com/sirfyyn/FastLocalExperts/blob/25782689f4a5d274ba244280e2075e584c8585b3/index.html",
+  "report_section": "7",
+  "card_sha256": "19d37138e72d23f711e71d701f96c277ff7efc01a30506652c554ddc2ddaa446",
+  "report_html_sha256": "60385c16003be2dd555ad19a81bda7e472e329fd9f5e03f582f9e1173dd16aad",
+  "tag_pdf_sha256": "d517f0254229888666b1897b904af729d80099f0a312d54b466ad44c63008db7",
+  "git_blob_of_tag_pdf": "d35459b4808fc4bea029c45865d83fe9b329e745",
+  "selected_public_model_shards": [
+    {
+      "name": "IQ3_M/Qwen3.8-Flash-Next-FLE-IQ3_M-00001-of-00002.gguf",
+      "bytes": 44677859104,
+      "sha256": "624718434053eb01798d20c0f35f4673db58ee629cd01f9aee236e80c9f474dc"
+    },
+    {
+      "name": "IQ3_M/Qwen3.8-Flash-Next-FLE-IQ3_M-00002-of-00002.gguf",
+      "bytes": 44194382624,
+      "sha256": "7b3b094d2e5f0724720c217633677c450637cdd0212b02aad7a576510ecffa6a"
+    }
+  ],
+  "source_reported_speed_limit_notes": {
+    "1": "GPU layer fit limited under same budget",
+    "2": "1 out of 24 answers reached the length limit",
+    "3": "2 of 24 reached the limit, 3 for FLE-IQ2_M, none for FLE-IQ3_M",
+    "4": "cold candidate; second warm-profile control also reported"
+  },
+  "records": [
+    {
+      "candidate": "UD-Q6_K_XL",
+      "publisher": "Unsloth",
+      "size_decimal_GB": "169.2",
+      "kl_nat": {
+        "E": "0.0116",
+        "W": "0.0164",
+        "K": "0.0363"
+      },
+      "kl_standard_error": {
+        "E": "0.0008",
+        "W": "0.0005",
+        "K": "0.0012"
+      },
+      "top1_percent": {
+        "E": "98.5",
+        "W": "95.1",
+        "K": "93.0"
+      },
+      "decode_speed": {
+        "status": "exceeded machine capacity"
+      }
+    },
+    {
+      "candidate": "AD 4.27 bpw",
+      "publisher": "AtomicChat",
+      "size_decimal_GB": "94.5",
+      "kl_nat": {
+        "E": "0.079",
+        "W": "0.071",
+        "K": "0.207"
+      },
+      "kl_standard_error": {
+        "E": "0.004",
+        "W": "0.002",
+        "K": "0.006"
+      },
+      "top1_percent": {
+        "E": "96.0",
+        "W": "89.9",
+        "K": "85.7"
+      },
+      "decode_speed": {
+        "change_percent": "-22.52",
+        "lo95_percent": "-23.28",
+        "hi95_percent": "-21.72",
+        "bracket": "B3e3",
+        "footnotes": "¹"
+      }
+    },
+    {
+      "candidate": "UD-IQ4_XS",
+      "publisher": "Unsloth",
+      "size_decimal_GB": "93.7",
+      "kl_nat": {
+        "E": "0.049",
+        "W": "0.046",
+        "K": "0.122"
+      },
+      "kl_standard_error": {
+        "E": "0.003",
+        "W": "0.001",
+        "K": "0.004"
+      },
+      "top1_percent": {
+        "E": "96.8",
+        "W": "91.7",
+        "K": "88.6"
+      },
+      "decode_speed": {
+        "change_percent": "-34.74",
+        "lo95_percent": "-35.42",
+        "hi95_percent": "-34.04",
+        "bracket": "B3e1",
+        "footnotes": "¹"
+      }
+    },
+    {
+      "candidate": "FLE-IQ3_M",
+      "publisher": "sirfyyn",
+      "size_decimal_GB": "88.9",
+      "kl_nat": {
+        "E": "0.051",
+        "W": "0.050",
+        "K": "0.129"
+      },
+      "kl_standard_error": {
+        "E": "0.003",
+        "W": "0.001",
+        "K": "0.004"
+      },
+      "top1_percent": {
+        "E": "96.9",
+        "W": "91.5",
+        "K": "89.1"
+      },
+      "decode_speed": {
+        "status": "reference"
+      }
+    },
+    {
+      "candidate": "IQ3_XXS",
+      "publisher": "bartowski",
+      "size_decimal_GB": "88.0",
+      "kl_nat": {
+        "E": "0.181",
+        "W": "0.106",
+        "K": "0.292"
+      },
+      "kl_standard_error": {
+        "E": "0.008",
+        "W": "0.003",
+        "K": "0.008"
+      },
+      "top1_percent": {
+        "E": "92.8",
+        "W": "87.6",
+        "K": "82.4"
+      },
+      "decode_speed": {
+        "change_percent": "-1.10",
+        "lo95_percent": "-2.42",
+        "hi95_percent": "+0.19",
+        "bracket": "B3e2",
+        "footnotes": ""
+      }
+    },
+    {
+      "candidate": "AD 3.84 bpw",
+      "publisher": "AtomicChat",
+      "size_decimal_GB": "84.9",
+      "kl_nat": {
+        "E": "0.199",
+        "W": "0.185",
+        "K": "0.447"
+      },
+      "kl_standard_error": {
+        "E": "0.009",
+        "W": "0.004",
+        "K": "0.012"
+      },
+      "top1_percent": {
+        "E": "92.6",
+        "W": "83.6",
+        "K": "78.6"
+      },
+      "decode_speed": {
+        "change_percent": "-5.99",
+        "lo95_percent": "-7.29",
+        "hi95_percent": "-4.68",
+        "bracket": "B3e2",
+        "footnotes": "¹ ²"
+      }
+    },
+    {
+      "candidate": "IQ3_S",
+      "publisher": "ISTA GSQ-RCO",
+      "size_decimal_GB": "83.6",
+      "kl_nat": {
+        "E": "0.069",
+        "W": "0.061",
+        "K": "0.183"
+      },
+      "kl_standard_error": {
+        "E": "0.004",
+        "W": "0.002",
+        "K": "0.005"
+      },
+      "top1_percent": {
+        "E": "96.4",
+        "W": "90.6",
+        "K": "86.8"
+      },
+      "decode_speed": {
+        "change_percent": "-4.33",
+        "lo95_percent": "-5.54",
+        "hi95_percent": "-3.17",
+        "bracket": "B3e1",
+        "footnotes": ""
+      }
+    },
+    {
+      "candidate": "FLE-IQ3_M-REAP448",
+      "publisher": "sirfyyn",
+      "size_decimal_GB": "82.0",
+      "kl_nat": {
+        "E": "0.080",
+        "W": "0.086",
+        "K": "0.185"
+      },
+      "kl_standard_error": {
+        "E": "0.005",
+        "W": "0.003",
+        "K": "0.006"
+      },
+      "top1_percent": {
+        "E": "96.0",
+        "W": "89.7",
+        "K": "87.2"
+      },
+      "decode_speed": {
+        "change_percent": "+0.71",
+        "lo95_percent": "-0.32",
+        "hi95_percent": "+1.75",
+        "bracket": "B3e6",
+        "footnotes": "⁴"
+      }
+    },
+    {
+      "candidate": "UD-IQ3_XXS",
+      "publisher": "Unsloth",
+      "size_decimal_GB": "82.0",
+      "kl_nat": {
+        "E": "0.091",
+        "W": "0.091",
+        "K": "0.229"
+      },
+      "kl_standard_error": {
+        "E": "0.005",
+        "W": "0.003",
+        "K": "0.007"
+      },
+      "top1_percent": {
+        "E": "95.5",
+        "W": "88.3",
+        "K": "84.6"
+      },
+      "decode_speed": {
+        "change_percent": "+8.61",
+        "lo95_percent": "+7.39",
+        "hi95_percent": "+9.84",
+        "bracket": "B3e2",
+        "footnotes": ""
+      }
+    },
+    {
+      "candidate": "FLE-IQ3_XXS",
+      "publisher": "sirfyyn",
+      "size_decimal_GB": "79.5",
+      "kl_nat": {
+        "E": "0.090",
+        "W": "0.093",
+        "K": "0.227"
+      },
+      "kl_standard_error": {
+        "E": "0.005",
+        "W": "0.002",
+        "K": "0.007"
+      },
+      "top1_percent": {
+        "E": "95.7",
+        "W": "88.1",
+        "K": "84.2"
+      },
+      "decode_speed": {
+        "change_percent": "-0.69",
+        "lo95_percent": "-2.07",
+        "hi95_percent": "+0.57",
+        "bracket": "B3e5",
+        "footnotes": ""
+      }
+    },
+    {
+      "candidate": "UD-Q2_K_XL",
+      "publisher": "Unsloth",
+      "size_decimal_GB": "78.9",
+      "kl_nat": {
+        "E": "0.133",
+        "W": "0.125",
+        "K": "0.299"
+      },
+      "kl_standard_error": {
+        "E": "0.007",
+        "W": "0.003",
+        "K": "0.008"
+      },
+      "top1_percent": {
+        "E": "94.4",
+        "W": "85.5",
+        "K": "81.7"
+      },
+      "decode_speed": {
+        "change_percent": "+0.57",
+        "lo95_percent": "-0.83",
+        "hi95_percent": "+1.90",
+        "bracket": "B3e4",
+        "footnotes": ""
+      }
+    },
+    {
+      "candidate": "IQ3_XXS",
+      "publisher": "ISTA GSQ-RCO",
+      "size_decimal_GB": "75.8",
+      "kl_nat": {
+        "E": "0.118",
+        "W": "0.112",
+        "K": "0.264"
+      },
+      "kl_standard_error": {
+        "E": "0.006",
+        "W": "0.003",
+        "K": "0.007"
+      },
+      "top1_percent": {
+        "E": "95.0",
+        "W": "87.4",
+        "K": "83.6"
+      },
+      "decode_speed": {
+        "change_percent": "-0.37",
+        "lo95_percent": "-2.18",
+        "hi95_percent": "+1.40",
+        "bracket": "B3e1",
+        "footnotes": "³"
+      }
+    },
+    {
+      "candidate": "UD-IQ1_M",
+      "publisher": "Unsloth",
+      "size_decimal_GB": "74.5",
+      "kl_nat": {
+        "E": "0.189",
+        "W": "0.186",
+        "K": "0.413"
+      },
+      "kl_standard_error": {
+        "E": "0.008",
+        "W": "0.004",
+        "K": "0.011"
+      },
+      "top1_percent": {
+        "E": "92.6",
+        "W": "83.4",
+        "K": "79.5"
+      },
+      "decode_speed": {
+        "change_percent": "+2.26",
+        "lo95_percent": "+0.41",
+        "hi95_percent": "+3.94",
+        "bracket": "B3e4",
+        "footnotes": "³"
+      }
+    },
+    {
+      "candidate": "FLE-IQ2_M",
+      "publisher": "sirfyyn",
+      "size_decimal_GB": "71.6",
+      "kl_nat": {
+        "E": "0.160",
+        "W": "0.163",
+        "K": "0.339"
+      },
+      "kl_standard_error": {
+        "E": "0.007",
+        "W": "0.004",
+        "K": "0.008"
+      },
+      "top1_percent": {
+        "E": "94.0",
+        "W": "84.7",
+        "K": "80.9"
+      },
+      "decode_speed": {
+        "change_percent": "+11.60",
+        "lo95_percent": "+9.78",
+        "hi95_percent": "+13.39",
+        "bracket": "B3e5",
+        "footnotes": "³"
+      }
+    },
+    {
+      "candidate": "IQ2_XS",
+      "publisher": "ISTA GSQ-RCO",
+      "size_decimal_GB": "68.0",
+      "kl_nat": {
+        "E": "0.179",
+        "W": "0.191",
+        "K": "0.382"
+      },
+      "kl_standard_error": {
+        "E": "0.007",
+        "W": "0.004",
+        "K": "0.010"
+      },
+      "top1_percent": {
+        "E": "93.0",
+        "W": "83.6",
+        "K": "80.3"
+      },
+      "decode_speed": {
+        "change_percent": "+13.85",
+        "lo95_percent": "+11.22",
+        "hi95_percent": "+16.67",
+        "bracket": "B3e3",
+        "footnotes": "³"
+      }
+    },
+    {
+      "candidate": "Q2_0",
+      "publisher": "ISTA GSQ-RCO",
+      "size_decimal_GB": "66.4",
+      "kl_nat": {
+        "E": "0.223",
+        "W": "0.236",
+        "K": "0.485"
+      },
+      "kl_standard_error": {
+        "E": "0.009",
+        "W": "0.005",
+        "K": "0.012"
+      },
+      "top1_percent": {
+        "E": "92.4",
+        "W": "82.3",
+        "K": "77.7"
+      },
+      "decode_speed": {
+        "change_percent": "+8.49",
+        "lo95_percent": "+6.23",
+        "hi95_percent": "+10.76",
+        "bracket": "B3e3",
+        "footnotes": "³"
+      }
+    }
+  ]
+}
