@@ -1,0 +1,17 @@
+\subsection{When the missing tail changes the deployable choice}\label{sec:real-menu-witness}
+The eight remaining pure-bitmap abstentions on LFM RFC permit a direct test. Can a tighter reader of the same bytes resolve those choices among the actual quantized models? We took all eight menus, including every third competitor. The two positions in each of the six documents are averaged exactly as in Table~\ref{tab:heldout-layout}. The menu files and their logits stay fixed throughout.
+
+\begin{table}[ht]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Two real candidate comparisons explain all eight abstentions. Each row uses two teachers emitting identical pure-bitmap files. Entries are nats per position. $A$ and $B$ are lower bounds on the ordinary winner's margin and the rival's margin after changing only omitted coordinates. The last column lower-bounds the regret of \emph{every lottery} based on those bytes.}
+\label{tab:physical-menus}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Winner $\to$ rival & Menus & $A$ & $B$ & Lottery\\\midrule
+\texttt{ddd}$\,\to\,$\texttt{dug} &7& .0060906 & .0020764 & .0015485\\
+\texttt{ugd}$\,\to\,$\texttt{udg} &1& .0073211 & .0007444 & .0006757\\\bottomrule
+\end{tabular}
+\end{table}
+
+The construction follows the pair contrast in \eqref{eq:pros-gap}. For each row we kept every retained teacher logit and directed its unreported mass toward the tokens where the rival gains most. We limited each omitted logit to below the head cutoff, adjusted binary32 tail entries, and reran the actual writer. For each pair it produced \emph{the same six complete pure files}, 131,132 bytes apiece, before and after the change. The corresponding six mixed files all changed. The search used the previously revealed LFM results; its first version failed on the eighth menu.
+
+In each pair of teacher worlds, the third candidate loses to the original winner and to the rival in their respective winning worlds, by at least the opposite action's regret. Give the original world probability $B/(A+B)$ and the altered one $A/(A+B)$. Every action then has expected regret at least $AB/(A+B)$, so every randomized reader faces at least this regret in some compatible world. The calculation uses outward endpoints for \emph{all three} candidates before rounding Table~\ref{tab:physical-menus}. The original mixed record at the same byte price guarantees the exact winner under the two-field offset contract: the two rivals' signed upper bounds are respectively below $-0.00006767$ and $-0.0016182$, and each third competitor is farther away. Thus the difference persists at the registered $10^{-4}$ tolerance for actual quantized files. A post hoc sensitivity check recombined the three verified alternatives row by row. Exceeding the tolerance for the original winner required at least six of twelve changed positions across four documents for the first pair, and nine positions across five documents for the second. The counts are minimal within this finite recombination class. The ambiguity is over arbitrary finite teacher-output arrays that could have emitted the observed record. We have not constructed a second trained network realizing the entire altered panel.

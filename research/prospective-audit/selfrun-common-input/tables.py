@@ -160,6 +160,46 @@ def publisher_table():
           "Full-answer NLL", "EM (%)", "F1 (%)"], rows)
 
 
+def third_purchase():
+    trial = load_replay("gemma_portable", "service-trial/replay.py")
+    outcomes = trial.replay()
+    rows = []
+    for label, panel in outcomes.items():
+        rates = trial.rates(panel)
+        n = [v for k,v in panel["menus"].items() if k != trial.MATCHED]
+        errors = [sum(x["methods"][m]["point_status"] == "wrong" for x in n) for m in trial.KINDS]
+        rows.append([label,len(n),*(rates[m] for m in trial.KINDS),*errors])
+    table("Prospective publisher purchase on Gemma 3",
+          ["Panel","Triples","Native","Pure","Mixed","Native point errors","Pure point errors","Mixed point errors"],rows)
+
+    folder = HERE / "heldout-layout/real-menu-witness"
+    witness = load_replay("quantized_menu_bounds", "heldout-layout/real-menu-witness/frontier.py")
+    verified = json.loads((folder/"verified.json").read_bytes())["menus"]
+    frontier = witness.report()
+    if frontier != json.loads((folder/"frontier.json").read_bytes()):
+        raise ValueError("Recomputed physical menu frontier differs from archive")
+    grouped = {}
+    for key, r in verified.items():
+        w,=set(r["worlds"])-{"source"}
+        a,b=w.split("-")
+        f = frontier[key]
+        data = (r["worlds"]["source"][1][b][0],r["worlds"][w][1][a][0],
+                r["lottery"][0], f["pure"]["bitmap.avx2"]["lottery"][0], f["authentic_mixed_upper"]["bitmapmix.offset"])
+        grouped.setdefault(w,[]).append(data)
+    table("Finite physical alternatives at the same cost on LFM RFC",
+          ["Winner to rival","Triples","Original lead","Alternative lead","Lottery lower, two worlds",
+           "Lottery lower, full cell","Mixed upper"],
+          [[w,len(vals),*(f"{min(z):.9f}" for z in zip(*vals))] for w,vals in sorted(grouped.items())])
+
+    prices = load_replay("gemma_service_prices", "service-trial/benchmark/prices.py")
+    raw = json.loads((HERE/"service-trial/records/timings.json").read_bytes())
+    times = prices.summary(raw)["medians"]
+    table("Gemma guaranteed services, median wall seconds across three actual repeats",
+          ["Panel/request","Service","Candidate forwards (s)","Reader incl fallback (s)","All-in (s)","Teacher calls"],
+          [[key,k,f'{r["candidate_live_s"]:.2f}',f'{r["robust_incremental_s"]:.2f}',f'{r["robust_all_s"]:.2f}',
+            r["robust_teacher_calls"]] for key,group in times.items() for k,r in group.items()])
+
+
 def main():
     rows, contrasts = controlled.read_stats(controlled.STATS)
     controlled.require(controlled.digest(calibration.HERE / "PROTOCOL.md") == calibration.PROTOCOL,
@@ -203,6 +243,7 @@ def main():
     packet_tables()
     paid_header_table()
     heldout_layout_table()
+    third_purchase()
     publisher_table()
 
 

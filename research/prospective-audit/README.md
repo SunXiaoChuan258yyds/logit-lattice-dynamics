@@ -1,7 +1,10 @@
-# 教师缓存需要保留多少位，才能证明量化模型的选择可靠？
+# 量化候选公布之前，教师缓存应保存什么？
 
+当前研究比较真实词元位图、原生量化网格及双字段混合缓存。正文给出普遍信息序、八个真实菜单的同字节不可能性证明，以及事前登记的 Gemma 七文件采购与本机请求计时。在仓库根目录运行 `python -I -S -B research/prospective-audit/selfrun-common-input/tables.py` 可复算核心表。[英文论文](../../paper/main.pdf) · [中文报告](中文报告.pdf) · [数据与复算说明](selfrun-common-input/REPORT.md)
 
-**22 页英文稿的两份本地复评都是 5/6（接收），两位的判断置信度均为 4/5。** 受审提交为 `ed63bafe954c429e98c6fd76b79d31f06a6ecf28`。两位原审分别核对了完整教师前向、留出端点和官方实现。实测达到了项目设定的接收门槛，尚未取得强接收或最高判断置信度。[原审一](reviews/cc9df-paired.md) · [原审二](reviews/cc9df-fresh.md) · [英文论文](../../paper/main.pdf) · [中文报告](中文报告.pdf)
+## 上一份 22 页冻结稿
+
+两位本地评审对该历史版本分别给出 5/6，置信度均为 4/5。受审 Git 提交为 `ed63bafe954c429e98c6fd76b79d31f06a6ecf28`。以下内容保留了当时的预报及局限。[固定版英文原稿](https://github.com/SunXiaoChuan258yyds/logit-lattice-dynamics/blob/ed63bafe954c429e98c6fd76b79d31f06a6ecf28/paper/main.pdf) · [两份原评与阅读包](https://github.com/SunXiaoChuan258yyds/logit-lattice-dynamics/releases/tag/reviewed-5of6-a2fc7da)
 
 在同一个 30 层 SmolLM2 教师上固定前 66 个词元、连续改变末词输入，原版写入器两次给出完全相同的 1,540 字节，两个固定候选的优劣却反转。任何随机选择的最坏期望超额至少为 0.0002070 nat，高于预定容差 0.0001。把两候选也放到改变后的输入上重新运行，差值变为 +0.00316561 和 +0.01177381，均偏向同一个文件。官方默认单精度实现保留固定候选排序的反转，却产生不同的缓存。结论适用于已说明的输入条件和数值后端。[实物与复算](reachability-followup/README.md) · [官方后端结果](reachability-followup/hf-continued.json)
 
