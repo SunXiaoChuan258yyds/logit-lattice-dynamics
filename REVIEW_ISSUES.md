@@ -7,6 +7,9 @@
 - **可达模型和最坏情形有什么联系。** 七份公开真权重给出有限严格下界，且首段四消息码不能覆盖十六个留出段。但所有实际文本中两两比较都检出了最坏损失；任意大最小失败名单只在显式数学构造上证明。[真实有限博弈](research/prospective-audit/selfrun-common-input/external-demand/finite-menu-game/certificate.json) · [成对比较审计](research/prospective-audit/selfrun-common-input/external-demand/finite-menu-game/pair-heldout.json)
 - **逐段判断能否支持全程只买一个文件。** 第一批 16 块中，固定文件的领先量比跨文本标准误小一个数量级。精确改权反演表明只转移 0.3383% 的段权重即可打平。在另外 32 块上，冻结的 Unsloth 输给免费首选 Bartowski 0.01235619 nat。按文本配对的近似区间仍跨零。[新样本原始登记](research/prospective-audit/selfrun-common-input/external-demand/pooled-transfer/PROTOCOL.md)
 
+- **实际发布者究竟用哪种验收。** 发布记录包含两项指标、固定参照、显存外的主机内存条件和最后一次确认。另一次公开中性表中的均值均有显示精度；零相关假设和固定数值门槛可给出相同汇总、不同的未定文本。最强可复核事实是该发布者按两项门槛部署了一份文件。其未公布的内部文本、配对协方差和原始日志仍会影响对原决策的逐位置重现。[原始来源](research/prospective-audit/selfrun-common-input/external-demand/sources/grouped-decisions/SOURCE-NOTE.md) · [公开边际标准误的敏感性分析](research/prospective-audit/selfrun-common-input/external-demand/joint-release/se-sensitivity/README.md)
+- **真实模型是否也能因增加指标而需要更多信息。** 一对 Qwen 教师在 383 个位置上对每个共同可问的 KL 门槛给出相同答案，增加首选词要求后，单问 Bartowski 和 Unsloth 已能区分它们。七份真实权重使整张表所需的消息数从四增至七。其余 16 段有 11 段增加、5 段持平。隐藏身份和已标定的分数表是这个计数的前提。[独立原生重验](research/prospective-audit/selfrun-common-input/external-demand/joint-release/real-menus/INDEPENDENT.md)
+
 ## 25 页稿的两个实质问题
 
 两位回访评审均给 5/6，置信度 4/5，对应同一冻结提交 `b660d5744ae3f52b58c50b50f7b4be6311b9632a`。两份原评分别给出本地独立重算、未检查的实验及评分依据。[第一份原评](research/prospective-audit/reviews/2021585-returning-decision.md) · [第二份原评](research/prospective-audit/reviews/2021585-returning-menu.md)

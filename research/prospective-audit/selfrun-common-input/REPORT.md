@@ -14,6 +14,12 @@
 
 [32 个新块的独立检验](external-demand/pooled-transfer/RESULTS.md) · [封存的 64 项预测](external-demand/block-holdout/predictions.json) · [原生真值与逐项对照](external-demand/block-holdout/RESULTS.md) · [同容量多项计数](external-demand/block-holdout/count-control/scores.json) · [计时与字节数](external-demand/block-holdout/speed/RESULTS.md) · [改权半径与固定策略](external-demand/pooled-transfer/mixture/frozen.json) · [学习到的编码跨文本检验](external-demand/finite-menu-game/transfer.json) · [运营者原始需求](external-demand/sources/grouped-decisions/SOURCE-NOTE.md) · [联合验收的逐项复算](external-demand/joint-release/results.json)
 
+发布者另有一张公开表，包含 16 份文件在三种文本上的均值。若以 UD-IQ4_XS 为基准，移用固定的 0.0078 nat 和 0.5 个百分点，考虑末位四舍五入，45 项非自身对比仅凭公开数字就能确定 44 项（5 项通过、39 项失败）。FLE-IQ3_M 在德语 Kubernetes 文档上的 KLD 差可能在 0.006 至 0.008 nat 之间，横跨阈值。模型卡另在正文写了 +0.007；若由未舍入的差值直接四舍五入，就足以判过。原文未说明计算顺序，5/39/1 只使用表中各自舍入的单元格。区间只反映发表精度，原发布的实际门槛用了合并标准误。[逐项区间](external-demand/joint-release/public-thresholds.json)
+
+把同一门槛用于七份未改动的真实权重，以其中一份作隐藏教师，第一段 383 个位置上，保证答对每个有序查询所需的最少消息从只查 KL 的 4 个升至双指标的 7 个。固定用 Unsloth 作基准，六个可选教师的最少消息从 2 个升至 4 个。对其余 16 段逐段重新校准，有 11 段所需消息增加，5 段不变。若强制一套编码跨 17 段，KL 单项已经需要区分全部教师。以上真值可由每一对身份的冲突查询复算；公开身份加完整标定表时身份费用为零。[全部编码与冲突见证](external-demand/joint-release/real-menus/results.json)
+
+512 行教师输出都有唯一的首选词。单行改变首选词所需的最小 KL 超额中位数为 0.1041 nat，但如果候选可以在各位置独立变化，门槛只约束平均 KL，它能把错误集中到最便宜的若干行。减去参照模型本身相对最优分布的误差后，96 项逐段和 6 项合并对比，无一能由 KL 门槛推出一致率达标。96 项实际模型比较中有 26 项通过 KL、未通过一致率。[精确条件与逐项数据](external-demand/joint-release/margins/README.md)
+
 ## 完整归档的实测成本
 
 完整 35B 参考含 25,500 个位置，原生文件 12,664,728,820 字节。下表各数均来自实际写入并完整逆向核验的文件。

@@ -34,3 +34,5 @@ The first command checks member hashes and repeats all numerical checks. The sec
 
 
 The newer companion includes the real public release record under `external-demand/sources/grouped-decisions/` within the study, the 16-block local switch and two-metric gate, the failed 32-block fixed-file transfer and all physical comparison receipts required by the core replay. The operator’s internal acceptance texts and per-token logs were not published. The 14.26 MB earlier edition and its historical full archive are distinct immutable releases.
+
+The release files also reproduce the seven-model acceptance graphs, the 512-row mismatch-margin audit, rounding and paired-standard-error sensitivity on the external public table, and the charged inspection of a second full teacher archive. The complete private object directory retains licensed source inputs and `portable_objects.py` rebuilds their original layout; the compact package replays the reported tables without these large objects.
