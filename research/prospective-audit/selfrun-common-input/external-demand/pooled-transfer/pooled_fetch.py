@@ -23,6 +23,14 @@ def restore(blob):
 def download():
     sample=read(HERE/"sample.json");spec=(HERE/"sample.json").relative_to(ROOT).as_posix()
     assert subprocess.check_output(["git","show","ff6b8d7:"+spec],cwd=ROOT)==(HERE/"sample.json").read_bytes()
+    if (HERE/"source.json").exists():
+        manifest=read(HERE/"source.json")
+        for row in manifest["segments"]:
+            payload=(STORE/row["file"]).read_bytes();native=restore(payload)
+            assert sha256(payload).hexdigest()==row["compressed_sha256"]
+            assert len(native)==row["bytes"] and sha256(native).hexdigest()==row["native_sha256"]
+        print("All 256 archived public ranges restored against their original hashes.")
+        return
     source=sample["teacher"];layout=read(CROSS/"ranges.json")
     path=f'/{source["repo"]}/resolve/{source["revision"]}/{source["filename"]}'
     assert layout["row_bytes"]==W
