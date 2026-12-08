@@ -36,7 +36,7 @@ python evaluate.py --wait
 python verify.py --physical
 ~~~
 
-The partial command records the then-completed files. The wait command reads the six score receipts when they all exist and generates results.json and RESULTS.md, without starting any model. Omitting --wait evaluates all six immediately. The standalone reader accepts one or more manifest/folder pairs and needs only the count cache, candidate arrays and the pinned native runtime. Its exact-fraction calculation is implemented separately from the batched evaluator.
+The partial command records the then-completed files. Later candidate sets use a separately named partial receipt. The wait command reads the six score receipts when they all exist and generates results.json and RESULTS.md, without starting any model. Omitting --wait evaluates all six immediately. The standalone reader accepts one or more manifest/folder pairs and needs only the count cache, candidate arrays and the pinned native runtime. Its exact-fraction calculation is implemented separately from the batched evaluator.
 
 ~~~powershell
 python score_archive.py stochastic.rwc --candidate <first-forward-manifest.json> <first-array-folder> --candidate <second-forward-manifest.json> <second-array-folder>

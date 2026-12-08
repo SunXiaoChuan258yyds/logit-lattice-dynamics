@@ -196,6 +196,8 @@ def evaluate(partial=False):
         archives=receipt["archives"],effective_bytes=receipt["effective_native_bytes"],
         runtime=meta,uniform_bits=40,seed=20261208)
     path = HERE/("partial.json" if partial else "results.json")
+    if partial and path.exists() and set(load(path)["model"]) != set(names):
+        path = HERE/("partial-" + "-".join(names) + ".json")
     save(path,value)
     if not partial:
         from report import write_report
