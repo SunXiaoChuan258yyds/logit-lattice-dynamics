@@ -1,0 +1,903 @@
+{
+  "array_sha256": {
+    "IQ4_NL": "c0a1236a301cac964c23daa64f766409fb71bd3081ff14fd8a556234f0ef0e79",
+    "IQ4_XS": "d369d1d1db2c86f7b4b354d2ab32ff3f9947c90e5562d19a2265cd1f87532f34",
+    "Q3_K_M": "212f19b157859ea71d779100da0afc78b021727737a1ede95982eef07df0fc6e",
+    "Q4_0": "1025813ab2348283a2009b0970038b200fbb0959bafa62fe68f937f967cbab34",
+    "Q4_1": "9409fb551810831357df0ba83a8c8906596e95de05fdb1c0b0fbb44e082537ca",
+    "Q4_K_M": "57118445b6e13c1c92b6f3630f1cea55ced64cc6ea441a04ab20e5f2e3ab22d3",
+    "Q4_K_S": "fb3b20d75de7b56895968195262351bb396b5cb7ca2e32cf656a72973f63f039"
+  },
+  "candidates": {
+    "IQ4_NL": {
+      "alias": "IQ4_NL",
+      "array_sha256": {
+        "IQ4_NL": "c0a1236a301cac964c23daa64f766409fb71bd3081ff14fd8a556234f0ef0e79"
+      },
+      "backend": "llama.cpp CPU",
+      "bytes": 25165952,
+      "documents_sha256": "31c05eadf2f6c67d17f1469879e359197f397f6ef4ecb252c7e834efa2011c73",
+      "dtype": "<f4",
+      "family": "gemma270",
+      "file": "IQ4_NL.npy",
+      "input_lock": "07161a326355887144650ea2334e252b661a3a96",
+      "live_worker_sha256": "228bffadf45625a6c84c58289cd18c1e627765c94c4c550e7436a73ea8994caa",
+      "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "model_sha256": "2933877d6d04b7aed75438e37aa63d5c4c510cd1c7090f966ca0ed17d16d2b90",
+      "packet_lock": "26e7558277c4e3a110bf99a24574202fa8812343",
+      "registration": "ab04696274d202a4fc8ce19fc82e6451434c62e1",
+      "rows_sha256": "7fa70ead5121fff1ccc719ccfb23097c7239b2368b4d65006431db5915d35ce3",
+      "runtime": {
+        "context": 418,
+        "documents": [
+          {
+            "cpu_s": 0.5625,
+            "id": "doc01",
+            "tokens": 75,
+            "wall_s": 0.17047459999957937
+          },
+          {
+            "cpu_s": 0.46875,
+            "id": "doc02",
+            "tokens": 70,
+            "wall_s": 0.12262279999958992
+          },
+          {
+            "cpu_s": 0.375,
+            "id": "doc03",
+            "tokens": 68,
+            "wall_s": 0.0938986000001023
+          },
+          {
+            "cpu_s": 0.359375,
+            "id": "doc04",
+            "tokens": 67,
+            "wall_s": 0.09481980000055046
+          },
+          {
+            "cpu_s": 0.375,
+            "id": "doc05",
+            "tokens": 70,
+            "wall_s": 0.0865697999997792
+          },
+          {
+            "cpu_s": 0.234375,
+            "id": "doc06",
+            "tokens": 68,
+            "wall_s": 0.07566640000004554
+          },
+          {
+            "cpu_s": 0.375,
+            "id": "doc07",
+            "tokens": 70,
+            "wall_s": 0.08924970000043686
+          },
+          {
+            "cpu_s": 0.3125,
+            "id": "doc08",
+            "tokens": 72,
+            "wall_s": 0.08337800000117568
+          },
+          {
+            "cpu_s": 0.375,
+            "id": "doc09",
+            "tokens": 72,
+            "wall_s": 0.08917420000034326
+          },
+          {
+            "cpu_s": 0.375,
+            "id": "doc10",
+            "tokens": 74,
+            "wall_s": 0.08707529999992403
+          },
+          {
+            "cpu_s": 0.375,
+            "id": "doc11",
+            "tokens": 77,
+            "wall_s": 0.09449209999911545
+          },
+          {
+            "cpu_s": 0.359375,
+            "id": "doc12",
+            "tokens": 73,
+            "wall_s": 0.08960210000077495
+          }
+        ],
+        "model_close": {
+          "cpu_s": 0.3125,
+          "wall_s": 0.08028460000059567
+        },
+        "model_open": {
+          "cpu_s": 0.421875,
+          "wall_s": 0.4465316999994684
+        },
+        "pid": 25832,
+        "row_join": {
+          "cpu_s": 0.0,
+          "wall_s": 0.005373500000132481
+        },
+        "runtime_init": {
+          "cpu_s": 0.015625,
+          "wall_s": 0.11838469999929657
+        },
+        "threads": 4,
+        "total": {
+          "cpu_s": 5.296875,
+          "wall_s": 1.8280983000004198
+        }
+      },
+      "sha256": "c0a1236a301cac964c23daa64f766409fb71bd3081ff14fd8a556234f0ef0e79",
+      "shape": [
+        24,
+        262144
+      ],
+      "started_utc": "2026-12-08T06:46:16.998899+00:00",
+      "threads": 4,
+      "weight_bytes": 241963808,
+      "write_s": 0.022095100001024548
+    },
+    "IQ4_XS": {
+      "alias": "IQ4_XS",
+      "array_sha256": {
+        "IQ4_XS": "d369d1d1db2c86f7b4b354d2ab32ff3f9947c90e5562d19a2265cd1f87532f34"
+      },
+      "backend": "llama.cpp CPU",
+      "bytes": 25165952,
+      "documents_sha256": "31c05eadf2f6c67d17f1469879e359197f397f6ef4ecb252c7e834efa2011c73",
+      "dtype": "<f4",
+      "family": "gemma270",
+      "file": "IQ4_XS.npy",
+      "input_lock": "07161a326355887144650ea2334e252b661a3a96",
+      "live_worker_sha256": "228bffadf45625a6c84c58289cd18c1e627765c94c4c550e7436a73ea8994caa",
+      "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "model_sha256": "15839ef3bc3955fb4c69e6d67305fe72317e3871259e60cc3dd1e89905cc9979",
+      "packet_lock": "26e7558277c4e3a110bf99a24574202fa8812343",
+      "registration": "ab04696274d202a4fc8ce19fc82e6451434c62e1",
+      "rows_sha256": "7fa70ead5121fff1ccc719ccfb23097c7239b2368b4d65006431db5915d35ce3",
+      "runtime": {
+        "context": 418,
+        "documents": [
+          {
+            "cpu_s": 0.328125,
+            "id": "doc01",
+            "tokens": 75,
+            "wall_s": 0.08553240000037476
+          },
+          {
+            "cpu_s": 0.234375,
+            "id": "doc02",
+            "tokens": 70,
+            "wall_s": 0.06055420000120648
+          },
+          {
+            "cpu_s": 0.3125,
+            "id": "doc03",
+            "tokens": 68,
+            "wall_s": 0.06799570000111999
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc04",
+            "tokens": 67,
+            "wall_s": 0.06675989999894227
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc05",
+            "tokens": 70,
+            "wall_s": 0.06949560000066413
+          },
+          {
+            "cpu_s": 0.3125,
+            "id": "doc06",
+            "tokens": 68,
+            "wall_s": 0.07086140000137675
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc07",
+            "tokens": 70,
+            "wall_s": 0.07010939999963739
+          },
+          {
+            "cpu_s": 0.375,
+            "id": "doc08",
+            "tokens": 72,
+            "wall_s": 0.08613969999896653
+          },
+          {
+            "cpu_s": 0.3125,
+            "id": "doc09",
+            "tokens": 72,
+            "wall_s": 0.08333839999977499
+          },
+          {
+            "cpu_s": 0.3125,
+            "id": "doc10",
+            "tokens": 74,
+            "wall_s": 0.07941389999905368
+          },
+          {
+            "cpu_s": 0.375,
+            "id": "doc11",
+            "tokens": 77,
+            "wall_s": 0.08792689999972936
+          },
+          {
+            "cpu_s": 0.296875,
+            "id": "doc12",
+            "tokens": 73,
+            "wall_s": 0.08007069999985106
+          }
+        ],
+        "model_close": {
+          "cpu_s": 0.3125,
+          "wall_s": 0.07524449999982608
+        },
+        "model_open": {
+          "cpu_s": 0.25,
+          "wall_s": 0.25731070000074396
+        },
+        "pid": 25832,
+        "row_join": {
+          "cpu_s": 0.0,
+          "wall_s": 0.005929200000537094
+        },
+        "runtime_init": {
+          "cpu_s": 0.0,
+          "wall_s": 0.0
+        },
+        "threads": 4,
+        "total": {
+          "cpu_s": 4.171875,
+          "wall_s": 1.2471380999995745
+        }
+      },
+      "sha256": "d369d1d1db2c86f7b4b354d2ab32ff3f9947c90e5562d19a2265cd1f87532f34",
+      "shape": [
+        24,
+        262144
+      ],
+      "started_utc": "2026-12-08T06:46:21.210474+00:00",
+      "threads": 4,
+      "weight_bytes": 240857888,
+      "write_s": 0.021749699999418226
+    },
+    "Q3_K_M": {
+      "alias": "Q3_K_M",
+      "array_sha256": {
+        "Q3_K_M": "212f19b157859ea71d779100da0afc78b021727737a1ede95982eef07df0fc6e"
+      },
+      "backend": "llama.cpp CPU",
+      "bytes": 25165952,
+      "documents_sha256": "31c05eadf2f6c67d17f1469879e359197f397f6ef4ecb252c7e834efa2011c73",
+      "dtype": "<f4",
+      "family": "gemma270",
+      "file": "Q3_K_M.npy",
+      "input_lock": "07161a326355887144650ea2334e252b661a3a96",
+      "live_worker_sha256": "228bffadf45625a6c84c58289cd18c1e627765c94c4c550e7436a73ea8994caa",
+      "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "model_sha256": "7ea83938f262937babbb29826de77f62d1418863d07b8450c8137aafde893ce0",
+      "packet_lock": "26e7558277c4e3a110bf99a24574202fa8812343",
+      "registration": "ab04696274d202a4fc8ce19fc82e6451434c62e1",
+      "rows_sha256": "7fa70ead5121fff1ccc719ccfb23097c7239b2368b4d65006431db5915d35ce3",
+      "runtime": {
+        "context": 418,
+        "documents": [
+          {
+            "cpu_s": 0.3125,
+            "id": "doc01",
+            "tokens": 75,
+            "wall_s": 0.07702539999991131
+          },
+          {
+            "cpu_s": 0.1875,
+            "id": "doc02",
+            "tokens": 70,
+            "wall_s": 0.05805950000103621
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc03",
+            "tokens": 68,
+            "wall_s": 0.055373099999997066
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc04",
+            "tokens": 67,
+            "wall_s": 0.05733130000044184
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc05",
+            "tokens": 70,
+            "wall_s": 0.06760529999883147
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc06",
+            "tokens": 68,
+            "wall_s": 0.059024700000009034
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc07",
+            "tokens": 70,
+            "wall_s": 0.0604046999997081
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc08",
+            "tokens": 72,
+            "wall_s": 0.06671930000084103
+          },
+          {
+            "cpu_s": 0.1875,
+            "id": "doc09",
+            "tokens": 72,
+            "wall_s": 0.06095949999871664
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc10",
+            "tokens": 74,
+            "wall_s": 0.0644639999991341
+          },
+          {
+            "cpu_s": 0.3125,
+            "id": "doc11",
+            "tokens": 77,
+            "wall_s": 0.07572299999992538
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc12",
+            "tokens": 73,
+            "wall_s": 0.06575929999962682
+          }
+        ],
+        "model_close": {
+          "cpu_s": 0.25,
+          "wall_s": 0.070900900000197
+        },
+        "model_open": {
+          "cpu_s": 0.296875,
+          "wall_s": 0.2902334999998857
+        },
+        "pid": 25832,
+        "row_join": {
+          "cpu_s": 0.0625,
+          "wall_s": 0.005855900000824477
+        },
+        "runtime_init": {
+          "cpu_s": 0.0,
+          "wall_s": 0.0
+        },
+        "threads": 4,
+        "total": {
+          "cpu_s": 3.609375,
+          "wall_s": 1.1358252999998513
+        }
+      },
+      "sha256": "212f19b157859ea71d779100da0afc78b021727737a1ede95982eef07df0fc6e",
+      "shape": [
+        24,
+        262144
+      ],
+      "started_utc": "2026-12-08T06:46:25.079727+00:00",
+      "threads": 4,
+      "weight_bytes": 241963808,
+      "write_s": 0.02077850000023318
+    },
+    "Q4_0": {
+      "alias": "Q4_0",
+      "array_sha256": {
+        "Q4_0": "1025813ab2348283a2009b0970038b200fbb0959bafa62fe68f937f967cbab34"
+      },
+      "backend": "llama.cpp CPU",
+      "bytes": 25165952,
+      "documents_sha256": "31c05eadf2f6c67d17f1469879e359197f397f6ef4ecb252c7e834efa2011c73",
+      "dtype": "<f4",
+      "family": "gemma270",
+      "file": "Q4_0.npy",
+      "input_lock": "07161a326355887144650ea2334e252b661a3a96",
+      "live_worker_sha256": "228bffadf45625a6c84c58289cd18c1e627765c94c4c550e7436a73ea8994caa",
+      "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "model_sha256": "54e0b1fa1ea1e7418ff02c581d9f8ed55955a7948effcd119efd2f8181843393",
+      "packet_lock": "26e7558277c4e3a110bf99a24574202fa8812343",
+      "registration": "ab04696274d202a4fc8ce19fc82e6451434c62e1",
+      "rows_sha256": "7fa70ead5121fff1ccc719ccfb23097c7239b2368b4d65006431db5915d35ce3",
+      "runtime": {
+        "context": 418,
+        "documents": [
+          {
+            "cpu_s": 0.3125,
+            "id": "doc01",
+            "tokens": 75,
+            "wall_s": 0.08242989999962447
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc02",
+            "tokens": 70,
+            "wall_s": 0.057451800001217634
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc03",
+            "tokens": 68,
+            "wall_s": 0.05776510000032431
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc04",
+            "tokens": 67,
+            "wall_s": 0.06175409999923431
+          },
+          {
+            "cpu_s": 0.234375,
+            "id": "doc05",
+            "tokens": 70,
+            "wall_s": 0.05905979999988631
+          },
+          {
+            "cpu_s": 0.265625,
+            "id": "doc06",
+            "tokens": 68,
+            "wall_s": 0.06309589999909804
+          },
+          {
+            "cpu_s": 0.25,
+            "id": "doc07",
+            "tokens": 70,
+            "wall_s": 0.07137309999961872
+          },
+          {
+            "cpu_s": 0.3125,
+            "id": "doc08",
+            "tokens": 72,
+            "wall_s": 0.07416899999952875
+          },
+          {
+            "cpu_s": 0.3125,
+            "id": "doc09",
+            "tokens": 72,
+            "wall_s": 0.08048070000040752
+          },
+          {
+            "cpu_s": 0.296875,
+            "id": "doc10",
+            "tokens": 74,
+            "wall_s": 0.08056600000054459
+          },
+          {
+            "cpu_s": 0.375,
+            "id": "doc11",
+            "tokens": 77,
+            "wall_s": 0.08835689999978058
+          },
+          {
+            "cpu_s": 0.296875,
+            "id": "doc12",
+            "tokens": 73,
+            "wall_s": 0.07812769999873126
+          }
+        ],
+        "model_close": {
+          "cpu_s": 0.3125,
+          "wall_s": 0.08200709999982791
+        },
+        "model_open": {
+          "cpu_s": 0.296875,
+          "wall_s": 0.30474879999928817
+        },
+        "pid": 25832,
+        "row_join": {
+          "cpu_s": 0.015625,
+          "wall_s": 0.005403400000432157
+        },
+        "runtime_init": {
+          "cpu_s": 0.0,
+          "wall_s": 0.0
+        },
+        "threads": 4,
+        "total": {
+          "cpu_s": 4.03125,
+          "wall_s": 1.2472067000016978
+        }
+      },
+      "sha256": "1025813ab2348283a2009b0970038b200fbb0959bafa62fe68f937f967cbab34",
+      "shape": [
+        24,
+        262144
+      ],
+      "started_utc": "2026-12-08T06:46:29.165473+00:00",
+      "threads": 4,
+      "weight_bytes": 241574688,
+      "write_s": 0.02316640000026382
+    },
+    "Q4_1": {
+      "alias": "Q4_1",
+      "array_sha256": {
+        "Q4_1": "9409fb551810831357df0ba83a8c8906596e95de05fdb1c0b0fbb44e082537ca"
+      },
+      "backend": "llama.cpp CPU",
+      "bytes": 25165952,
+      "documents_sha256": "31c05eadf2f6c67d17f1469879e359197f397f6ef4ecb252c7e834efa2011c73",
+      "dtype": "<f4",
+      "family": "gemma270",
+      "file": "Q4_1.npy",
+      "input_lock": "07161a326355887144650ea2334e252b661a3a96",
+      "live_worker_sha256": "228bffadf45625a6c84c58289cd18c1e627765c94c4c550e7436a73ea8994caa",
+      "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "model_sha256": "7aaf22d09ffdb38640bcf9aa2e92974fc127fd4ac9ff0b013be967b77cb98bdc",
+      "packet_lock": "26e7558277c4e3a110bf99a24574202fa8812343",
+      "registration": "ab04696274d202a4fc8ce19fc82e6451434c62e1",
+      "rows_sha256": "7fa70ead5121fff1ccc719ccfb23097c7239b2368b4d65006431db5915d35ce3",
+      "runtime": {
+        "context": 418,
+        "documents": [
+          {
+            "cpu_s": 0.546875,
+            "id": "doc01",
+            "tokens": 75,
+            "wall_s": 0.14690589999918302
+          },
+          {
+            "cpu_s": 0.5,
+            "id": "doc02",
+            "tokens": 70,
+            "wall_s": 0.11599960000057763
+          },
+          {
+            "cpu_s": 0.421875,
+            "id": "doc03",
+            "tokens": 68,
+            "wall_s": 0.11624860000119952
+          },
+          {
+            "cpu_s": 0.5,
+            "id": "doc04",
+            "tokens": 67,
+            "wall_s": 0.12519019999854208
+          },
+          {
+            "cpu_s": 0.5,
+            "id": "doc05",
+            "tokens": 70,
+            "wall_s": 0.12732109999888053
+          },
+          {
+            "cpu_s": 0.5625,
+            "id": "doc06",
+            "tokens": 68,
+            "wall_s": 0.13719860000128392
+          },
+          {
+            "cpu_s": 0.671875,
+            "id": "doc07",
+            "tokens": 70,
+            "wall_s": 0.16400070000054257
+          },
+          {
+            "cpu_s": 0.625,
+            "id": "doc08",
+            "tokens": 72,
+            "wall_s": 0.15910530000110157
+          },
+          {
+            "cpu_s": 0.765625,
+            "id": "doc09",
+            "tokens": 72,
+            "wall_s": 0.19890889999987849
+          },
+          {
+            "cpu_s": 0.828125,
+            "id": "doc10",
+            "tokens": 74,
+            "wall_s": 0.21054730000105337
+          },
+          {
+            "cpu_s": 0.78125,
+            "id": "doc11",
+            "tokens": 77,
+            "wall_s": 0.20864700000129233
+          },
+          {
+            "cpu_s": 0.75,
+            "id": "doc12",
+            "tokens": 73,
+            "wall_s": 0.18376610000086657
+          }
+        ],
+        "model_close": {
+          "cpu_s": 0.375,
+          "wall_s": 0.09551989999999932
+        },
+        "model_open": {
+          "cpu_s": 0.28125,
+          "wall_s": 0.2718239000005269
+        },
+        "pid": 25832,
+        "row_join": {
+          "cpu_s": 0.0625,
+          "wall_s": 0.006691199998385855
+        },
+        "runtime_init": {
+          "cpu_s": 0.0,
+          "wall_s": 0.0
+        },
+        "threads": 4,
+        "total": {
+          "cpu_s": 8.171875,
+          "wall_s": 2.2682944999996835
+        }
+      },
+      "sha256": "9409fb551810831357df0ba83a8c8906596e95de05fdb1c0b0fbb44e082537ca",
+      "shape": [
+        24,
+        262144
+      ],
+      "started_utc": "2026-12-08T06:46:33.630540+00:00",
+      "threads": 4,
+      "weight_bytes": 247677728,
+      "write_s": 0.027865600000950508
+    },
+    "Q4_K_M": {
+      "alias": "Q4_K_M",
+      "array_sha256": {
+        "Q4_K_M": "57118445b6e13c1c92b6f3630f1cea55ced64cc6ea441a04ab20e5f2e3ab22d3"
+      },
+      "backend": "llama.cpp CPU",
+      "bytes": 25165952,
+      "documents_sha256": "31c05eadf2f6c67d17f1469879e359197f397f6ef4ecb252c7e834efa2011c73",
+      "dtype": "<f4",
+      "family": "gemma270",
+      "file": "Q4_K_M.npy",
+      "input_lock": "07161a326355887144650ea2334e252b661a3a96",
+      "live_worker_sha256": "228bffadf45625a6c84c58289cd18c1e627765c94c4c550e7436a73ea8994caa",
+      "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "model_sha256": "c866c9f113f2e9aa2225c5997ede437392b8fa844ba5db9e4c77e315ffe20800",
+      "packet_lock": "26e7558277c4e3a110bf99a24574202fa8812343",
+      "registration": "ab04696274d202a4fc8ce19fc82e6451434c62e1",
+      "rows_sha256": "7fa70ead5121fff1ccc719ccfb23097c7239b2368b4d65006431db5915d35ce3",
+      "runtime": {
+        "context": 418,
+        "documents": [
+          {
+            "cpu_s": 0.609375,
+            "id": "doc01",
+            "tokens": 75,
+            "wall_s": 0.15421260000039183
+          },
+          {
+            "cpu_s": 0.46875,
+            "id": "doc02",
+            "tokens": 70,
+            "wall_s": 0.12301660000048287
+          },
+          {
+            "cpu_s": 0.453125,
+            "id": "doc03",
+            "tokens": 68,
+            "wall_s": 0.11854190000121889
+          },
+          {
+            "cpu_s": 0.4375,
+            "id": "doc04",
+            "tokens": 67,
+            "wall_s": 0.11066050000044925
+          },
+          {
+            "cpu_s": 0.546875,
+            "id": "doc05",
+            "tokens": 70,
+            "wall_s": 0.13112510000064503
+          },
+          {
+            "cpu_s": 0.4375,
+            "id": "doc06",
+            "tokens": 68,
+            "wall_s": 0.1160249999993539
+          },
+          {
+            "cpu_s": 0.5,
+            "id": "doc07",
+            "tokens": 70,
+            "wall_s": 0.12142350000067381
+          },
+          {
+            "cpu_s": 0.4375,
+            "id": "doc08",
+            "tokens": 72,
+            "wall_s": 0.11637639999935345
+          },
+          {
+            "cpu_s": 0.4375,
+            "id": "doc09",
+            "tokens": 72,
+            "wall_s": 0.10775110000031418
+          },
+          {
+            "cpu_s": 0.5,
+            "id": "doc10",
+            "tokens": 74,
+            "wall_s": 0.1301342000006116
+          },
+          {
+            "cpu_s": 0.5,
+            "id": "doc11",
+            "tokens": 77,
+            "wall_s": 0.12531400000079884
+          },
+          {
+            "cpu_s": 0.5,
+            "id": "doc12",
+            "tokens": 73,
+            "wall_s": 0.12010230000123556
+          }
+        ],
+        "model_close": {
+          "cpu_s": 0.3125,
+          "wall_s": 0.07499640000060026
+        },
+        "model_open": {
+          "cpu_s": 0.3125,
+          "wall_s": 0.3101335999999719
+        },
+        "pid": 25832,
+        "row_join": {
+          "cpu_s": 0.0,
+          "wall_s": 0.005212399999436457
+        },
+        "runtime_init": {
+          "cpu_s": 0.0,
+          "wall_s": 0.0
+        },
+        "threads": 4,
+        "total": {
+          "cpu_s": 6.453125,
+          "wall_s": 1.8655116999998427
+        }
+      },
+      "sha256": "57118445b6e13c1c92b6f3630f1cea55ced64cc6ea441a04ab20e5f2e3ab22d3",
+      "shape": [
+        24,
+        262144
+      ],
+      "started_utc": "2026-12-08T06:46:38.632801+00:00",
+      "threads": 4,
+      "weight_bytes": 253115168,
+      "write_s": 0.021635899998727837
+    },
+    "Q4_K_S": {
+      "alias": "Q4_K_S",
+      "array_sha256": {
+        "Q4_K_S": "fb3b20d75de7b56895968195262351bb396b5cb7ca2e32cf656a72973f63f039"
+      },
+      "backend": "llama.cpp CPU",
+      "bytes": 25165952,
+      "documents_sha256": "31c05eadf2f6c67d17f1469879e359197f397f6ef4ecb252c7e834efa2011c73",
+      "dtype": "<f4",
+      "family": "gemma270",
+      "file": "Q4_K_S.npy",
+      "input_lock": "07161a326355887144650ea2334e252b661a3a96",
+      "live_worker_sha256": "228bffadf45625a6c84c58289cd18c1e627765c94c4c550e7436a73ea8994caa",
+      "llama_dll_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "model_sha256": "51c2976fbe4eef7b9f73c9c1e8b28c067a0e04e640b548d735c8002eebb9ccd9",
+      "packet_lock": "26e7558277c4e3a110bf99a24574202fa8812343",
+      "registration": "ab04696274d202a4fc8ce19fc82e6451434c62e1",
+      "rows_sha256": "7fa70ead5121fff1ccc719ccfb23097c7239b2368b4d65006431db5915d35ce3",
+      "runtime": {
+        "context": 418,
+        "documents": [
+          {
+            "cpu_s": 0.875,
+            "id": "doc01",
+            "tokens": 75,
+            "wall_s": 0.22200920000068436
+          },
+          {
+            "cpu_s": 0.625,
+            "id": "doc02",
+            "tokens": 70,
+            "wall_s": 0.15538529999867023
+          },
+          {
+            "cpu_s": 0.5625,
+            "id": "doc03",
+            "tokens": 68,
+            "wall_s": 0.13481139999930747
+          },
+          {
+            "cpu_s": 0.546875,
+            "id": "doc04",
+            "tokens": 67,
+            "wall_s": 0.13679530000081286
+          },
+          {
+            "cpu_s": 0.453125,
+            "id": "doc05",
+            "tokens": 70,
+            "wall_s": 0.11674720000155503
+          },
+          {
+            "cpu_s": 0.5,
+            "id": "doc06",
+            "tokens": 68,
+            "wall_s": 0.12496139999893785
+          },
+          {
+            "cpu_s": 0.484375,
+            "id": "doc07",
+            "tokens": 70,
+            "wall_s": 0.1177267999992182
+          },
+          {
+            "cpu_s": 0.5,
+            "id": "doc08",
+            "tokens": 72,
+            "wall_s": 0.13252180000017688
+          },
+          {
+            "cpu_s": 0.421875,
+            "id": "doc09",
+            "tokens": 72,
+            "wall_s": 0.11133950000112236
+          },
+          {
+            "cpu_s": 0.4375,
+            "id": "doc10",
+            "tokens": 74,
+            "wall_s": 0.11344810000082362
+          },
+          {
+            "cpu_s": 0.5,
+            "id": "doc11",
+            "tokens": 77,
+            "wall_s": 0.12842270000146527
+          },
+          {
+            "cpu_s": 0.4375,
+            "id": "doc12",
+            "tokens": 73,
+            "wall_s": 0.1116838000016287
+          }
+        ],
+        "model_close": {
+          "cpu_s": 0.3125,
+          "wall_s": 0.08068880000064382
+        },
+        "model_open": {
+          "cpu_s": 0.4375,
+          "wall_s": 0.4433156999984931
+        },
+        "pid": 25832,
+        "row_join": {
+          "cpu_s": 0.0,
+          "wall_s": 0.006006900001011672
+        },
+        "runtime_init": {
+          "cpu_s": 0.0,
+          "wall_s": 0.0
+        },
+        "threads": 4,
+        "total": {
+          "cpu_s": 7.09375,
+          "wall_s": 2.136318400000164
+        }
+      },
+      "sha256": "fb3b20d75de7b56895968195262351bb396b5cb7ca2e32cf656a72973f63f039",
+      "shape": [
+        24,
+        262144
+      ],
+      "started_utc": "2026-12-08T06:46:43.368038+00:00",
+      "threads": 4,
+      "weight_bytes": 249889568,
+      "write_s": 0.02300710000054096
+    }
+  },
+  "rows_sha256": "7fa70ead5121fff1ccc719ccfb23097c7239b2368b4d65006431db5915d35ce3"
+}
