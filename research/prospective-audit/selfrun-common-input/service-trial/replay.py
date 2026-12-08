@@ -1,5 +1,4 @@
 """Recover the Gemma trial decisions from frozen endpoints using the Python standard library."""
-from collections import Counter
 from fractions import Fraction
 from hashlib import sha256
 from itertools import combinations
@@ -108,7 +107,7 @@ def summarize_scope(indices, cells, truth, menus, prices, leaveout=None):
                 point_excess=kl[point_choice]-kl[result[key]["winner"]])
             if old is not None:
                 prior,_ = eligible(old,group)
-                assert set(prior) <= set(valid) or any(bounds[k] != old[k] for k in bounds)
+                assert all(classify(truth_bounds,a,group) == "within" for a in prior)
                 if leaveout is None:
                     assert prior == ablation["eligible"][key]
                 result[key]["methods"][kind]["field_off"] = prior

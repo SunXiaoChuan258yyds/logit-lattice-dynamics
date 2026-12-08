@@ -1,9 +1,6 @@
 """Compute independent dense losses after a Git-locked forecast on the actual files."""
 import argparse
-from hashlib import sha256
 from itertools import combinations
-import json
-import math
 import os
 from pathlib import Path
 import sys
@@ -41,6 +38,7 @@ def audit(lock, work):
         assert sha(path) == digest
         cap = read(captures / (name + "-capture.json"))
         assert cap["sha256"] == digest and cap["rows_sha256"] == seal["rows_sha256"]
+        assert cap["model_sha256"] == source["objects"][name]["sha256"]
         mat = np.load(path, allow_pickle=False, mmap_mode="r")
         assert mat.shape == (24, 262144) and mat.dtype.str == "<f4" and np.isfinite(mat).all()
         arrays[name] = mat

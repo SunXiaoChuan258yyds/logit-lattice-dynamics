@@ -1,0 +1,11 @@
+\begin{table}[ht]
+\centering\small\setlength{\tabcolsep}{3pt}
+\caption{Measured time to return guaranteed decisions on Gemma. Each entry is the median of three complete request times in seconds, including all candidate forward passes and any necessary teacher rerun. Within each paired trial, all services reuse the same candidate execution.}
+\label{tab:gemma-time}
+\begin{tabular}{@{}lrrrr@{}}\toprule
+Panel, request & Direct & Pure & Mixed & Native\\\midrule
+Early, one & 7.6 & 8.4 & 10.6 & 10.2\\Early, all 35 & 13.1 & 32.0 & 43.4 & 50.7\\Late, one & 6.4 & 7.6 & 9.6 & 8.7\\Late, all 35 & 13.3 & 29.3 & 43.6 & 46.6\\\bottomrule
+\end{tabular}
+\end{table}
+
+The mixed buyer issued zero new teacher calls on all four requests. The pure buyer did so as well. Direct scoring required one per request. Native needed one on each full batch, shared across the unresolved menus. The initial write required a teacher pass for any stored format. Direct scoring was faster in median wall time than the mixed guaranteed service in every workload. Even with the writer cost already paid, repeated identical workloads at those median rates do not recover a time saving for mixed. Thus the registered call-saving and batch-time predictions both held, and the competing pure bitmap matched the reduction in teacher calls. On a machine that retains 12,583,176 bytes rather than 3,146,088 bytes per panel, the full-float cache is also available. The supplement reports that comparator, point-only latencies and upfront costs. These are implementation-specific timings on a shared host. For instance the three early single mixed requests ranged from 10.2 to 30.8 seconds.
