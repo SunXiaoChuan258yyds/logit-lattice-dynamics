@@ -1,0 +1,95 @@
+{
+  "all_inactive": {
+    "corrected_four_code_hex": "01f0ff2d000088c100000880ffff0000",
+    "corrected_tool_sha256": "20afc94e0cebcb9d5b3cc2f383ee6a2c88b8c8efa71e5d1fca6d6740dc3dc240",
+    "exact_fma_residual_above_midpoint": "2^-56",
+    "four_code_projection_hex": "01f0ff2d000088c100000880ffff0000",
+    "fused_same_top_original_old_new": [
+      1,
+      0,
+      1
+    ],
+    "legacy_four_code_hex": "01f0ff2d000088c100000000ffff0000",
+    "legacy_tool_sha256": "babca2eff9782f950c02dc6417f30df76d102b60acf7fd8a05177ae0977c6d32",
+    "native_partition": "25328255687025/1048576",
+    "physical_input_prefix": [
+      -1.9068539813815732e-06,
+      -9.531796649753232e-07,
+      0.0,
+      -1.9068539813815732e-06
+    ],
+    "physical_vocab": 24154953,
+    "remaining_input": "repeat first raw logit"
+  },
+  "alternative_cutoff_calculation": {
+    "cutoff": -16.5,
+    "original_coordinate_term_gap": 0.0002848104359145509,
+    "original_log": -16.48145294189453,
+    "restored_coordinate_term_gap": 0.0,
+    "restored_log": -16.53150177001953
+  },
+  "build": {
+    "compiler_sha256": "2e44af5bbf7a72ef8cbdae370284687c95d65a19affa469d2ad0364d905b8e84",
+    "compiler_version": "0.13.0",
+    "source_sha256": "393eebf0974352aa5906aaef5051d1350090492b9102c60c1ce75b1aec65bd24",
+    "ucrt_sha256": "dedb7611e1abc1ff3852dcac3d4c93a048d729e25b061973b9969f22698f14ca"
+  },
+  "candidate_changed_coordinate_logits": [
+    -256.0,
+    -4352.0
+  ],
+  "exact_above_midpoint": "1/268435456",
+  "fused_log": -15.999999046325684,
+  "native_row_hex": "80008039844084c1ffff53fa8108cd0000000000",
+  "pinned_reader_runs": {
+    "fast_math": {
+      "dll_sha256": "a15228b820be60a63e0c5af846006cac80c789d476be4378d5a50a8e533c5193",
+      "flags": [
+        "-mavx2",
+        "-mfma",
+        "-ffast-math",
+        "-ffp-contract=fast"
+      ],
+      "original_gap": 0.0004609445095411502,
+      "restored_gap": 0.0004609445095411502
+    },
+    "fma": {
+      "dll_sha256": "e3607f204ccf60342a9e67e3c64ed80ab864d40ec39d1db997da34ede5520fef",
+      "flags": [
+        "-mavx2",
+        "-mfma",
+        "-fno-fast-math",
+        "-ffp-contract=fast"
+      ],
+      "original_gap": 0.0004609445095411502,
+      "restored_gap": 0.0004609445095411502
+    },
+    "unfused": {
+      "dll_sha256": "79e5c74ae582d230a18a2210c06f4d789ca55837aa565804816bf23faa196465",
+      "flags": [
+        "-mavx2",
+        "-mfma",
+        "-fno-fast-math",
+        "-ffp-contract=off"
+      ],
+      "original_gap": 0.0,
+      "restored_gap": 0.0
+    }
+  },
+  "probe_word": 2177,
+  "release_impl_sha256": "215700c3e11f2682f85f832c1d36d5de66103dbc571ef1a77f2445f8fa9d12a2",
+  "release_verified_file_spans": {
+    "0x14523": "f3450f59c6f3450f58c766450f57ed440f2e051af10000762a",
+    "0x145d6": "f3450f59cef3450f58cf450f2ec8448d6e01440f46e8440f2e0d60f0000076ba",
+    "0x23454": "000080c1"
+  },
+  "restored_row_hex": "80008039844084c1ffff53fa8108000000000000",
+  "source_fp32": [
+    0.0,
+    -0.3545554578304291,
+    -15.468497276306152,
+    -15.949999809265137,
+    -16.0
+  ],
+  "unfused_log": -16.0
+}

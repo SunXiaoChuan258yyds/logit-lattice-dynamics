@@ -84,7 +84,7 @@ class Oracle:
 
 
 @contextmanager
-def compiled_oracle(source=SOURCE,zig=ZIG):
+def compiled_oracle(source=SOURCE,zig=ZIG,*,arithmetic_flags=("-fno-fast-math","-ffp-contract=off")):
     from _ctypes import FreeLibrary
     if os.name!="nt" or platform.machine().upper() not in ("AMD64","X86_64"):
         raise RuntimeError("This pinned executable oracle targets x86-64 Windows UCRT")
@@ -98,7 +98,7 @@ def compiled_oracle(source=SOURCE,zig=ZIG):
     with tempfile.TemporaryDirectory(prefix="b13032-kld-oracle-") as td:
         out=Path(td);(out/"score.cpp").write_bytes(code)
         args=["clang","-target","x86_64-pc-windows-msvc","-nostdinc","-ffreestanding","-fno-exceptions","-fno-rtti",
-              "-fno-fast-math","-ffp-contract=off","-O1","-c","score.cpp","-o","score.obj"]
+              *arithmetic_flags,"-O1","-c","score.cpp","-o","score.obj"]
         link=["lld-link","/dll","/noentry","/nodefaultlib","/timestamp:0","/export:reference_score","/export:sparse_score","/out:score.dll","score.obj"]
         for a in (args,link):subprocess.run([str(zig),*a],cwd=out,check=True)
         crtfile=Path(os.environ["SystemRoot"])/"System32/ucrtbase.dll"

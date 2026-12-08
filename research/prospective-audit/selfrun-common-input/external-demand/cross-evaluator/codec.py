@@ -22,8 +22,13 @@ def retained(row, target, v=None):
     fused = (x.astype(np.float64) * scale + minimum).astype(np.float32)
     if not (np.all(np.isfinite(unfused)) and np.all(np.isfinite(fused))):
         raise ValueError("Non-finite decoded log probabilities")
-    keep = (np.maximum(unfused, fused) >= np.nextafter(np.float32(-16), np.float32(-np.inf)))
     active = int(np.count_nonzero(unfused > -16))
+    # Binary64 followed by binary32 can double-round an exact FMA midpoint.
+    # With no surrogate maximum above the cutoff, an earlier tied true FMA
+    # maximum could sit outside the cutoff guard. Preserve all source words.
+    if fused.max() <= np.float32(-16):
+        return bytes(row), active
+    keep = (np.maximum(unfused, fused) >= np.nextafter(np.float32(-16), np.float32(-np.inf)))
     keep[[target, int(np.argmax(unfused)), int(np.argmax(fused))]] = True
     out = words.copy()
     out[~keep] = 0

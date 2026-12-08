@@ -229,6 +229,7 @@ def restore(source, destination):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--version",action="version",version="native-archive 1.1 (NKARCH1)")
     subs = parser.add_subparsers(dest="command",required=True)
     packer = subs.add_parser("pack",help="compress a native file, preserving scores by default")
     packer.add_argument("--mode",choices=tuple(MODES),default="effective")

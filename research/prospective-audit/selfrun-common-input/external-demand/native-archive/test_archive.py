@@ -86,6 +86,14 @@ class ArchiveTests(unittest.TestCase):
                 p=subprocess.run([sys.executable,"-I",str(app),*cmd],cwd=root,capture_output=True)
                 self.assertEqual(p.returncode,0,p.stderr)
             self.assertEqual((root/"native").read_bytes(),(root/"out").read_bytes())
+            # An all-inactive row may have an earlier first maximum under true FMA.
+            hdr=struct.pack("<8sIii3i",b"_logits_",3,4,1,0,0,0)
+            native=hdr+bytes.fromhex("01f0ff2d000088c100000880ffff0000")
+            (root/"native").write_bytes(native)
+            for cmd in (("pack","native","archive"),("restore","archive","out")):
+                subprocess.run([sys.executable,"-I",str(app),*cmd],cwd=root,
+                               check=True,stdout=subprocess.DEVNULL)
+            self.assertEqual((root/"out").read_bytes(),native)
 
 
 if __name__=="__main__":
