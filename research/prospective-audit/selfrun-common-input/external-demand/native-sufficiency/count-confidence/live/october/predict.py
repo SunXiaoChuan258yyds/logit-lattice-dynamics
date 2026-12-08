@@ -61,7 +61,11 @@ def main():
     data=(json.dumps(out,indent=2)+"\n").encode()
     path=HERE/"predictions.json"
     if path.exists():
-        assert path.read_bytes()==data
+        # Repeat runs keep the existing receipt outside the buyer's input allowlist.
+        # This digest was published at bd06354. verify.py separately authenticates the stored file.
+        expected="85ea3e7edeb81c71fc4a19dcbc67ab8f07c4b508457caaa4fd0f21bedf57867e"
+        if hashlib.sha256(data).hexdigest()!=expected:
+            raise ValueError("Recomputed prediction differs from the sealed digest")
     else:
         path.write_bytes(data)
     print([(name,r["point"]["value"],r["bonferroni975"]["lower"]["value"],
