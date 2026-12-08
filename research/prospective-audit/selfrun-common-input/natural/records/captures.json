@@ -1,0 +1,289 @@
+{
+  "registration": "4e6784168d98e47911efd0a04fcf210fb7ee8355",
+  "sources_sha256": "f71fcf0d0049574e1c52838aa7b05b0a1bebcbfbdd8990e1cceb8b535251676d",
+  "extract_py_sha256": "837e95ec89cf82701c613b2cd5e4ac567c805bb67e00b487422b8b243f5e42c8",
+  "capture_py_sha256": "3315176cbf97b3aae1bdae47609125d50c985ce25957d06e2f759c8ae9dc524c",
+  "native_binding_sha256": "f65fac783b50485e912d299e0e69df3775e01d77b13e4aed5f59a7aab6ba45bd",
+  "environment": {
+    "OPENBLAS_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "4"
+  },
+  "units": {
+    "panel1/smol135": {
+      "documents_sha256": "2b5d387d6deaf9433e77db61717a3acd915059c10a7ed6c26fb0fdf34a36430e",
+      "rows_sha256": "e0bd47380701d92a28b2441a9d23d1d33a32469f6630c542f7b31a51f23a8798",
+      "runtime_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "capture_manifest_sha256": "fde790f3c8fae38f610cfe38f893bece6ceb83f039727412b85de3ac1c3023af",
+      "n_input_tokens_per_model": 1145,
+      "models": {
+        "teacher": {
+          "model_sha256": "f535f83ec568d040f88ddc04a199fa6da90923bbb41d4dcaed02caa924d6ef57",
+          "file": "teacher.npy",
+          "sha256": "a71f828f40506327cbdda338715ef558fa1c49536d3947f629fff45c08ec192d",
+          "bytes": 4718720,
+          "seconds": 114.01240239996696,
+          "started_utc": "2026-12-08T01:53:16.251522+00:00",
+          "shape": [
+            24,
+            49152
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        },
+        "early": {
+          "model_sha256": "0337422e0afaa49be4b0d2431fa1a161c6759625e08b7218ae2982391e745d8f",
+          "file": "early.npy",
+          "sha256": "3566913e45d4d94bf0d7ae39f526465e8ccc72a0e3a6b2e8675ab5b0323a89a7",
+          "bytes": 4718720,
+          "seconds": 12.918950700026471,
+          "started_utc": "2026-12-08T02:06:23.955003+00:00",
+          "shape": [
+            24,
+            49152
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        },
+        "middle": {
+          "model_sha256": "9e9739783f436d6005da7ce009dd2aecf9b33118313a4bfb1b857f88b2066280",
+          "file": "middle.npy",
+          "sha256": "d0e8086d76c4387238be2573d26070bea94b6787b7c62f81c814971a1e05595a",
+          "bytes": 4718720,
+          "seconds": 20.411059899954125,
+          "started_utc": "2026-12-08T02:06:36.896161+00:00",
+          "shape": [
+            24,
+            49152
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        },
+        "late": {
+          "model_sha256": "63928469e91384d802548acfa3ca8ffdc4f2bda37ec65d2be7af44cee81a9029",
+          "file": "late.npy",
+          "sha256": "489350ae19ce2e27ee00d35222b5d7b15b7bf354a997a9f557ee64909c5576cf",
+          "bytes": 4718720,
+          "seconds": 10.313355599995703,
+          "started_utc": "2026-12-08T02:06:57.336957+00:00",
+          "shape": [
+            24,
+            49152
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        }
+      },
+      "commands_from_checkout": [
+        "python -u research/prospective-audit/selfrun-common-input/capture.py teacher smol135 --registration 4e6784168d98e47911efd0a04fcf210fb7ee8355 --threads 4 --documents research/prospective-audit/selfrun-common-input/natural/panel1/documents.json --work ../selfrun-common-input/natural/panel1",
+        "python -u research/prospective-audit/selfrun-common-input/capture.py candidates smol135 --registration 4e6784168d98e47911efd0a04fcf210fb7ee8355 --threads 4 --documents research/prospective-audit/selfrun-common-input/natural/panel1/documents.json --work ../selfrun-common-input/natural/panel1 --candidate-sources ../selfrun-common-input/smol135-candidate-sources.json"
+      ]
+    },
+    "panel1/qwen05": {
+      "documents_sha256": "2b5d387d6deaf9433e77db61717a3acd915059c10a7ed6c26fb0fdf34a36430e",
+      "rows_sha256": "8c5439d72ac4afa8695ad5b62f75cfb2df044e0177a3bb3ae731cde2416e87ee",
+      "runtime_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "capture_manifest_sha256": "036f0592cb5c38942d7708de6c96b0d7d8764a768df32abcf647c5f749ef1e9a",
+      "n_input_tokens_per_model": 1119,
+      "models": {
+        "teacher": {
+          "model_sha256": "f1ad9d1174ce6ab47b584d522634c47e411b75bffdffd9a4e106e21e882392e5",
+          "file": "teacher.npy",
+          "sha256": "6afa40adc0ec50e4966ead8ab82226ce3b4bc5c0da44afdf95c5010b8d3036a3",
+          "bytes": 14585984,
+          "seconds": 120.47944969998207,
+          "started_utc": "2026-12-08T01:55:24.242603+00:00",
+          "shape": [
+            24,
+            151936
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        },
+        "early": {
+          "model_sha256": "1337668afae01e70c1d4ca6574d40fb67b42cb1711af7b0558877f92c30eb62a",
+          "file": "early.npy",
+          "sha256": "5e71acce09311a4ad87563f9637ab0037d95f7cb0a50f7cbe0c2d1ee016e85bd",
+          "bytes": 14585984,
+          "seconds": 36.95589500002097,
+          "started_utc": "2026-12-08T02:07:09.301470+00:00",
+          "shape": [
+            24,
+            151936
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        },
+        "middle": {
+          "model_sha256": "69ce693e9b91221a09dd1359dd77c325dc187296e1098b138d077398eaf323cb",
+          "file": "middle.npy",
+          "sha256": "5906bfd49847bbe3273a88ffe96ba8c5c702611da5c287add26b761ad1131025",
+          "bytes": 14585984,
+          "seconds": 27.591790799982846,
+          "started_utc": "2026-12-08T02:07:46.331687+00:00",
+          "shape": [
+            24,
+            151936
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        },
+        "late": {
+          "model_sha256": "e7ab609d3b268b67e5b38e4e2022bee4ec1248266990720725dde763ace362dc",
+          "file": "late.npy",
+          "sha256": "eda60b9715edffa489f7bbfcb43fcaa4d9b6b93a786006e12a86bd491e4283d8",
+          "bytes": 14585984,
+          "seconds": 40.53877540002577,
+          "started_utc": "2026-12-08T02:08:13.948194+00:00",
+          "shape": [
+            24,
+            151936
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        }
+      },
+      "commands_from_checkout": [
+        "python -u research/prospective-audit/selfrun-common-input/capture.py teacher qwen05 --registration 4e6784168d98e47911efd0a04fcf210fb7ee8355 --threads 4 --documents research/prospective-audit/selfrun-common-input/natural/panel1/documents.json --work ../selfrun-common-input/natural/panel1",
+        "python -u research/prospective-audit/selfrun-common-input/capture.py candidates qwen05 --registration 4e6784168d98e47911efd0a04fcf210fb7ee8355 --threads 4 --documents research/prospective-audit/selfrun-common-input/natural/panel1/documents.json --work ../selfrun-common-input/natural/panel1 --candidate-sources ../selfrun-common-input/qwen05-candidate-sources.json"
+      ]
+    },
+    "panel2/smol135": {
+      "documents_sha256": "6a468ae9d7958737f2ddcd72b06645a0907c5a73b61adefdc9037733d4e6b2fc",
+      "rows_sha256": "adec0d4233a0c9740ce1e5a1d3556a79b9595287aa5ce0f159035eb6c0e94e29",
+      "runtime_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "capture_manifest_sha256": "cf0bf57fc8bbdfd92d70a1a80387d83f9a118cdd8f802301e975181ee776a9b1",
+      "n_input_tokens_per_model": 1224,
+      "models": {
+        "teacher": {
+          "model_sha256": "f535f83ec568d040f88ddc04a199fa6da90923bbb41d4dcaed02caa924d6ef57",
+          "file": "teacher.npy",
+          "sha256": "8306c3610123488f98339c577a8a09c4b744faa2ba5876108629db0ccdffc4ec",
+          "bytes": 4718720,
+          "seconds": 101.78058810002403,
+          "started_utc": "2026-12-08T01:57:42.935661+00:00",
+          "shape": [
+            24,
+            49152
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        },
+        "early": {
+          "model_sha256": "0337422e0afaa49be4b0d2431fa1a161c6759625e08b7218ae2982391e745d8f",
+          "file": "early.npy",
+          "sha256": "d0b9d2651e81a69144fd1567f90a56e08a2cea92f28f82f6c7a86193f81e0af9",
+          "bytes": 4718720,
+          "seconds": 5.710589300026186,
+          "started_utc": "2026-12-08T02:08:56.006713+00:00",
+          "shape": [
+            24,
+            49152
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        },
+        "middle": {
+          "model_sha256": "9e9739783f436d6005da7ce009dd2aecf9b33118313a4bfb1b857f88b2066280",
+          "file": "middle.npy",
+          "sha256": "0894ce6c387e9f149aeb22efa8911991b900b2615563038aab6b5ea4d6aedf38",
+          "bytes": 4718720,
+          "seconds": 7.836809600004926,
+          "started_utc": "2026-12-08T02:09:01.738956+00:00",
+          "shape": [
+            24,
+            49152
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        },
+        "late": {
+          "model_sha256": "63928469e91384d802548acfa3ca8ffdc4f2bda37ec65d2be7af44cee81a9029",
+          "file": "late.npy",
+          "sha256": "9ff53ac54948e5a2ab2ad070be7ed5539ea9a8802d83fa5bfa8cd2706ee6d81e",
+          "bytes": 4718720,
+          "seconds": 3.8818273000069894,
+          "started_utc": "2026-12-08T02:09:09.597326+00:00",
+          "shape": [
+            24,
+            49152
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        }
+      },
+      "commands_from_checkout": [
+        "python -u research/prospective-audit/selfrun-common-input/capture.py teacher smol135 --registration 4e6784168d98e47911efd0a04fcf210fb7ee8355 --threads 4 --documents research/prospective-audit/selfrun-common-input/natural/panel2/documents.json --work ../selfrun-common-input/natural/panel2",
+        "python -u research/prospective-audit/selfrun-common-input/capture.py candidates smol135 --registration 4e6784168d98e47911efd0a04fcf210fb7ee8355 --threads 4 --documents research/prospective-audit/selfrun-common-input/natural/panel2/documents.json --work ../selfrun-common-input/natural/panel2 --candidate-sources ../selfrun-common-input/smol135-candidate-sources.json"
+      ]
+    },
+    "panel2/qwen05": {
+      "documents_sha256": "6a468ae9d7958737f2ddcd72b06645a0907c5a73b61adefdc9037733d4e6b2fc",
+      "rows_sha256": "bf35af67746c54f6e73999cbcddeb15a1c97e4718fd4825fdd6ae189f4dde47c",
+      "runtime_sha256": "003d86c9d40d9fb344d46de8265fd2ad64dbe2dd9e3661e1a0970e4c72675171",
+      "capture_manifest_sha256": "e57ffa35b93ec6cffa450e82d24c1955e75fac3119b2baf3e44a01d0f1518e4e",
+      "n_input_tokens_per_model": 1210,
+      "models": {
+        "teacher": {
+          "model_sha256": "f1ad9d1174ce6ab47b584d522634c47e411b75bffdffd9a4e106e21e882392e5",
+          "file": "teacher.npy",
+          "sha256": "2722241afcdfde8e63792ec67301bdfd8ebf8d5f5178cdd20bf04a6c567ea577",
+          "bytes": 14585984,
+          "seconds": 409.282505799958,
+          "started_utc": "2026-12-08T01:59:33.079944+00:00",
+          "shape": [
+            24,
+            151936
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        },
+        "early": {
+          "model_sha256": "1337668afae01e70c1d4ca6574d40fb67b42cb1711af7b0558877f92c30eb62a",
+          "file": "early.npy",
+          "sha256": "783386280ffc85dd1b4ea37d61af5f0f2b892285c9d5dd3e5ffd77ffb30bb4bf",
+          "bytes": 14585984,
+          "seconds": 15.085018999991007,
+          "started_utc": "2026-12-08T02:09:15.015140+00:00",
+          "shape": [
+            24,
+            151936
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        },
+        "middle": {
+          "model_sha256": "69ce693e9b91221a09dd1359dd77c325dc187296e1098b138d077398eaf323cb",
+          "file": "middle.npy",
+          "sha256": "da2058701f7a4ba524175795bcd69d68c73b798493eca6458308bd55215fad5c",
+          "bytes": 14585984,
+          "seconds": 16.941706800018437,
+          "started_utc": "2026-12-08T02:09:30.117797+00:00",
+          "shape": [
+            24,
+            151936
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        },
+        "late": {
+          "model_sha256": "e7ab609d3b268b67e5b38e4e2022bee4ec1248266990720725dde763ace362dc",
+          "file": "late.npy",
+          "sha256": "082db7d228d6cbc30c4514713823571dbcdb5bdb6fd080c665fe8360d8d03165",
+          "bytes": 14585984,
+          "seconds": 26.821922099974472,
+          "started_utc": "2026-12-08T02:09:47.089056+00:00",
+          "shape": [
+            24,
+            151936
+          ],
+          "dtype": "<f4",
+          "threads": 4
+        }
+      },
+      "commands_from_checkout": [
+        "python -u research/prospective-audit/selfrun-common-input/capture.py teacher qwen05 --registration 4e6784168d98e47911efd0a04fcf210fb7ee8355 --threads 4 --documents research/prospective-audit/selfrun-common-input/natural/panel2/documents.json --work ../selfrun-common-input/natural/panel2",
+        "python -u research/prospective-audit/selfrun-common-input/capture.py candidates qwen05 --registration 4e6784168d98e47911efd0a04fcf210fb7ee8355 --threads 4 --documents research/prospective-audit/selfrun-common-input/natural/panel2/documents.json --work ../selfrun-common-input/natural/panel2 --candidate-sources ../selfrun-common-input/qwen05-candidate-sources.json"
+      ]
+    }
+  }
+}

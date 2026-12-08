@@ -6,17 +6,17 @@
 \makeatletter
 \renewcommand{\Notice@String}{Anonymous research manuscript.}
 \makeatother
-\hypersetup{pdftitle={How Many Teacher-Cache Bits Certify a Quantization Choice?},pdfsubject={Research manuscript},pdfauthor={}}
+\hypersetup{pdftitle={What to Cache Before the Quantization Menu Arrives},pdfsubject={Research manuscript},pdfauthor={}}
 \newtheorem{thm}{Theorem}
 \newtheorem{prop}[thm]{Proposition}
 \newcommand{\E}{\mathbb E}
 \newcommand{\one}{\mathbf 1}
 \newcommand{\sm}{\operatorname{softmax}}
 \newcommand{\Hh}{\mathcal H}
-\icmltitlerunning{Certifying Quantization Choices from Teacher Caches}
+\icmltitlerunning{What to Cache Before the Quantization Menu Arrives}
 \begin{document}
 \twocolumn[
-\icmltitle{How Many Teacher-Cache Bits Certify a Quantization Choice?}
+\icmltitle{What to Cache Before the Quantization Menu Arrives}
 \begin{icmlauthorlist}
 \icmlauthor{Anonymous Authors}{anon}
 \end{icmlauthorlist}
@@ -40,6 +40,9 @@ OpenAI Codex agents contributed to research ideation, mathematical derivations, 
 \clearpage
 \appendix
 \onecolumn
+\section{The pre-menu query model}\label{app:prequery}
+\input{../research/prospective-audit/selfrun-common-input/census/query-advice}
+
 \section{Code ranges, rounding and byte costs}
 \input{../research/prospective-audit/native/certificate}
 \section{Enforcing a shared row maximum}\label{app:max}
@@ -56,5 +59,19 @@ OpenAI Codex agents contributed to research ideation, mathematical derivations, 
 \input{../research/prospective-audit/native/fullword/decision}
 \input{../research/prospective-audit/fixed-budget}
 \paragraph{Other event rates and failures.}
-At a fixed 512 MiB download budget on TinyLlama the initial six-file deployment comparison failed its tokenizer check. A pre-inference amendment kept five aligned files and all 96 articles. Across eight disjoint batches, the cheap action always met tolerance; all eight were certified, once at six, five times at eight and twice at twelve bits. The four Danube/OLMo primaries and the single correction among their 32 secondary windows are summarized in the main text. A separate prior LFM2 forecast that no more than 24 article reads would suffice failed. The artifact retains the original registrations, individual rows, outcomes and failed predictions in their initial form.
+At a fixed 512 MiB download budget on TinyLlama the initial six-file deployment comparison failed its tokenizer check. A pre-inference amendment kept five aligned files and all 96 articles. Across eight disjoint batches, the cheap action always met tolerance; all eight were certified, once at six, five times at eight and twice at twelve bits. The archived Danube and OLMo panels contain four primary decisions and one correction among 32 secondary windows. A separate prior LFM2 forecast that no more than 24 article reads would suffice failed. The artifact retains the original registrations, individual rows, outcomes and failed predictions in their initial form.
+\clearpage
+\twocolumn
+\section{Earlier numerical-interface experiments}
+\label{app:earlier-studies}
+The following studies compare numerical precision, future menu size and restrictions on the teacher output head. They use the panels and budgets stated separately for each experiment.
+\input{../research/prospective-audit/library-information/main}
+\input{../research/prospective-audit/native/fullword/panel-summary}
+\input{../research/prospective-audit/query-menus/main}
+\input{../research/prospective-audit/public-head/main}
+\input{../research/prospective-audit/head-conditioned/main}
+\input{../research/prospective-audit/reachability-followup/main}
+\input{../research/prospective-audit/publisher-transfer/outcomes}
+\input{../research/prospective-audit/sparse-identification/outcomes}
+\input{../research/prospective-audit/transport-trial/outcomes}
 \end{document}

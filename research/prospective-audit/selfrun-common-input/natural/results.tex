@@ -1,0 +1,18 @@
+\section{Does the selected file transfer to another text panel?}
+We reused the six initially drawn candidates on 12 prespecified Project Gutenberg works. A hash ordering picked two distinct narrative paragraphs of 50--110 words per book. Each panel used one paragraph from every book and the same two causal positions per paragraph. We registered the test after learning the designed-panel results, froze the natural text before model inference and froze all four packet decisions together before dense scoring.
+
+\begin{table}[t]
+\centering\small
+\caption{Transfer on two natural-text panels. The third column gives the excess teacher KL of keeping the old winner (late for Smol, middle for Qwen), in nats per position. The fourth indicates whether the 8-bit pairwise and anchored readers certified the KL winner. The final column minimizes observed next-token NLL.}\label{tab:transfer-natural}
+\begin{tabular}{lcccc}\toprule
+Panel&KL best&Old excess&Cert.&NLL best\\\midrule
+1 Smol&late&0.00000&yes&middle\\
+1 Qwen&early&0.00412&no&middle\\
+2 Smol&early&0.00116&no&middle\\
+2 Qwen&early&0.02918&yes&early\\
+\bottomrule\end{tabular}
+\end{table}
+
+We predicted that the old winner would remain adequate on at least three of the four menus. It did so on only one. The 8-bit midpoint selected the exact winner in all four, as predicted. The cheaper qeval record at the 4-bit ceiling already did the same. The 4-bit midpoint selected only two. The preregistered certificate coverage target was two of four; pairing and the anchored midpoint reached two, and separate intervals reached zero. Across the 48 passage--family menus, pairing certified 40, all correct, and separate intervals certified two. Both 8-bit point readers picked all 48 exact winners.
+
+Resampling the twelve books together across both panels and model families left the old winner's Qwen panel~2 excess above zero (paired percentile 95\% interval \(0.01363\) to \(0.04401\)). The other two positive fixed-panel excesses had intervals crossing zero. These intervals keep the two compared actions fixed. The panels reuse books, weights and menus. The dense diagnostics also tested a different target: the file closest to the teacher minimized empirical next-token NLL on only one of four primary menus and 19 of 48 passage--family menus.

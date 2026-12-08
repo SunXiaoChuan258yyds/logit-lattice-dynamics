@@ -1,0 +1,139 @@
+\paragraph{Advice and pre-menu loss queries.}
+There are $G\ge2$ disjoint classes with $n_g\ge1$ candidates each,
+$N=\sum_g n_g$, and $d=N-G\ge1$. A menu contains one candidate
+from each class. Before seeing the menu, a reader receives $b$ fixed
+bits from a deterministic writer who knows the teacher. It may then query the exact
+teacher KL of up to $t$ individual candidates, adaptively. At decision
+time its information consists of this transcript, the public candidate
+system, the menu and independent random coins. The query protocol
+conveys no information through timing or other channels.
+
+There is a single fixed candidate system and a family of $2^d$ teachers
+for which the following assertions hold. On $d$ specified menus,
+deterministic regret at most $\gamma$ for every teacher and every menu
+is possible exactly when $b+t\ge d$. Write $s=\min(t,d)$,
+$k=d-s$ and $V(k,r)=\sum_{j=0}^{\min(k,r)}\binom kj$. If at most
+$r$ of these menus may incur regret above $\gamma$ for each teacher,
+necessarily
+\[
+  2^b V(k,r)\ \ge\ 2^k
+  \qquad(0\le r\le d).
+\]
+For a uniform teacher and a uniformly chosen one of these $d$ menus,
+let $D$ be expected regret divided by the prescribed gap $\Delta>2\gamma$,
+including reader randomization. For $k>0$,
+\[
+ b\ \ge\ k\bigl[1-h_2\bigl(\min\{1/2,dD/k\}\bigr)\bigr],
+\]
+where $h_2$ is binary entropy in bits. With $b=0$ the finite optimum
+is $D=k/(2d)$, also valid at $k=0$.
+The counting and entropy bounds use standard random-access
+arguments \citep{nayak1999randomaccess}. The construction below realizes
+their limited-information queries as exact forward KLs for the same
+teacher and a fixed catalog.
+
+\emph{Proof.}
+Give each candidate $i$ its own three tokens. Each teacher assigns
+the probabilities $(1,2,3)/(6N)$ in some order within each triple.
+The total mass is one and $\sum_v p_v\log p_v$ is constant.
+Candidate $i$ puts logit $\beta=6N\Delta$ on its first token and
+zero on the other $3N-1$ tokens. Its loss is
+\[
+ D(p\Vert q_i)=
+ \sum_v p_v\log p_v + \log(3N-1+e^\beta)-\beta p_{i,1}.
+\]
+In each class designate one anchor with middle probability on its
+first token. The other $d$ candidates independently use low or high
+first-token probability according to a bit $X_i$; fix a compatible
+permutation of the other two probabilities in each case. The query
+of an anchor has a constant answer. Any other query reveals precisely
+the requested bit. The menu for bit $i$ contains $i$ and the anchors of
+all other classes. Choosing $i$ predicts high and choosing any anchor
+predicts low. Each wrong prediction incurs regret $\Delta$.
+
+Fix all independent reader coins $R$, including the coins for responding
+to each possible menu. Simulate repeated queries from their previous
+answers and anchor queries from their known constants. Complete each
+path to exactly $s$ distinct queried bits, predicting those bits
+correctly. These changes can only lower error. Given the advice and
+earlier answers, the next index is determined. For each advice value
+the augmented tree has at most $2^s$ leaves. Each leaf fixes the
+queried coordinates and their values; its predictions on the other
+$k$ coordinates cover at most $V(k,r)$ teachers within $r$ errors.
+Covering all $2^d$ teachers proves the counting bound. At $r=0$,
+it gives $b+t\ge d$. Conversely, send $\min(b,d)$ teacher bits and
+query the remainder whenever $b+t\ge d$.
+
+Let $T$ include the advice and the $s$ binary replies. For the uniform
+teacher $X$, $H(X\mid T,R)\ge d-b-s=k-b$. On each transcript order the
+$k$ unqueried coordinates by their public IDs. The corresponding error
+vector $E\in\{0,1\}^k$ alone, together with $T,R$, recovers $X$.
+If $w=\mathbb E\sum_j E_j$, then $w\le dD$. Conditional entropy,
+subadditivity and concavity yield
+\[
+ k-b\ \le\ H(X\mid T,R)\ \le\ H(E)
+     \ \le\ \sum_{j=1}^k h_2(\Pr(E_j=1))
+     \ \le\ k h_2(w/k).
+\]
+For $dD/k\le1/2$, monotonicity yields the bound; otherwise its
+right side is zero. With no advice, querying fixed $s$ bits and
+guessing zero on the other $k$ attains $k/(2d)$.
+
+The asymptotic expression recovers the binary observe-or-skip
+rate--distortion formula \citep[Eq.~(37)]{permuter2011side}.
+Here the finite-block converse allows adaptive exact-KL queries.
+For $d\to\infty$, suppose $s/d\to\tau$ and $b/d\to R_0$.
+For $0\le\tau<1$ the minimum normalized expected regret converges to
+\[
+ (1-\tau)\,h_2^{-1}\!\left(\max\{0,1-R_0/(1-\tau)\}\right),
+\]
+where the inverse takes values in $[0,1/2]$. It converges to zero
+when $\tau=1$. To attain the bound, fix the $s$ probes and encode the
+other $k$ bits by the nearest of $2^b$ codewords. For independent
+uniform codewords the probability of missing the Hamming ball of
+radius $\lfloor\delta k\rfloor$ about a given string is
+$(1-2^{-k}V(k,\lfloor\delta k\rfloor))^{2^b}$.
+For $0<\delta<1/2$, Stirling's formula gives
+$k^{-1}\log_2 V(k,\lfloor\delta k\rfloor)\to h_2(\delta)$.
+Thus the miss probability tends to zero if
+$R_0/(1-\tau)>1-h_2(\delta)$. Averaging over codebooks yields a
+deterministic codebook with mean relative distortion on the $k$ bits
+at most $\delta+o(1)$. Letting $\delta$ decrease to the inverse-entropy
+value proves attainability at positive rates. At zero rate a single
+constant codeword attains distortion $1/2$ on the unqueried bits.
+
+\paragraph{Coverage without advice.}
+Keep the same fixed candidate system and allow the first-token
+probability of \emph{every} candidate, including the former anchors,
+to be independently low, middle or high. With no advice and at most
+$B$ pre-menu queries, the optimal worst-teacher fraction of uniformly
+weighted menus on which an action can be certified against every
+teacher compatible with the transcript is
+\[
+ \max_{\substack{0\le k_g\le n_g,\ k_g\in\mathbb Z\\
+                   \sum_g k_g\le B}}
+       \prod_{g=1}^G \frac{k_g}{n_g}.
+\]
+Indeed, consider the teacher with all middle probabilities. If a
+menu contains an unqueried candidate $i$, changing only its triple
+keeps the transcript unchanged, including all adaptive queries.
+Put its first-token probability high in one completion and low in the
+other, leaving all other first tokens middle. In the first completion
+the sole winner is $i$; in the second every other menu member beats
+$i$ by $\Delta$. A randomized action choosing $i$ with probability
+$a$ incurs regret $(1-a)\Delta$ or $a\Delta$, so one completion
+exceeds $\gamma$. On this transcript, only fully queried menus can
+be certified. If the numbers of distinct queried candidates per class
+are $k_g$, their fraction is $\prod_g k_g/n_g$. The bound holds
+conditional on any preprocessing coins. Querying fixed subsets with
+maximizing sizes and releasing the exact winner on every fully queried
+menu attains it for every teacher. The formula concerns queries made
+before the menu is known. For example, once a binary star menu is
+specified, a single query of its named nonanchor suffices.
+
+\paragraph{Design under known demand.}
+Let \(\pi\) be any public distribution on menus, independent of the teacher and reader randomness. Continue to impose a hard pre-menu query budget \(B\), no advice, and a guarantee valid for every completion of the realized transcript. Write \(E_S=\{M:M\subseteq S\}\). The same all-middle transcript shows that the exact optimal worst-teacher coverage is \(V(\pi)=\max_{|S|\le B}\pi(E_S)\). For any fixed realization of the reader's coins the all-middle teacher disallows every other menu. A fixed maximizing \(S\) certifies its contained menus for every teacher. This argument covers nonuniform and correlated demand, including zero-probability menus.
+
+For independent classes, sort the within-class probabilities \(w_{g1}\ge w_{g2}\ge\cdots\), and set \(P_g(k)=\sum_{i\le k}w_{gi}\). The best allocation of given sizes \(k_g\) covers \(\prod_gP_g(k_g)\). If \(B<G\), the optimum is zero. Otherwise give each class its top file and repeatedly take the largest available log increment \(\log(1+w_{g,k+1}/P_g(k))\) until the budget or the catalogue is exhausted. Each class has nonincreasing increments. Selecting the globally largest remaining increments is feasible with prefix-respecting ties and maximizes their sum. This is discrete marginal allocation \citep{fox1966discrete}.
+
+For two correlated classes, take \(\pi\) uniform on the nonempty edge set of an explicitly given simple bipartite graph. With budget \(2k\), a selected set covers at most \(k^2\) edges since its left/right sizes sum to at most \(2k\). Equality forces \(k\) left and \(k\) right vertices and all possible edges between them. Deciding whether \(V(\pi)\ge k^2/|E|\) is therefore NP-complete by balanced biclique \citep[p.~446]{johnson1987biclique}; a selected set verifies the threshold in polynomial time. This is hardness of exact budget design for this family of normalized KL queries. For any public product approximation \(\nu\) with \(\|\pi-\nu\|_{\rm TV}\le\epsilon\), using its greedy solution \(S_\nu\) under the true demand loses at most \(2\epsilon\) coverage: apply the event-wise total variation bound to \(E_{S_\pi}\) and \(E_{S_\nu}\), and use optimality under \(\nu\).

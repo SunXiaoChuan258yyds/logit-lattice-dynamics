@@ -1,0 +1,32 @@
+\section{The menu, the generator and the cost of knowing both}
+Suppose each purchase will select one file from each of \(G\) labelled classes. The writer knows the classes, but the menu arrives after its message. Three distinct costs are relevant. The writer may score every possible file against the teacher before sending anything. The buyer may pay for a limited number of exact loss evaluations before the menu arrives. A numerical-cache writer may instead make a single teacher pass without evaluating any candidate. The following comparisons specify which work is charged.
+
+\paragraph{A sharp fixed-length catalogue message.}
+For class sizes \(n=(n_1,\ldots,n_G)\), let \(F(n)\) count the different exact-winner tables that strict orders on the files induce on the product of the classes. Set \(F(n)=1\) if a class is empty. Otherwise
+\[
+ F(n)=\sum_{g=1}^G\sum_{s=1}^{n_g}(-1)^{s-1}
+               {n_g\choose s}F(n-se_g).
+\]
+To see this, mark every file winning all menus in which it appears. A strictly best file is marked. Marked files from different classes would have to beat each other. Marking a specified nonempty subset of one class therefore leaves precisely a winner table for the remaining files: place the marked subset first and realize any remaining table. Inclusion--exclusion gives the recurrence. These tables are acyclic headings of a hypergraph with one edge per possible menu; the general orientation count is classical \citep[Thm.~21]{rehberg2022headings}. Here the product structure gives a short enumerative encoder. The first run of files from the same class in a strict order is exactly the set of marked files. Encode that unordered set, remove it, and continue until one class is empty.
+
+An informed writer requires \(\lceil\log_2F(n)\rceil\) bits in the worst case over strict orders. The upper bound applies to any fixed collection of files, with deterministic tie breaking. For sharpness under KL loss, give file \(i\) logit \(\beta\) on token \(i\) and zero elsewhere. For any ordering of \(N\) files, assign the successive tokens masses \(2N,2(N-1),\ldots,2\), divided by \(N(N+1)\). File \(i\)'s loss is a common constant minus \(\beta p_i\). Choosing \(\beta>\gamma N(N+1)\) separates successive losses by more than \(2\gamma\). Two distinct tables now require different pre-menu messages, even if the decoder may randomize and its expected regret is bounded by \(\gamma\) on each menu. The adversarial teachers witness a class-wide lower bound. The empirical files need only satisfy the upper bound.
+
+\paragraph{A few exact candidate evaluations.}
+Suppose the writer sends \(b\) teacher-dependent bits and the buyer can acquire \(t\) exact single-file KL values \emph{before} learning the menu. There is one public candidate system with \(d=\sum_g(n_g-1)\) independent binary comparisons for which zero material errors on all comparisons are possible exactly when \(b+t\ge d\). The real answers carry just one bit apiece in this construction: each file has a private three-token block, all teachers permute the same masses within each block, and all candidate softmax normalizers agree. The KL to a queried file reveals only its private bit. For \(m=d-\min(t,d)>0\), a depth-\(t\) query leaf fixes the observed coordinates, even if their identities depend on the advice. Project the leaf onto its \(m\) remaining coordinates. To miss at most \(r\) star menus on any teacher, the advice must satisfy
+\[
+    2^b\sum_{j=0}^{\min(r,m)}{m\choose j}\ge 2^m .
+\]
+With no advice, every unqueried bit is still fair. On the uniform teacher and a uniform star menu the exact optimal expected regret is \(\Delta m/(2d)\), where \(\Delta>2\gamma\) is the loss of a wrong action. More generally, at asymptotic query fraction \(\tau=t/d<1\) and advice rate \(R=b/d\), the optimal expected regret tends to
+\[
+ \Delta(1-\tau) h_2^{-1}\!\left(\left[1-\frac{R}{1-\tau}\right]_+\right),
+\]
+where the inverse binary entropy takes values in \([0,1/2]\). This recovers the observe-or-skip curve of \citet[Eq.~(37)]{permuter2011side}. Appendix~\ref{app:prequery} proves the exact-KL reduction and the finite adaptive converse. This is an oracle statement. It places no restriction on a reader that can rerun the teacher for free.
+
+With no message and \(B\) pre-menu queries, the exact worst-teacher fraction of uniformly drawn product menus on which a reader can give a certificate in a three-level version of the same system is
+\[
+ \max_{\substack{0\le k_g\le n_g,\ k_g\in\mathbb Z\\\sum_g k_g\le B}}
+               \prod_g\frac{k_g}{n_g}.
+\]
+The least favourable teacher gives the middle answer to every query. One unqueried menu member can move alone above or below all others while keeping every purchased answer fixed. Querying a fixed selection and answering the wholly queried menus attains the bound. For three classes of size seven (five), even querying every file except one covers at most \(6/7\) (\(4/5\)) on this transcript. Yet a writer that has already ranked all files can encode every one of the 343 (125) exact winners in eight (five) bytes. Claiming eight bytes as an end-to-end acquisition cost would omit 21 (15) candidate evaluations on the panel.
+
+For a known distribution of menus, the same worst teacher makes the query design problem exact. Independent draws within the classes give a greedy optimum. Correlations between just two classes make the exact threshold problem NP-complete when the query budget is part of the input. Appendix~\ref{app:prequery} gives the reduction and a bound for approximately independent demand.

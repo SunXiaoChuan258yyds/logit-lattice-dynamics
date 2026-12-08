@@ -1,4 +1,6 @@
 \section{What the evaluator needs to decide}
+A lab has finished evaluating a reference language model. Months later a buyer must choose between equal-size quantizations of that model. The lab can archive numerical predictions for future files, or spend candidate inference in advance to record which files win. The two policies charge different parties at different times. We ask how many pre-menu bits and candidate evaluations suffice, and measure what the resulting guarantees buy when a strong point estimator is already available.
+
 At a fixed context, let \(p=\mathrm{softmax}(z)\) be the teacher distribution
 and let \(q_a=\mathrm{softmax}(v_a)\) denote a deployed quantization.
 The evaluator has all candidate logits and a compressed teacher record.
@@ -10,7 +12,7 @@ A point reader fills in missing probabilities and ranks the resulting scores.
 A certificate answers a different operational question. If a second evaluator
 obtained the original teacher rows, could it demonstrate that the chosen file
 missed the tolerance? Here the tolerance is \(10^{-4}\) nat per predicted token.
-For the fixed-weight stress test we keep the candidate input and rows public and permit a hidden continuous change to the teacher's last input embedding. The byte reader receives the same observations under the two teacher inputs. A separate control recomputes all candidates on those inputs. The ordinary shared-token protocol fixes the prompt for all models and defines the empirical comparisons.
+The primary experiments give teacher and candidates identical discrete inputs. Appendix~\ref{app:soft} separately varies one continuous teacher input while fixing the observed candidate rows.
 
 The difference of two forward divergences has no teacher entropy term:
 \begin{equation}
