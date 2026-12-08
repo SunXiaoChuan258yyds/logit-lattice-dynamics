@@ -53,7 +53,7 @@ def verify_seals(source):
         for t in load(HERE/(fname+".json"))["trials"]:
             for i,read,e in t["records"]:
                 assert data[i][1]==e
-                assert (496648 if t["stock"]=="native" else data[i][0])==read
+                assert (496648 if t["stock"] in ("native","full-with-native-probes") else data[i][0])==read
     assert len(dev)==32640 and len(tt)==25500
     pf,pe=new["charged_scans"]["full"],new["charged_scans"]["effective"]
     assert len(pf)==14 and all(x[1]==new["F"] for x in pf)

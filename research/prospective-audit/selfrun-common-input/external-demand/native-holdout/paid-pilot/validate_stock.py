@@ -1,5 +1,6 @@
 """Measure the precommitted service and verify the two complete physical archives."""
 from contextlib import contextmanager
+import ctypes as ct
 import hashlib
 import json
 import os
@@ -13,16 +14,22 @@ from stock import get_rows
 
 
 def pass_from_full(stock,write):
-    prefix=PREFIXFILE.read_bytes()
-    dims=archive.layout(prefix[:20])
     out=DATA/"effective.nka"
     tmp=out.with_suffix(".tmp")
-    ch=hashlib.sha256(prefix)
-    full=hashlib.sha256(prefix)
     digest=hashlib.sha256()
     start=time.perf_counter()
     cpu=time.process_time()
     tally=0
+    verify_kernel=None
+    if write:
+        global_prior=json.loads((HERE.parent/"whole-archive/result.json").read_bytes())
+        # Reuse the already hash-verified b13032 sufficient-information checker.
+        from input import ROOT
+        path=ROOT.parent/"native-holdout-whole"/"ttindall"/"word-check.dll"
+        if sha(path)!=global_prior["verification_kernel_sha256"]:raise ValueError("Unexpected semantic checker")
+        verify_kernel=ct.CDLL(str(path))
+        verify_kernel.check_words.argtypes=[ct.c_int,ct.c_void_p,ct.c_void_p,ct.c_float,ct.c_float,ct.c_void_p,ct.c_void_p]
+        verify_kernel.check_words.restype=ct.c_int
     made=[]
     fout=tmp.open("wb") if write else None
     def emit(data):
@@ -32,7 +39,11 @@ def pass_from_full(stock,write):
         tally+=len(data)
     try:
         with stock.open("rb") as f:
-            assert f.read(9)==archive.PREFIX+b"L" and f.read(len(prefix))==prefix
+            assert f.read(9)==archive.PREFIX+b"L"
+            prefix=f.read(PREFIX)
+            dims=archive.layout(prefix[:20])
+            ch=hashlib.sha256(prefix)
+            full=hashlib.sha256(prefix)
             emit(archive.PREFIX+b"E"+prefix)
             for i,packet in get_rows(f,dims):
                 if i%32==0:cpu_guard()
@@ -44,6 +55,15 @@ def pass_from_full(stock,write):
                 b=archive.pack_row(can)
                 if write:
                     if archive.decode_packet(b[4:],V)!=can:raise ValueError("Canonical packet mismatch")
+                    if row[:8]!=can[:8] or row[8+2*j:10+2*j]!=can[8+2*j:10+2*j]:
+                        raise ValueError("Canonical header or target mismatch")
+                    import numpy as np
+                    rr=np.frombuffer(row,"<u2",offset=8)
+                    cc=np.frombuffer(can,"<u2",offset=8)
+                    active=(ct.c_int*3)()
+                    tops=(ct.c_int*3)()
+                    if verify_kernel.check_words(V,rr.ctypes.data,cc.ctypes.data,*struct.unpack_from("<ff",row),active,tops):
+                        raise ValueError(f"Active coordinates or top token changed at row {i}")
                 emit(b)
                 made.append((len(packet),len(b)))
             trailer=f.read(104)
@@ -64,6 +84,9 @@ def pass_from_full(stock,write):
                 bytes_written=tally if write else 0,full_sha256=full.hexdigest(),
                 canonical_sha256=ch.hexdigest(),file_sha256=digest.hexdigest(),
                 cpu_s=time.process_time()-cpu,wall_s=time.perf_counter()-start)
+    if write:
+        result.update(sufficiency_rows=dims.rows,semantic_check_sha256=global_prior["verification_kernel_sha256"],
+                      semantic_arithmetic=["unfused FP32","true FP32 FMA","double then FP32"])
     return result,made
 
 

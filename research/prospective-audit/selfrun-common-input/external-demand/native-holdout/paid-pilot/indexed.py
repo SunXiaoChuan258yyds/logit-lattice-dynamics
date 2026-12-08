@@ -2,7 +2,7 @@
 import json
 import time
 from input import DATA,HERE,ROOT,event,put,sha
-from pilot_eval import bind,make_index,structural,trial
+from pilot_eval import bind,make_index,raw_uniform_comparator,structural,trial
 
 
 def seal(label="devvexus"):
@@ -24,6 +24,8 @@ def seal(label="devvexus"):
         for k in ((14,3) if label=="devvexus" else (3,2)):
             for m in ("certificate","mean32"):
                 rs.append(trial(label,storage,k,m,stock,directory,creation))
+    if label=="devvexus":
+        for k in (14,3):rs.append(raw_uniform_comparator(k))
     p=HERE/(label+"-indexed-seal.json")
     put(p,dict(source_sha256=identity,physical_directory_sha256=sha(index),trials=rs,
                shared=structural(stock.stat().st_size),directory_generation=rebuilt,

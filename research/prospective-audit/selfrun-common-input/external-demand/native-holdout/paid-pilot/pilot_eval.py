@@ -131,6 +131,27 @@ def raw_seal():
     event("raw_decision_sealed",file_sha256=sha(output))
 
 
+def raw_uniform_comparator(k):
+    """Same registered SRS, funded raw fixed-width row access for an existing F owner."""
+    size=json.loads((DATA/"stock.json").read_bytes())["bytes"]
+    prefix=PREFIXFILE.read_bytes()
+    dims=archive.layout(prefix[:20])
+    order=json.loads((HERE/"order.json").read_bytes())["devvexus"][:32]
+    start=time.perf_counter()
+    cput=time.process_time()
+    records=[]
+    for i in order:
+        blob=sample_path(i).read_bytes()
+        t=target(prefix,dims,i)
+        r,_=archive.retained(blob,t,dims.vocab)
+        records.append([i,len(blob),len(archive.pack_row(r))])
+    dec=choose(((e,read) for _,read,e in records),size,dims.rows,9+len(prefix)+104,
+               dims.row_size+5,k,len(prefix),"mean32")
+    return dict(label="devvexus",stock="full-with-native-probes",K=k,method="mean32",Q=size,
+                setup_bytes=len(prefix),records=records,index_build=None,
+                cpu_s=time.process_time()-cput,wall_s=time.perf_counter()-start,decision=dec)
+
+
 if __name__=="__main__":
     bind()
     raw_seal()
