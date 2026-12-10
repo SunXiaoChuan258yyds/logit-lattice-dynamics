@@ -1,0 +1,117 @@
+\begin{abstract}
+\loc{A model evaluator can find a near-best file in every pair and still have no safe recommendation when a third file is offered. We characterize such failures by directed cycles. For deterministic choice, a single two-dimensional softmax head admits minimal failing menus of every odd size at least three. For randomized choice, every failure has a witness of at most \(d+1\) files when the loss table has effective dimension \(d\), and the bound is sharp. We exhibit the distinction in released Qwen files. All fifteen pairs pass at .0114 nat on one text, a triple requires .012759 nat, and a lottery on that triple achieves .006854 nat. A complementary certificate proves pairwise sufficiency at every tolerance for all 65,535 submenus of a published three-corpus comparison. The census identifies the text units and tolerance intervals on which the two audits disagree.}
+{评测者可能在每一对模型文件中都能选出足够好的一个，但加入第三个文件后，反而没有对所有可能参考模型都合格的选择。本文用有向环刻画这种失败。要求固定选一个文件时，同一个二维 softmax 输出头可以产生任意奇数规模（至少三项）的最小失败菜单。允许随机选择时，若损失表的有效维数为 \(d\)，每次失败都可由至多 \(d+1\) 个文件见证，且该界可达。在公开的 Qwen 文件上，同一段文本的全部十五对都通过了 .0114 nat 的容差，一个三元菜单却至少需要 .012759 nat。对这三项作随机选择，最坏期望超额仅为 .006854 nat。作为互补结果，我们证明，在一份公开的三语料比较中，对全部 65,535 个非空子菜单及任意容差，两两通过都足以保证整组通过。目录普查给出了两种审计结果发生分歧的文本单位与容差区间。}
+\end{abstract}
+
+\section{\loc{A model choice that passes every pair}{每一对都通过，为何仍选不出一个模型？}}
+\loc{A benchmark records how several quantized files behave on the same text. Later, a user offers a shortlist and wants one file whose loss is close to the best available for every reference consistent with the record. A different file may qualify in each pair. What can the evaluator infer when the user offers three files together?}
+{评测方在同一段文本上记录若干量化模型文件的表现。随后，用户提交一个候选名单，希望选出的文件在每个与记录相容的参考模型下都接近名单中最好的文件。每一对候选可能各有自己的合格者。当用户一次提供三个文件时，评测方能据此保证什么？}
+
+\loc{Table~\ref{tab:qwen} gives an example from six Qwen3.5-0.8B releases. After the same 128 input tokens of an Austrian speech in GUM \citep{zeldes2017gum}, three Q4\_K\_M files are offered. Their publishers or variants are Artemis (\(A\)), mradermacher importance-matrix (\(I\)) and mradermacher static (\(S\)). The evaluator knows only that the reference is one of three other releases. Each entry measures excess loss over the best of the three candidates for its row. Native scores use natural logarithms, with smaller values preferred.}
+{表~\ref{tab:qwen} 给出六份公开 Qwen3.5-0.8B 文件中的一个例子。模型读入 GUM 语料\citep{zeldes2017gum}一篇奥地利演说的相同 128 个词元。可供选择的是三份 Q4\_K\_M 文件，分别为 Artemis（\(A\)）、mradermacher 的重要性矩阵量化版（\(I\)）和静态量化版（\(S\)）。评测者只知道参考模型来自另外三份文件中的一份。每个数值是该行相对于三项候选中最佳者的超额损失。原生评分以自然对数计算，越低越好。}
+
+\begin{center}
+\begin{minipage}{\linewidth}
+\captionof{table}{\loc{Excess loss on one next-token position in the GUM speech (nat). Each row uses its own best file.}{GUM 演说中一个下词预测位置的超额损失（nat）。每一行都以本行最佳文件为基准。}}\label{tab:qwen}
+\centering\small
+\begin{tabular}{lrrr}\toprule
+\loc{Reference}{参考模型} & \(A\) & \(I\) & \(S\)\\\midrule
+BF16 & 0 & .013944 & .006052\\
+Romarchive & .012759 & .010030 & 0\\
+Unsloth & .005218 & 0 & .013610\\\bottomrule
+\end{tabular}
+\end{minipage}
+\end{center}
+
+\loc{Set the tolerance to .0114 nat. For the pair \(A,S\), choose \(S\). Its largest disadvantage is against Unsloth and equals \(.013610-.005218=.008392\). The subtraction matters because \(I\), Unsloth's favorite, is absent. For \(A,I\) choose \(A\) (.005218), and for \(I,S\) choose \(I\) (.010030). Now offer all three. The worst excesses of \(A,I,S\) are .012759, .013944 and .013610. Every column exceeds the tolerance. In fact, all fifteen pairs drawn from the six releases pass.}
+{取容差 .0114 nat。在 \(A,S\) 中选择 \(S\)，它最大的劣势出现在 Unsloth 行，差值为 \(.013610-.005218=.008392\)。这里必须重新相减，因为该行最偏好的 \(I\) 没有入选。在 \(A,I\) 中选 \(A\)（.005218），在 \(I,S\) 中选 \(I\)（.010030）。现在同时提供三项，\(A,I,S\) 的最坏超额分别为 .012759、.013944 和 .013610，每一列都超过容差。实际上，从完整六文件目录中取出的十五对全部通过。}
+
+\loc{There are two ways an audit can end. A short list of files and rejecting references can exhibit a missed failure. Alternatively, the structure of a measured table can certify that pairs are sufficient throughout that catalogue. We derive both outcomes and distinguish the contract for installing a single file from a guarantee on expected loss under a draw.}
+{审计可以得到两类有据可查的结论。一小组文件及否决各文件的参考模型可以证明两两测试存在遗漏；实测损失表的结构也可以证明，两两测试对整个目录都已充分。下文推导两种结论，并区分安装一个固定文件与按概率抽选文件时的验收要求。}
+
+\section{\loc{Which menus must be tested?}{需要检查多大的候选组合？}}
+\loc{Let \(L_t(a)\) be the loss of file \(a\) in state \(t\). A cell \(C\) lists reference identities indistinguishable to the evaluator. A menu \(D\) is a nonempty subset of candidate files. For disjoint pools, \(T_D=C\). In the non-self service a file offered as a candidate is excluded as a reference, so \(T_D=C\setminus D\). For one known teacher a state can instead index a possible workload. Write \(e_t(a,D)=L_t(a)-\min_{b\in D}L_t(b)\). For a fixed choice and a lottery respectively the two values are}
+{设 \(L_t(a)\) 是状态 \(t\) 下选择文件 \(a\) 的损失。集合 \(C\) 列出评测者无法区分的参考身份。菜单 \(D\) 是候选文件的一个非空子集。参考与候选来自不相交的集合时，令 \(T_D=C\)。如果候选不能同时作为自身的参考，则 \(T_D=C\setminus D\)。教师已知时，状态也可代表一种可能的工作负载。记 \(e_t(a,D)=L_t(a)-\min_{b\in D}L_t(b)\)。固定选择与随机选择的最坏超额分别为}
+\begin{align}
+ r(D)&=\min_{a\in D}\max_{t\in T_D} e_t(a,D),\label{eq:r}\\
+ r_{\rm mix}(D)&=\min_{q\in\Delta(D)}\max_{t\in T_D}
+                     \sum_{a\in D}q_a e_t(a,D).\label{eq:mix}
+\end{align}
+\loc{Here \(\Delta(D)\) is the probability simplex. An empty compatible set imposes no constraint and has value zero. Passing means value at most \(\gamma\ge0\). Randomization takes place after the menu arrives, with the expectation evaluated separately for every possible state. A single draw can exceed the tolerance.}
+{其中 \(\Delta(D)\) 是 \(D\) 上的概率分布集合。若没有相容状态，约束为空，值记为零。通过指相应值至多为 \(\gamma\ge0\)。随机选择发生在收到菜单后，对每个可能状态分别考核期望损失。单次抽中的文件仍可能超出容差。}
+
+\begin{thm}[\loc{Deterministic witnesses}{确定性选择的失败见证}]\label{th:det}
+\loc{Every failing menu contains a directed cycle whose edges are witnessed by distinct compatible states. An edge \(a\to b\) witnessed by \(t\) means \(L_t(a)>L_t(b)+\gamma\). The vertices of such a cycle alone form a failing menu when its witnesses remain eligible. With one shared pool of \(n\) identities, tests up to size \(\lfloor n/2\rfloor\) suffice.}
+{每个失败菜单都包含一个有向环，环上各边由互异的相容状态见证。若 \(L_t(a)>L_t(b)+\gamma\)，则状态 \(t\) 见证边 \(a\to b\)。若只保留环上顶点后这些状态仍然相容，则这些顶点本身构成失败菜单。若参考与候选共享 \(n\) 个身份且排除自身，只要检查至多 \(\lfloor n/2\rfloor\) 项的菜单。}
+\end{thm}
+\begin{prop}[\loc{Shared softmax head}{共享 softmax 输出头}]\label{th:plane}
+\loc{For dense forward KL at a single position, if candidate logits lie on an affine line, pair tests suffice at every tolerance. On one shared two-dimensional softmax head, for each odd \(h\ge3\) and \(\gamma>0\) there are \(h\) teachers and \(h\) distinct candidate identities for which every proper submenu passes and the full menu fails. At \(\gamma=0\) pairs suffice for any real loss table.}
+{对单个位置的全词表前向 KL 散度，若候选 logits 位于同一仿射直线上，则任意容差下两两测试都充分。在同一个二维 softmax 输出头上，对每个奇数 \(h\ge3\) 与每个 \(\gamma>0\)，都存在 \(h\) 个教师及与其分开的 \(h\) 个候选，使每个非空真子菜单通过而完整菜单失败。若 \(\gamma=0\)，则对任意实值损失表，两两测试都充分。}
+\end{prop}
+
+\begin{thm}[\loc{Randomized witnesses}{随机选择的失败见证}]\label{th:mix}
+\loc{Suppose \(L_t(a)=c_t+G_a-m_t^\top\theta_a\), where \(m_t,\theta_a\in\mathbb R^d\). Every menu that fails in expected excess contains a submenu of at most \(d+1\) files with at least the same minimax expected excess. This bound is attained for every \(d\ge1\) at a single softmax position.}
+{设 \(L_t(a)=c_t+G_a-m_t^\top\theta_a\)，其中 \(m_t,\theta_a\in\mathbb R^d\)。每个未通过期望超额要求的菜单都包含一个至多 \(d+1\) 项的子菜单，其极小极大期望超额至少与原菜单一样大。对任意 \(d\ge1\)，单个 softmax 位置就能达到此界。}
+\end{thm}
+\loc{For a complete finite table, \(d\) can be taken as the rank after subtracting one reference row and one candidate column and adding back their intersection. This dimension describes scored comparisons. We make no low-rank assumption for the Transformer catalogues. Appendix~\ref{app:proof} proves the three results.}
+{对完整的有限损失表，用各元素减去对应的基准行、基准列元素，再加回二者交点，其秩即可取作 \(d\)。这一维数描述的是评分比较本身。实测 Transformer 目录无需满足低秩假设。三项结论的证明见附录~\ref{app:proof}。}
+
+
+\section{\loc{Auditing measured loss tables}{对实测损失表进行审计}}
+\loc{For a fixed text and cell let \(B\) be the largest deterministic value over pairs in the catalogue and \(F\) the largest over all allowed menus. All pairs pass while some menu fails precisely on \([B,F)\). We enumerate a second, local question separately: a triple can be harder than its own pairs even if a different pair fails elsewhere. The five catalogue counts in Table~\ref{tab:census} use the first criterion.}
+{固定一段文本和一个参考集合，令 \(B\) 为目录中所有二元菜单的最大确定性超额，\(F\) 为全部允许菜单的最大值。所有对都通过而有菜单失败的容差恰好构成 \([B,F)\)。另一个局部问题需单独计数：某个三元组可能比它自己的三个子对更难，但目录里还有另一对也失败了。表~\ref{tab:census} 的五组统计采用前一个全目录标准。}
+
+\begin{table*}[t]\centering\small
+\caption{\loc{Units with a nonempty catalogue-wide interval and the widest observed interval (nat). The first four rows enumerate every nonempty reference cell. The last uses one cell containing all eight identities.}{存在非空全目录区间的单位数，以及各目录最宽的实测区间（nat）。前四行枚举全部非空参考集合，最后一行采用包含八个身份的一个集合。}}\label{tab:census}
+\begin{tabular}{llrl}\toprule
+\loc{Catalogue}{目录} & \loc{Evaluation unit}{评测单位} & \(F>B\) & \loc{Example \([B,F)\)}{区间示例 \([B,F)\)}\\\midrule
+Qwen3.5-4B (7) & WikiText \loc{passage}{段落} & 0/17 & \loc{empty}{空集}\\
+Qwen3.5-0.8B (6) & GUM \loc{document}{文档} & 1/24 & [.010030,.012759)\\
+TinyLlama-1.1B (6) & SimpleWiki \loc{document}{文档} & 1/96 & [.014636,.015712)\\
+Gemma-3-270m-it (7) & \loc{inaugural address}{就职演说} & 1/12 & [.628126,.632834)\\
+Pythia (8) & MMLU \loc{question}{单题} & 113/13,002 & [.112223,.151862)\\\bottomrule
+\end{tabular}
+\end{table*}
+
+\paragraph{\loc{Replaying the Qwen witness.}{复算 Qwen 反例。}}
+\loc{With the three references of Table~\ref{tab:qwen}, the complete six-file service has \(B=.01002965\) and \(F=.01275886\). If all six identities remain possible before the menu arrives, the same triple fails and \(B\) rises to .01103300. Six independent forwards from the archived weights reproduced all 248,320 output logits per file bit for bit. Replacing the native statistic by dense forward KL on the 248,070 valid tokenizer coordinates also preserves the failure. For the fixed three references, a lottery with probabilities \((.28530622,.32046601,.39422777)\) on \(A,I,S\) attains a worst expected excess of .00685434 nat. The archive provides matching primal and dual certificates.}
+{采用表~\ref{tab:qwen} 的三个可能参考时，完整六文件服务给出 \(B=.01002965\)、\(F=.01275886\)。若菜单到来前六个身份都有可能，同一个三元组仍然失败，\(B\) 升至 .01103300。从归档权重重新进行六次前向计算，逐比特复现了每份文件的 248,320 个输出 logits。在分词器有效的 248,070 个坐标上改用全词表前向 KL，反例依然成立。对于固定的三个参考，以概率 \((.28530622,.32046601,.39422777)\) 抽取 \(A,I,S\)，最坏期望超额为 .00685434 nat。归档提供数值一致的原问题与对偶证书。}
+
+\paragraph{\loc{How much perturbation preserves the conclusion?}{允许多大的评分扰动？}}
+\loc{Suppose each measured loss entry changes by at most \(\epsilon\), with no restriction on the signs. A row excess changes by at most \(2\epsilon\), since both the selected loss and the row minimum change by at most \(\epsilon\). Taking minima and maxima in Eq.~\eqref{eq:r} preserves this bound. Thus the conclusion at a fixed \(\gamma\) survives whenever}
+{假设每个损失元素的变化至多为 \(\epsilon\)，各项变化的符号不限。所选损失和行最小值各自最多变化 \(\epsilon\)，两者之差最多变化 \(2\epsilon\)。式~\eqref{eq:r} 中的极大与极小运算保留此界。因此，只要满足下式，固定容差处的结论就不变：}
+\[
+ B+2\epsilon\le\gamma<r(D_{\star})-2\epsilon ,
+\]
+\loc{where \(D_{\star}=\{A,I,S\}\). At .0114 nat the three-reference witness tolerates arbitrary entrywise errors up to .00067 nat. With all six reference identities it tolerates .00018 nat. These are sufficient deterministic radii for this table. Uncertainty about the source text or the reference population requires its own model.}
+{其中 \(D_{\star}=\{A,I,S\}\)。在 .0114 nat 容差下，三参考反例可承受每个元素至多 .00067 nat 的任意扰动。若六种参考身份都可行，该值为 .00018 nat。这两个数是对已测表格充分的确定性扰动半径。估计文本或参考模型总体的不确定性还需另行建模。}
+
+\paragraph{\loc{Evaluation units and independent benchmarks.}{评测单位与独立基准。}}
+\loc{GUM uses one scored position per document, TinyLlama four, and Gemma two. In the Gemma example all seven files are quantizations. The Pythia catalogue uses independently archived five-shot MMLU evaluations of eight deduplicated checkpoints \citep{biderman2023pythia,hendrycks2021mmlu}. Of 14,042 source questions, 13,002 met the common-prefix and one-token-per-letter alignment rules. Each loss is KL conditional on four answer letters. Of these questions, 533 had a triple harder than its own pairs, and 113 had \(F>B\). Section~\ref{sec:limitations} reports the registered tolerance and aggregation checks.}
+{GUM 每篇评一个位置，TinyLlama 每篇四个，Gemma 每篇两个。Gemma 反例的七份文件均为量化模型。Pythia 使用独立归档的八个去重训练集检查点在 MMLU 上的五样本评测记录 \citep{biderman2023pythia,hendrycks2021mmlu}。14,042 道原始题中，13,002 道满足共同输入前缀以及每个选项字母对应单个词元的对齐要求。每个损失是限定于四个答案字母的条件 KL。533 道题有三元组比它自己的三个子对更难，其中 113 道达到 \(F>B\)。预注册容差和聚合检验见第~\ref{sec:limitations}~节。}
+
+\paragraph{\loc{A failure created by averaging.}{平均后出现的失败。}}
+\loc{Every document in the second twelve-document TinyLlama batch had \(B=F\) for every cell. For references IQ3\_S, IQ3\_XXS and Q3\_K\_S the equal-weight mean had interval \([.07369664,.07436947)\). The failing actions were the reference-precision file, IQ3\_M and IQ3\_XS. At .074 nat, 20 of the 4,095 nonempty equal-weight subsets exhibited this failure, and the smallest contained five documents.}
+{TinyLlama 第二批十二篇文档逐篇考察时，每个参考集合均有 \(B=F\)。以 IQ3\_S、IQ3\_XXS 和 Q3\_K\_S 为参考，对文档等权平均后出现了 \([.07369664,.07436947)\) 区间。失败菜单由参考精度文件、IQ3\_M 与 IQ3\_XS 组成。在 .074 nat 处，4,095 个非空等权子集中有 20 个出现这一失败，最小子集含五篇文档。}
+
+\section{\loc{A certificate with one known teacher}{参考模型已知时的充分性证书}}
+\loc{FastLocalExperts published mean KL for sixteen files against one BF16 teacher on three corpora (E, W, K) \citep{fleoperator2026}. Suppose a buyer wants one file close to the best offered file on every corpus. Here uncertainty concerns the workload. For all 65,535 nonempty menus, at every nonnegative tolerance and every assignment of unrounded means consistent with the printed decimals, passing every pair in that menu implies that the entire menu passes. The certificate also holds for the 32,767 submenus of the fifteen files at or below 120 decimal GB.}
+{FastLocalExperts 公布了十六份文件相对于同一 BF16 教师在三个语料（E、W、K）上的平均 KL \citep{fleoperator2026}。设买方希望同一个文件在每种语料上都接近所提供候选中的最佳文件；这里不确定的是工作负载。对于全部 65,535 个非空菜单、每个非负容差以及与公布小数舍入相容的每组真值，只要该菜单内所有子对通过，整个菜单就通过。限制文件大小不超过十进制 120 GB 后，余下十五份文件的 32,767 个非空子菜单也都具备这一性质。}
+
+\loc{By Theorem~\ref{th:det}, a missed failure needs a directed triangle with a different corpus on each edge. A corpus witnessing \(a\to b\) must rank losses \(L(a)>L(c)>L(b)\). Indeed, either reverse arrow on the other two edges would make a pair fail, so \(L(a)-L(c)\le\gamma\) and \(L(c)-L(b)\le\gamma\), whereas \(L(a)-L(b)>\gamma\). Among 6,720 assignments of direction and corpus labels on 560 triples, none admits all three required orders inside the rounding cells. This rules out all tolerances together. At .0078 nat, 30,719 menus pass every pair at the printed means and 64,463 menus have a qualifying file. Adding an option can supply a missing compromise. Section~\ref{sec:limitations} gives the operator's production acceptance criteria.}
+{由定理~\ref{th:det}，漏检必须含有一个有向三角形，三条边分别由不同语料见证。见证 \(a\to b\) 的语料必有 \(L(a)>L(c)>L(b)\)。因为另外两条边的反向边都会导致某一对失败，所以 \(L(a)-L(c)\le\gamma\)、\(L(c)-L(b)\le\gamma\)，而 \(L(a)-L(b)>\gamma\)。对 560 个三元组分配环的方向与语料标签，共有 6,720 种方案，无一能在舍入区间内同时实现三种所需排序。这一次便排除了所有容差。在 .0078 nat 处，以公布值计算，30,719 个菜单的所有子对都通过，64,463 个菜单有合格文件。新增候选可能补上原先缺少的折中选择。运营者实际部署的验收条件见第~\ref{sec:limitations}~节。}
+
+\section{\loc{Using the audit}{如何使用这项审计}}
+\loc{Specify the state, scoring rule, text aggregation, eligible files and tolerance before inspecting the table. For a small catalogue enumerate the legal menus. For each menu subtract each compatible row's own minimum, take the maximum down each column, then the minimum across columns. Record the minimizing file and a maximizing state for each column. Report the worst pair, worst menu, and a concrete witness if their values straddle the tolerance. For an expected-loss contract, solve Eq.~\eqref{eq:mix} and retain both an action lottery and a matching adversarial prior. Appendix~\ref{app:replay} gives the replay inputs.}
+{查看损失表前，先指定状态、评分规则、文本聚合方式、合格文件和容差。对小目录可枚举合法菜单。对每个菜单，先逐行减去该行可选的最低损失，再逐列取最大值，最后在各列中取最小值。记录胜出的文件，并为每一列保留使其达到最大值的状态。报告最难的二元菜单和最难的任意菜单；若两者分居容差两侧，给出具体见证。若考核期望损失，则求解式~\eqref{eq:mix}，同时保存动作概率与达到相同值的最不利先验。复算输入见附录~\ref{app:replay}。}
+
+\paragraph{\loc{Relation to prior work.}{与已有研究的关系。}}
+\loc{Menu-dependent minimax regret and randomized acts are established in decision theory \citep{stoye2011regret}. Small-support extremal distributions under moment constraints are classical \citep{winkler1988extreme}. Here shrinking the teacher support alone does not bound the number of files: the proof retains a comparator for every supported teacher while the menu and its eligible states change. Database regret sets approximate the best item over utility queries \citep{agarwal2017regret}. Here each user-supplied submenu resets the comparator. Functional compression with side information considers distortion-constrained decoding \citep{basu2022hypergraph}. Our certificate identifies an explicit losing menu for a given record and action contract.}
+{决策理论已有依赖菜单的极小极大遗憾和随机行动模型 \citep{stoye2011regret}。矩约束下极端分布的小支撑结论也已有研究 \citep{winkler1988extreme}。这里仅缩减教师支撑不足以限制文件数量，证明还为每个保留的教师保留一个最佳对照文件，同时处理菜单与相容状态的变化。数据库中的遗憾集在多种效用查询下近似最佳条目 \citep{agarwal2017regret}。本文中，用户每次给出的子菜单都会重新定义对照。带边信息的函数压缩研究有失真约束的解码 \citep{basu2022hypergraph}。本文的证书对指定记录及选择规则给出一个明确的失败菜单。}
+
+\input{limitations}
+
+\section*{\loc{Impact statement}{影响声明}}
+\loc{A certificate concerns a specified score and text unit. Teacher imitation, answer accuracy, storage cost and downstream behavior require their own measurements. Source records document the public inputs, scoring conventions and archive terms.}{证书针对特定的评分与文本单位。模仿教师、答题准确率、存储成本和下游表现需要分别测量。来源记录给出公开输入、评分约定及归档条款。}
+\section*{\loc{AI disclosure}{人工智能使用声明}}
+\loc{OpenAI Codex agents contributed to question selection, literature search, proofs, software, analysis, writing and translation. Local agents reviewed earlier drafts. Deterministic routines compute the numerical results.}{OpenAI Codex 智能体参与了选题、文献检索、证明、软件实现、分析、写作和翻译。本地智能体曾评阅较早稿件。数值结果由确定性程序计算。}
