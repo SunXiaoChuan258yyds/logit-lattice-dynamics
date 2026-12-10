@@ -1,0 +1,80 @@
+\newcommand{\evidence}[2]{\href{https://github.com/SunXiaoChuan258yyds/logit-lattice-dynamics/blob/bab8f39d3d77dae82adafd4dbf7ee5776242017d/research/prospective-audit/selfrun-common-input/external-demand/#1}{\texttt{#2}}}
+\newcommand{\archiveevidence}[2]{\href{https://github.com/SunXiaoChuan258yyds/logit-lattice-dynamics/blob/bab8f39d3d77dae82adafd4dbf7ee5776242017d/#1}{\texttt{#2}}}
+\newcommand{\filelinks}[1]{\par\smallskip{\footnotesize\raggedright\textbf{\loc{Evidence files}{对应文件}}\quad #1\par}}
+\section{\loc{Limitations}{论文的局限性}}\label{sec:limitations}
+\loc{The linked filenames identify frozen protocols and measurements. This section also collects the empirical boundaries from the earlier cache studies retained in the archive.}
+{下列文件名链接到冻结版本中的协议与测量记录。本节也集中收录归档中早期缓存研究的实测边界。}
+
+\paragraph{\loc{Tolerance and frequency.}{容差与出现频率。}}
+\loc{At the registered \(10^{-4}\)-nat tolerance no catalogue in Table~\ref{tab:census} exhibited a missed failure. Its positive counts describe intervals found by sweeping the tolerance. The .0114-nat Qwen threshold illustrates one measured interval. The seven-file Qwen3.5-4B catalogue had no interval on any of 17 passages, even with a sweep. The denominators are recorded texts or questions and the tested menus overlap. Estimating a deployment frequency would require a sampling scheme for future menus, references and workloads.}
+{在预注册的 \(10^{-4}\) nat 容差处，表~\ref{tab:census} 的各目录均未出现漏检。表中的阳性数统计的是扫描容差后发现的非空区间，Qwen 的 .0114 nat 用于展示其中一个实测区间。即使扫描容差，七文件 Qwen3.5-4B 目录的 17 段文本也均无区间。各分母是已记录的文本或题目，所测菜单之间相互重叠。估计未来部署中的发生率还需要为菜单、参考模型与工作负载规定抽样方案。}
+\filelinks{\evidence{finite-menu-game/PAIR_AUDIT.md}{PAIR\_AUDIT.md},
+\evidence{natural-menu-audit/DESIGN.md}{DESIGN.md},
+\evidence{natural-menu-audit/gemma/menu-results.json}{gemma/menu-results.json},
+\evidence{natural-menu-audit/pythia-choices/results.json}{pythia-choices/results.json}.}
+
+\paragraph{\loc{Transfer to a new corpus.}{跨语料迁移。}}
+\loc{Before revealing the cross-reference scores on 24 SimpleWiki documents, we fixed the GUM references (BF16, Romarchive, Unsloth) and the three Q4\_K\_M candidates (Artemis, mradermacher importance-matrix and static). We predicted at least one missed failure at .0114 nat and at least one positive interval at any tolerance for these roles. Both counts were \(0/24\). The 96 individual positions and the pooled mean also had no interval. The discovery identifies a failure on the recorded GUM input. It supplies no predictive rule for selecting another text.}
+{揭晓 24 篇 SimpleWiki 文档的跨参考评分前，我们固定了 GUM 反例的三种参考（BF16、Romarchive、Unsloth）与三份 Q4\_K\_M 候选（Artemis、mradermacher 重要性矩阵版和静态版）。两项预报分别是至少一篇在 .0114 nat 处漏检，以及至少一篇在某个容差处出现正宽区间。两项结果均为 \(0/24\)。逐一检查 96 个位置以及合并全部位置，也均无区间。GUM 观测可定位已测文本上的失败，尚不能据此预测另一篇文本。}
+\filelinks{\evidence{natural-menu-audit/gum-replica/PROTOCOL.md}{gum-replica/PROTOCOL.md},
+\evidence{natural-menu-audit/gum-replica/holdout-all-units.csv}{holdout-all-units.csv},
+\evidence{natural-menu-audit/gum-replica/gum-forwards.json}{gum-forwards.json}.}
+
+\paragraph{\loc{Aggregation, scoring and reference identity.}{文本聚合、评分与参考身份。}}
+\loc{Pooling all original positions removes the gap in GUM, TinyLlama and Gemma. In TinyLlama batch two only one of twelve leave-one-document-out subsets retains the failure at .074 nat. For Pythia, none of 57 subject means or the overall mean has a positive interval. The natural three-file sub-billion menu has no interval on any tested unit. With the 12B teacher identified and workload unknown, none of 99 menus of three or more of the remaining seven checkpoints exhibits a gap, whether states are subjects or individual questions. The four-letter divergence measures conditional imitation. Answer accuracy and full-vocabulary divergence require separate evaluations. A calibrated identity cell describes information available to the chooser. It need not arise from a collision in a physical teacher cache.}
+{合并全部原始位置后，GUM、TinyLlama 和 Gemma 的区间均消失。对 TinyLlama 第二批逐篇留一，十二种子集中只有一种在 .074 nat 处保留失败。对 Pythia，57 个学科均值和总体均值都没有正宽区间，三份十亿参数以下文件组成的自然菜单在所有已测单位上也均无区间。固定 12B 为已知教师、只保留工作负载不确定性时，无论按学科还是按单题定义状态，其余七个检查点组成的 99 个至少三项的菜单均无区间。四字母散度衡量条件分布上的模仿程度，答题准确率和全词表散度需要分别评估。校准后的参考集合描述选择者掌握的信息，它未必源于真实缓存发生字节碰撞。}
+\filelinks{\evidence{natural-menu-audit/crosscheck/pooling.json}{crosscheck/pooling.json},
+\evidence{natural-menu-audit/gemma/menu-results.json}{gemma/menu-results.json},
+\evidence{natural-menu-audit/pythia-choices/known-teacher-results.json}{known-teacher-results.json}.}
+
+\paragraph{\loc{Scope of the guarantees.}{理论保证与运营数据的范围。}}
+\loc{The sharp dimension bound assumes the stated affine score representation and a lottery after seeing the menu. An individual installed file can exceed the tolerance. The measured Transformer tables carry no assumed two-dimensional representation. The three-corpus operator certificate concerns the published means and all values consistent with their rounding. Sampling error about population means lies outside that interval model. The operator also used a named baseline, top-token agreement and downstream checks in its actual release. In a separate application of the published tolerances to our own files, 26 of 89 KL passes failed the agreement criterion among 96 comparisons.}
+{紧致维数界依赖文中给定的仿射评分表示，并按看到菜单后的抽选计算期望。单次安装的文件仍可能超出容差。本文不假定实测 Transformer 损失表具有二维表示。三语料运营者证书覆盖公布均值以及与其舍入相容的数值，对总体均值的抽样误差则需要另行建模。运营者实际发布时还使用了指定基线、首选词一致率与下游测试。将公布的容差另行用于我们自己的文件时，96 项比较中有 89 项通过 KL 要求，其中 26 项未通过一致率要求。}
+\filelinks{\evidence{finite-menu-game/mixed.tex}{finite-menu-game/mixed.tex},
+\evidence{sources/grouped-decisions/SOURCE-NOTE.md}{SOURCE-NOTE.md},
+\evidence{joint-release/paper.tex}{joint-release/paper.tex},
+\evidence{natural-menu-audit/named-operator/summary.json}{named-operator/summary.json}.}
+
+\paragraph{\loc{Deployment and the cost of evidence.}{部署选择与证据成本。}}
+\loc{In earlier registered cache experiments, per-block choices were correct on 64/64 requests versus 53/64 for a free ranking. A later same-capacity reader certified 63/64. Reading less teacher data added about .40 s in the timed comparison. When one file had to be chosen in advance, on 32 new WikiText blocks the public Bartowski file beat the frozen Unsloth choice by .01236 nat/token on average. The approximate paired 95\% interval for Bartowski minus Unsloth was \([-.03093,.00622]\). On another archive a paid probe decided at row 256 and cost 8.81 MB more than immediate conversion over fourteen reads. These comparisons bound the deployment claims that can be drawn from the menu theorem.}
+{在早期预注册的缓存试验中，逐块选择在 64 项请求上全部选对，免费排名选对 53 项，后续补做的同容量读取器认证了 63 项。在计时对照中，减少教师数据读取仍增加了约 .40 秒。当必须提前选定一个文件时，在 32 个新 WikiText 块上，公开排名推荐的 Bartowski 比冻结选择 Unsloth 平均每词元少损失 .01236 nat。Bartowski 减 Unsloth 的近似配对 95\% 区间为 \([-.03093,.00622]\)。在另一份档案上，付费抽查到第 256 行才作出决定，十四次读取合计比直接转换多耗 8.81 MB。这些实测对照限定了能从菜单定理推断的部署收益。}
+\filelinks{\evidence{block-holdout/RESULTS.md}{block-holdout/RESULTS.md},
+\evidence{pooled-transfer/results.json}{pooled-transfer/results.json},
+\evidence{pooled-transfer/mixture/new-panel.tex}{mixture/new-panel.tex},
+\evidence{native-holdout/paid-pilot/policy-results.json}{paid-pilot/policy-results.json}.}
+
+\paragraph{\loc{Forecasts and calibrated lotteries.}{预测与校准后的随机策略。}}
+\loc{On the same 32 new blocks, the signed loss forecast had absolute error .01268 nat, exceeding both a zero forecast (.01236) and the public contrast (.00740). All 32 leave-one-block-out mean contrasts favored Bartowski. A lottery fitted on the first sixteen blocks had worst expected local regret .18257 nat on the new blocks, against .01894 for Bartowski alone. Its mean regret relative to the best single file was .01193 nat. The finite-table randomized theorem supplies a certificate for the specified table, while transfer requires evidence about future inputs.}
+{在同样的 32 个新文本块上，有符号损失预测的绝对误差为 .01268 nat，大于零预测的 .01236 和公开对比值的 .00740。32 种逐块留一均值都支持 Bartowski。在前十六个块上拟合的随机策略，在新块上的最坏期望局部遗憾为 .18257 nat，Bartowski 单独使用时为 .01894 nat；相对于最佳单一文件的平均遗憾为 .01193 nat。随机化定理对指定的有限损失表提供证书，跨输入迁移还需要未来数据的证据。}
+\filelinks{\evidence{pooled-transfer/mixture/new-panel.tex}{mixture/new-panel.tex},
+\evidence{pooled-transfer/mixture/transfer.json}{mixture/transfer.json}.}
+
+\paragraph{\loc{Earlier refinement and shared-fallback tests.}{早期精化读法与共享回退试验。}}
+\loc{The publisher forecast was correct on 19/24 documents, against 23/24 for always forecasting no gain. The extra record bought one useful refinement and five with equal coverage. The exact-head sensitivity already resolves the sole newly certified comparison. On Gemma both formats certified all 70 requests. Grouping requests also changes their value. Four 84-request panels had mixed-only, pure-only, both and neither counts of \((8,6,322,0)\). A single random request favored mixed by \(1/168\) of a teacher run, while the actual full-panel grouping saved zero runs. Marginal request counts alone do not identify a shared-rerun benefit.}
+{发布者预测在 24 篇文档上答对 19 篇，始终预测无收益则答对 23 篇。额外记录买到一次有用的精化，同时在五篇覆盖相同的文档上花费预算。对唯一新增认证的比较，精确头部的敏感性计算已经足以作出决定。在 Gemma 上，两种格式都认证了全部 70 项请求。请求分组也会改变收益。四组各含 84 项的面板中，仅混合读法通过、仅纯头部读法通过、两者通过、两者均未通过的计数为 \((8,6,322,0)\)。随机抽一项时，混合读法平均节省 \(1/168\) 次教师运行，而实际整组请求节省零次。逐项通过数不足以确定共享重跑的收益。}
+\filelinks{\archiveevidence{research/prospective-audit/selfrun-common-input/publisher-forecast/main.tex}{publisher-forecast/main.tex},
+\archiveevidence{research/prospective-audit/selfrun-common-input/single-probe-rosters/main.tex}{single-probe-rosters/main.tex},
+\evidence{procurement.tex}{procurement.tex}.}
+
+\paragraph{\loc{Realizable perturbations and equal-budget readers.}{可实现扰动与等预算读法。}}
+\loc{The fitted rank-12 heads realize same-file counterexamples on their fitted panels and make large off-panel changes. Lower-rank truncations tested in the archive did not reproduce complete fitted documents. One later witness has maximum logit oscillation 15.32, against 2.41 for the four measured quantized-head substitutions. Certified stability radii of 2.5197 and 3.1783 cover those measured magnitudes. At the same byte budget, storing more head entries matched the grouped-tail reader's certificate coverage on all tested panels, and was faster in the measured LFM request (1.91 versus 2.74 s). These results limit an empirical advantage attributed specifically to tail-group storage.}
+{拟合的秩 12 输出头在拟合面板上实现了同文件反例，同时在面板外产生较大变化。归档中测试的低秩截断没有完整复现拟合文档。一个后续反例的最大 logit 振幅为 15.32，四种实测量化输出头替换的最大值为 2.41。2.5197 与 3.1783 的稳定半径覆盖了这些实测幅度。在相同字节预算下，多存头部条目的方案在所有已测面板上达到分组尾部读法的认证覆盖率，并在一次 LFM 请求中更快，分别为 1.91 秒和 2.74 秒。这些结果限定了可归因于尾部分组存储本身的实测优势。}
+\filelinks{\archiveevidence{research/prospective-audit/selfrun-common-input/shared-head/appendix.tex}{shared-head/appendix.tex},
+\evidence{dense-summary.tex}{dense-summary.tex}.}
+
+\paragraph{\loc{Conversion, timing and input sampling.}{转换、计时与输入抽样。}}
+\loc{Across six native archives, a pilot classified only 3/6 four-reuse decisions correctly when conversion began from compressed stock. Counting historical candidates as cold scans gave 5/6 correct, tied with a fixed four-scan rule. On the complete 35B archive, sixteen pilot rows overestimated full and effective sizes by 38.2\% and 43.4\%. The original six-candidate writer failed to repay its time in all sixteen chunks. Coalescing rows reversed the first-purchase result on the same inputs. A transient in-memory route then beat the new permanent-file purchase in 14/16 and 15/16 blocks under shared reads. In Flash-Next the refinement changed zero sampled choices. Its 40-position sample and full corpus preferred opposite files. Four positions per sequence reversed the corpus winner in 43.70\% of simulated finite-corpus samples, and 256 positions still reversed it in 12.99\%.}
+{对六份原生档案，从已压缩文件开始转换时，试读仅正确判断了六次四重使用决策中的三次。把历史候选数当作冷读取次数时答对五次，与固定四次读取规则相同。在完整 35B 档案上，十六行试读分别高估全量和有效文件体积 38.2\% 与 43.4\%。最初的六候选写入方案在十六个块上都未收回时间成本；合并行后，同样输入上的首次购买结论发生反转。对共享读取，内存中临时转换随后又在两组试验的 14/16 和 15/16 个块上快于新的永久文件方案。在 Flash-Next 上，精化没有改变任何已抽样选择。四十个位置的样本与全语料偏好的文件相反。有限语料模拟中，每序列抽四个位置时有 43.70\% 的样本选反语料赢家，抽 256 个位置时仍有 12.99\%。}
+\filelinks{\evidence{native-results.tex}{native-results.tex},
+\evidence{native-holdout/whole-archive/paper-whole.tex}{whole-archive/paper-whole.tex},
+\evidence{cross-evaluator/real-results.tex}{real-results.tex},
+\evidence{cross-evaluator/crossover-results.tex}{crossover-results.tex},
+\evidence{flash-summary.tex}{flash-summary.tex}.}
+
+\paragraph{\loc{Provenance and deployment observations.}{来源与部署观测。}}
+\loc{All three paired intervals in the April six-file comparison include zero. Its original hardware and full-corpus forward were not rerun, and one historical Bartowski object lacks a digest in the original loader log. The Flash-Next corpus had already been scored in earlier work, leaving no independent input holdout. The native holdout oracle used fixed candidate probes. Application-level bytes, measured local CPU work, physical disk traffic and buyer spending require separate observations. The external jobs establish logical scan counts. Cold traffic and actual payments were unobserved. Two whole-file construction timers were lost, so the archive reports surviving CPU bounds. Earlier studies and all 49 core tables remain indexed with their original protocols and failed forecasts.}
+{四月六文件比较的三个配对区间均包含零。原始硬件与全语料前向未重新运行，原加载日志也没有用摘要锁定其中一份历史 Bartowski 文件。Flash-Next 语料在此前研究中已全部评分，没有独立输入留出集。原生留出档案的评分真值使用固定候选探针。应用层字节数、本地 CPU 工作、物理磁盘流量与买方支出需要分别观测。外部任务记录能确定逻辑扫描次数，冷读取流量和实际付款尚无观测。两份整文件构建计时丢失，归档因而报告留存的 CPU 范围。早期研究与全部 49 张核心表均附有原协议和失败预测索引。}
+\filelinks{\evidence{appendix-evidence.tex}{appendix-evidence.tex},
+\evidence{native-holdout/paid-pilot/recovery-timing.json}{recovery-timing.json},
+\archiveevidence{RESEARCH_HISTORY.md}{RESEARCH\_HISTORY.md},
+\archiveevidence{REVIEW_ISSUES.md}{REVIEW\_ISSUES.md}.}

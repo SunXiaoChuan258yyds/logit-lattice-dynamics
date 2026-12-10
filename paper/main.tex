@@ -1,6 +1,6 @@
 \documentclass{article}
 \usepackage{microtype,graphicx,subcaption,booktabs}
-\usepackage{flushend,alphalph}
+\usepackage{flushend}
 \usepackage{xurl,hyperref}
 \usepackage{icml2027}
 \usepackage{amsmath,amssymb,amsthm,mathtools}
@@ -14,6 +14,7 @@
 \newcommand{\one}{\mathbf 1}
 \newcommand{\sm}{\operatorname{softmax}}
 \newcommand{\Hh}{\mathcal H}
+\newcommand{\loc}[2]{#1}
 \icmltitlerunning{When Do Pairwise Comparisons Certify a Model Choice?}
 \begin{document}
 \twocolumn[
@@ -23,7 +24,7 @@
 \end{icmlauthorlist}
 \icmlaffiliation{anon}{Anonymous Institution}
 \icmlcorrespondingauthor{Anonymous authors}{}
-\icmlkeywords{language models, teacher caches, model selection, quantization}
+\icmlkeywords{model selection, minimax regret, quantization, audit}
 \vskip 0.3in
 ]
 \makeatletter
@@ -32,24 +33,10 @@
 \makeatother
 \begin{NoHyper}\printAffiliationsAndNotice{}\end{NoHyper}
 \raggedbottom
-\input{../research/prospective-audit/manuscript}
-\section*{Impact Statement}
-Exact preservation of an evaluation score can reduce the storage needed to compare future model files. Its use depends on specifying the vocabulary, evaluation positions, score and available fallback. A model that imitates a teacher more closely can perform differently on a labeled downstream task. Our released receipts identify the public source data, archive terms and implementation.
-\section*{AI Disclosure Statement}
-OpenAI Codex agents contributed to question selection, literature search, proofs, software, analysis and writing. Deterministic numerical routines compute the reported scores, physical file sizes and reconstruction checks. Independent local agents also reviewed the mathematical arguments and manuscript.
+\input{menu-audit}
 \bibliographystyle{icml2027}
-\bibliography{../refs,../refs-conference,../refs-native,../refs-decision,../refs-strong,../refs-complexity,../refs-ranking,../refs-transfer,../refs-market,../research/verification-cost/signature/refs,../research/prospective-audit/refs,../research/prospective-audit/selfrun-common-input/before-menu/refs,../research/prospective-audit/selfrun-common-input/external-demand/prior-art/refs}
+\bibliography{../refs-native,../research/prospective-audit/refs,../research/prospective-audit/selfrun-common-input/external-demand/prior-art/refs,refs-release}
 \flushcolsend\clearpage\raggedcolsend
-\appendix
-\renewcommand{\thesection}{\AlphAlph{\value{section}}}
-\onecolumn
-\input{../research/prospective-audit/selfrun-common-input/external-demand/natural-menu-audit/supplement}
-\input{../research/prospective-audit/selfrun-common-input/external-demand/appendix-legacy}
-\input{../research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/appendix}
-\input{../research/prospective-audit/selfrun-common-input/external-demand/native-sufficiency/count-confidence/proof}
-\input{../research/prospective-audit/selfrun-common-input/external-demand/appendix-evidence}
-\input{../research/prospective-audit/selfrun-common-input/shared-head/appendix}
-\input{../research/prospective-audit/selfrun-common-input/publisher-forecast/main}
-\input{../research/prospective-audit/selfrun-common-input/single-probe-rosters/main}
-\input{../research/prospective-audit/selfrun-common-input/before-menu/main}
+\appendix\onecolumn
+\input{menu-proofs}
 \end{document}
